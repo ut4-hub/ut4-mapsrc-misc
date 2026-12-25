@@ -1,0 +1,42 @@
+{
+  "name": "lolobstacle_Mat",
+  "target": "/Game/Maps/BT-youarelol/lolobstacle_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/BT-youarelol/lolobstacle.lolobstacle"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "lolobstacle_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_8",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'lolobstacle_Mat:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-youarelol/lolobstacle_Mat.1"
+        }
+      ],
+      "StateId": "67711127-455F8023-C3F4CA95-0C90F36D"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "timiimit",
+ "counts": {
+  "actors": 289,
+  "bundle_files": 318,
+  "exports": 1972,
+  "external_packages": 21,
+  "materials": 29
+ },
+ "exported_utc": "2026-12-25T05:16:49Z",
+ "map": "BT-TheEscape",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "0ac7d4e7a86a710ef30270991ec84d38",
+  "name": "BT-TheEscape-WindowsNoEditor.pak",
+  "sha256": "e8498d1fd84b77ad272128d1fc48164716bcfd68a1430d279f729c5b2a244825"
+ },
+ "source_url": "https://utcustomcontent.com/version/1473/file",
+ "title": "The Escape",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

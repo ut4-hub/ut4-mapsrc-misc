@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BT Dev Team",
+ "counts": {
+  "actors": 151,
+  "bundle_files": 102,
+  "exports": 1117,
+  "external_packages": 5,
+  "materials": 7
+ },
+ "exported_utc": "2026-12-25T04:57:42Z",
+ "map": "BT-Crack_v1",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "8ee3db4e4d8e9240a331364b2b9247ab",
+  "name": "BT-Crack_v1-WindowsNoEditor.pak",
+  "sha256": "87bd9ff836a876b20b733f73ac77d1a1caadced99f3091bbe436df27f3faba2c"
+ },
+ "source_url": "https://utcustomcontent.com/version/855/file",
+ "title": "BT Crack v1",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

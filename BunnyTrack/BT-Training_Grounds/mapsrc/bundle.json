@@ -1,0 +1,13 @@
+{
+ "file": "BT-Training_Grounds.mapsrc-bundle.tar.gz",
+ "files": 319,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:5f2de236e4f0e525c5e31652286b3b37eb345c3a1f465832477c9d0a8ee9a67d",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:bt-training_grounds-v1"
+ },
+ "sha256": "18c70a9e6a5cf4aa333e42d66ca4df0cdba4d407fc50b88d0a0f13eea1bae728",
+ "size": 30811739
+}

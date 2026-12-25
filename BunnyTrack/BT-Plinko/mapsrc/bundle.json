@@ -1,0 +1,13 @@
+{
+ "file": "BT-Plinko.mapsrc-bundle.tar.gz",
+ "files": 102,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:cf7861933160691df0cee69e762df4fc57dd37bc4fe09ac669edeb4d87d845f8",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:bt-plinko-v1"
+ },
+ "sha256": "bc630c48ca6ca51daa1718ee9c3f56f55d890b5b6e1b3235b3e6da99e0803dbb",
+ "size": 13694026
+}

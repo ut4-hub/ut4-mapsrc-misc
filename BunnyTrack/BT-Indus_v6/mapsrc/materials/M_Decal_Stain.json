@@ -1,0 +1,114 @@
+{
+  "name": "M_Decal_Stain",
+  "target": "/Game/Maps/BT-Indus/Materials/M_Decal_Stain",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Decal_Stain_1.T_Decal_Stain_1",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Decal_Stain_N.T_Decal_Stain_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Decal_Stain",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticComponentMaskParameter_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "EditorX": 304,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_Stain:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/M_Decal_Stain.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Decal_Stain:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/M_Decal_Stain.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'M_Decal_Stain:MaterialExpressionStaticComponentMaskParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/M_Decal_Stain.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Decal_Stain:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/M_Decal_Stain.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Decal_Stain:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/M_Decal_Stain.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Decal_Stain:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/M_Decal_Stain.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Decal_Stain:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/M_Decal_Stain.7"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "C038DAD8-421598B7-4AC0F3A2-F2702A71"
+    }
+  }
+}

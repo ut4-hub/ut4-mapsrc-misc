@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BT Dev Team",
+ "counts": {
+  "actors": 949,
+  "bundle_files": 335,
+  "exports": 4696,
+  "external_packages": 52,
+  "materials": 45
+ },
+ "exported_utc": "2026-12-25T05:15:53Z",
+ "map": "BT-ChatoKeK",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "1f531e7ac00dc5449fc2cb49c35250a9",
+  "name": "BT-ChatoKeK-WindowsNoEditor.pak",
+  "sha256": "0ee6f939e5a3c390da6bcb7de1eb2de04fb4bd5336f47c2c3ded553ba0b2b28f"
+ },
+ "source_url": "https://utcustomcontent.com/version/2599/file",
+ "title": "BT-ChatoKeK",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

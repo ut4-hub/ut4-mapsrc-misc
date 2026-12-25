@@ -1,0 +1,57 @@
+{
+  "name": "lolgrass_Mat",
+  "target": "/Game/Maps/BT-youarelol/lolgrass_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/BT-youarelol/lolgrass.lolgrass"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "lolgrass_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'lolgrass_Mat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-youarelol/lolgrass_Mat.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "3E915EF3-4E5D2379-E691C1A6-59F5AC3C"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+ "file": "BT-Summit-FinalLevel.mapsrc-bundle.tar.gz",
+ "files": 570,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:b4b169af5a8f1c30128a8db8bac811aeca12c389ec3884102722974df054c271",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:bt-summit-finallevel-v1"
+ },
+ "sha256": "ebfd73913bdaaaba21a186b3821f7fdcb195bde5caf6c4e0bcf65191b8b03eb7",
+ "size": 16294906
+}

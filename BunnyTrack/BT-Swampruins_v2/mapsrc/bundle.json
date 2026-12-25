@@ -1,0 +1,13 @@
+{
+ "file": "BT-Swampruins_v2.mapsrc-bundle.tar.gz",
+ "files": 1556,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:54fd8e28f1c855a64205e611b7adf36462ec138c1c06a4941eba21247df77556",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:bt-swampruins_v2-v1"
+ },
+ "sha256": "3b412365aaa7d71c3e123d361b511060e451056484557957759a8719a00bc56a",
+ "size": 38309946
+}

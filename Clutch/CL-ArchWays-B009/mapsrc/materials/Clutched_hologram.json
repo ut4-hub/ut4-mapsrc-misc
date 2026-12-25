@@ -1,0 +1,194 @@
+{
+  "name": "Clutched_hologram",
+  "target": "/Game/RestrictedAssets/Environments/BioTower/Materials/Clutched_hologram",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/Textures/T_HexGrid.T_HexGrid",
+    "/Game/RestrictedAssets/Environments/BioTower/Materials/hologram_logo1024.hologram_logo1024",
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/shell_sci_floor_mask.shell_sci_floor_mask",
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/TwinMoons/Scoria_Gradient_small.Scoria_Gradient_small"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Clutched_hologram",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_10",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_15",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "TwoSided": true,
+      "TranslucencyLightingMode": "TLM_Surface",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 608,
+      "EditorY": 16,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Clutched_hologram:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/BioTower/Materials/Clutched_hologram.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Clutched_hologram:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/BioTower/Materials/Clutched_hologram.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'Clutched_hologram:MaterialExpressionTextureObject_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/BioTower/Materials/Clutched_hologram.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Clutched_hologram:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/BioTower/Materials/Clutched_hologram.6"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Clutched_hologram:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/BioTower/Materials/Clutched_hologram.10"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Clutched_hologram:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/BioTower/Materials/Clutched_hologram.7"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Clutched_hologram:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/BioTower/Materials/Clutched_hologram.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Clutched_hologram:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/BioTower/Materials/Clutched_hologram.12"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Clutched_hologram:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/BioTower/Materials/Clutched_hologram.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Clutched_hologram:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/BioTower/Materials/Clutched_hologram.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Clutched_hologram:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/BioTower/Materials/Clutched_hologram.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Clutched_hologram:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/BioTower/Materials/Clutched_hologram.4"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "49637CE3-497F6537-F49E7E96-78C0735F",
+          "Function": {
+            "ObjectName": "MaterialFunction'SimpleGrassWind'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/WorldPositionOffset/SimpleGrassWind"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "727760DB-457B6F02-AC5625BA-43F9EA12"
+    }
+  }
+}

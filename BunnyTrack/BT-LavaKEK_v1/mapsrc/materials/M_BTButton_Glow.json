@@ -1,0 +1,74 @@
+{
+  "name": "M_BTButton_Glow",
+  "target": "/Game/BT/Map/Material/Button/M_BTButton_Glow",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Tutorials/Textures/tut_hologlow.tut_hologlow"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_BTButton_Glow",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 912,
+      "EditorY": 256,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_BTButton_Glow:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/Button/M_BTButton_Glow.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_BTButton_Glow:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/Button/M_BTButton_Glow.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_BTButton_Glow:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/Button/M_BTButton_Glow.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_BTButton_Glow:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/Button/M_BTButton_Glow.4"
+        },
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "8AEA8FB3-4033A6EE-275AFFBB-348D9CAD",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearSine'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/LinearSine"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "41327813-41799BC9-95AC888F-01164EAA"
+    }
+  }
+}

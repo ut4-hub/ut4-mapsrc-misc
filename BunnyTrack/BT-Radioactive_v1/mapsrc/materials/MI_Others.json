@@ -1,0 +1,74 @@
+{
+  "name": "MI_Others",
+  "target": "/Game/Maps/BT-Radioactive/MI_Others",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Others",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Base1'",
+        "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/M_Base1.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Brightness",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "88D31A03-4C67BA39-D8DDF483-E9FE4DC7"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 60.0,
+          "ExpressionGUID": "42B0200E-408E1305-8EB45DB9-5D15A3C8"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 0.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "401AB653-422BB223-8A9800BF-6E6D9C50"
+        }
+      ],
+      "LightmassSettings": {
+        "DiffuseBoost": 2.5
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Bumped",
+        "value": true,
+        "overridden": true,
+        "guid": "F8D715A449E76D0E6B3C43B5F3C12E14"
+      },
+      {
+        "name": "Lines U",
+        "value": false,
+        "overridden": true,
+        "guid": "EC18B8CC439F22A4760ADC8A660A86BC"
+      },
+      {
+        "name": "Lines V",
+        "value": false,
+        "overridden": true,
+        "guid": "931929DA4ECC604771B06590D73A4198"
+      }
+    ],
+    "componentMasks": []
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "name": "door_asylumclean_pro",
+  "target": "/Game/Maps/BT-Indus/Materials/door_asylumclean_pro",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/BT-Indus/Textures/door_asylumclean_pro_Base_Color.door_asylumclean_pro_Base_Color",
+    "/Game/Maps/BT-Indus/Textures/door_asylumclean_pro_Height.door_asylumclean_pro_Height",
+    "/Game/Maps/BT-Indus/Textures/door_asylumclean_pro_Normal.door_asylumclean_pro_Normal",
+    "/Game/Maps/BT-Indus/Textures/door_asylumclean_pro_Roughness.door_asylumclean_pro_Roughness"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "door_asylumclean_pro",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'77_MASTER'",
+        "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/77_MASTER.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Parallax Power",
+          "ParameterValue": 0.0015,
+          "ExpressionGUID": "E485E1AA-4F4C3B1F-B30E8093-84BB078F"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.7,
+          "ExpressionGUID": "5DCAA61B-47094F3E-080CEAA1-32D0AF31"
+        },
+        {
+          "ParameterName": "Metallic",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "DE0BF80E-4FCD682E-3C6007AB-503EB2E4"
+        },
+        {
+          "ParameterName": "U_tiling",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "6F70EF54-4136237A-76E0D785-63292C48"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'door_asylumclean_pro_Base_Color'",
+            "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Textures/door_asylumclean_pro_Base_Color.0"
+          },
+          "ExpressionGUID": "6434FE54-4EA1EB39-9D6B8DB6-0C7C5E44"
+        },
+        {
+          "ParameterName": "Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'door_asylumclean_pro_Normal'",
+            "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Textures/door_asylumclean_pro_Normal.0"
+          },
+          "ExpressionGUID": "B8AFD955-42C82E8B-0BA4E9A4-C5582C23"
+        },
+        {
+          "ParameterName": "Height Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'door_asylumclean_pro_Height'",
+            "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Textures/door_asylumclean_pro_Height.0"
+          },
+          "ExpressionGUID": "F3746716-4BFF96ED-18FE628F-4D295355"
+        },
+        {
+          "ParameterName": "Roughness Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'door_asylumclean_pro_Roughness'",
+            "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Textures/door_asylumclean_pro_Roughness.0"
+          },
+          "ExpressionGUID": "8FF05398-47D8E735-80AFA5BE-76F79FF4"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UseNormalTexture",
+        "value": true,
+        "overridden": true,
+        "guid": "CA7E39B24EFF8C1C230A02A1C00CAB44"
+      },
+      {
+        "name": "UseRoughnessTexture",
+        "value": true,
+        "overridden": true,
+        "guid": "129671C04C199C95B58473A55580E407"
+      }
+    ],
+    "componentMasks": []
+  }
+}

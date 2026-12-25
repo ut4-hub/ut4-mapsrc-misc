@@ -1,0 +1,13 @@
+{
+ "file": "BT-HOPLite.mapsrc-bundle.tar.gz",
+ "files": 1164,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:4a54e98b8e67a4a52d5da908954c0ba079bd7f7f3e3b5b8a5542f5cdbe2e217f",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:bt-hoplite-v1"
+ },
+ "sha256": "590740b54e52818b0c3b4ec6e95490f12ff5a47c193e05c2001fd37dc30fe2f4",
+ "size": 38754583
+}

@@ -1,0 +1,13 @@
+{
+ "file": "BT-Further.mapsrc-bundle.tar.gz",
+ "files": 91,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:005968eb2cedbc5977daa0d2588c27f37d9bc511e62e1e936dafd06a4f3f18a4",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:bt-further-v1"
+ },
+ "sha256": "8069e6185ef5d08afd3745e25b28f8d01114756453b324171c610da1a418196c",
+ "size": 4096353
+}

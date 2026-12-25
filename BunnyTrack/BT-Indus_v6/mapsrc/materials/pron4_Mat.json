@@ -1,0 +1,43 @@
+{
+  "name": "pron4_Mat",
+  "target": "/Game/Maps/BT-Indus/Dressing/scrt/pron4_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/BT-Indus/Dressing/scrt/pron4.pron4"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "pron4_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'pron4_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/scrt/pron4_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "3D12BFA8-4B8E41EA-FE9D5D91-21FEE371"
+    }
+  }
+}

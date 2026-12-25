@@ -1,0 +1,165 @@
+{
+  "name": "M_Shell_Master",
+  "target": "/Game/Maps/BT-2P-DualRun/M_Shell_Master",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Tutorials/Textures/tut_hologlow.tut_hologlow",
+    "/Game/RestrictedAssets/Tutorials/Textures/tut_hologrid.tut_hologrid"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Shell_Master",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Plastic'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Plastic"
+      },
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_2"
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 1520,
+      "EditorY": -288,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Shell_Master:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-2P-DualRun/M_Shell_Master.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Shell_Master:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-2P-DualRun/M_Shell_Master.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Shell_Master:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-2P-DualRun/M_Shell_Master.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Master:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-2P-DualRun/M_Shell_Master.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Shell_Master:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-2P-DualRun/M_Shell_Master.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Shell_Master:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-2P-DualRun/M_Shell_Master.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Master:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-2P-DualRun/M_Shell_Master.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Shell_Master:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-2P-DualRun/M_Shell_Master.16"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Master:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-2P-DualRun/M_Shell_Master.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Master:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-2P-DualRun/M_Shell_Master.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Shell_Master:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-2P-DualRun/M_Shell_Master.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Shell_Master:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-2P-DualRun/M_Shell_Master.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_Shell_Master:MaterialExpressionTextureObjectParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-2P-DualRun/M_Shell_Master.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_Shell_Master:MaterialExpressionTextureObjectParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-2P-DualRun/M_Shell_Master.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Master:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-2P-DualRun/M_Shell_Master.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Master:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-2P-DualRun/M_Shell_Master.4"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "EF09C30F-4374C14D-350F35B4-FEF91ED4",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_LightmassReplace'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/MF_LightmassReplace"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "31DCC7CC-4A883C57-CBBF54B5-A902728E"
+    }
+  }
+}

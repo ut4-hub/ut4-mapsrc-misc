@@ -1,0 +1,98 @@
+{
+  "name": "FuelCan_Mat",
+  "target": "/Game/Maps/BT-Indus/Nobiax/FuelCan_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/BT-Indus/Nobiax/diffus_FuelCan.diffus_FuelCan",
+    "/Game/Maps/BT-Indus/Nobiax/normal_FuelCan.normal_FuelCan",
+    "/Game/Maps/BT-Indus/Nobiax/specular_FuelCan.specular_FuelCan"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "FuelCan_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'FuelCan_Mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Nobiax/FuelCan_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'FuelCan_Mat:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Nobiax/FuelCan_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'FuelCan_Mat:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Nobiax/FuelCan_Mat.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'FuelCan_Mat:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Nobiax/FuelCan_Mat.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "4E88DB9C-4AF50884-265A0585-5B500F06"
+    }
+  }
+}

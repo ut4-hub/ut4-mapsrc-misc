@@ -1,0 +1,68 @@
+{
+  "name": "loltarget_Mat",
+  "target": "/Game/Maps/BT-youarelol/loltarget_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/BT-youarelol/loltarget.loltarget"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "loltarget_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'loltarget_Mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-youarelol/loltarget_Mat.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'loltarget_Mat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-youarelol/loltarget_Mat.2"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "3A41BAC8-4920964F-9A059F92-26B737E9"
+    }
+  }
+}

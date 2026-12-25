@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Bengeance",
+ "counts": {
+  "actors": 297,
+  "bundle_files": 137,
+  "exports": 1482,
+  "external_packages": 30,
+  "materials": 18
+ },
+ "exported_utc": "2026-12-25T05:15:44Z",
+ "map": "BT-Ancient_Halls",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "c0d5f02d5d304593869494ebf52b292c",
+  "name": "BT-Ancient_Halls-WindowsNoEditor.pak",
+  "sha256": "d3fe42dcad596fe75d5e3bac64f8e299fa7728b36aa47dfb8e21f9b1c3c44778"
+ },
+ "source_url": "https://utcustomcontent.com/version/987/file",
+ "title": "BT-Ancient_Halls",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

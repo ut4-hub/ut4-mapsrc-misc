@@ -1,0 +1,81 @@
+{
+  "name": "Edge_Test",
+  "target": "/Game/RestrictedAssets/Environments/Rocks/RK_Rock_Flat_1/Edge_Test",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Rocks/RK_Rock_Flat_1/Rk_Rock_Flat_1_normals.Rk_Rock_Flat_1_normals",
+    "/Game/RestrictedAssets/Environments/Rocks/RK_Rock_Flat_1/Rk_Rock_Flat_1_normals_COLOR.Rk_Rock_Flat_1_normals_COLOR"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Edge_Test",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Edge_Test:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Rocks/RK_Rock_Flat_1/Edge_Test.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Edge_Test:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Rocks/RK_Rock_Flat_1/Edge_Test.2"
+        },
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D37F9045-40346F14-9A60C495-BF65AE0D"
+    }
+  }
+}

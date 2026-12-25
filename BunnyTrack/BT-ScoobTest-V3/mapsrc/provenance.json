@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BT Dev Team",
+ "counts": {
+  "actors": 49,
+  "bundle_files": 59,
+  "exports": 163,
+  "external_packages": 14,
+  "materials": 4
+ },
+ "exported_utc": "2026-12-25T04:58:11Z",
+ "map": "BT-ScoobTest-V3",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "3fcd31c4ba745d8cdfdf47a21c7718d7",
+  "name": "BT-ScoobTest-V3-WindowsNoEditor.pak",
+  "sha256": "6088a17f3e5aa77f08966143e480848539b99c214450b4f5c483bf6228d530e6"
+ },
+ "source_url": "https://utcustomcontent.com/version/851/file",
+ "title": "BT ScoobTest v3",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

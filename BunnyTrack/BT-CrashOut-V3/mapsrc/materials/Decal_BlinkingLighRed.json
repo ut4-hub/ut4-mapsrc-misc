@@ -1,0 +1,66 @@
+{
+  "name": "Decal_BlinkingLighRed",
+  "target": "/Game/MetalCustom/Maps/BT-CrashOut/Decal_BlinkingLighRed",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_FlakCannon/Textures/T_EFX_Soft_Light2.T_EFX_Soft_Light2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Decal_BlinkingLighRed",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_20",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_Emissive",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 128,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Decal_BlinkingLighRed:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/Decal_BlinkingLighRed.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Decal_BlinkingLighRed:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/Decal_BlinkingLighRed.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Decal_BlinkingLighRed:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/Decal_BlinkingLighRed.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Decal_BlinkingLighRed:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/Decal_BlinkingLighRed.4"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "9900BB81-4E20BBA9-AC0947B5-A757427D"
+    }
+  }
+}

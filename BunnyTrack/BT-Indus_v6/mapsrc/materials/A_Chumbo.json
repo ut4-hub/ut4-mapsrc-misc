@@ -1,0 +1,93 @@
+{
+  "name": "A_Chumbo",
+  "target": "/Game/Maps/BT-Indus/Dressing/Decals/A_Chumbo",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/BT-Indus/Textures/77_Chumbo.77_Chumbo"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "A_Chumbo",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticComponentMaskParameter_8",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'A_Chumbo:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/Decals/A_Chumbo.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'A_Chumbo:MaterialExpressionStaticComponentMaskParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/Decals/A_Chumbo.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'A_Chumbo:MaterialExpressionTextureSampleParameter2D_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/Decals/A_Chumbo.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "A319E9E4-4A87D249-589CDE92-999BECDD"
+    }
+  }
+}

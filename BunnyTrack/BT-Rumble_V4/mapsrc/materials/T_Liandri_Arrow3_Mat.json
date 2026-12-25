@@ -1,0 +1,42 @@
+{
+  "name": "T_Liandri_Arrow3_Mat",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Liandri_Arrow3_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Liandri_Arrow3.T_Liandri_Arrow3"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "T_Liandri_Arrow3_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'T_Liandri_Arrow3_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Liandri_Arrow3_Mat.1"
+        }
+      ],
+      "StateId": "1EDF7B01-40E52538-253E4E95-C4CC8495"
+    }
+  }
+}

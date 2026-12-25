@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BT Dev Team",
+ "counts": {
+  "actors": 368,
+  "bundle_files": 214,
+  "exports": 1886,
+  "external_packages": 52,
+  "materials": 24
+ },
+ "exported_utc": "2026-12-25T05:16:20Z",
+ "map": "BT-Joust_v2",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "0cc23f026cfc285afa6692662e7d355b",
+  "name": "BT-Joust_v2-WindowsNoEditor.pak",
+  "sha256": "fdfd93a6822a663ec390e4947c38b95003a8ae95c7ecdcb483f16168e85ea2c5"
+ },
+ "source_url": "https://utcustomcontent.com/version/856/file",
+ "title": "BT Joust",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

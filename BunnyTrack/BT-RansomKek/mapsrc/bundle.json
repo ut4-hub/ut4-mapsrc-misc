@@ -1,0 +1,13 @@
+{
+ "file": "BT-RansomKek.mapsrc-bundle.tar.gz",
+ "files": 199,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:b020c6d9e5652a6658cfce87b00a55defbeb1181540a5216801a5d44c8e1dc45",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:bt-ransomkek-v1"
+ },
+ "sha256": "6a119522aaaf563a2ae98b0a41665019bb179855526fb60be6c17bb3fa06633d",
+ "size": 16287517
+}

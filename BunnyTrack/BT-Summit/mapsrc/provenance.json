@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "flow",
+ "counts": {
+  "actors": 216,
+  "bundle_files": 555,
+  "exports": 1001,
+  "external_packages": 18,
+  "materials": 4
+ },
+ "exported_utc": "2026-12-25T04:58:12Z",
+ "map": "BT-Summit",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "d79bb7c61d5752b50009798253e4bf9a",
+  "name": "BT-Summit-WindowsNoEditor.pak",
+  "sha256": "c792683aa49faec94176fc6d4d25cade01dae1e0ad714ff92e0e52e6338378fd"
+ },
+ "source_url": "https://utcustomcontent.com/version/4499/file",
+ "title": "BT-Summit v4.0",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

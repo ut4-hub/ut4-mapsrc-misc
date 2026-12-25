@@ -1,0 +1,96 @@
+{
+  "name": "TriPlanar_RK_Rock_Zero",
+  "target": "/Game/RestrictedAssets/Environments/Rocks/RK_Rocks_Zero/TriPlanar_RK_Rock_Zero",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Desert/RockTileTemp_Base_Color.RockTileTemp_Base_Color",
+    "/Game/RestrictedAssets/Environments/Desert/RockTileTemp_Normal.RockTileTemp_Normal",
+    "/Game/RestrictedAssets/Environments/Rocks/RK_Rocks_Zero/RK_Rock_Zero_height.RK_Rock_Zero_height",
+    "/Game/RestrictedAssets/Environments/Rocks/RK_Rocks_Zero/RK_Rock_Zero_normals.RK_Rock_Zero_normals",
+    "/Game/RestrictedAssets/Materials/RockTileTemp_3_Base_Color.RockTileTemp_3_Base_Color",
+    "/Game/RestrictedAssets/Materials/RockTileTemp_3_Normal.RockTileTemp_3_Normal"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "TriPlanar_RK_Rock_Zero",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'PM_ProcRocks'",
+        "ObjectPath": "/Game/RestrictedAssets/Materials/PM_ProcRocks"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Gradient Max",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "85F15625-4860AA93-6CD4D7B4-D4AAA8A9"
+        },
+        {
+          "ParameterName": "Leak Value",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "47DD41FC-4F86F322-4969F1B2-2B8E537E"
+        },
+        {
+          "ParameterName": "ScaleLeak",
+          "ParameterValue": 6.916942,
+          "ExpressionGUID": "1132BF3B-4132193B-EF65B9B2-200CE3A2"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Actor Height Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'RK_Rock_Zero_height'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Rocks/RK_Rocks_Zero/RK_Rock_Zero_height.0"
+          },
+          "ExpressionGUID": "99A3ADAC-47791F45-08F5CA8F-59F847E9"
+        },
+        {
+          "ParameterName": "Actor Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'RK_Rock_Zero_normals'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Rocks/RK_Rocks_Zero/RK_Rock_Zero_normals.0"
+          },
+          "ExpressionGUID": "7B0D9FC1-42080A01-D639ED84-A7ACB7D1"
+        },
+        {
+          "ParameterName": "D Side",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'RockTileTemp_3_Base_Color'",
+            "ObjectPath": "/Game/RestrictedAssets/Materials/RockTileTemp_3_Base_Color"
+          },
+          "ExpressionGUID": "C58B3D44-469FED3E-C4EE02A6-76139DCF"
+        },
+        {
+          "ParameterName": "D Top",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'RockTileTemp_Base_Color'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Desert/RockTileTemp_Base_Color"
+          },
+          "ExpressionGUID": "63E75F5A-455702A2-4B250EB1-4BFA99D8"
+        },
+        {
+          "ParameterName": "N Side",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'RockTileTemp_3_Normal'",
+            "ObjectPath": "/Game/RestrictedAssets/Materials/RockTileTemp_3_Normal"
+          },
+          "ExpressionGUID": "F40C7F22-41ECDF2B-3CBB61BD-AB640D4F"
+        },
+        {
+          "ParameterName": "N Top",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'RockTileTemp_Normal'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Desert/RockTileTemp_Normal"
+          },
+          "ExpressionGUID": "1F333FED-4240320A-E2EEAFA8-7E95BF63"
+        }
+      ]
+    }
+  }
+}

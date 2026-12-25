@@ -1,0 +1,13 @@
+{
+ "file": "BT-StarLab_v1.mapsrc-bundle.tar.gz",
+ "files": 158,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:d554332c00b834434cb2e77ad583c19069a2c13142e9100c4ca958bb1d3e8d15",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:bt-starlab_v1-v1"
+ },
+ "sha256": "2d249301ea4dbf7b549b9b7fa9db9b4b434235bbc46ce6c545d5d279c680f526",
+ "size": 13430296
+}

@@ -1,0 +1,17 @@
+{
+  "name": "M_Tut_Environment_Master_Red",
+  "target": "/Game/RestrictedAssets/Tutorials/Materials/M_Tut_Environment_Master_Red",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Tut_Environment_Master_Red",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Tut_Environment_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Tutorials/Materials/M_Tut_Environment_Master"
+      }
+    }
+  }
+}

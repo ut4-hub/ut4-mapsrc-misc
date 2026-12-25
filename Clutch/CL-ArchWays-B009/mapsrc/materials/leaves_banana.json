@@ -1,0 +1,96 @@
+{
+  "name": "leaves_banana",
+  "target": "/Game/ProceduralNaturePack/Materials/leaves/leaves_banana",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/ProceduralNaturePack/Textures/leaves_banana_bsm.leaves_banana_bsm",
+    "/Game/ProceduralNaturePack/Textures/leaves_banana_nrm.leaves_banana_nrm",
+    "/Game/ProceduralNaturePack/Textures/leaves_banana_rgm.leaves_banana_rgm"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "leaves_banana",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'master_foliage'",
+        "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_foliage.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "darken",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "E11F7D2A-4425023B-BCE1B7A1-8D33CD17"
+        },
+        {
+          "ParameterName": "grass_color",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "DB388C13-4230800C-750118A1-62F1F8B8"
+        },
+        {
+          "ParameterName": "lighten",
+          "ParameterValue": 6.0,
+          "ExpressionGUID": "BF1E82AE-4A37E791-2B7BF4BD-C97399EB"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 1.1,
+          "ExpressionGUID": "C336E859-40556876-331991BB-56473FE8"
+        },
+        {
+          "ParameterName": "Variation_tiling",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "BD43A25D-4C9D2124-ED888199-16B0D718"
+        },
+        {
+          "ParameterName": "wind_intensity",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "81F6D362-460E40CA-DDB77DBB-2CCACF67"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo_Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'leaves_banana_bsm'",
+            "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Textures/leaves_banana_bsm.0"
+          },
+          "ExpressionGUID": "699BF4BC-45637B97-29B86396-71E7BD4C"
+        },
+        {
+          "ParameterName": "Normal_Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'leaves_banana_nrm'",
+            "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Textures/leaves_banana_nrm.0"
+          },
+          "ExpressionGUID": "009A3C2F-4228F22B-2EC954B2-99ADCE4F"
+        },
+        {
+          "ParameterName": "Roughness_Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'leaves_banana_rgm'",
+            "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Textures/leaves_banana_rgm.0"
+          },
+          "ExpressionGUID": "0F0FC027-4DA21816-013C2286-B2211C32"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Horizontal_Texture",
+        "value": true,
+        "overridden": true,
+        "guid": "18B44D03442FB97F886CB2A658216DF2"
+      }
+    ],
+    "componentMasks": []
+  }
+}

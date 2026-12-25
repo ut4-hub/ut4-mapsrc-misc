@@ -1,0 +1,68 @@
+{
+  "name": "M_Landscape_Inst",
+  "target": "/Game/Maps/BT-Swampruins/M_Landscape_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Landscape_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Landscape'",
+        "ObjectPath": "UnrealTournament/Content/Maps/BT-Swampruins/M_Landscape.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Ground Tiling",
+          "ParameterValue": 0.02,
+          "ExpressionGUID": "6BC1714D-40EE328E-80EAD587-EB0FBFD5"
+        },
+        {
+          "ParameterName": "Moss Tiling",
+          "ParameterValue": 0.05,
+          "ExpressionGUID": "AF43D693-4599C895-CB53FC88-66284D24"
+        },
+        {
+          "ParameterName": "Mountain Tiling",
+          "ParameterValue": 0.01,
+          "ExpressionGUID": "101F7094-4F64C47D-1D90F3B9-3707B9DF"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "95F8AFBE-4E13EAAF-E00EA486-8B2CD037"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Ground Color",
+          "ParameterValue": {
+            "R": 0.5,
+            "G": 0.5,
+            "B": 0.5,
+            "A": 0.0,
+            "Hex": "BCBCBC"
+          },
+          "ExpressionGUID": "C3682CB8-437B1D69-D1B95798-F2438C52"
+        },
+        {
+          "ParameterName": "Mountain Color",
+          "ParameterValue": {
+            "R": 0.25,
+            "G": 0.25,
+            "B": 0.25,
+            "A": 0.0,
+            "Hex": "898989"
+          },
+          "ExpressionGUID": "17FEDE01-47D7F0DD-1DE60880-95027394"
+        }
+      ]
+    }
+  }
+}

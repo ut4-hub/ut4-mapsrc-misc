@@ -1,0 +1,70 @@
+{
+  "name": "WorldGrid00_Inst",
+  "target": "/Game/DesignTools/Materials/WorldGrid00_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "WorldGrid00_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'WorldGrid00'",
+        "ObjectPath": "UnrealTournament/Content/DesignTools/Materials/WorldGrid00.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Floor",
+          "ParameterValue": {
+            "R": 0.175,
+            "G": 0.175,
+            "B": 0.175,
+            "A": 1.0,
+            "Hex": "747474"
+          },
+          "ExpressionGUID": "FF5A8B2B-4AD9DA18-87C80788-F2D7689A"
+        },
+        {
+          "ParameterName": "Roof",
+          "ParameterValue": {
+            "R": 0.174647,
+            "G": 0.174647,
+            "B": 0.174647,
+            "A": 1.0,
+            "Hex": "747474"
+          },
+          "ExpressionGUID": "EDFCA1B7-41E16AAE-EBA2C48F-E63DAFE9"
+        },
+        {
+          "ParameterName": "Side",
+          "ParameterValue": {
+            "R": 0.29,
+            "G": 0.29,
+            "B": 0.29,
+            "A": 1.0,
+            "Hex": "939393"
+          },
+          "ExpressionGUID": "512B120D-4B61BD60-DFB0BC84-3C7CCE5A"
+        },
+        {
+          "ParameterName": "Side Level",
+          "ParameterValue": {
+            "R": 0.27,
+            "G": 0.27,
+            "B": 0.27,
+            "A": 1.0,
+            "Hex": "8E8E8E"
+          },
+          "ExpressionGUID": "A3F6E5B4-44C404C9-1666B9AA-4850AA7D"
+        }
+      ]
+    }
+  }
+}

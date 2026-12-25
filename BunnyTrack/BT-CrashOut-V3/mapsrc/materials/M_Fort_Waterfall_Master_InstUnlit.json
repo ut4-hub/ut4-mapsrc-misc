@@ -1,0 +1,29 @@
+{
+  "name": "M_Fort_Waterfall_Master_InstUnlit",
+  "target": "/Game/MetalCustom/Maps/BT-CrashOut/M_Fort_Waterfall_Master_InstUnlit",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Fort_Waterfall_Master_InstUnlit",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Fort_Waterfall_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Fort/Materials/M_Fort_Waterfall_Master"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "EmissBoost",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "6409B9B0-4B879BCB-A95280A7-A7661DF1"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

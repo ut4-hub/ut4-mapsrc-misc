@@ -1,0 +1,59 @@
+{
+  "name": "M_Glass_Striped",
+  "target": "/Game/Maps/BT-2P-DualRun/M_Glass_Striped",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/racetrack_stripe_mask.racetrack_stripe_mask"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Glass_Striped",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_WR_Glass_01'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Materials/WallRun/MI_WR_Glass_01"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "GradientMultiply",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "264E2E9F-4731AD29-7C27D191-405E6609"
+        },
+        {
+          "ParameterName": "WorldDetailScale",
+          "ParameterValue": 500.0,
+          "ExpressionGUID": "5E2100D8-45AE254D-741834AF-9B646CF8"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "DetailTexObject",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'racetrack_stripe_mask'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Textures/racetrack_stripe_mask"
+          },
+          "ExpressionGUID": "A41F5D00-465ECF9C-AF6C889B-39156C31"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "ColorDetail",
+          "ParameterValue": {
+            "R": 0.5,
+            "G": 0.5,
+            "B": 0.5,
+            "A": 1.0,
+            "Hex": "BCBCBC"
+          },
+          "ExpressionGUID": "8959B802-4850A3E8-FBA3FA84-9AD47FC7"
+        }
+      ]
+    }
+  }
+}

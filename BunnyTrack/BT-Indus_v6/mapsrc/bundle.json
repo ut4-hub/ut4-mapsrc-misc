@@ -1,0 +1,13 @@
+{
+ "file": "BT-Indus_v6.mapsrc-bundle.tar.gz",
+ "files": 657,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:23ba6d063a80b5c95957394f46eefd96b3ef5dfd2eff178751e9738709dc9861",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:bt-indus_v6-v1"
+ },
+ "sha256": "175128e2b610fbe839687d0f928fd3c83b23e2b0f6b37c92b7d780e4bcdeb898",
+ "size": 266522775
+}

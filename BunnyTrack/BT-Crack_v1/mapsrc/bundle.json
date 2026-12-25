@@ -1,0 +1,13 @@
+{
+ "file": "BT-Crack_v1.mapsrc-bundle.tar.gz",
+ "files": 102,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:5a2e03c91ac866eb6dd5755fc94d751fae8b9ac27eb252782e6a9cb7fc5f972c",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:bt-crack_v1-v1"
+ },
+ "sha256": "047a186d971925e373c84633f3a3befa74d20f7297d2ac6378057669ac2d6efa",
+ "size": 14346194
+}

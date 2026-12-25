@@ -1,0 +1,34 @@
+{
+  "name": "fence_77_GT_lalal",
+  "target": "/Game/a_Materials77/OLD/Fence_GT/fence_77_GT_lalal",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "fence_77_GT_lalal",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'fence_77_GT'",
+        "ObjectPath": "UnrealTournament/Content/a_Materials77/OLD/Fence_GT/fence_77_GT.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "U_tiling",
+          "ParameterValue": 1.279792,
+          "ExpressionGUID": "2F14A3DE-486D3049-BD2D98BE-69649442"
+        },
+        {
+          "ParameterName": "V_tiling",
+          "ParameterValue": 1.410035,
+          "ExpressionGUID": "585EA660-434BCC3B-0A19F7B8-EB126BB7"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

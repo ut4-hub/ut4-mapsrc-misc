@@ -1,0 +1,16 @@
+{
+ "packages": [
+  {"class":"Material","path":"/Engine/EngineMaterials/WorldGridMaterial"},
+  {"class":"Material","path":"/Engine/EngineSky/M_Sky_Panning_Clouds2"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/BT/Shared/IC_Leaderboard"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Environments/Liandri/Materials/Decals/Decal_Deco_Master_Inst42"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Environments/Outside/Materials/Ground/M_Titan_watersurf_Inst2"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Environments/ShellResources/Materials/Castle/M_Shell_Brick_D"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Environments/ShellResources/Materials/Natural/M_Shell_Rock_B"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Environments/ShellResources/Materials/Natural/M_Shell_Rock_C"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Environments/ShellResources/Meshes/Generic/Shape_Plane"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Tutorials/Materials/M_Tut_FrameIcon"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Weapons/ShockRifle/BP_InstagibRifle"},
+  {"class":"Class","path":"/Script/Engine"}
+ ]
+}

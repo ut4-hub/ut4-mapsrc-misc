@@ -1,0 +1,54 @@
+{
+  "name": "M_Cave_Rock_Large_Inst_VertBlend",
+  "target": "/Game/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock_Large_Inst_VertBlend",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Cave_Rock_Large_Inst_VertBlend",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_Cave_Rock_Large_Inst'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock_Large_Inst.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "SnowBlendFactor",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "54933E08-4B9C9BFB-246B40A0-2572C97D"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "SnowVertexBlend",
+        "value": true,
+        "overridden": true,
+        "guid": "7ECA908D4C9AFA486ADCF3AAF694DD9D"
+      },
+      {
+        "name": "SnowBlend",
+        "value": true,
+        "overridden": true,
+        "guid": "1773D66B4478B7EB5EF140BFA14DB41A"
+      },
+      {
+        "name": "WetDrips",
+        "value": true,
+        "overridden": true,
+        "guid": "0BAF7947424D74F65EF544B2BC672936"
+      },
+      {
+        "name": "Ice",
+        "value": true,
+        "overridden": true,
+        "guid": "E2AA4E1F456BFDDBFB5F9A92EF70EBD8"
+      }
+    ],
+    "componentMasks": []
+  }
+}

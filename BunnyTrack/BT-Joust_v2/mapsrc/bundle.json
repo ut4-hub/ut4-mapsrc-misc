@@ -1,0 +1,13 @@
+{
+ "file": "BT-Joust_v2.mapsrc-bundle.tar.gz",
+ "files": 214,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:bb538213f8403e6801911f74049955e6df212c8d4a0034f9bb4463567211f407",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:bt-joust_v2-v1"
+ },
+ "sha256": "c987036e3435d1428942d7d13bb18e6898264d9216202794e9a9d43823abd56d",
+ "size": 50982240
+}

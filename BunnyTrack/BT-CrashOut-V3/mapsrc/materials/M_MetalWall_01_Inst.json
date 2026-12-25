@@ -1,0 +1,36 @@
+{
+  "name": "M_MetalWall_01_Inst",
+  "target": "/Game/RestrictedAssets/Environments/Industrial/Metal/M_MetalWall_01_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_MetalWall_01_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_MetalWall_01'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Metal/M_MetalWall_01.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use up Vector",
+        "value": true,
+        "overridden": true,
+        "guid": "25EAE68A4C70D5DE502A0D939691A6B0"
+      }
+    ],
+    "componentMasks": []
+  }
+}

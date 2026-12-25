@@ -1,0 +1,67 @@
+{
+  "name": "M_Cave_Ground_Ice_Inst",
+  "target": "/Game/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Ground/M_Cave_Ground_Ice_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Cave_Ground_Ice_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Cave_Ground_Ice_'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Ground/M_Cave_Ground_Ice_.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "CoreDarkness",
+          "ParameterValue": 0.01,
+          "ExpressionGUID": "223674CD-447B3D76-1739C7B9-ED7A77B3"
+        },
+        {
+          "ParameterName": "EdgeBrightness",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "54AEDBA4-438E0D6E-1E4918A7-539A3340"
+        },
+        {
+          "ParameterName": "FuzzyPower",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "6A3F5DBE-4D658173-C865C1A3-4A1F8736"
+        },
+        {
+          "ParameterName": "Metal",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "33E6E21B-4024D5FF-29BF30BE-386CA6C0"
+        },
+        {
+          "ParameterName": "SnowBlendSharpness",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "48F995DA-444599D6-6E7B888D-2093D75B"
+        },
+        {
+          "ParameterName": "SnowBlendStrength",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "6027D40D-4AEE5372-32A390BF-4F0D70D4"
+        },
+        {
+          "ParameterName": "Water Speed",
+          "ParameterValue": 0.01,
+          "ExpressionGUID": "0A7A4794-4410010A-39E4F4BA-3DF27CF0"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "EdgeColour",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.659453,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "00D4FF"
+          },
+          "ExpressionGUID": "B3BBE763-4C9442B5-5FB4A098-25BE8902"
+        }
+      ]
+    }
+  }
+}

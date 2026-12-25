@@ -1,0 +1,37 @@
+{
+  "name": "M_Screen_Glow",
+  "target": "/Game/Maps/BT-Radioactive/M_Screen_Glow",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Screen_Glow",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Light_Glow'",
+        "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/M_Light_Glow.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 6.0,
+            "G": 0.0,
+            "B": 6.0,
+            "A": 1.0,
+            "Hex": "FF00FF"
+          },
+          "ExpressionGUID": "DE26F06B-427B1580-6C8999A7-4A1C8BFB"
+        }
+      ]
+    }
+  }
+}

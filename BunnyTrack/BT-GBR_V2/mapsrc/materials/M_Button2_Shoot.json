@@ -1,0 +1,115 @@
+{
+  "name": "M_Button2_Shoot",
+  "target": "/Game/BT/Map/Material/M_Button2_Shoot",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Blueprints/Button/T_Button_M.T_Button_M",
+    "/Game/RestrictedAssets/Weapons/Weapon_Base_Effects/Textures/T_stripes_01.T_stripes_01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Button2_Shoot",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_19",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "EditorX": -656,
+      "EditorY": -544,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Button2_Shoot:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_Button2_Shoot.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Button2_Shoot:MaterialExpressionVectorParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_Button2_Shoot.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Button2_Shoot:MaterialExpressionTextureSample_24'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_Button2_Shoot.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Button2_Shoot:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_Button2_Shoot.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Button2_Shoot:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_Button2_Shoot.11"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Button2_Shoot:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_Button2_Shoot.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Button2_Shoot:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_Button2_Shoot.3"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Button2_Shoot:MaterialExpressionTextureSample_32'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_Button2_Shoot.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Button2_Shoot:MaterialExpressionMaterialFunctionCall_17'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_Button2_Shoot.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Button2_Shoot:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_Button2_Shoot.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Button2_Shoot:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_Button2_Shoot.5"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "B2F4A5A7-4EDE33D8-E70A4A83-A28D1503",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScaleUVsByCenter'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ScaleUVsByCenter"
+          }
+        },
+        {
+          "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "EC077DA4-4B3B7816-B2219A8F-FB12B93A"
+    }
+  }
+}

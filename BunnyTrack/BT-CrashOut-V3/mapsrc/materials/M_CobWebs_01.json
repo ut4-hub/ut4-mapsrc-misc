@@ -1,0 +1,135 @@
+{
+  "name": "M_CobWebs_01",
+  "target": "/Game/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_CobWebs_01",
+  "type": "Material",
+  "textureRefs": [
+    "/Engine/EngineVolumetrics/LightBeam/Materials/T_EV_DustPanner_01.T_EV_DustPanner_01",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Environment/Textures/T_CobWebs_01.T_CobWebs_01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_CobWebs_01",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Subsurface",
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 896,
+      "EditorY": 176,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_CobWebs_01:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_CobWebs_01.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_CobWebs_01:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_CobWebs_01.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_CobWebs_01:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_CobWebs_01.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_CobWebs_01:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_CobWebs_01.3"
+        },
+        null
+      ],
+      "StateId": "33348F41-4B609C30-04CEA790-87F22BEB"
+    }
+  }
+}

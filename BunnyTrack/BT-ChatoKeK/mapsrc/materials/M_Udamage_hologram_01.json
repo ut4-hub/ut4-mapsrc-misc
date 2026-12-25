@@ -1,0 +1,324 @@
+{
+  "name": "M_Udamage_hologram_01",
+  "target": "/Game/RestrictedAssets/Pickups/Pickup_Effects/Materials/M_Udamage_hologram_01",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Pickups/Pickup_Effects/Textures/T_UDamage_UV_01.T_UDamage_UV_01",
+    "/Game/RestrictedAssets/Pickups/Powerups/Assets/T_Pickups_UDamage_D.T_Pickups_UDamage_D",
+    "/Game/RestrictedAssets/Weapons/LinkGun/Textures/Old_Textures/T_WP_LinkGun_E.T_WP_LinkGun_E",
+    "/Game/RestrictedAssets/Weapons/LinkGun/Textures/T_WP_LinkGun_EMask.T_WP_LinkGun_EMask",
+    "/Game/RestrictedAssets/Weapons/Weapon_Base_Effects/Textures/T_hologram_01b.T_hologram_01b",
+    "/Game/RestrictedAssets/Weapons/Weapon_Base_Effects/Textures/T_hologram_distortion_01b.T_hologram_distortion_01b",
+    "/Game/RestrictedAssets/Weapons/Weapon_Effects/Textures/T_Smoke2_Tile.T_Smoke2_Tile",
+    "/Game/RestrictedAssets/Weapons/Weapon_Effects/Textures/T_tilling_plasma_01.T_tilling_plasma_01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Udamage_hologram_01",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_119",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_115",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 1904,
+      "EditorY": 752,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Udamage_hologram_01:MaterialExpressionTextureSample_16'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Pickups/Pickup_Effects/Materials/M_Udamage_hologram_01.12"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Udamage_hologram_01:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Pickups/Pickup_Effects/Materials/M_Udamage_hologram_01.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Udamage_hologram_01:MaterialExpressionTextureSample_21'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Pickups/Pickup_Effects/Materials/M_Udamage_hologram_01.14"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Udamage_hologram_01:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Pickups/Pickup_Effects/Materials/M_Udamage_hologram_01.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_Udamage_hologram_01:MaterialExpressionTextureObject_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Pickups/Pickup_Effects/Materials/M_Udamage_hologram_01.8"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Udamage_hologram_01:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Pickups/Pickup_Effects/Materials/M_Udamage_hologram_01.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Udamage_hologram_01:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Pickups/Pickup_Effects/Materials/M_Udamage_hologram_01.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_Udamage_hologram_01:MaterialExpressionTextureObject_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Pickups/Pickup_Effects/Materials/M_Udamage_hologram_01.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Udamage_hologram_01:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Pickups/Pickup_Effects/Materials/M_Udamage_hologram_01.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Udamage_hologram_01:MaterialExpressionTextureSample_17'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Pickups/Pickup_Effects/Materials/M_Udamage_hologram_01.13"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Udamage_hologram_01:MaterialExpressionMaterialFunctionCall_27'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Pickups/Pickup_Effects/Materials/M_Udamage_hologram_01.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Udamage_hologram_01:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Pickups/Pickup_Effects/Materials/M_Udamage_hologram_01.15"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Udamage_hologram_01:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Pickups/Pickup_Effects/Materials/M_Udamage_hologram_01.16"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Udamage_hologram_01:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Pickups/Pickup_Effects/Materials/M_Udamage_hologram_01.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Udamage_hologram_01:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Pickups/Pickup_Effects/Materials/M_Udamage_hologram_01.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Udamage_hologram_01:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Pickups/Pickup_Effects/Materials/M_Udamage_hologram_01.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Udamage_hologram_01:MaterialExpressionVectorParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Pickups/Pickup_Effects/Materials/M_Udamage_hologram_01.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Udamage_hologram_01:MaterialExpressionVectorParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Pickups/Pickup_Effects/Materials/M_Udamage_hologram_01.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Udamage_hologram_01:MaterialExpressionVectorParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Pickups/Pickup_Effects/Materials/M_Udamage_hologram_01.18"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "7C506B1D-45AAC210-E43E889B-24F3D531",
+          "Function": {
+            "ObjectName": "MaterialFunction'TimeWithSpeedVariable'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/TimeWithSpeedVariable"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "7C506B1D-45AAC210-E43E889B-24F3D531",
+          "Function": {
+            "ObjectName": "MaterialFunction'TimeWithSpeedVariable'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/TimeWithSpeedVariable"
+          }
+        },
+        {
+          "StateId": "2B56DB80-4F48246A-212DB9A2-2383A57A",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScreenAlignedPixelToPixelUVs'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/ScreenAlignedPixelToPixelUVs"
+          }
+        },
+        {
+          "StateId": "2B56DB80-4F48246A-212DB9A2-2383A57A",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScreenAlignedPixelToPixelUVs'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/ScreenAlignedPixelToPixelUVs"
+          }
+        },
+        {
+          "StateId": "2B56DB80-4F48246A-212DB9A2-2383A57A",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScreenAlignedPixelToPixelUVs'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/ScreenAlignedPixelToPixelUVs"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F4478570-4A3EDB8E-F5B864AB-9CA06CF6"
+    }
+  }
+}

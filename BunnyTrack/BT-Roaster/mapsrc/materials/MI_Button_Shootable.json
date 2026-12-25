@@ -1,0 +1,39 @@
+{
+  "name": "MI_Button_Shootable",
+  "target": "/Game/BT/Map/Material/Button/MI_Button_Shootable",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Button_Shootable",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Generic_Button'",
+        "ObjectPath": "/Game/RestrictedAssets/Blueprints/Button/M_Generic_Button"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [],
+    "componentMasks": [
+      {
+        "name": "IconMask",
+        "r": true,
+        "g": false,
+        "b": false,
+        "a": false,
+        "overridden": true,
+        "guid": "9EE3E4BB4A9AEC4C66E87D94CD83A4FA"
+      }
+    ]
+  }
+}

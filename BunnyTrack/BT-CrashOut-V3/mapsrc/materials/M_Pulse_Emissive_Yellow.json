@@ -1,0 +1,115 @@
+{
+  "name": "M_Pulse_Emissive_Yellow",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/RK/M_Pulse_Emissive_Yellow",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/FogSheet/Materials/TilingNoise03.TilingNoise03"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Pulse_Emissive_Yellow",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Pulse_Emissive_Yellow:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/RK/M_Pulse_Emissive_Yellow.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Pulse_Emissive_Yellow:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/RK/M_Pulse_Emissive_Yellow.10"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Pulse_Emissive_Yellow:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/RK/M_Pulse_Emissive_Yellow.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Pulse_Emissive_Yellow:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/RK/M_Pulse_Emissive_Yellow.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Pulse_Emissive_Yellow:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/RK/M_Pulse_Emissive_Yellow.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Pulse_Emissive_Yellow:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/RK/M_Pulse_Emissive_Yellow.9"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Pulse_Emissive_Yellow:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/RK/M_Pulse_Emissive_Yellow.3"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Pulse_Emissive_Yellow:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/RK/M_Pulse_Emissive_Yellow.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Pulse_Emissive_Yellow:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/RK/M_Pulse_Emissive_Yellow.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Pulse_Emissive_Yellow:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/RK/M_Pulse_Emissive_Yellow.8"
+        },
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "5723EEAF-46F150F6-6EB8AF95-F0DDA573"
+    }
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "name": "M_Face_Planet4",
+  "target": "/Game/RestrictedAssets/Environments/FacingWorlds/Skies/Materials/M_Face_Planet4",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Face_Planet4",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_Planet_Inst_Dark'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/Planets/M_Planet_Inst_Dark.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "FesnelBaseRflFrac",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "ECA9F246-41138461-60F97F97-5913643C"
+        },
+        {
+          "ParameterName": "FesnelBrightness",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "634BA796-4A5DB136-B17C6C99-D341121A"
+        },
+        {
+          "ParameterName": "FesnelExponent",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "162E4533-424485A8-72E75AA1-177ABFF5"
+        },
+        {
+          "ParameterName": "DotProductPower",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "046651A5-4FEC9EEF-11BBF09B-E7FC7433"
+        },
+        {
+          "ParameterName": "HeightMap2Scale",
+          "ParameterValue": 13.0,
+          "ExpressionGUID": "A87ED795-47E88B39-DD3356BD-3211457A"
+        },
+        {
+          "ParameterName": "HeightMap3Scale",
+          "ParameterValue": 105.0,
+          "ExpressionGUID": "D4BD54C4-4ED66784-528F0399-4733E5BE"
+        },
+        {
+          "ParameterName": "LandLevel",
+          "ParameterValue": 0.45,
+          "ExpressionGUID": "576C09AC-4752E056-16D136BE-DE22A073"
+        },
+        {
+          "ParameterName": "LandScale",
+          "ParameterValue": 20.0,
+          "ExpressionGUID": "130754E6-453B11C3-17BD40A0-AF99E5B2"
+        },
+        {
+          "ParameterName": "NormalIntensity",
+          "ParameterValue": 0.02,
+          "ExpressionGUID": "72A831E3-482C6A7D-5F182F81-7B5155DB"
+        },
+        {
+          "ParameterName": "OceanNormalIntensity",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "AD16ABAC-4A61DF83-0E083193-89FA3501"
+        },
+        {
+          "ParameterName": "OceanNormalScale",
+          "ParameterValue": 50.0,
+          "ExpressionGUID": "FFACFCCF-44CC117E-0F6F9AB9-5B59713B"
+        },
+        {
+          "ParameterName": "RoughnessClouds",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "66BC0E7A-46D310C2-AF9A6B98-2BE93567"
+        },
+        {
+          "ParameterName": "RoughnessLandHigh",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "1CBDBCA2-48940044-F1ADFFAE-CA394934"
+        },
+        {
+          "ParameterName": "RoughnessLandLow",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "AD2E5E23-44A61540-93E77783-17C366DF"
+        },
+        {
+          "ParameterName": "RoughnessWater",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "00F522E5-498EF063-4B62759D-AE3C4CCF"
+        },
+        {
+          "ParameterName": "RotationSpeed",
+          "ParameterValue": 0.001,
+          "ExpressionGUID": "13EA2F9B-44E8456C-2A317E8A-4A890293"
+        },
+        {
+          "ParameterName": "NormalIntensityMacro",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "0A97EF64-49521BC6-BED0E58C-88C268F9"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "FresnelColor",
+          "ParameterValue": {
+            "R": 0.5,
+            "G": 0.323371,
+            "B": 0.240674,
+            "A": 1.0,
+            "Hex": "BC9A87"
+          },
+          "ExpressionGUID": "FEE0D79C-4F949F85-D226CC96-4D270845"
+        },
+        {
+          "ParameterName": "BeachColor1",
+          "ParameterValue": {
+            "R": 4.0,
+            "G": 1.519669,
+            "B": 0.070623,
+            "A": 1.0,
+            "Hex": "FFFF4B"
+          },
+          "ExpressionGUID": "BB56E18B-4F450325-9F8CE784-0806B399"
+        },
+        {
+          "ParameterName": "BeachColor2",
+          "ParameterValue": {
+            "R": 8.0,
+            "G": 2.176912,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "FFFF00"
+          },
+          "ExpressionGUID": "B127222C-4623B1DD-31ED7F89-C1A0CD30"
+        },
+        {
+          "ParameterName": "SunDirection",
+          "ParameterValue": {
+            "R": 0.744723,
+            "G": -0.75,
+            "B": 0.75,
+            "A": 4.04895,
+            "Hex": "E000E1"
+          },
+          "ExpressionGUID": "AD8FDB5E-4EE18037-A560FEA6-3F090402"
+        },
+        {
+          "ParameterName": "IceColor",
+          "ParameterValue": {
+            "R": 4.0,
+            "G": 1.854599,
+            "B": 0.54,
+            "A": 1.0,
+            "Hex": "FFFFC2"
+          },
+          "ExpressionGUID": "37D6C272-4736DC40-8AD626BE-C2222A5E"
+        },
+        {
+          "ParameterName": "LandColor1",
+          "ParameterValue": {
+            "R": 0.75,
+            "G": 0.552,
+            "B": 0.039041,
+            "A": 1.0,
+            "Hex": "E1C437"
+          },
+          "ExpressionGUID": "70E0871C-4BD3B580-1F6B488C-3DC04C65"
+        },
+        {
+          "ParameterName": "LandColor2",
+          "ParameterValue": {
+            "R": 3.0,
+            "G": 1.886871,
+            "B": 0.933481,
+            "A": 1.0,
+            "Hex": "FFFFF8"
+          },
+          "ExpressionGUID": "32624698-4B6B2963-E98F69B4-BFA33238"
+        },
+        {
+          "ParameterName": "MountainColor1",
+          "ParameterValue": {
+            "R": 3.0,
+            "G": 0.793797,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "FFE700"
+          },
+          "ExpressionGUID": "847CE3F8-4EEFA992-4D1290B0-C6781131"
+        },
+        {
+          "ParameterName": "MountainColor2",
+          "ParameterValue": {
+            "R": 0.7,
+            "G": 0.49511,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "DABB00"
+          },
+          "ExpressionGUID": "740715A5-4971D5FA-E0539AAF-3C384D9D"
+        },
+        {
+          "ParameterName": "Planet Ambient Color",
+          "ParameterValue": {
+            "R": 0.032838,
+            "G": 0.058142,
+            "B": 0.09,
+            "A": 1.0,
+            "Hex": "324454"
+          },
+          "ExpressionGUID": "8B5E78B5-46C48C2E-8A04D9B0-175B3720"
+        },
+        {
+          "ParameterName": "Water1",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.625211,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "FFCF00"
+          },
+          "ExpressionGUID": "D60002A4-4863664F-1856729F-86A591AA"
+        },
+        {
+          "ParameterName": "Water2",
+          "ParameterValue": {
+            "R": 12.0,
+            "G": 2.871863,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "FFFF00"
+          },
+          "ExpressionGUID": "1399FA9F-4CEE7DAF-7B8E18A6-1AF44D74"
+        }
+      ]
+    }
+  }
+}

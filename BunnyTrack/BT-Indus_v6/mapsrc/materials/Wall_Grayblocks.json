@@ -1,0 +1,62 @@
+{
+  "name": "Wall_Grayblocks",
+  "target": "/Game/Maps/BT-Indus/Dressing/Wall_grayBlocks/Wall_Grayblocks",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/BT-Indus/Dressing/Wall_grayBlocks/Wall_GrayBlocks_2k_d.Wall_GrayBlocks_2k_d",
+    "/Game/Maps/BT-Indus/Dressing/Wall_grayBlocks/Wall_GrayBlocks_2k_n.Wall_GrayBlocks_2k_n"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Wall_Grayblocks",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'77_MASTER'",
+        "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/77_MASTER.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.55,
+          "ExpressionGUID": "5DCAA61B-47094F3E-080CEAA1-32D0AF31"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Wall_GrayBlocks_2k_d'",
+            "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/Wall_grayBlocks/Wall_GrayBlocks_2k_d.0"
+          },
+          "ExpressionGUID": "6434FE54-4EA1EB39-9D6B8DB6-0C7C5E44"
+        },
+        {
+          "ParameterName": "Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Wall_GrayBlocks_2k_n'",
+            "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/Wall_grayBlocks/Wall_GrayBlocks_2k_n.0"
+          },
+          "ExpressionGUID": "B8AFD955-42C82E8B-0BA4E9A4-C5582C23"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UseNormalTexture",
+        "value": true,
+        "overridden": true,
+        "guid": "CA7E39B24EFF8C1C230A02A1C00CAB44"
+      }
+    ],
+    "componentMasks": []
+  }
+}

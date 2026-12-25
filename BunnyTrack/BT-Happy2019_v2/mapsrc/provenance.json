@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BT Dev Team",
+ "counts": {
+  "actors": 355,
+  "bundle_files": 121,
+  "exports": 1876,
+  "external_packages": 35,
+  "materials": 17
+ },
+ "exported_utc": "2026-12-25T04:57:53Z",
+ "map": "BT-Happy2019_v2",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "b20c88f9e01b7f3c9c8f8699acae428c",
+  "name": "BT-Happy2019_v2-WindowsNoEditor.pak",
+  "sha256": "dfdcd3dc33167ac7fdcdc3b80c7e720f80c9a7f8f07d374fd11003eab9eefea4"
+ },
+ "source_url": "https://utcustomcontent.com/version/2515/file",
+ "title": "BT-Happy2019",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

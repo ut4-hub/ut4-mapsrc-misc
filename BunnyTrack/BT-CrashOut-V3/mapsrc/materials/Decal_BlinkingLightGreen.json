@@ -1,0 +1,66 @@
+{
+  "name": "Decal_BlinkingLightGreen",
+  "target": "/Game/MetalCustom/Maps/BT-CrashOut/Decal_BlinkingLightGreen",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_FlakCannon/Textures/T_EFX_Soft_Light2.T_EFX_Soft_Light2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Decal_BlinkingLightGreen",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_20",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_Emissive",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 128,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Decal_BlinkingLightGreen:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/Decal_BlinkingLightGreen.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Decal_BlinkingLightGreen:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/Decal_BlinkingLightGreen.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Decal_BlinkingLightGreen:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/Decal_BlinkingLightGreen.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Decal_BlinkingLightGreen:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/Decal_BlinkingLightGreen.4"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "90EBE285-4B2EFAAD-2291BB99-CF043EF6"
+    }
+  }
+}

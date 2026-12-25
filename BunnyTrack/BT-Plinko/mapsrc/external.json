@@ -1,0 +1,19 @@
+{
+ "packages": [
+  {"class":"StaticMesh","path":"/Engine/BasicShapes/Sphere"},
+  {"class":"Material","path":"/Engine/EngineMaterials/WorldGridMaterial"},
+  {"class":"Material","path":"/Engine/EngineSky/M_Sky_Panning_Clouds2"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/BT/Gamemode/BT_Game"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/BT/Map/Blueprints/BT_Triggerable"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/BT/Shared/IC_PracticeMode"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/BT/Shared/IC_checkpoint"},
+  {"class":"CurveFloat","path":"/Game/RestrictedAssets/Blueprints/JumpPad/BaseJumpPad"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Blueprints/JumpPad/JumpPadMat"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Blueprints/JumpPad/M_JumpPad_Cone"},
+  {"class":"TextureCube","path":"/Game/RestrictedAssets/Environments/Liandri/Materials/LightFunctions/Cubemap_DappledLight01"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Environments/Liandri/Meshes/Anton/PlaneMesh"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Environments/Materials/Blank_concrete"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Tutorials/Materials/M_Tut_FrameIcon"},
+  {"class":"Class","path":"/Script/Engine"}
+ ]
+}

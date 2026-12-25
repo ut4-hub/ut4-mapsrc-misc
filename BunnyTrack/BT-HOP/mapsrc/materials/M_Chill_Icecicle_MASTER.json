@@ -1,0 +1,398 @@
+{
+  "name": "M_Chill_Icecicle_MASTER",
+  "target": "/Game/BT/M_Chill_Icecicle_MASTER",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Icicles/T_Chill_Icicles_N.T_Chill_Icicles_N",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Icicles/T_Chill_Icicles_thickness.T_Chill_Icicles_thickness",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Cave_Ice_Noise_D.T_Cave_Ice_Noise_D",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Ice_A.T_Ice_A",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Ice_N.T_Ice_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Chill_Icecicle_MASTER",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_87",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_16",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_28",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_14",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_13",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "CustomizedUVs": {
+        "Expression": null,
+        "OutputIndex": 16,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0
+        }
+      },
+      "bScreenSpaceReflections": true,
+      "TranslucencyLightingMode": "TLM_Surface",
+      "bUsedWithStaticLighting": true,
+      "bUsesDistortion": true,
+      "EditorX": 384,
+      "EditorY": -96,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Icecicle_MASTER:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/BT/M_Chill_Icecicle_MASTER.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Icecicle_MASTER:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/BT/M_Chill_Icecicle_MASTER.17"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Chill_Icecicle_MASTER:MaterialExpressionMaterialFunctionCall_28'",
+          "ObjectPath": "UnrealTournament/Content/BT/M_Chill_Icecicle_MASTER.3"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Chill_Icecicle_MASTER:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/BT/M_Chill_Icecicle_MASTER.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Chill_Icecicle_MASTER:MaterialExpressionMaterialFunctionCall_27'",
+          "ObjectPath": "UnrealTournament/Content/BT/M_Chill_Icecicle_MASTER.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Chill_Icecicle_MASTER:MaterialExpressionTextureSampleParameter2D_25'",
+          "ObjectPath": "UnrealTournament/Content/BT/M_Chill_Icecicle_MASTER.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Chill_Icecicle_MASTER:MaterialExpressionTextureSampleParameter2D_26'",
+          "ObjectPath": "UnrealTournament/Content/BT/M_Chill_Icecicle_MASTER.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Chill_Icecicle_MASTER:MaterialExpressionTextureSampleParameter2D_27'",
+          "ObjectPath": "UnrealTournament/Content/BT/M_Chill_Icecicle_MASTER.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Chill_Icecicle_MASTER:MaterialExpressionVectorParameter_41'",
+          "ObjectPath": "UnrealTournament/Content/BT/M_Chill_Icecicle_MASTER.30"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Icecicle_MASTER:MaterialExpressionScalarParameter_153'",
+          "ObjectPath": "UnrealTournament/Content/BT/M_Chill_Icecicle_MASTER.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Icecicle_MASTER:MaterialExpressionScalarParameter_154'",
+          "ObjectPath": "UnrealTournament/Content/BT/M_Chill_Icecicle_MASTER.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Icecicle_MASTER:MaterialExpressionScalarParameter_155'",
+          "ObjectPath": "UnrealTournament/Content/BT/M_Chill_Icecicle_MASTER.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Icecicle_MASTER:MaterialExpressionScalarParameter_156'",
+          "ObjectPath": "UnrealTournament/Content/BT/M_Chill_Icecicle_MASTER.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Icecicle_MASTER:MaterialExpressionScalarParameter_157'",
+          "ObjectPath": "UnrealTournament/Content/BT/M_Chill_Icecicle_MASTER.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Icecicle_MASTER:MaterialExpressionScalarParameter_160'",
+          "ObjectPath": "UnrealTournament/Content/BT/M_Chill_Icecicle_MASTER.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Chill_Icecicle_MASTER:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/BT/M_Chill_Icecicle_MASTER.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Chill_Icecicle_MASTER:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/BT/M_Chill_Icecicle_MASTER.28"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Icecicle_MASTER:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/BT/M_Chill_Icecicle_MASTER.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Chill_Icecicle_MASTER:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/BT/M_Chill_Icecicle_MASTER.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Chill_Icecicle_MASTER:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/BT/M_Chill_Icecicle_MASTER.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_Chill_Icecicle_MASTER:MaterialExpressionTextureObject_4'",
+          "ObjectPath": "UnrealTournament/Content/BT/M_Chill_Icecicle_MASTER.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Chill_Icecicle_MASTER:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/BT/M_Chill_Icecicle_MASTER.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_Chill_Icecicle_MASTER:MaterialExpressionTextureObject_2'",
+          "ObjectPath": "UnrealTournament/Content/BT/M_Chill_Icecicle_MASTER.20"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Chill_Icecicle_MASTER:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/BT/M_Chill_Icecicle_MASTER.31"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Icecicle_MASTER:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/BT/M_Chill_Icecicle_MASTER.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Icecicle_MASTER:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/BT/M_Chill_Icecicle_MASTER.16"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Icecicle_MASTER:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/BT/M_Chill_Icecicle_MASTER.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Icecicle_MASTER:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/BT/M_Chill_Icecicle_MASTER.19"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Icecicle_MASTER:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/BT/M_Chill_Icecicle_MASTER.7"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Chill_Icecicle_MASTER:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/BT/M_Chill_Icecicle_MASTER.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Chill_Icecicle_MASTER:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/BT/M_Chill_Icecicle_MASTER.22"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "DD3ECAB1-4171CD36-9B81A2A4-85C252BA",
+          "Function": {
+            "ObjectName": "MaterialFunction'FuzzyShading'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Shading/FuzzyShading"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "C775BF58-4A046ACF-BF7B5A82-423A6E34"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "name": "FogVolumeMaterial",
+  "target": "/Game/EngineMaterials/FogVolumeMaterial",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "FogVolumeMaterial",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.4238
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'FogVolumeMaterial:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "Engine/Content/EngineMaterials/FogVolumeMaterial.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'FogVolumeMaterial:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "Engine/Content/EngineMaterials/FogVolumeMaterial.1"
+        },
+        null
+      ],
+      "StateId": "C1A296FB-48C0FA61-CF3AEEB0-721830D8"
+    }
+  }
+}

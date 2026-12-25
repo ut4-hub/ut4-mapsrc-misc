@@ -1,0 +1,24 @@
+{
+ "packages": [
+  {"class":"StaticMesh","path":"/Engine/BasicShapes/Cube"},
+  {"class":"StaticMesh","path":"/Engine/BasicShapes/Cylinder"},
+  {"class":"StaticMesh","path":"/Engine/BasicShapes/Sphere"},
+  {"class":"Material","path":"/Engine/EngineMaterials/WorldGridMaterial"},
+  {"class":"Material","path":"/Engine/EngineSky/M_Sky_Panning_Clouds2"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/BT/Gamemode/BT_Game"},
+  {"class":"CurveFloat","path":"/Game/BT/Map/Blueprints/BP_BT_Generic_Lift_Encroach"},
+  {"class":"CurveFloat","path":"/Game/RestrictedAssets/Blueprints/JumpPad/BaseJumpPad"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Blueprints/JumpPad/JumpPadMat"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Blueprints/JumpPad/M_JumpPad_Cone"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Blueprints/Lift/M_LiftPreview"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Blueprints/Lift/Meshes/SM_GenericLift"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/M_Chill_Mud_MASTER_JM"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Environments/Liandri/Materials/Decals/Decal_Stripe"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Environments/Liandri/Materials/M_ConcreteWall_Dark"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Environments/ShellResources/Materials/Tech/M_Shell_City_Wall_H"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Tutorials/Materials/M_Tut_FrameIcon"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Weapons/GrenadeLauncher/Materials/Material_ThirdPerson/M_Glass_3P"},
+  {"class":"Class","path":"/Script/CoreUObject"},
+  {"class":"Class","path":"/Script/Engine"}
+ ]
+}

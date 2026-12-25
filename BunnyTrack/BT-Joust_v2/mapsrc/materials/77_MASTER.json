@@ -1,0 +1,250 @@
+{
+  "name": "77_MASTER",
+  "target": "/Game/Maps/BT-Indus/Dressing/77_MASTER",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/BT-Indus/Textures/T_MacroVariation2.T_MacroVariation2",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_White3.T_White3",
+    "/Game/RestrictedAssets/Weapons/ShockRifle/Textures/Blank_Normal.Blank_Normal"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "77_MASTER",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDesaturation_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_9",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_45",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_7",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_10",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 224,
+      "EditorY": 64,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'77_MASTER:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/77_MASTER.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'77_MASTER:MaterialExpressionStaticSwitchParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/77_MASTER.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'77_MASTER:MaterialExpressionStaticSwitchParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/77_MASTER.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'77_MASTER:MaterialExpressionStaticSwitchParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/77_MASTER.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'77_MASTER:MaterialExpressionStaticSwitchParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/77_MASTER.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'77_MASTER:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/77_MASTER.24"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'77_MASTER:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/77_MASTER.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'77_MASTER:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/77_MASTER.10"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'77_MASTER:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/77_MASTER.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'77_MASTER:MaterialExpressionScalarParameter_43'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/77_MASTER.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'77_MASTER:MaterialExpressionTextureSampleParameter2D_14'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/77_MASTER.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'77_MASTER:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/77_MASTER.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'77_MASTER:MaterialExpressionTextureSampleParameter2D_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/77_MASTER.25"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'77_MASTER:MaterialExpressionTextureSampleParameter2D_12'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/77_MASTER.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'77_MASTER:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/77_MASTER.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'77_MASTER:MaterialExpressionTextureSampleParameter2D_15'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/77_MASTER.22"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'77_MASTER:MaterialExpressionTextureSample_43'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/77_MASTER.17"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'77_MASTER:MaterialExpressionTextureSample_44'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/77_MASTER.18"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'77_MASTER:MaterialExpressionTextureSample_45'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/77_MASTER.19"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'77_MASTER:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/77_MASTER.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'77_MASTER:MaterialExpressionScalarParameter_36'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/77_MASTER.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'77_MASTER:MaterialExpressionScalarParameter_37'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/77_MASTER.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'77_MASTER:MaterialExpressionScalarParameter_38'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/77_MASTER.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'77_MASTER:MaterialExpressionScalarParameter_39'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/77_MASTER.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'77_MASTER:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/77_MASTER.26"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'77_MASTER:MaterialExpressionTextureSampleParameter2D_16'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/77_MASTER.23"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "DD44CC9D-4987047F-E7B9B381-E4FC7145",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDepthFade'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Opacity/CameraDepthFade"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "0E78350E-4DE4E7CB-A7F42B8C-74291784"
+    }
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "name": "MI_Sky2",
+  "target": "/Game/Maps/BT-Radioactive/MI_Sky2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Sky2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'MASTER_Sky_Material'",
+        "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "PannerSpeed",
+          "ParameterValue": 0.002,
+          "ExpressionGUID": "EA820BE0-4CDE202F-CCB06BA8-D8A92828"
+        },
+        {
+          "ParameterName": "CloudBrightness",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "10B3E79F-4053B39E-F591B1A1-0671F97D"
+        },
+        {
+          "ParameterName": "RimLightingIntensity",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "4D9E047D-44E3369B-5F4CE2A2-5DE64114"
+        },
+        {
+          "ParameterName": "GlobalBrightness",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "A0BA748B-416FBE14-0C4C9399-BC5A7FCC"
+        },
+        {
+          "ParameterName": "SkyHorizonFalloff",
+          "ParameterValue": 7.0,
+          "ExpressionGUID": "68BDB96F-44533D27-9633679B-0DD62F4E"
+        },
+        {
+          "ParameterName": "SunRadius",
+          "ParameterValue": 0.02,
+          "ExpressionGUID": "4D05390D-4AAD1496-44A86CAF-600D9322"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "CloudLightColor",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.1,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "FF5900"
+          },
+          "ExpressionGUID": "FEE293E5-4FEA101D-4BA5EDB7-CA739686"
+        },
+        {
+          "ParameterName": "CloudScatterColor",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.1,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "FF5900"
+          },
+          "ExpressionGUID": "521E23A4-4D5239E0-D5B79C9E-8E7FB3C8"
+        },
+        {
+          "ParameterName": "CloudSkylightGroundColor",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "000000"
+          },
+          "ExpressionGUID": "AB36DED5-42BC3D5F-4ED4A3A6-FC61A1BD"
+        },
+        {
+          "ParameterName": "CloudSkyllightSkyColor",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.1,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "FF5900"
+          },
+          "ExpressionGUID": "E44FA567-45305A89-296CB686-C834D609"
+        },
+        {
+          "ParameterName": "RimLightColor",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.1,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "FF5900"
+          },
+          "ExpressionGUID": "AB81FA80-43628C8B-9DD3E18B-AEDCF822"
+        },
+        {
+          "ParameterName": "SkyHorizonColor",
+          "ParameterValue": {
+            "R": 0.1,
+            "G": 0.01,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "591900"
+          },
+          "ExpressionGUID": "3C5E214E-4CC2AB44-7290A784-DD94C874"
+        },
+        {
+          "ParameterName": "SkyZenithColor",
+          "ParameterValue": {
+            "R": 0.01,
+            "G": 0.001,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "190300"
+          },
+          "ExpressionGUID": "31378196-4828D118-8013F091-077AE30D"
+        },
+        {
+          "ParameterName": "LightDir",
+          "ParameterValue": {
+            "R": 0.1,
+            "G": -0.1,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "5900FF"
+          },
+          "ExpressionGUID": "FAEE04C7-4AE13CA7-1609F7A4-8F4DB55D"
+        },
+        {
+          "ParameterName": "SunColor",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.1,
+            "B": 0.0,
+            "A": 2.0,
+            "Hex": "FF5900"
+          },
+          "ExpressionGUID": "C333B6D9-40C991AA-0D34BE87-70C2AAC1"
+        }
+      ]
+    }
+  }
+}

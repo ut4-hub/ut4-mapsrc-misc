@@ -1,0 +1,64 @@
+{
+  "name": "T_Infil1_Yellow_Painted_Metal_02_Mat",
+  "target": "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Metals/Texture/T_Infil1_Yellow_Painted_Metal_02_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Metals/Texture/T_Infil1_Yellow_Painted_Metal_02_D.T_Infil1_Yellow_Painted_Metal_02_D",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Metals/Texture/T_Infil1_Yellow_Painted_Metal_02_N.T_Infil1_Yellow_Painted_Metal_02_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "T_Infil1_Yellow_Painted_Metal_02_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'T_Infil1_Yellow_Painted_Metal_02_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Metals/Texture/T_Infil1_Yellow_Painted_Metal_02_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'T_Infil1_Yellow_Painted_Metal_02_Mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Metals/Texture/T_Infil1_Yellow_Painted_Metal_02_Mat.2"
+        }
+      ],
+      "StateId": "C2B4AE7F-44D8E4B4-FCCCFDA2-0F1DD43B"
+    }
+  }
+}

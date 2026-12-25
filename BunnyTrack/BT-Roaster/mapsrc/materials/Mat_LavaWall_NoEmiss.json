@@ -1,0 +1,84 @@
+{
+  "name": "Mat_LavaWall_NoEmiss",
+  "target": "/Game/My_Projects/BT_Maps/BT-Roaster/Mats/Mat_LavaWall_NoEmiss",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/My_Projects/BT_Maps/BT-Roaster/Textures/LavaWall_BaseColour_V2.LavaWall_BaseColour_V2",
+    "/Game/My_Projects/BT_Maps/BT-Roaster/Textures/LavaWall_normal_V2.LavaWall_normal_V2",
+    "/Game/My_Projects/BT_Maps/BT-Roaster/Textures/LavaWall_RoughnessMetalic_V2.LavaWall_RoughnessMetalic_V2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Mat_LavaWall_NoEmiss",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_7",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_6",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 480,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mat_LavaWall_NoEmiss:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/My_Projects/BT_Maps/BT-Roaster/Mats/Mat_LavaWall_NoEmiss.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mat_LavaWall_NoEmiss:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/My_Projects/BT_Maps/BT-Roaster/Mats/Mat_LavaWall_NoEmiss.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mat_LavaWall_NoEmiss:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/My_Projects/BT_Maps/BT-Roaster/Mats/Mat_LavaWall_NoEmiss.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "5EE730B9-4060C5F4-17459F92-5D37FEE1"
+    }
+  }
+}

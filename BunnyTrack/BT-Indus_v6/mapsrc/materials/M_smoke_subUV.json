@@ -1,0 +1,71 @@
+{
+  "name": "M_smoke_subUV",
+  "target": "/Game/Maps/BT-Indus/FX/M_smoke_subUV",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/BT-Indus/FX/T_Smoke_SubUV.T_Smoke_SubUV",
+    "/Game/Maps/BT-Indus/FX/T_Smoke_Tiled_D.T_Smoke_Tiled_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_smoke_subUV",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "TranslucencyLightingMode": "TLM_VolumetricDirectional",
+      "TranslucentShadowDensityScale": 3.0,
+      "bUsedWithParticleSprites": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionParticleSubUV'M_smoke_subUV:MaterialExpressionParticleSubUV_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/FX/M_smoke_subUV.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_smoke_subUV:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/FX/M_smoke_subUV.2"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "A32680AE-4ADC7F13-CC2A308D-384491C6"
+    }
+  }
+}

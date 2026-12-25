@@ -1,0 +1,23 @@
+{
+ "components": [
+  {
+   "bx": 0,
+   "by": 0,
+   "file": "heightmaps/comp_0000_0_0.png",
+   "sha256": "dc9d510a24d239f30d99a8f8a6aca3a3c2a553d3b92757b28a20073b845193b3",
+   "size": 62,
+   "tex": "Texture2D_1"
+  }
+ ],
+ "encoding": "16-bit grayscale PNG; worldZ = (H - 32768) / 128 * rootScale.Z + rootLoc.Z",
+ "rootLoc": [
+  -1545.0,
+  -2420.0,
+  0.0
+ ],
+ "rootScale": [
+  100.0,
+  100.0,
+  100.0
+ ]
+}

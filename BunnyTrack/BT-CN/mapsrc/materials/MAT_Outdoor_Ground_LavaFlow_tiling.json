@@ -1,0 +1,135 @@
+{
+  "name": "MAT_Outdoor_Ground_LavaFlow_tiling",
+  "target": "/Game/SOLUS/Environment/Landscape/Materials/MAT_Outdoor_Ground_LavaFlow_tiling",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/SOLUS/Environment/FX/General/Textures/TX_FX_FireTiling01.TX_FX_FireTiling01",
+    "/Game/SOLUS/General/Textures/TX_General_CloudsHQ01_D.TX_General_CloudsHQ01_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MAT_Outdoor_Ground_LavaFlow_tiling",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDivide_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_Outdoor_Ground_LavaFlow_tiling:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Landscape/Materials/MAT_Outdoor_Ground_LavaFlow_tiling.7"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_Outdoor_Ground_LavaFlow_tiling:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Landscape/Materials/MAT_Outdoor_Ground_LavaFlow_tiling.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_Outdoor_Ground_LavaFlow_tiling:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Landscape/Materials/MAT_Outdoor_Ground_LavaFlow_tiling.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_Outdoor_Ground_LavaFlow_tiling:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Landscape/Materials/MAT_Outdoor_Ground_LavaFlow_tiling.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_Outdoor_Ground_LavaFlow_tiling:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Landscape/Materials/MAT_Outdoor_Ground_LavaFlow_tiling.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_Outdoor_Ground_LavaFlow_tiling:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Landscape/Materials/MAT_Outdoor_Ground_LavaFlow_tiling.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_Outdoor_Ground_LavaFlow_tiling:MaterialExpressionMaterialFunctionCall_10'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Landscape/Materials/MAT_Outdoor_Ground_LavaFlow_tiling.1"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "C0134BC9-4FD996C5-5C5524B3-CCA7575F",
+          "Function": {
+            "ObjectName": "MaterialFunction'SolusWorldSpaceTexturing'",
+            "ObjectPath": "UnrealTournament/Content/SOLUS/General/Materials/SolusWorldSpaceTexturing.0"
+          }
+        },
+        {
+          "StateId": "C0134BC9-4FD996C5-5C5524B3-CCA7575F",
+          "Function": {
+            "ObjectName": "MaterialFunction'SolusWorldSpaceTexturing'",
+            "ObjectPath": "UnrealTournament/Content/SOLUS/General/Materials/SolusWorldSpaceTexturing.0"
+          }
+        },
+        {
+          "StateId": "90432DD2-40BB64E9-883CE99D-2E94FC2B",
+          "Function": {
+            "ObjectName": "MaterialFunction'SolusWaveAnimation'",
+            "ObjectPath": "UnrealTournament/Content/SOLUS/General/Materials/SolusWaveAnimation.0"
+          }
+        },
+        {
+          "StateId": "C0134BC9-4FD996C5-5C5524B3-CCA7575F",
+          "Function": {
+            "ObjectName": "MaterialFunction'SolusWorldSpaceTexturing'",
+            "ObjectPath": "UnrealTournament/Content/SOLUS/General/Materials/SolusWorldSpaceTexturing.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "E7424BBD-4125D2C1-3E01F59E-5E352052"
+    }
+  }
+}

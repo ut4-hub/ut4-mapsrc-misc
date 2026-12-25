@@ -1,0 +1,34 @@
+{
+  "name": "77_Floor_techy_Big_Lift",
+  "target": "/Game/Maps/BT-Indus/Dressing/Floor_techy/77_Floor_techy_Big_Lift",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "77_Floor_techy_Big_Lift",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'77_Floor_techy'",
+        "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/Floor_techy/77_Floor_techy.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "U_tiling",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "6F70EF54-4136237A-76E0D785-63292C48"
+        },
+        {
+          "ParameterName": "V_tiling",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "06CD6D38-43A22649-D6BAA490-050B7C69"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

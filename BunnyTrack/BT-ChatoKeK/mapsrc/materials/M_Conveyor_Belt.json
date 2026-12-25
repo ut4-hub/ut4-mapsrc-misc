@@ -1,0 +1,66 @@
+{
+  "name": "M_Conveyor_Belt",
+  "target": "/Game/a_Blueprints_77/Conveyor/M_Conveyor_Belt",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Ramp2_D.T_Ramp2_D",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Ramp2_N.T_Ramp2_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Conveyor_Belt",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Conveyor_Belt:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/a_Blueprints_77/Conveyor/M_Conveyor_Belt.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Conveyor_Belt:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/a_Blueprints_77/Conveyor/M_Conveyor_Belt.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "68EA8412-41CC007D-5ADD1394-1051708E"
+    }
+  }
+}

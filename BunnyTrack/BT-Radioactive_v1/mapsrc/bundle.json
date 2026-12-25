@@ -1,0 +1,13 @@
+{
+ "file": "BT-Radioactive_v1.mapsrc-bundle.tar.gz",
+ "files": 58,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:2389915158ea9367cb7f24507381baa429bf6a133e65241359e8a182fed90a0b",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:bt-radioactive_v1-v1"
+ },
+ "sha256": "5ed86c4354c3562593869164dc289ac3bdf326db9c7347eebed1f17dcd842a31",
+ "size": 5135905
+}

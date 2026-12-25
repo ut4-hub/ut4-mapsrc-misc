@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BT Dev Team",
+ "counts": {
+  "actors": 935,
+  "bundle_files": 206,
+  "exports": 2107,
+  "external_packages": 90,
+  "materials": 25
+ },
+ "exported_utc": "2026-12-25T05:15:48Z",
+ "map": "BT-CN",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "7b806883331abd16b7a644b5d9dc89e7",
+  "name": "BT-CN-WindowsNoEditor.pak",
+  "sha256": "af6f3bd84d2638a440f2f771c907c17e0df5e8f14783fc711601e0bc84b48442"
+ },
+ "source_url": "https://utcustomcontent.com/version/2498/file",
+ "title": "BT-CouilleNoire",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

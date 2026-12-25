@@ -1,0 +1,41 @@
+{
+  "name": "lolwater_Mat",
+  "target": "/Game/Maps/BT-youarelol/lolwater_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/BT-youarelol/lolwater.lolwater"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "lolwater_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_7",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'lolwater_Mat:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-youarelol/lolwater_Mat.1"
+        }
+      ],
+      "StateId": "48EF8E80-44864EB5-87CB1C9D-B98651EA"
+    }
+  }
+}

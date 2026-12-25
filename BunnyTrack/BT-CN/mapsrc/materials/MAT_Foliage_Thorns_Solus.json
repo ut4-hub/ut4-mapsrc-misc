@@ -1,0 +1,78 @@
+{
+  "name": "MAT_Foliage_Thorns_Solus",
+  "target": "/Game/SOLUS/Environment/Flora/Materials/MAT_Foliage_Thorns_Solus",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/SOLUS/Environment/Flora/Textures/TX_Flora_Alpha06_M.TX_Flora_Alpha06_M",
+    "/Game/SOLUS/Environment/Flora/Textures/TX_Flora_SmallThorn_D.TX_Flora_SmallThorn_D"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MAT_Foliage_Thorns_Solus",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'MAT_Foliage_Master'",
+        "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Flora/Materials/MAT_Foliage_Master.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Metallic",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "3E9364F1-4F628E72-6639F286-FEBFAB2C"
+        },
+        {
+          "ParameterName": "Specular",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "48D62F48-4BE72E74-5FF74BB4-CB31F5CC"
+        },
+        {
+          "ParameterName": "Brightness",
+          "ParameterValue": 2.5,
+          "ExpressionGUID": "23381CEC-4028410C-7CCA9D81-6F307491"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Alpha",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'TX_Flora_Alpha06_M'",
+            "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Flora/Textures/TX_Flora_Alpha06_M.0"
+          },
+          "ExpressionGUID": "5D0015F2-473C792A-80610C96-2CB0F8C4"
+        },
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'TX_Flora_SmallThorn_D'",
+            "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Flora/Textures/TX_Flora_SmallThorn_D.0"
+          },
+          "ExpressionGUID": "FA67B8AE-4F2E8BC2-CA59969B-D6AFC57F"
+        }
+      ],
+      "LightmassSettings": {
+        "bCastShadowAsMasked": true
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [],
+    "componentMasks": [
+      {
+        "name": "AlphaRGBSwitch",
+        "r": false,
+        "g": false,
+        "b": true,
+        "a": false,
+        "overridden": true,
+        "guid": "9898DF984E464327371032817D162C73"
+      }
+    ]
+  }
+}

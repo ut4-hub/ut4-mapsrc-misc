@@ -1,0 +1,61 @@
+{
+  "name": "M_SmokeSimple77",
+  "target": "/Game/Maps/BT-Indus/FX/M_SmokeSimple77",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Weapons/ShockRifle/VFX/Textures/T_SmokePuff_001.T_SmokePuff_001"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_SmokeSimple77",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionParticleColor_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithParticleSprites": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_SmokeSimple77:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/FX/M_SmokeSimple77.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "5BB12D5E-4CB6290B-E50E458E-31F2B62E"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BT Dev Team",
+ "counts": {
+  "actors": 648,
+  "bundle_files": 129,
+  "exports": 2382,
+  "external_packages": 32,
+  "materials": 13
+ },
+ "exported_utc": "2026-12-25T05:16:03Z",
+ "map": "BT-GBR_V2",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "b32f41825ff07137344265ab8a9198d8",
+  "name": "BT-GBR_V2-WindowsNoEditor.pak",
+  "sha256": "dd0b716cae5580db2df5a0c1f7f84d94f35466e904febf000c7375bbf7f1f188"
+ },
+ "source_url": "https://utcustomcontent.com/version/892/file",
+ "title": "BT GBR",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

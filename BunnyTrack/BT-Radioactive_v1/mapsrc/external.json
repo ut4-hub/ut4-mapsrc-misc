@@ -1,0 +1,17 @@
+{
+ "packages": [
+  {"class":"StaticMesh","path":"/Engine/BasicShapes/Cube"},
+  {"class":"Material","path":"/Engine/EngineMaterials/FogVolumeMaterial"},
+  {"class":"Material","path":"/Engine/EngineMaterials/WorldGridMaterial"},
+  {"class":"StaticMesh","path":"/Engine/EngineSky/SM_SkySphere"},
+  {"class":"TextureCube","path":"/Engine/MapTemplates/Sky/SunsetAmbientCubemap"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/BT/Shared/IC_Leaderboard"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/BT/Shared/IC_PracticeMode"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/BT/Shared/IC_checkpoint"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Environments/Liandri/Meshes/Vents/SM_Liandri_VentA_Light"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Environments/TeamDecos/Meshes/SM_TeamDeco_LightDetail"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Tutorials/Materials/M_Tut_FrameIcon"},
+  {"class":"Class","path":"/Script/Engine"},
+  {"class":"Class","path":"/Script/UnrealTournament"}
+ ]
+}

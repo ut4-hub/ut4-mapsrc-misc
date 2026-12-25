@@ -1,0 +1,192 @@
+{
+  "name": "M_Butterfly_wing",
+  "target": "/Game/MetalCustom/Maps/BT-CrashOut/Supsun/Butterfly/Materials/M_Butterfly_wing",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MetalCustom/Maps/BT-CrashOut/Supsun/Butterfly/Textures/T_Butterfly_Holographic_M.T_Butterfly_Holographic_M",
+    "/Game/MetalCustom/Maps/BT-CrashOut/Supsun/Butterfly/Textures/T_Butterfly_M.T_Butterfly_M",
+    "/Game/MetalCustom/Maps/BT-CrashOut/Supsun/Butterfly/Textures/T_Butterfly_Wing_M.T_Butterfly_Wing_M",
+    "/Game/MetalCustom/Maps/BT-CrashOut/Supsun/Butterfly/Textures/T_Effect_Ring.T_Effect_Ring"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Butterfly_wing",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_9",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_8",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "ShadingModel": "MSM_Unlit",
+      "TwoSided": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Butterfly_wing:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/Supsun/Butterfly/Materials/M_Butterfly_wing.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Butterfly_wing:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/Supsun/Butterfly/Materials/M_Butterfly_wing.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Butterfly_wing:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/Supsun/Butterfly/Materials/M_Butterfly_wing.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Butterfly_wing:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/Supsun/Butterfly/Materials/M_Butterfly_wing.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Butterfly_wing:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/Supsun/Butterfly/Materials/M_Butterfly_wing.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Butterfly_wing:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/Supsun/Butterfly/Materials/M_Butterfly_wing.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Butterfly_wing:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/Supsun/Butterfly/Materials/M_Butterfly_wing.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Butterfly_wing:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/Supsun/Butterfly/Materials/M_Butterfly_wing.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "StateId": "5B58C29E-420C43AC-D663BCA1-541DD537"
+    }
+  }
+}

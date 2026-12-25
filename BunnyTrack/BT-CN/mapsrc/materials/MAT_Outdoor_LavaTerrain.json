@@ -1,0 +1,257 @@
+{
+  "name": "MAT_Outdoor_LavaTerrain",
+  "target": "/Game/SOLUS/Environment/Landscape/Materials/MAT_Outdoor_LavaTerrain",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/SOLUS/Environment/Landscape/Textures/TX_Outdoor_ground_FreshTilledDirt_2k_d.TX_Outdoor_ground_FreshTilledDirt_2k_d",
+    "/Game/SOLUS/Environment/Landscape/Textures/TX_Outdoor_ground_FreshTilledDirt_2k_n.TX_Outdoor_ground_FreshTilledDirt_2k_n",
+    "/Game/SOLUS/Environment/Landscape/Textures/TX_Outdoor_Ground_GuiCrackedGround02_d.TX_Outdoor_Ground_GuiCrackedGround02_d",
+    "/Game/SOLUS/Environment/Landscape/Textures/TX_Outdoor_Ground_GuiCrackedGround_2k_n.TX_Outdoor_Ground_GuiCrackedGround_2k_n",
+    "/Game/SOLUS/Environment/Landscape/Textures/TX_Outdoor_Ground_LavaFlow_2k_d.TX_Outdoor_Ground_LavaFlow_2k_d",
+    "/Game/SOLUS/Environment/Landscape/Textures/TX_Outdoor_Ground_LavaFlow_2k_e.TX_Outdoor_Ground_LavaFlow_2k_e",
+    "/Game/SOLUS/Environment/Landscape/Textures/TX_Outdoor_Ground_LavaFlow_2k_n.TX_Outdoor_Ground_LavaFlow_2k_n",
+    "/Game/SOLUS/Environment/Landscape/Textures/TX_Outdoor_ground_marsPebbles_2k_d.TX_Outdoor_ground_marsPebbles_2k_d",
+    "/Game/SOLUS/Environment/Landscape/Textures/TX_Outdoor_ground_marsPebbles_2k_n.TX_Outdoor_ground_marsPebbles_2k_n",
+    "/Game/SOLUS/General/Textures/TX_General_Clouds01_D.TX_General_Clouds01_D",
+    "/Game/SOLUS/General/Textures/TX_General_Detail01_N.TX_General_Detail01_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MAT_Outdoor_LavaTerrain",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_13",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_14",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeLayerWeight_46",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerWeight'MAT_Outdoor_LavaTerrain:MaterialExpressionLandscapeLayerWeight_46'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Landscape/Materials/MAT_Outdoor_LavaTerrain.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerWeight'MAT_Outdoor_LavaTerrain:MaterialExpressionLandscapeLayerWeight_39'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Landscape/Materials/MAT_Outdoor_LavaTerrain.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_Outdoor_LavaTerrain:MaterialExpressionTextureSample_55'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Landscape/Materials/MAT_Outdoor_LavaTerrain.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_Outdoor_LavaTerrain:MaterialExpressionTextureSample_56'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Landscape/Materials/MAT_Outdoor_LavaTerrain.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_Outdoor_LavaTerrain:MaterialExpressionTextureSample_57'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Landscape/Materials/MAT_Outdoor_LavaTerrain.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_Outdoor_LavaTerrain:MaterialExpressionTextureSample_58'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Landscape/Materials/MAT_Outdoor_LavaTerrain.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_Outdoor_LavaTerrain:MaterialExpressionTextureSample_59'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Landscape/Materials/MAT_Outdoor_LavaTerrain.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_Outdoor_LavaTerrain:MaterialExpressionTextureSample_60'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Landscape/Materials/MAT_Outdoor_LavaTerrain.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'MAT_Outdoor_LavaTerrain:MaterialExpressionLandscapeLayerCoords_18'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Landscape/Materials/MAT_Outdoor_LavaTerrain.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'MAT_Outdoor_LavaTerrain:MaterialExpressionLandscapeLayerCoords_27'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Landscape/Materials/MAT_Outdoor_LavaTerrain.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'MAT_Outdoor_LavaTerrain:MaterialExpressionLandscapeLayerCoords_24'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Landscape/Materials/MAT_Outdoor_LavaTerrain.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_Outdoor_LavaTerrain:MaterialExpressionTextureSample_61'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Landscape/Materials/MAT_Outdoor_LavaTerrain.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_Outdoor_LavaTerrain:MaterialExpressionTextureSample_64'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Landscape/Materials/MAT_Outdoor_LavaTerrain.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerWeight'MAT_Outdoor_LavaTerrain:MaterialExpressionLandscapeLayerWeight_36'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Landscape/Materials/MAT_Outdoor_LavaTerrain.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerWeight'MAT_Outdoor_LavaTerrain:MaterialExpressionLandscapeLayerWeight_37'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Landscape/Materials/MAT_Outdoor_LavaTerrain.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerWeight'MAT_Outdoor_LavaTerrain:MaterialExpressionLandscapeLayerWeight_45'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Landscape/Materials/MAT_Outdoor_LavaTerrain.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_Outdoor_LavaTerrain:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Landscape/Materials/MAT_Outdoor_LavaTerrain.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'MAT_Outdoor_LavaTerrain:MaterialExpressionLandscapeLayerCoords_22'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Landscape/Materials/MAT_Outdoor_LavaTerrain.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerWeight'MAT_Outdoor_LavaTerrain:MaterialExpressionLandscapeLayerWeight_40'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Landscape/Materials/MAT_Outdoor_LavaTerrain.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerWeight'MAT_Outdoor_LavaTerrain:MaterialExpressionLandscapeLayerWeight_41'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Landscape/Materials/MAT_Outdoor_LavaTerrain.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerWeight'MAT_Outdoor_LavaTerrain:MaterialExpressionLandscapeLayerWeight_42'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Landscape/Materials/MAT_Outdoor_LavaTerrain.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerWeight'MAT_Outdoor_LavaTerrain:MaterialExpressionLandscapeLayerWeight_43'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Landscape/Materials/MAT_Outdoor_LavaTerrain.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'MAT_Outdoor_LavaTerrain:MaterialExpressionLandscapeLayerCoords_25'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Landscape/Materials/MAT_Outdoor_LavaTerrain.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_Outdoor_LavaTerrain:MaterialExpressionTextureSample_65'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Landscape/Materials/MAT_Outdoor_LavaTerrain.25"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_Outdoor_LavaTerrain:MaterialExpressionTextureSample_72'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Landscape/Materials/MAT_Outdoor_LavaTerrain.26"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_Outdoor_LavaTerrain:MaterialExpressionMaterialFunctionCall_14'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Landscape/Materials/MAT_Outdoor_LavaTerrain.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_Outdoor_LavaTerrain:MaterialExpressionMaterialFunctionCall_15'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Landscape/Materials/MAT_Outdoor_LavaTerrain.16"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "89877FB0-44A41859-5F56028B-CC4B22D8",
+          "Function": {
+            "ObjectName": "MaterialFunction'SolusDetailNormalTexturing'",
+            "ObjectPath": "UnrealTournament/Content/SOLUS/General/Materials/SolusDetailNormalTexturing.0"
+          }
+        },
+        {
+          "StateId": "C0134BC9-4FD996C5-5C5524B3-CCA7575F",
+          "Function": {
+            "ObjectName": "MaterialFunction'SolusWorldSpaceTexturing'",
+            "ObjectPath": "UnrealTournament/Content/SOLUS/General/Materials/SolusWorldSpaceTexturing.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "5CCB8DA1-4100A638-8C4E138D-A09A48AB"
+    }
+  }
+}

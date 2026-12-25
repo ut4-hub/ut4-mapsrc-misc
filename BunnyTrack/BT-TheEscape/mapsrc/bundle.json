@@ -1,0 +1,13 @@
+{
+ "file": "BT-TheEscape.mapsrc-bundle.tar.gz",
+ "files": 318,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:62ccdf27ef9ef5367a84dac12285a487c2af0d10eec7e144898bc05bf9df57d4",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:bt-theescape-v1"
+ },
+ "sha256": "d5d76d6b983836632e0c2a32a962d24991dac19dbb64852534e1031cf5ac6bb7",
+ "size": 38172299
+}

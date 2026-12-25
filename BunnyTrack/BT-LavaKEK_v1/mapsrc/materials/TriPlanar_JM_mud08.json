@@ -1,0 +1,80 @@
+{
+  "name": "TriPlanar_JM_mud08",
+  "target": "/Game/RestrictedAssets/Environments/Textures/Ground/Mud/TriPlanar_JM_mud08",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Textures/Gradients/Gradient_JM_Concrete01.Gradient_JM_Concrete01",
+    "/Game/RestrictedAssets/Environments/Textures/Ground/Mud/T_Desert_Mud_08_H.T_Desert_Mud_08_H",
+    "/Game/RestrictedAssets/Environments/Textures/Ground/Mud/T_Desert_Mud_08_N.T_Desert_Mud_08_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "TriPlanar_JM_mud08",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "TexBoost",
+          "ParameterValue": 0.363054,
+          "ExpressionGUID": "05A11B72-42759838-5C210B92-222C4716"
+        },
+        {
+          "ParameterName": "TexPower",
+          "ParameterValue": -0.748692,
+          "ExpressionGUID": "0E516DFD-4E29B2F5-E9136AA4-6D84EBEC"
+        },
+        {
+          "ParameterName": "ScaleTEx",
+          "ParameterValue": 15.605661,
+          "ExpressionGUID": "2F08396F-4A2815E1-32A1F784-2567137B"
+        },
+        {
+          "ParameterName": "ScaleTEX2",
+          "ParameterValue": 5.473058,
+          "ExpressionGUID": "CCEF7693-487C313F-24047599-8F54E54B"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "D Top",
+          "ParameterValue": null,
+          "ExpressionGUID": "63E75F5A-455702A2-4B250EB1-4BFA99D8"
+        },
+        {
+          "ParameterName": "Gradient",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Gradient_JM_Concrete01'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Textures/Gradients/Gradient_JM_Concrete01"
+          },
+          "ExpressionGUID": "5A2D3867-4A516AC2-09540C8F-E362C073"
+        },
+        {
+          "ParameterName": "H",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Desert_Mud_08_H'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Ground/Mud/T_Desert_Mud_08_H.0"
+          },
+          "ExpressionGUID": "99A3ADAC-47791F45-08F5CA8F-59F847E9"
+        },
+        {
+          "ParameterName": "N",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Desert_Mud_08_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Ground/Mud/T_Desert_Mud_08_N.0"
+          },
+          "ExpressionGUID": "638E6612-422E7EC4-89828698-A3EBB5BC"
+        },
+        {
+          "ParameterName": "N Top",
+          "ParameterValue": null,
+          "ExpressionGUID": "1F333FED-4240320A-E2EEAFA8-7E95BF63"
+        }
+      ]
+    }
+  }
+}

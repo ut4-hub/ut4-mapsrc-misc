@@ -1,0 +1,13 @@
+{
+ "file": "BT-Planets_V3.mapsrc-bundle.tar.gz",
+ "files": 231,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:378de108c5be3becf67ed263d231605cd0c8f2ce97f80a8a0639c63fae006c39",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:bt-planets_v3-v1"
+ },
+ "sha256": "df8c55237e1baccfb6f457a1da4c4a1b60f48cf63e62a765d5e8df7388a0a7f7",
+ "size": 116420720
+}

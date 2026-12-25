@@ -1,0 +1,13 @@
+{
+ "file": "BT-2P-DualRun.mapsrc-bundle.tar.gz",
+ "files": 88,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:3410797ac52e9cf3b041cb838ef7296d7115cea5f0b32677c0f8ee79fbb1724b",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:bt-2p-dualrun-v1"
+ },
+ "sha256": "5c4352063a4c4b8d4b02c2bfe25910e3a00c451b183df138f659cc2906c40210",
+ "size": 10426344
+}

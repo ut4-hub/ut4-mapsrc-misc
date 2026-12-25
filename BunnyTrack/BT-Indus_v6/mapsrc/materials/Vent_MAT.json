@@ -1,0 +1,93 @@
+{
+  "name": "Vent_MAT",
+  "target": "/Game/a_Meshes77/Vent_TBSQD/Vent_MAT",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/a_Meshes77/Vent_TBSQD/ventNM.ventNM",
+    "/Game/a_Meshes77/Vent_TBSQD/venttile.venttile"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Vent_MAT",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Vent_MAT:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/a_Meshes77/Vent_TBSQD/Vent_MAT.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Vent_MAT:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/a_Meshes77/Vent_TBSQD/Vent_MAT.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "A244A1F3-4EF0A2FE-68B87CA7-7CED259F"
+    }
+  }
+}

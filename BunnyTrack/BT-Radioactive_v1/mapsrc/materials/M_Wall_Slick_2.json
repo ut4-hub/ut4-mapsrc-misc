@@ -1,0 +1,195 @@
+{
+  "name": "M_Wall_Slick_2",
+  "target": "/Game/Maps/BT-Radioactive/M_Wall_Slick_2",
+  "type": "Material",
+  "textureRefs": [
+    "/Engine/EngineMaterials/DefaultWhiteGrid.DefaultWhiteGrid",
+    "/Engine/EngineMaterials/Grid_N.Grid_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Wall_Slick_2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_14",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_36",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_7",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": -352,
+      "EditorY": 800,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Wall_Slick_2:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/M_Wall_Slick_2.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Wall_Slick_2:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/M_Wall_Slick_2.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Wall_Slick_2:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/M_Wall_Slick_2.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wall_Slick_2:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/M_Wall_Slick_2.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Wall_Slick_2:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/M_Wall_Slick_2.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Wall_Slick_2:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/M_Wall_Slick_2.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wall_Slick_2:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/M_Wall_Slick_2.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Wall_Slick_2:MaterialExpressionMaterialFunctionCall_15'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/M_Wall_Slick_2.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Wall_Slick_2:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/M_Wall_Slick_2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wall_Slick_2:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/M_Wall_Slick_2.7"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wall_Slick_2:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/M_Wall_Slick_2.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Wall_Slick_2:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/M_Wall_Slick_2.14"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wall_Slick_2:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/M_Wall_Slick_2.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Wall_Slick_2:MaterialExpressionVectorParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/M_Wall_Slick_2.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Wall_Slick_2:MaterialExpressionVectorParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/M_Wall_Slick_2.15"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FDF0E218-49F6EE8B-E9059C85-221B2F68",
+          "Function": {
+            "ObjectName": "MaterialFunction'Pi'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/Pi"
+          }
+        },
+        {
+          "StateId": "A9E4F021-46161CC9-A22A4F96-722D7232",
+          "Function": {
+            "ObjectName": "MaterialFunction'SplitComponents'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/SplitComponents"
+          }
+        },
+        {
+          "StateId": "FDF0E218-49F6EE8B-E9059C85-221B2F68",
+          "Function": {
+            "ObjectName": "MaterialFunction'Pi'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/Pi"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "6C87A06A-4595778D-36BCA183-C9DAF471"
+    }
+  }
+}

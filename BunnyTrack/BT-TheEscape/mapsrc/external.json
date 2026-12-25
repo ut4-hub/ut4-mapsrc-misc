@@ -1,0 +1,25 @@
+{
+ "packages": [
+  {"class":"StaticMesh","path":"/Engine/BasicShapes/Cube"},
+  {"class":"Material","path":"/Engine/EngineMaterials/WorldGridMaterial"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/BT/Gamemode/BT_Game"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/BT/Shared/IC_Leaderboard"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/BT/Shared/IC_PracticeMode"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/BT/Shared/IC_checkpoint"},
+  {"class":"CurveFloat","path":"/Game/RestrictedAssets/Blueprints/JumpPad/BaseJumpPad"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Blueprints/JumpPad/JumpPadMat"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Blueprints/JumpPad/M_JumpPad_Cone"},
+  {"class":"CurveFloat","path":"/Game/RestrictedAssets/Blueprints/Lift/Curves/EaseIn-Out"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Environments/Rocks/RK_Rock_UT/RK_Rock_UT_0"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Environments/Rocks/RK_Rocks_Test/Desert_Block_RK_Test"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Environments/ShellResources/Materials/WallRun/M_WR_Wall_Master"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Environments/ShellResources/Meshes/Generic/SM_Sheet_500"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Proto/Overlord/M_ProgressBar"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Proto/Overlord/M_SecurityDoor_Lock"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Tutorials/Materials/M_Tut_FrameIcon"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Tutorials/Meshes/SM_SkillToken"},
+  {"class":"StaticMesh","path":"/Game/StarterContent/Shapes/Shape_Plane"},
+  {"class":"Class","path":"/Script/CoreUObject"},
+  {"class":"Class","path":"/Script/Engine"}
+ ]
+}

@@ -1,0 +1,250 @@
+{
+  "name": "BT_ProtoLava",
+  "target": "/Game/BT/Map/Material/BT_ProtoLava",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BT/Map/Textures/T_Water_N.T_Water_N",
+    "/Game/RestrictedAssets/Environments/Textures/T_Ice_Noise.T_Ice_Noise"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "BT_ProtoLava",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Slime'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Slime"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_9",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_14",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "MaterialDecalResponse": "MDR_None",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_10",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bEnableSeparateTranslucency": false,
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "bUsesDistortion": true,
+      "EditorX": 640,
+      "EditorY": 2352,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BT_ProtoLava:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/BT_ProtoLava.11"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BT_ProtoLava:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/BT_ProtoLava.12"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BT_ProtoLava:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/BT_ProtoLava.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BT_ProtoLava:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/BT_ProtoLava.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BT_ProtoLava:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/BT_ProtoLava.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BT_ProtoLava:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/BT_ProtoLava.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'BT_ProtoLava:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/BT_ProtoLava.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BT_ProtoLava:MaterialExpressionTextureSample_17'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/BT_ProtoLava.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'BT_ProtoLava:MaterialExpressionVectorParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/BT_ProtoLava.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BT_ProtoLava:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/BT_ProtoLava.5"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BT_ProtoLava:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/BT_ProtoLava.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BT_ProtoLava:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/BT_ProtoLava.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BT_ProtoLava:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/BT_ProtoLava.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BT_ProtoLava:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/BT_ProtoLava.7"
+        },
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "646ADD07-4C405F3C-E8E5B1B0-F4A9A1A7"
+    }
+  }
+}

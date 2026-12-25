@@ -1,0 +1,115 @@
+{
+  "name": "Decal_WasHere_mastermaterial",
+  "target": "/Game/MetalCustom/Maps/BT-CrashOut/Decal_WasHere_mastermaterial",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MetalCustom/Maps/BT-CrashOut/ChatouilleWasHere.ChatouilleWasHere"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Decal_WasHere_mastermaterial",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_3",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorRoughness",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EditorX": 304,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Decal_WasHere_mastermaterial:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/Decal_WasHere_mastermaterial.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Decal_WasHere_mastermaterial:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/Decal_WasHere_mastermaterial.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Decal_WasHere_mastermaterial:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/Decal_WasHere_mastermaterial.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "231C8AC1-47378677-A7A8B08A-0E6E736B"
+    }
+  }
+}

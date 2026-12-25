@@ -1,0 +1,115 @@
+{
+  "name": "leaves_fern",
+  "target": "/Game/ProceduralNaturePack/Materials/leaves/leaves_fern",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/ProceduralNaturePack/Textures/leaves_fern_bsm.leaves_fern_bsm",
+    "/Game/ProceduralNaturePack/Textures/leaves_fern_nrm.leaves_fern_nrm",
+    "/Game/ProceduralNaturePack/Textures/leaves_fern_rgm.leaves_fern_rgm"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "leaves_fern",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'master_foliage'",
+        "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_foliage.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "darken",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "E11F7D2A-4425023B-BCE1B7A1-8D33CD17"
+        },
+        {
+          "ParameterName": "grass_color",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "DB388C13-4230800C-750118A1-62F1F8B8"
+        },
+        {
+          "ParameterName": "Leaves_Translucensy",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "1AF50BF7-4FE26E53-C6289899-B92C7A50"
+        },
+        {
+          "ParameterName": "lighten",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "BF1E82AE-4A37E791-2B7BF4BD-C97399EB"
+        },
+        {
+          "ParameterName": "Opacity",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "9FF764D5-4F0FB079-92687CB6-722D4599"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "C336E859-40556876-331991BB-56473FE8"
+        },
+        {
+          "ParameterName": "Specular",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "764662A1-46CF0DF8-5C5250BF-EF180197"
+        },
+        {
+          "ParameterName": "Variation_tiling",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "BD43A25D-4C9D2124-ED888199-16B0D718"
+        },
+        {
+          "ParameterName": "wind_intensity",
+          "ParameterValue": 1.3,
+          "ExpressionGUID": "81F6D362-460E40CA-DDB77DBB-2CCACF67"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo_Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'leaves_fern_bsm'",
+            "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Textures/leaves_fern_bsm.0"
+          },
+          "ExpressionGUID": "699BF4BC-45637B97-29B86396-71E7BD4C"
+        },
+        {
+          "ParameterName": "Normal_Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'leaves_fern_nrm'",
+            "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Textures/leaves_fern_nrm.0"
+          },
+          "ExpressionGUID": "009A3C2F-4228F22B-2EC954B2-99ADCE4F"
+        },
+        {
+          "ParameterName": "Roughness_Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'leaves_fern_rgm'",
+            "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Textures/leaves_fern_rgm.0"
+          },
+          "ExpressionGUID": "0F0FC027-4DA21816-013C2286-B2211C32"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_OpacityMaskClipValue": true,
+        "OpacityMaskClipValue": 0.3
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Horizontal_Texture",
+        "value": true,
+        "overridden": true,
+        "guid": "18B44D03442FB97F886CB2A658216DF2"
+      }
+    ],
+    "componentMasks": []
+  }
+}

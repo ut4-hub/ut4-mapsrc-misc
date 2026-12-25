@@ -1,0 +1,68 @@
+{
+  "name": "MI_Plastic_Matte_Red",
+  "target": "/Game/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Plastic/MI_Plastic_Matte_Red",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Plastic_Matte_Red",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Plastic_Matte'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Plastic/M_Plastic_Matte.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Bump Scale",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "9A808F35-43265C6C-121DC6A4-CE03734D"
+        },
+        {
+          "ParameterName": "Color Multiply",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "05D56A1C-479130B8-CA48D38F-E0B61ED9"
+        },
+        {
+          "ParameterName": "Roughness Max",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "AB58691F-48E0C1C0-A55D289E-1E05C8FD"
+        },
+        {
+          "ParameterName": "Roughness Min",
+          "ParameterValue": 0.4,
+          "ExpressionGUID": "A4BBFAA4-4EB2F83D-A240A0A3-2ACDBA9B"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Base Color",
+          "ParameterValue": {
+            "R": 0.25,
+            "G": 0.025,
+            "B": 0.031678,
+            "A": 1.0,
+            "Hex": "892B32"
+          },
+          "ExpressionGUID": "59196648-442F1C9A-7FA0EF92-CAACEC0D"
+        },
+        {
+          "ParameterName": "Noise Color",
+          "ParameterValue": {
+            "R": 0.05,
+            "G": 0.000135,
+            "B": 0.001822,
+            "A": 1.0,
+            "Hex": "3F0006"
+          },
+          "ExpressionGUID": "096E499A-45963F32-6DA18AA9-4B914C84"
+        }
+      ]
+    }
+  }
+}

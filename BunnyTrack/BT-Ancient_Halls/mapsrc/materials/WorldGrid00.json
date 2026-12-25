@@ -1,0 +1,244 @@
+{
+  "name": "WorldGrid00",
+  "target": "/Game/DesignTools/Materials/WorldGrid00",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/DesignTools/Textures/WorldGrid00_500x.WorldGrid00_500x"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "WorldGrid00",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_10",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "EditorX": 2560,
+      "EditorY": 128,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'WorldGrid00:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/DesignTools/Materials/WorldGrid00.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'WorldGrid00:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/DesignTools/Materials/WorldGrid00.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'WorldGrid00:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/DesignTools/Materials/WorldGrid00.19"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'WorldGrid00:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/DesignTools/Materials/WorldGrid00.13"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'WorldGrid00:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/DesignTools/Materials/WorldGrid00.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'WorldGrid00:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/DesignTools/Materials/WorldGrid00.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'WorldGrid00:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/DesignTools/Materials/WorldGrid00.15"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'WorldGrid00:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/DesignTools/Materials/WorldGrid00.12"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'WorldGrid00:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/DesignTools/Materials/WorldGrid00.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'WorldGrid00:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/DesignTools/Materials/WorldGrid00.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'WorldGrid00:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/DesignTools/Materials/WorldGrid00.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'WorldGrid00:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/DesignTools/Materials/WorldGrid00.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'WorldGrid00:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/DesignTools/Materials/WorldGrid00.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'WorldGrid00:MaterialExpressionScalarParameter_80'",
+          "ObjectPath": "UnrealTournament/Content/DesignTools/Materials/WorldGrid00.10"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'WorldGrid00:MaterialExpressionScalarParameter_82'",
+          "ObjectPath": "UnrealTournament/Content/DesignTools/Materials/WorldGrid00.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'WorldGrid00:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/DesignTools/Materials/WorldGrid00.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'WorldGrid00:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/DesignTools/Materials/WorldGrid00.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'WorldGrid00:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/DesignTools/Materials/WorldGrid00.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'WorldGrid00:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/DesignTools/Materials/WorldGrid00.17"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "4D301B9D-40E6EE5F-F49454A5-F0FB8B79",
+          "Function": {
+            "ObjectName": "MaterialFunction'Round'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/Round"
+          }
+        },
+        {
+          "StateId": "0F279F5A-47570CEF-9E7F26B6-D053B1FC",
+          "Function": {
+            "ObjectName": "MaterialFunction'Sign'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/Sign"
+          }
+        }
+      ],
+      "StateId": "88CB81E0-4F3C529B-109B7687-78085BB9"
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "name": "M_Decal_Hazard",
+  "target": "/Game/Maps/BT-2P-DualRun/M_Decal_Hazard",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/BioTower/Textures/T_BioHazard_Decal_BT.T_BioHazard_Decal_BT"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Decal_Hazard",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "EditorX": 64,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Decal_Hazard:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-2P-DualRun/M_Decal_Hazard.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Decal_Hazard:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-2P-DualRun/M_Decal_Hazard.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Decal_Hazard:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-2P-DualRun/M_Decal_Hazard.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "8F4F6FD9-4415BE05-C84B1AB0-6C1BC561"
+    }
+  }
+}

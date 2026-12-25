@@ -1,0 +1,42 @@
+{
+  "name": "shot_FaceTest_Mat",
+  "target": "/Game/RestrictedAssets/Maps/LevelShots/shot_FaceTest_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/LevelShots/shot_FaceTest.shot_FaceTest"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "shot_FaceTest_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'shot_FaceTest_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/LevelShots/shot_FaceTest_Mat.1"
+        }
+      ],
+      "StateId": "A70CA1FB-42DCD955-EC575080-40EFD9ED"
+    }
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "name": "Rust_metal",
+  "target": "/Game/Maps/BT-Indus/Materials/Rust_metal",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/BT-Indus/Textures/Metal_RustedSolid_2k_g.Metal_RustedSolid_2k_g",
+    "/Game/Maps/BT-Indus/Textures/Metal_RustedSolid_2k_n.Metal_RustedSolid_2k_n",
+    "/Game/Maps/BT-Indus/Textures/Metal_RustedSolid_2k_s.Metal_RustedSolid_2k_s",
+    "/Game/Maps/BT-Indus/Textures/T_MacroVariation2.T_MacroVariation2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Rust_metal",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_17",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_5",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_26",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_18",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 1296,
+      "EditorY": 592,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Rust_metal:MaterialExpressionTextureSample_18'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/Rust_metal.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Rust_metal:MaterialExpressionTextureSample_19'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/Rust_metal.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Rust_metal:MaterialExpressionTextureSample_20'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/Rust_metal.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Rust_metal:MaterialExpressionTextureSample_21'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/Rust_metal.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Rust_metal:MaterialExpressionTextureSample_22'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/Rust_metal.5"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Rust_metal:MaterialExpressionTextureSample_23'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/Rust_metal.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "E0EE2112-41544229-1D06B4B5-F7119EE4"
+    }
+  }
+}

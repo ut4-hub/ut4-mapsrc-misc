@@ -1,0 +1,25 @@
+{
+ "packages": [
+  {"class":"Material","path":"/Engine/EngineMaterials/WorldGridMaterial"},
+  {"class":"Material","path":"/Engine/EngineSky/M_Sky_Panning_Clouds2"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/BT/Gamemode/BT_Game"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/BT/Shared/IC_PracticeMode"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/BT/Shared/IC_checkpoint"},
+  {"class":"SoundWave","path":"/Game/RestrictedAssets/Audio/Ambient/Water/AMB_WATER_Waterfall01"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Blueprints/Doors/SM_Progress_Circle"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Environments/Fort/Meshes/SM_Fort_Waterfall_01"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Environments/ShellResources/Materials/Castle/M_Shell_Brick"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Environments/ShellResources/Materials/Castle/M_Shell_Flagstones"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Environments/ShellResources/Materials/Misc/M_Shell_Water"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Environments/ShellResources/Meshes/WallRun/SM_WR_Slope_500"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Environments/Tuba/Meshes/SM_Tuba_Watermesh"},
+  {"class":"CurveFloat","path":"/Game/RestrictedAssets/Tutorials/Blueprints/BP_Tut_InfoFrame"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Tutorials/Materials/M_Tut_FrameIcon"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Tutorials/Materials/M_Tut_InfoFrame"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Tutorials/Materials/M_Tut_WeaponGateField"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Weapons/GrenadeLauncher/BP_GrenadeLauncher"},
+  {"class":"ParticleSystem","path":"/Game/RestrictedAssets/Weapons/Weapon_Base_Effects/Particles/P_Weapon_timer_01b"},
+  {"class":"Class","path":"/Script/CoreUObject"},
+  {"class":"Class","path":"/Script/Engine"}
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "file": "BT-youarelol_v2.mapsrc-bundle.tar.gz",
+ "files": 126,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:4278fa8556170200ca1e912d120f2b8c7ea1b5a57763c01061e6064a08fcafb6",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:bt-youarelol_v2-v1"
+ },
+ "sha256": "cda3b29429db34fd5ab018d8f21ee48767b6d9d3a5649fdc8480bfed8ca6b01d",
+ "size": 9269023
+}

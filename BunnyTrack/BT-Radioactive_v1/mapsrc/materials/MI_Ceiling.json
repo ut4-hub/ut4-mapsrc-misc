@@ -1,0 +1,50 @@
+{
+  "name": "MI_Ceiling",
+  "target": "/Game/Maps/BT-Radioactive/MI_Ceiling",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Ceiling",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Base1'",
+        "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/M_Base1.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Brightness",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "88D31A03-4C67BA39-D8DDF483-E9FE4DC7"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 50.0,
+          "ExpressionGUID": "42B0200E-408E1305-8EB45DB9-5D15A3C8"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.5,
+            "G": 0.5,
+            "B": 0.5,
+            "A": 0.0,
+            "Hex": "BCBCBC"
+          },
+          "ExpressionGUID": "401AB653-422BB223-8A9800BF-6E6D9C50"
+        }
+      ],
+      "LightmassSettings": {
+        "DiffuseBoost": 2.5
+      }
+    }
+  }
+}

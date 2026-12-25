@@ -1,0 +1,67 @@
+{
+  "name": "M_Castle_Bridge_Tim_Tuba_A",
+  "target": "/Game/RestrictedAssets/Environments/Tuba/Materials/M_Castle_Bridge_Tim_Tuba_A",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleTrim/T_CastleStone_Trim01_N.T_CastleStone_Trim01_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_Rock01_A.T_Rock01_A"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Castle_Bridge_Tim_Tuba_A",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Castle_Bridge_Tim_MASTER_Tuba'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Materials/M_Castle_Bridge_Tim_MASTER_Tuba.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Height Ratio",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "B28F062E-49AB8884-92500986-DD927905"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Rock01_A'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_Rock01_A"
+          },
+          "ExpressionGUID": "31DFB087-42192724-C329A4BE-63ED7186"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CastleStone_Trim01_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/CastleTrim/T_CastleStone_Trim01_N"
+          },
+          "ExpressionGUID": "017078F9-4BEF4C56-922BABAE-62CBEEFC"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.61,
+            "G": 0.569911,
+            "B": 0.55213,
+            "A": 1.0,
+            "Hex": "CDC7C4"
+          },
+          "ExpressionGUID": "C3C7C987-4369EADC-906D86B2-37AD7765"
+        }
+      ]
+    }
+  }
+}

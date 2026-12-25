@@ -1,0 +1,99 @@
+{
+  "name": "MI_Acid",
+  "target": "/Game/Maps/BT-Radioactive/MI_Acid",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Acid",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_Shell_Water_Fall_DamMid'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Misc/M_Shell_Water_Fall_DamMid"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Depth Falloff Power",
+          "ParameterValue": 8.0,
+          "ExpressionGUID": "48EEBBEC-4E184458-5C8ECC87-832F8431"
+        },
+        {
+          "ParameterName": "Depth Opacity",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "74B15F24-414EED02-64CC7CAC-A5F6E8E1"
+        },
+        {
+          "ParameterName": "EmissiveContribution",
+          "ParameterValue": 0.25,
+          "ExpressionGUID": "AA06218F-4F0D74C9-70015184-148C4C23"
+        },
+        {
+          "ParameterName": "Normal Strength",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "2A2AE5C3-4D22F08E-D2295F98-AA84EDB2"
+        },
+        {
+          "ParameterName": "PanSpeed",
+          "ParameterValue": 0.05,
+          "ExpressionGUID": "F3876788-46218D2A-5A40848E-8E6DC500"
+        },
+        {
+          "ParameterName": "Refraction Strength",
+          "ParameterValue": 0.15,
+          "ExpressionGUID": "F6D9E93C-4F993097-454E37AE-61F4A3AD"
+        },
+        {
+          "ParameterName": "Scale",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "BB1EEC07-46D13E9E-A026699A-6D9A9EB7"
+        },
+        {
+          "ParameterName": "Shallow Opacity",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "9C786110-4DA23EF1-B96C36A3-B1DE27C7"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "DepthColor",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.5,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "00BC00"
+          },
+          "ExpressionGUID": "83CCD463-4DFFEE86-D7514CB3-0D6C0443"
+        },
+        {
+          "ParameterName": "SurfaceColorA",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 16.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "00FF00"
+          },
+          "ExpressionGUID": "65F8749A-48D913C1-D822B790-0A3CF5DF"
+        },
+        {
+          "ParameterName": "SurfaceColorB",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 64.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "00FF00"
+          },
+          "ExpressionGUID": "C966DF58-4AF47716-2E92F6B5-D4DF3136"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "M_KillField",
+  "target": "/Game/Maps/BT-StarLab/M_KillField",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_KillField",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Tut_WeaponGateField'",
+        "ObjectPath": "/Game/RestrictedAssets/Tutorials/Materials/M_Tut_WeaponGateField"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.1,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "590000"
+          },
+          "ExpressionGUID": "36060CE8-40F20318-3CBAF7AB-C93BA5FE"
+        }
+      ]
+    }
+  }
+}

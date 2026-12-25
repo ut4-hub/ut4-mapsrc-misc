@@ -1,0 +1,123 @@
+{
+  "name": "Decal_BlastCrater",
+  "target": "/Game/Maps/BT-Indus/Dressing/Decals/Decal_BlastCrater",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/BT-Indus/Dressing/Decals/Decal_Blastcrater_Large_Base_Color.Decal_Blastcrater_Large_Base_Color",
+    "/Game/Maps/BT-Indus/Dressing/Decals/Decal_Blastcrater_Large_Normal.Decal_Blastcrater_Large_Normal",
+    "/Game/Maps/BT-Indus/Dressing/Decals/Decal_BlastCraterLarge_2k_t.Decal_BlastCraterLarge_2k_t"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Decal_BlastCrater",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticComponentMaskParameter_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "EditorX": 416,
+      "EditorY": -176,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Decal_BlastCrater:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/Decals/Decal_BlastCrater.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Decal_BlastCrater:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/Decals/Decal_BlastCrater.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'Decal_BlastCrater:MaterialExpressionStaticComponentMaskParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/Decals/Decal_BlastCrater.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Decal_BlastCrater:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/Decals/Decal_BlastCrater.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Decal_BlastCrater:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/Decals/Decal_BlastCrater.5"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "B7AAA808-46FA83FB-95299B82-F3542DF2"
+    }
+  }
+}

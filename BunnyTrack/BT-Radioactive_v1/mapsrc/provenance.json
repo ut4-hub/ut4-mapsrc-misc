@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BT Dev Team",
+ "counts": {
+  "actors": 143,
+  "bundle_files": 58,
+  "exports": 616,
+  "external_packages": 13,
+  "materials": 20
+ },
+ "exported_utc": "2026-12-25T05:16:30Z",
+ "map": "BT-Radioactive_v1",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "4890d295b5487b1afd4194cc806ea6dd",
+  "name": "BT-Radioactive_v1-WindowsNoEditor.pak",
+  "sha256": "56148b8d36b390551708a393ab817806d234b867f0dada6f8a335f13efa9cc65"
+ },
+ "source_url": "https://utcustomcontent.com/version/898/file",
+ "title": "BT Radioactive v1",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

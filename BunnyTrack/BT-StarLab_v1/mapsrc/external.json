@@ -1,0 +1,28 @@
+{
+ "packages": [
+  {"class":"StaticMesh","path":"/Engine/BasicShapes/Cube"},
+  {"class":"Material","path":"/Engine/EngineMaterials/WorldGridMaterial"},
+  {"class":"CurveFloat","path":"/Game/BT/Map/Blueprints/BT_ButtonTouch"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/BT/Map/Blueprints/BT_Interactible"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/BT/Map/Blueprints/BT_Triggerable"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/BT/Shared/IC_Leaderboard"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/BT/Shared/IC_PracticeMode"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/BT/Shared/IC_checkpoint"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/Maps/BT-StarLab/KeyForSpaceTrack"},
+  {"class":"SoundWave","path":"/Game/RestrictedAssets/Audio/Ambient/Tech/powerline03"},
+  {"class":"SoundWave","path":"/Game/RestrictedAssets/Audio/Music/Music_ForegoneDestruction"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Blueprints/EnvironmentalDamage/UTDMG_Lava"},
+  {"class":"CurveFloat","path":"/Game/RestrictedAssets/Blueprints/JumpPad/BaseJumpPad"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Blueprints/JumpPad/JumpPadMat"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Blueprints/JumpPad/M_JumpPad_Cone"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Environments/ShellResources/Materials/WallRun/MI_WR_Glass_01"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Environments/Space/Materials/M_Planet_Inst_Inst"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Environments/Space/Materials/M_Planet_Inst_Inst_Inst3"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Environments/Space/Meshes/SM_Planet"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Environments/Space/Meshes/SM_StarSphere"},
+  {"class":"SkeletalMesh","path":"/Game/RestrictedAssets/Proto/UT3_Vehicles/VH_Cicada/Meshes/SK_VH_Cicada"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Tutorials/Materials/M_Tut_FrameIcon"},
+  {"class":"CurveFloat","path":"/Game/RestrictedAssets/Weapons/Redeemer/Materials/StaticCurve"},
+  {"class":"Class","path":"/Script/Engine"}
+ ]
+}

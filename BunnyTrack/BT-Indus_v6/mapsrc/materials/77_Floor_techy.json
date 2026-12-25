@@ -1,0 +1,126 @@
+{
+  "name": "77_Floor_techy",
+  "target": "/Game/Maps/BT-Indus/Dressing/Floor_techy/77_Floor_techy",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/BT-Indus/Dressing/Floor_techy/77_floor_techy_Spec.77_floor_techy_Spec",
+    "/Game/Maps/BT-Indus/Dressing/Floor_techy/Floor_Techy_Ambient_Occlusion.Floor_Techy_Ambient_Occlusion",
+    "/Game/Maps/BT-Indus/Dressing/Floor_techy/Floor_Techy_Base_Color.Floor_Techy_Base_Color",
+    "/Game/Maps/BT-Indus/Dressing/Floor_techy/Floor_Techy_Height.Floor_Techy_Height",
+    "/Game/Maps/BT-Indus/Dressing/Floor_techy/Floor_Techy_Normal.Floor_Techy_Normal",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_White3.T_White3"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "77_Floor_techy",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'77_MASTER'",
+        "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/77_MASTER.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Parallax Power",
+          "ParameterValue": 0.01,
+          "ExpressionGUID": "E485E1AA-4F4C3B1F-B30E8093-84BB078F"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.55,
+          "ExpressionGUID": "5DCAA61B-47094F3E-080CEAA1-32D0AF31"
+        },
+        {
+          "ParameterName": "Specular",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "62FFD5DB-4F160DDC-8D9032AB-E1266841"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "AO Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Floor_Techy_Ambient_Occlusion'",
+            "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/Floor_techy/Floor_Techy_Ambient_Occlusion.0"
+          },
+          "ExpressionGUID": "ED9DC14E-4657129B-63EB3E93-6624BE86"
+        },
+        {
+          "ParameterName": "Diffuse Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Floor_Techy_Base_Color'",
+            "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/Floor_techy/Floor_Techy_Base_Color.0"
+          },
+          "ExpressionGUID": "6434FE54-4EA1EB39-9D6B8DB6-0C7C5E44"
+        },
+        {
+          "ParameterName": "Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Floor_Techy_Normal'",
+            "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/Floor_techy/Floor_Techy_Normal.0"
+          },
+          "ExpressionGUID": "B8AFD955-42C82E8B-0BA4E9A4-C5582C23"
+        },
+        {
+          "ParameterName": "Height Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Floor_Techy_Height'",
+            "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/Floor_techy/Floor_Techy_Height.0"
+          },
+          "ExpressionGUID": "F3746716-4BFF96ED-18FE628F-4D295355"
+        },
+        {
+          "ParameterName": "Roughness Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_White3'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_White3"
+          },
+          "ExpressionGUID": "8FF05398-47D8E735-80AFA5BE-76F79FF4"
+        },
+        {
+          "ParameterName": "Specular Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'77_floor_techy_Spec'",
+            "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/Floor_techy/77_floor_techy_Spec.0"
+          },
+          "ExpressionGUID": "40C7FD2C-4A4412D2-76A88DBE-35F0A471"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UseAOTexture",
+        "value": true,
+        "overridden": true,
+        "guid": "D66B339446959D7456DF93AE694A90B6"
+      },
+      {
+        "name": "UseNormalTexture",
+        "value": true,
+        "overridden": true,
+        "guid": "CA7E39B24EFF8C1C230A02A1C00CAB44"
+      },
+      {
+        "name": "UseRoughnessTexture",
+        "value": true,
+        "overridden": true,
+        "guid": "129671C04C199C95B58473A55580E407"
+      },
+      {
+        "name": "UseSpecularTexture",
+        "value": true,
+        "overridden": true,
+        "guid": "256DA4B545920D83A5449DAFF95586D6"
+      }
+    ],
+    "componentMasks": []
+  }
+}

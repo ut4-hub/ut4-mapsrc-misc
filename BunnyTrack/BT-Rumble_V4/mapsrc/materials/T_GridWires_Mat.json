@@ -1,0 +1,42 @@
+{
+  "name": "T_GridWires_Mat",
+  "target": "/Game/RestrictedAssets/Pickups/Armor/Assets/T_GridWires_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Pickups/Armor/Assets/T_GridWires.T_GridWires"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "T_GridWires_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'T_GridWires_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Pickups/Armor/Assets/T_GridWires_Mat.1"
+        }
+      ],
+      "StateId": "459DFA56-41480D1E-05448AA8-5C3D3ED9"
+    }
+  }
+}

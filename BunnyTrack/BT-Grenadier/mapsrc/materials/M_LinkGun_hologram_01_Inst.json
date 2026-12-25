@@ -1,0 +1,59 @@
+{
+  "name": "M_LinkGun_hologram_01_Inst",
+  "target": "/Game/RestrictedAssets/Weapons/Weapon_Base_Effects/Materials/M_LinkGun_hologram_01_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_LinkGun_hologram_01_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_LinkGun_hologram_01'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Base_Effects/Materials/M_LinkGun_hologram_01.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "color2",
+          "ParameterValue": {
+            "R": 2.0,
+            "G": 0.2198,
+            "B": 0.022,
+            "A": 1.0,
+            "Hex": "FF8128"
+          },
+          "ExpressionGUID": "8060D8CA-420C867D-E0D83DA0-FA4F3C9D"
+        },
+        {
+          "ParameterName": "color3",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.1099,
+            "B": 0.011,
+            "A": 1.0,
+            "Hex": "FF5D1B"
+          },
+          "ExpressionGUID": "CB04BB02-49690F33-B3E412B7-46767A55"
+        },
+        {
+          "ParameterName": "wireframe",
+          "ParameterValue": {
+            "R": 2.0,
+            "G": 0.344667,
+            "B": 0.09,
+            "A": 1.0,
+            "Hex": "FF9F54"
+          },
+          "ExpressionGUID": "A1E6EFF7-48426258-F1A046BD-B1E1760C"
+        }
+      ]
+    }
+  }
+}

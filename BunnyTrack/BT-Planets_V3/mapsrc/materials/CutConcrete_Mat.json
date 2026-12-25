@@ -1,0 +1,42 @@
+{
+  "name": "CutConcrete_Mat",
+  "target": "/Game/RestrictedAssets/Environments/Textures/Concrete/CutConcrete_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Textures/Concrete/CutConcrete.CutConcrete"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "CutConcrete_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'CutConcrete_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Concrete/CutConcrete_Mat.1"
+        }
+      ],
+      "StateId": "7273C936-4A23DB5C-02C3EB9A-7A6D9073"
+    }
+  }
+}

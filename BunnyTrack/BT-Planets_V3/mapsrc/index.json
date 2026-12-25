@@ -1,0 +1,61 @@
+{
+ "blitz": {
+  "delivery_points": [],
+  "door_links": [],
+  "flag_spawners": [],
+  "rally_points": [],
+  "team_doors": []
+ },
+ "cameras": [],
+ "class_counts": {
+  "AtmosphericFog": 1,
+  "BP_BTGate_C": 2,
+  "BP_BTKillZone_C": 6,
+  "BP_BTLeaderBoard_C": 1,
+  "BP_BT_Generic_Lift_Encroach_C": 1,
+  "BP_Sky_Sphere_C": 1,
+  "BP_Teleporter_New_C": 3,
+  "BT-Planets_V3_C": 1,
+  "BaseJumpPad_C": 7,
+  "DecalActor": 2,
+  "DirectionalLight": 1,
+  "InstancedFoliageActor": 1,
+  "LandscapeGizmoActiveActor": 1,
+  "MatineeActor": 3,
+  "PlayerStart": 3,
+  "SkyLight": 1,
+  "StaticMeshActor": 153,
+  "UTWorldSettings": 1
+ },
+ "fog_sky": [
+  "AtmosphericFog_1",
+  "BP_Sky_Sphere_3735"
+ ],
+ "jump_pads_lifts": [
+  "BaseJumpPad2",
+  "BaseJumpPad3",
+  "BaseJumpPad4",
+  "BaseJumpPad5",
+  "BaseJumpPad6",
+  "BaseJumpPad7",
+  "BaseJumpPad_1126",
+  "BP_BT_Generic_Lift_Encroach_677",
+  "BP_Teleporter_New2_1784",
+  "BP_Teleporter_New3_8285",
+  "BP_Teleporter_New_497"
+ ],
+ "lights": [
+  "LightSource",
+  "SkyLight_3"
+ ],
+ "pickups": [],
+ "player_starts": [
+  "PlayerStart",
+  "PlayerStart_1",
+  "PlayerStart_3"
+ ],
+ "post_process": [],
+ "reflection_captures": [],
+ "static_mesh_actors": 153,
+ "volumes": []
+}

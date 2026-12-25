@@ -1,0 +1,42 @@
+{
+  "name": "lolroof_Mat",
+  "target": "/Game/Maps/BT-youarelol/lolroof_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/BT-youarelol/lolroof.lolroof"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "lolroof_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'lolroof_Mat:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-youarelol/lolroof_Mat.1"
+        }
+      ],
+      "StateId": "5368BD2A-4C79BDF1-3593A0BB-9F5AE29B"
+    }
+  }
+}

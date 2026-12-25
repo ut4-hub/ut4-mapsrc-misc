@@ -1,0 +1,13 @@
+{
+ "file": "BT-Osiris.mapsrc-bundle.tar.gz",
+ "files": 328,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:5cbab3b8434bd52fbcb3c5116f053ed103887d05202d00c9cdc7b0eee399c29b",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:bt-osiris-v1"
+ },
+ "sha256": "b3066acf697ec8f433ac6b70184b833c13a14cf74b060b8a2f7bb54c2cd51092",
+ "size": 50389548
+}

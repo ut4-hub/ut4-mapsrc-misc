@@ -1,0 +1,49 @@
+{
+  "name": "Slime-78_Inst",
+  "target": "/Game/Maps/BT-Indus/Materials/Slime-78_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Slime-78_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Slime-78'",
+        "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/Slime-78.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "U_tiling",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "2B89369D-4E3A5281-95F1C5BD-8E4F779B"
+        },
+        {
+          "ParameterName": "V_tiling",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "B3D13064-4638E93F-61D80B87-F030E496"
+        },
+        {
+          "ParameterName": "Glow intensity",
+          "ParameterValue": 2.9,
+          "ExpressionGUID": "797A6F05-4E875B75-175D24BE-D4DA3DD1"
+        },
+        {
+          "ParameterName": "Hight",
+          "ParameterValue": 92.01111,
+          "ExpressionGUID": "96ABD6EA-4ED65AEE-4EEA3680-21163D2E"
+        },
+        {
+          "ParameterName": "refraction",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "1652551B-4617C929-D26F7982-2C4A3ECE"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

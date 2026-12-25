@@ -1,0 +1,42 @@
+{
+  "name": "M_I_TransparentSolidWhite",
+  "target": "/Game/timiimit/Materials/M_I_TransparentSolidWhite",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_I_TransparentSolidWhite",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_TransparentSolidColor'",
+        "ObjectPath": "UnrealTournament/Content/timiimit/Materials/M_TransparentSolidColor.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Opacity",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "36ACF657-4903C59B-C41D7F8B-1DD7A18E"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 0.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "FB3CF427-4D831FDB-62551D9B-FF58D66A"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+ "file": "BT-Rooms.mapsrc-bundle.tar.gz",
+ "files": 62,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:7f9aec1f6ea63295f2ed7a6ea12c1abb79059ca166dae1b1b859905140534e52",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:bt-rooms-v1"
+ },
+ "sha256": "7edda2bd4c29e2c6096a4f80f6c10b17d2ee19d0d11f1607cab65aa29c622c77",
+ "size": 2555393
+}

@@ -1,0 +1,218 @@
+{
+  "name": "Slime-Waterfall",
+  "target": "/Game/Maps/BT-Indus/Materials/Slime-Waterfall",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-0/T_Water_N.T_Water_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/T_Water_N.T_Water_N",
+    "/Game/RestrictedAssets/Environments/Textures/T_Ice_Noise.T_Ice_Noise"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Slime-Waterfall",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Slime'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Slime"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_9",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_14",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_3",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "MaterialDecalResponse": "MDR_None",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_10",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bEnableSeparateTranslucency": false,
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 640,
+      "EditorY": 2352,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Slime-Waterfall:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/Slime-Waterfall.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Slime-Waterfall:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/Slime-Waterfall.12"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Slime-Waterfall:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/Slime-Waterfall.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Slime-Waterfall:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/Slime-Waterfall.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Slime-Waterfall:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/Slime-Waterfall.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Slime-Waterfall:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/Slime-Waterfall.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Slime-Waterfall:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/Slime-Waterfall.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Slime-Waterfall:MaterialExpressionTextureSample_17'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/Slime-Waterfall.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Slime-Waterfall:MaterialExpressionVectorParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/Slime-Waterfall.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Slime-Waterfall:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/Slime-Waterfall.6"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Slime-Waterfall:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/Slime-Waterfall.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Slime-Waterfall:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/Slime-Waterfall.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Slime-Waterfall:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/Slime-Waterfall.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Slime-Waterfall:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/Slime-Waterfall.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "7D7F4048-4A7D8AD4-BAD5D19E-1DDE783C"
+    }
+  }
+}

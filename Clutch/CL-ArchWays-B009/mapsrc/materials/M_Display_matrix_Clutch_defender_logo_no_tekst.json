@@ -1,0 +1,157 @@
+{
+  "name": "M_Display_matrix_Clutch_defender_logo_no_tekst",
+  "target": "/Game/DarkHell_matrix_signs/matrix_material/M_Display_matrix_Clutch_defender_logo_no_tekst",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/DarkHell_matrix_signs/Matrix_text_texures/matrix-display_1024-1024.matrix-display_1024-1024",
+    "/Game/RestrictedAssets/Environments/Industrial/Materials/ProxyMeshes/matrix_square.matrix_square",
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/TwinMoons/Scoria_Gradient.Scoria_Gradient"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Display_matrix_Clutch_defender_logo_no_tekst",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_9",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_10",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "EditorX": 368,
+      "EditorY": 128,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Display_matrix_Clutch_defender_logo_no_tekst:MaterialExpressionStaticSwitchParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/matrix_material/M_Display_matrix_Clutch_defender_logo_no_tekst.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Display_matrix_Clutch_defender_logo_no_tekst:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/matrix_material/M_Display_matrix_Clutch_defender_logo_no_tekst.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Display_matrix_Clutch_defender_logo_no_tekst:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/matrix_material/M_Display_matrix_Clutch_defender_logo_no_tekst.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Display_matrix_Clutch_defender_logo_no_tekst:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/matrix_material/M_Display_matrix_Clutch_defender_logo_no_tekst.11"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Display_matrix_Clutch_defender_logo_no_tekst:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/matrix_material/M_Display_matrix_Clutch_defender_logo_no_tekst.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Display_matrix_Clutch_defender_logo_no_tekst:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/matrix_material/M_Display_matrix_Clutch_defender_logo_no_tekst.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Display_matrix_Clutch_defender_logo_no_tekst:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/matrix_material/M_Display_matrix_Clutch_defender_logo_no_tekst.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_Display_matrix_Clutch_defender_logo_no_tekst:MaterialExpressionTextureObject_4'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/matrix_material/M_Display_matrix_Clutch_defender_logo_no_tekst.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Display_matrix_Clutch_defender_logo_no_tekst:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/matrix_material/M_Display_matrix_Clutch_defender_logo_no_tekst.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'M_Display_matrix_Clutch_defender_logo_no_tekst:MaterialExpressionStaticComponentMaskParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/matrix_material/M_Display_matrix_Clutch_defender_logo_no_tekst.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Display_matrix_Clutch_defender_logo_no_tekst:MaterialExpressionStaticSwitchParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/matrix_material/M_Display_matrix_Clutch_defender_logo_no_tekst.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Display_matrix_Clutch_defender_logo_no_tekst:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/matrix_material/M_Display_matrix_Clutch_defender_logo_no_tekst.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Display_matrix_Clutch_defender_logo_no_tekst:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/matrix_material/M_Display_matrix_Clutch_defender_logo_no_tekst.5"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "6E0E926C-44849112-C97AB4B9-57463883"
+    }
+  }
+}

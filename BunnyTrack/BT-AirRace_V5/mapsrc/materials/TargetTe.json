@@ -1,0 +1,44 @@
+{
+  "name": "TargetTe",
+  "target": "/Game/Maps/BT-Airrace/TargetTe",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/BT-Airrace/Target77.Target77"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "TargetTe",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 128,
+      "EditorY": 16,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'TargetTe:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Airrace/TargetTe.1"
+        }
+      ],
+      "StateId": "FE1B34E5-443DA103-40579DBF-82BB5394"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "name": "prronHRZN1_Mat",
+  "target": "/Game/Maps/BT-Indus/Dressing/scrt/prronHRZN1_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/BT-Indus/Dressing/scrt/prronHRZN1.prronHRZN1"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "prronHRZN1_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'prronHRZN1_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/scrt/prronHRZN1_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "E3DC4F39-48BC352F-570141AF-43666B38"
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "name": "77_pallet",
+  "target": "/Game/Maps/BT-Indus/Materials/77_pallet",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/BT-Indus/Textures/Albedo_77_Pallet.Albedo_77_Pallet",
+    "/Game/Maps/BT-Indus/Textures/AO_77_Pallet.AO_77_Pallet",
+    "/Game/Maps/BT-Indus/Textures/Normal_77_Pallet.Normal_77_Pallet"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "77_pallet",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'IndusMasterMaterial'",
+        "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/IndusMasterMaterial.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "MacroContrast",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "4E40A407-4CDB4AB6-68CECEB4-940869DE"
+        },
+        {
+          "ParameterName": "Parallax Power",
+          "ParameterValue": 0.001,
+          "ExpressionGUID": "7847C701-437B859E-2B2E1FA7-A576161D"
+        },
+        {
+          "ParameterName": "Macro_roughnessContrast",
+          "ParameterValue": 0.19115,
+          "ExpressionGUID": "7EE9FFCC-443A1B7E-3EC944B5-6E07D1D2"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Albedo_77_Pallet'",
+            "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Textures/Albedo_77_Pallet.0"
+          },
+          "ExpressionGUID": "C1E6D44F-46768F09-DBB29D82-C7B199C6"
+        },
+        {
+          "ParameterName": "AmbientOcclusion_Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'AO_77_Pallet'",
+            "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Textures/AO_77_Pallet.0"
+          },
+          "ExpressionGUID": "688E2F12-4A770EE3-936358AB-F131F988"
+        },
+        {
+          "ParameterName": "Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Normal_77_Pallet'",
+            "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Textures/Normal_77_Pallet.0"
+          },
+          "ExpressionGUID": "EE7DCDFB-40B227FA-AD1A059E-CF24DA43"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Albedo Tint Color",
+          "ParameterValue": {
+            "R": 0.44,
+            "G": 0.357069,
+            "B": 0.264165,
+            "A": 1.0,
+            "Hex": "B1A18D"
+          },
+          "ExpressionGUID": "C8D1BA68-4E253629-A057358C-06D15AAE"
+        },
+        {
+          "ParameterName": "Normal Power",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 0.5,
+            "A": 1.0,
+            "Hex": "FFFFBC"
+          },
+          "ExpressionGUID": "707177B7-449F26E6-B76FDCA8-544901EC"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Ambient Occlusion On",
+        "value": true,
+        "overridden": true,
+        "guid": "78C83E8F44737E9C8AC127BA8F36DA49"
+      }
+    ],
+    "componentMasks": []
+  }
+}

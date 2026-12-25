@@ -1,0 +1,101 @@
+{
+  "name": "M_PDO_Ivy",
+  "target": "/Game/RestrictedAssets/Environments/Outside/Materials/Ground/M_PDO_Ivy",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_PomIvy1_H.T_PomIvy1_H",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_PomIvy1_N.T_PomIvy1_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_PDO_Ivy",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_PDO_Titan'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/Ground/M_PDO_Titan"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Height of Texture",
+          "ParameterValue": 0.005,
+          "ExpressionGUID": "5CE07CA4-4F12AB56-AB991399-27917E2A"
+        },
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": 6.313302,
+          "ExpressionGUID": "9CFC98CC-4D6C3960-98073489-47E9B57D"
+        },
+        {
+          "ParameterName": "MinSteps",
+          "ParameterValue": 8.0,
+          "ExpressionGUID": "7F738AF0-405AA9AA-BC17E8A4-55A3E708"
+        },
+        {
+          "ParameterName": "Tiling",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "A606663E-4BABCD9B-F0E7B1A2-3F9D5624"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "HM",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_PomIvy1_H'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Textures/Ground/T_PomIvy1_H.0"
+          },
+          "ExpressionGUID": "A034485D-412C8991-3E887896-8F99EDE8"
+        },
+        {
+          "ParameterName": "N",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_PomIvy1_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Textures/Ground/T_PomIvy1_N.0"
+          },
+          "ExpressionGUID": "C675BE00-468F13D1-D8B0C0A7-F9FDB83E"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Channel",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "FF0000"
+          },
+          "ExpressionGUID": "2BF35744-4FBD1025-E8AC96BD-4756E24C"
+        },
+        {
+          "ParameterName": "TextureOffset",
+          "ParameterValue": {
+            "R": 0.5,
+            "G": 0.5,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "BCBC00"
+          },
+          "ExpressionGUID": "2BB2E766-4A81914D-E89B9B98-78AB2038"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Split Texture",
+        "value": false,
+        "overridden": true,
+        "guid": "D4727EB1429E7300DB9929ACF3959490"
+      }
+    ],
+    "componentMasks": []
+  }
+}

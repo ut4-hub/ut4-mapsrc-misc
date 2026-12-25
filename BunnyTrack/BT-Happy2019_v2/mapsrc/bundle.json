@@ -1,0 +1,13 @@
+{
+ "file": "BT-Happy2019_v2.mapsrc-bundle.tar.gz",
+ "files": 121,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:a6fa6675597cd91a992e7d0de68cd89adcea608c8db0bdc6862955e5a9cbc6ff",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:bt-happy2019_v2-v1"
+ },
+ "sha256": "80896fba83fd6777dc0371e8750beecf043bef9a8408e75f4efc33b00112a1c3",
+ "size": 10196114
+}

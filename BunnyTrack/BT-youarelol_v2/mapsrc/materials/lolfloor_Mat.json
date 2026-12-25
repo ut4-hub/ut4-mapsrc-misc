@@ -1,0 +1,42 @@
+{
+  "name": "lolfloor_Mat",
+  "target": "/Game/Maps/BT-youarelol/lolfloor_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/BT-youarelol/lolfloor.lolfloor"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "lolfloor_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_7",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'lolfloor_Mat:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-youarelol/lolfloor_Mat.1"
+        }
+      ],
+      "StateId": "E18C7ACB-4777A222-AB9B15B5-DE836DC6"
+    }
+  }
+}

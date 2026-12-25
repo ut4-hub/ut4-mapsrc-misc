@@ -1,0 +1,98 @@
+{
+  "name": "Mat_Doorway",
+  "target": "/Game/My_Projects/BT_Maps/BT-Roaster/Mats/Mat_Doorway",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/My_Projects/BT_Maps/BT-Roaster/Textures/Roaster_DoorWay_BaseColour.Roaster_DoorWay_BaseColour",
+    "/Game/My_Projects/BT_Maps/BT-Roaster/Textures/Roaster_DoorWay_normal.Roaster_DoorWay_normal",
+    "/Game/My_Projects/BT_Maps/BT-Roaster/Textures/Roaster_DoorWay_RoughnessMetalic.Roaster_DoorWay_RoughnessMetalic"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Mat_Doorway",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 608,
+      "EditorY": 32,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mat_Doorway:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/My_Projects/BT_Maps/BT-Roaster/Mats/Mat_Doorway.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mat_Doorway:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/My_Projects/BT_Maps/BT-Roaster/Mats/Mat_Doorway.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mat_Doorway:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/My_Projects/BT_Maps/BT-Roaster/Mats/Mat_Doorway.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "72B4DDB0-410F65E1-D7796B86-3A76758C"
+    }
+  }
+}

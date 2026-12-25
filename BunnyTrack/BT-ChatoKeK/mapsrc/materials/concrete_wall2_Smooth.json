@@ -1,0 +1,59 @@
+{
+  "name": "concrete_wall2_Smooth",
+  "target": "/Game/a_Materials77/Stone/concrete_wall2/concrete_wall2_Smooth",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/a_Materials77/Stone/concrete_wall2/concrete_wall2_Base_Color.concrete_wall2_Base_Color",
+    "/Game/a_Materials77/Stone/concrete_wall2/concrete_wall2_Normal.concrete_wall2_Normal",
+    "/Game/a_Materials77/Stone/concrete_wall2/concrete_wall2_RMHAO.concrete_wall2_RMHAO"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "concrete_wall2_Smooth",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'77_Stone_Master1'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Campgrounds/Mats/77_Stone_Master1.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Bump Offset Strength",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "46C98D7C-4957F2BF-9EF7CCB6-B42B1919"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'concrete_wall2_Base_Color'",
+            "ObjectPath": "UnrealTournament/Content/a_Materials77/Stone/concrete_wall2/concrete_wall2_Base_Color.0"
+          },
+          "ExpressionGUID": "A2301EEB-4384DE86-102D179F-C6B3AE93"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'concrete_wall2_Normal'",
+            "ObjectPath": "UnrealTournament/Content/a_Materials77/Stone/concrete_wall2/concrete_wall2_Normal.0"
+          },
+          "ExpressionGUID": "8903FF33-482BE1CC-03003A91-1FA1E83E"
+        },
+        {
+          "ParameterName": "RMHAO",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'concrete_wall2_RMHAO'",
+            "ObjectPath": "UnrealTournament/Content/a_Materials77/Stone/concrete_wall2/concrete_wall2_RMHAO.0"
+          },
+          "ExpressionGUID": "76CC85D3-4449277C-01D34A88-677BBD39"
+        }
+      ]
+    }
+  }
+}

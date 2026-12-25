@@ -1,0 +1,42 @@
+{
+  "name": "lolrock_Mat",
+  "target": "/Game/Maps/BT-youarelol/lolrock_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/BT-youarelol/lolrock.lolrock"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "lolrock_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'lolrock_Mat:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-youarelol/lolrock_Mat.1"
+        }
+      ],
+      "StateId": "A5847C31-402747C3-C477D393-52639E11"
+    }
+  }
+}

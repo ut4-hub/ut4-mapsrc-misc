@@ -1,0 +1,42 @@
+{
+  "name": "T_ML_Fabric_Shiny_Gray_Mat",
+  "target": "/Game/RestrictedAssets/Environments/Textures/Cloth/T_ML_Fabric_Shiny_Gray_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Textures/Cloth/T_ML_Fabric_Shiny_Gray.T_ML_Fabric_Shiny_Gray"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "T_ML_Fabric_Shiny_Gray_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'T_ML_Fabric_Shiny_Gray_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Cloth/T_ML_Fabric_Shiny_Gray_Mat.1"
+        }
+      ],
+      "StateId": "E0FD00A0-4CBEA3BF-782042B6-0BA484C6"
+    }
+  }
+}

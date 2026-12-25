@@ -1,0 +1,44 @@
+{
+  "name": "M_CaveWall_NoTess_Grey_Inst_Inst",
+  "target": "/Game/MyContent/Materials/M_CaveWall_NoTess_Grey_Inst_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_CaveWall_NoTess_Grey_Inst_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_CaveWall_NoTess_Grey_Inst'",
+        "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_CaveWall_NoTess_Grey_Inst.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Detail Opacity",
+          "ParameterValue": 4.050932,
+          "ExpressionGUID": "48AE067F-4BADDE46-B292D4B9-932007C7"
+        },
+        {
+          "ParameterName": "Detail Scale",
+          "ParameterValue": 0.054128,
+          "ExpressionGUID": "F825EE67-4F77845D-7C17D194-0DEF18DD"
+        },
+        {
+          "ParameterName": "Minimum Roughness",
+          "ParameterValue": 0.158257,
+          "ExpressionGUID": "8764B058-41A11516-04A41283-A6D4D9BC"
+        },
+        {
+          "ParameterName": "Scale",
+          "ParameterValue": 0.01,
+          "ExpressionGUID": "E93BD903-4C37718B-072114B8-B805016A"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

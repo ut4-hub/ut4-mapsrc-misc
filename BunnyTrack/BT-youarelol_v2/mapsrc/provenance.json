@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BT Dev Team",
+ "counts": {
+  "actors": 371,
+  "bundle_files": 126,
+  "exports": 1613,
+  "external_packages": 19,
+  "materials": 20
+ },
+ "exported_utc": "2026-12-25T05:16:50Z",
+ "map": "BT-youarelol_v2",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "42aa042b89295b3ec63748d40015cbc8",
+  "name": "BT-youarelol_v2-WindowsNoEditor.pak",
+  "sha256": "1206122ee14585783b2eeb2a87b17b0b04371c214cdbb846b47f469da9a8ad52"
+ },
+ "source_url": "https://utcustomcontent.com/version/849/file",
+ "title": "BT YouAreLOL v2",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

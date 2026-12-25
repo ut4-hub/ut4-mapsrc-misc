@@ -1,0 +1,13 @@
+{
+ "file": "BT-Rooms-Training.mapsrc-bundle.tar.gz",
+ "files": 67,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:c12c7f1963b36a8d10a3110558a81924ac26a59f00749f453a416b5dbd5da0e3",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:bt-rooms-training-v1"
+ },
+ "sha256": "9d35d3e34908b6ded42a960a349f4556af0b5df3ef8f43040b266650d8f501ae",
+ "size": 2431083
+}

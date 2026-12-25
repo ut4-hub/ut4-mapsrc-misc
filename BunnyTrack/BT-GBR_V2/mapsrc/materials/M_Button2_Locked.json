@@ -1,0 +1,85 @@
+{
+  "name": "M_Button2_Locked",
+  "target": "/Game/BT/Map/Material/M_Button2_Locked",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Proto/Overlord/securitydoor_lock.securitydoor_lock",
+    "/Game/RestrictedAssets/Weapons/Weapon_Base_Effects/Textures/T_stripes_01.T_stripes_01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Button2_Locked",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_19",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "EditorX": -656,
+      "EditorY": -544,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Button2_Locked:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_Button2_Locked.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Button2_Locked:MaterialExpressionVectorParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_Button2_Locked.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Button2_Locked:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_Button2_Locked.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Button2_Locked:MaterialExpressionTextureSample_24'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_Button2_Locked.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Button2_Locked:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_Button2_Locked.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Button2_Locked:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_Button2_Locked.8"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Button2_Locked:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_Button2_Locked.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Button2_Locked:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_Button2_Locked.2"
+        },
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "89774CD5-41CA53D4-9678D79F-D1614DC6"
+    }
+  }
+}

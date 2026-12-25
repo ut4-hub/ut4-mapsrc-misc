@@ -1,0 +1,98 @@
+{
+  "name": "M_Magma",
+  "target": "/Game/My_Projects/Mats/M_Magma",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Effects/Textures/Unsorted_MoveMe/T_Fire_Tiled_D.T_Fire_Tiled_D",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Stone07_N.T_Stone07_N",
+    "/Game/StarterContent/Textures/T_Fire_Tiled_D.T_Fire_Tiled_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Magma",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 704,
+      "EditorY": 96,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Magma:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/My_Projects/Mats/M_Magma.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Magma:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/My_Projects/Mats/M_Magma.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Magma:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/My_Projects/Mats/M_Magma.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Magma:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/My_Projects/Mats/M_Magma.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Magma:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/My_Projects/Mats/M_Magma.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Magma:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/My_Projects/Mats/M_Magma.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "DA7C303F-4B725028-5A8EA7BF-0ED1AF58"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "name": "MI_Leather_10_Orange_Yellow",
+  "target": "/Game/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Leather/MI_Leather_10_Orange_Yellow",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Leather_10_Orange_Yellow",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Leather'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Leather/M_Leather.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Leather Scale",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "DA6FC4CF-4533F0AD-0F03168E-922A044C"
+        },
+        {
+          "ParameterName": "Normal Strength",
+          "ParameterValue": 0.7,
+          "ExpressionGUID": "1CABE61B-439C6C3D-5B1D80B5-010B4850"
+        },
+        {
+          "ParameterName": "Roughness Max",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "DB030064-4ECE6CC0-772BB0AB-E1BDD474"
+        },
+        {
+          "ParameterName": "Roughness Min",
+          "ParameterValue": 0.05,
+          "ExpressionGUID": "FAF56636-4D39C4B3-3D8B74A9-D620E7A3"
+        },
+        {
+          "ParameterName": "Roughness Overall",
+          "ParameterValue": 1.8,
+          "ExpressionGUID": "EDF04D9D-431EE7E8-7E145F8E-7093572B"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Base Color",
+          "ParameterValue": {
+            "R": 0.32,
+            "G": 0.231278,
+            "B": 0.00544,
+            "A": 1.0,
+            "Hex": "998410"
+          },
+          "ExpressionGUID": "911C556A-4B2FDCDB-DAF399B9-C8C8146D"
+        }
+      ]
+    }
+  }
+}

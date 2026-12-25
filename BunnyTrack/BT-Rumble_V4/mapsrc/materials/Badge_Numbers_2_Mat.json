@@ -1,0 +1,42 @@
+{
+  "name": "Badge_Numbers_2_Mat",
+  "target": "/Game/RestrictedAssets/Slate/Badges/Badge_Numbers_2_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Slate/Badges/Badge_Numbers_2.Badge_Numbers_2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Badge_Numbers_2_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Badge_Numbers_2_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Slate/Badges/Badge_Numbers_2_Mat.1"
+        }
+      ],
+      "StateId": "239EABD1-4271B58F-DE556DA9-0A694A87"
+    }
+  }
+}

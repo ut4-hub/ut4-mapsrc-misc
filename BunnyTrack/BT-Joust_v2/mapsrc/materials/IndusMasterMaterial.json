@@ -1,0 +1,238 @@
+{
+  "name": "IndusMasterMaterial",
+  "target": "/Game/Maps/BT-Indus/Materials/IndusMasterMaterial",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/BT-Indus/Textures/Concrete_FlatSurface_2k_alb.Concrete_FlatSurface_2k_alb",
+    "/Game/Maps/BT-Indus/Textures/Concrete_FlatSurface_2k_n.Concrete_FlatSurface_2k_n",
+    "/Game/Maps/BT-Indus/Textures/Concrete_Square_2k_ao.Concrete_Square_2k_ao",
+    "/Game/Maps/BT-Indus/Textures/Concrete_Square_2k_h.Concrete_Square_2k_h",
+    "/Game/Maps/BT-Indus/Textures/T_MacroVariation2.T_MacroVariation2",
+    "/Game/Maps/BT-Indus/Textures/wood_JFfantasyWoodPlanksNailedClean_2k_mask.wood_JFfantasyWoodPlanksNailedClean_2k_mask"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "IndusMasterMaterial",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_22",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_7",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_23",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_5",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 224,
+      "EditorY": 32,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'IndusMasterMaterial:MaterialExpressionStaticSwitchParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/IndusMasterMaterial.13"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'IndusMasterMaterial:MaterialExpressionStaticSwitchParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/IndusMasterMaterial.12"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'IndusMasterMaterial:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/IndusMasterMaterial.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'IndusMasterMaterial:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/IndusMasterMaterial.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'IndusMasterMaterial:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/IndusMasterMaterial.18"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'IndusMasterMaterial:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/IndusMasterMaterial.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'IndusMasterMaterial:MaterialExpressionTextureSample_22'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/IndusMasterMaterial.14"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'IndusMasterMaterial:MaterialExpressionTextureSample_23'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/IndusMasterMaterial.15"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'IndusMasterMaterial:MaterialExpressionTextureSample_24'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/IndusMasterMaterial.16"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'IndusMasterMaterial:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/IndusMasterMaterial.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'IndusMasterMaterial:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/IndusMasterMaterial.19"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'IndusMasterMaterial:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/IndusMasterMaterial.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'IndusMasterMaterial:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/IndusMasterMaterial.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'IndusMasterMaterial:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/IndusMasterMaterial.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'IndusMasterMaterial:MaterialExpressionScalarParameter_32'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/IndusMasterMaterial.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'IndusMasterMaterial:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/IndusMasterMaterial.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'IndusMasterMaterial:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/IndusMasterMaterial.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'IndusMasterMaterial:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/IndusMasterMaterial.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'IndusMasterMaterial:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/IndusMasterMaterial.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'IndusMasterMaterial:MaterialExpressionStaticComponentMaskParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/IndusMasterMaterial.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'IndusMasterMaterial:MaterialExpressionScalarParameter_33'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/IndusMasterMaterial.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'IndusMasterMaterial:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/IndusMasterMaterial.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'IndusMasterMaterial:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/IndusMasterMaterial.24"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'IndusMasterMaterial:MaterialExpressionScalarParameter_31'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/IndusMasterMaterial.8"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "DD44CC9D-4987047F-E7B9B381-E4FC7145",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDepthFade'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Opacity/CameraDepthFade"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "C81594A7-4A127D6E-215A19AE-8EA4AB95"
+    }
+  }
+}

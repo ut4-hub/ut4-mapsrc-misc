@@ -1,0 +1,13 @@
+{
+ "file": "BT-CN.mapsrc-bundle.tar.gz",
+ "files": 206,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:c303d7de8b093588a950232cfe13fce38a431bcb8ba23b4609e09e45dcd7631c",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:bt-cn-v1"
+ },
+ "sha256": "d8270fd7f7b38a892e081996638d4990816c2286a80fc4fd2f0751ea29c065d8",
+ "size": 125629421
+}

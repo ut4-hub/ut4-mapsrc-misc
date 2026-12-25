@@ -1,0 +1,79 @@
+{
+  "name": "MAT_FX_LavaFountain",
+  "target": "/Game/SOLUS/Environment/FX/General/Materials/MAT_FX_LavaFountain",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/SOLUS/Environment/FX/General/Textures/TX_FX_Embers_01_1k.TX_FX_Embers_01_1k",
+    "/Game/SOLUS/Environment/FX/General/Textures/TX_FX_FireTiling01.TX_FX_FireTiling01",
+    "/Game/SOLUS/Environment/FX/General/Textures/TX_FX_SmokeCloud01.TX_FX_SmokeCloud01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MAT_FX_LavaFountain",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_8",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithParticleSprites": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_FX_LavaFountain:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/FX/General/Materials/MAT_FX_LavaFountain.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_FX_LavaFountain:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/FX/General/Materials/MAT_FX_LavaFountain.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_FX_LavaFountain:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/FX/General/Materials/MAT_FX_LavaFountain.2"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "5247EB6E-408D1AED-0B57F5A7-858B3DAA"
+    }
+  }
+}

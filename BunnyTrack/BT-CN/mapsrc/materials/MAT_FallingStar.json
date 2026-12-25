@@ -1,0 +1,83 @@
+{
+  "name": "MAT_FallingStar",
+  "target": "/Game/SOLUS/Environment/FX/Sky/Materials/MAT_FallingStar",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/SOLUS/Environment/FX/Sky/Textures/TX_Sky_FallingStar_D.TX_Sky_FallingStar_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MAT_FallingStar",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "TwoSided": true,
+      "bUsedWithParticleSprites": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_FallingStar:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/FX/Sky/Materials/MAT_FallingStar.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionCollectionParameter'MAT_FallingStar:MaterialExpressionCollectionParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/FX/Sky/Materials/MAT_FallingStar.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionCollectionParameter'MAT_FallingStar:MaterialExpressionCollectionParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/FX/Sky/Materials/MAT_FallingStar.1"
+        }
+      ],
+      "MaterialParameterCollectionInfos": [
+        {
+          "StateId": "4F3A8036-406A4F54-17878EBD-ED54B9C8",
+          "ParameterCollection": {
+            "ObjectName": "MaterialParameterCollection'SolusMainMaterialCollection'",
+            "ObjectPath": "UnrealTournament/Content/SOLUS/General/Materials/SolusMainMaterialCollection.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "C7620624-4EA4DD75-E31AD794-DB7D7FBC"
+    }
+  }
+}

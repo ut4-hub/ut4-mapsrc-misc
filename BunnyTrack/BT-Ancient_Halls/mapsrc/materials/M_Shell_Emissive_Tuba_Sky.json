@@ -1,0 +1,42 @@
+{
+  "name": "M_Shell_Emissive_Tuba_Sky",
+  "target": "/Game/RestrictedAssets/Environments/Tuba/Materials/M_Shell_Emissive_Tuba_Sky",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Shell_Emissive_Tuba_Sky",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Shell_Emissive'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Misc/M_Shell_Emissive"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Multiply",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "E7688758-479BA78B-0DAD02BB-457454F8"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.840096,
+            "G": 0.86,
+            "B": 0.770213,
+            "A": 1.0,
+            "Hex": "EDEFE4"
+          },
+          "ExpressionGUID": "20FDC269-42AF1FEE-EFD94285-0325F7BF"
+        }
+      ]
+    }
+  }
+}

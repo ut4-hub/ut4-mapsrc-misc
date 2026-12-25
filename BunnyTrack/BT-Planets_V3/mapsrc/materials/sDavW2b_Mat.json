@@ -1,0 +1,42 @@
+{
+  "name": "sDavW2b_Mat",
+  "target": "/Game/RestrictedAssets/Environments/Textures/sDavW2b_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Textures/sDavW2b.sDavW2b"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "sDavW2b_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'sDavW2b_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/sDavW2b_Mat.1"
+        }
+      ],
+      "StateId": "2BD8E4F4-4D26E61B-7298C2A4-5735DD00"
+    }
+  }
+}

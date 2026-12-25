@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Sebastien_Klof",
+ "counts": {
+  "actors": 283,
+  "bundle_files": 1164,
+  "exports": 5220,
+  "external_packages": 26,
+  "materials": 23
+ },
+ "exported_utc": "2026-12-25T04:57:51Z",
+ "map": "BT-HOPLite",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "0a4c3c6f442a1384be1c5eed4f27ea76",
+  "name": "BT-HOPLite-WindowsNoEditor.pak",
+  "sha256": "8366d555c30d953639f35b6304c0243d0f34e715719b180909c867d7c570f261"
+ },
+ "source_url": "https://utcustomcontent.com/version/2600/file",
+ "title": "BT_H.O.P Lite",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

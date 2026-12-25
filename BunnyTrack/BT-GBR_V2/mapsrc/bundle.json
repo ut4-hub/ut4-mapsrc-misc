@@ -1,0 +1,13 @@
+{
+ "file": "BT-GBR_V2.mapsrc-bundle.tar.gz",
+ "files": 129,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:35fd082f35961451064affa93c9476206d2a5d42b00a1d437fefc13870ec049f",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:bt-gbr_v2-v1"
+ },
+ "sha256": "09c7a94d29fbaac522df713f83197d3f988db1c4ec7ae88a6d3c19a81df2eb07",
+ "size": 24159445
+}

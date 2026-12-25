@@ -1,0 +1,13 @@
+{
+ "file": "BT-HOP.mapsrc-bundle.tar.gz",
+ "files": 1308,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:7b5b3872a17a1a109e259c05fab78c6b40b8a1cb74fe4969ae886088374540ea",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:bt-hop-v1"
+ },
+ "sha256": "03c1a44ae9ac3e6c0f4de1dac1d7216caa3050d1f141b52a0864d13f1c24fed9",
+ "size": 42102099
+}

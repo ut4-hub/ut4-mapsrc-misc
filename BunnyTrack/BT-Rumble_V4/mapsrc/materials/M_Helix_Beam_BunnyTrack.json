@@ -1,0 +1,105 @@
+{
+  "name": "M_Helix_Beam_BunnyTrack",
+  "target": "/Game/BT/Map/Material/M_Helix_Beam_BunnyTrack",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/TomB/T_Beam_M.T_Beam_M"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Helix_Beam_BunnyTrack",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "TwoSided": true,
+      "bUsedWithMeshParticles": true,
+      "bUsedWithStaticLighting": true,
+      "bUsesDistortion": true,
+      "EditorX": 360,
+      "EditorY": 90,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Helix_Beam_BunnyTrack:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_Helix_Beam_BunnyTrack.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Helix_Beam_BunnyTrack:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_Helix_Beam_BunnyTrack.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Helix_Beam_BunnyTrack:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_Helix_Beam_BunnyTrack.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Helix_Beam_BunnyTrack:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_Helix_Beam_BunnyTrack.4"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "C97E8651-42791B93-291A6EBE-4A390092"
+    }
+  }
+}

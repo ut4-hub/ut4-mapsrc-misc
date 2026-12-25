@@ -1,0 +1,54 @@
+{
+  "name": "M_GodRay_Animated_CO",
+  "target": "/Game/MetalCustom/Maps/BT-CrashOut/M_GodRay_Animated_CO",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_GodRay_Animated_CO",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_GodRay_CrashOut'",
+        "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/M_GodRay_CrashOut.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Brightness",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "C0F4761A-4AC98B42-8EB48BB0-253E6149"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.996914,
+            "B": 0.975,
+            "A": 0.0,
+            "Hex": "FFFFFD"
+          },
+          "ExpressionGUID": "B146B826-40B59221-F843A4B6-81046DA5"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Animated",
+        "value": true,
+        "overridden": true,
+        "guid": "AEB6F92E458B9FE9B5EB6B87FC2EAC90"
+      }
+    ],
+    "componentMasks": []
+  }
+}

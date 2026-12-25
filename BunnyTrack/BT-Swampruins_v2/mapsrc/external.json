@@ -1,0 +1,19 @@
+{
+ "packages": [
+  {"class":"PhysicalMaterial","path":"/Engine/EngineMaterials/DefaultPhysicalMaterial"},
+  {"class":"Material","path":"/Engine/EngineMaterials/FogVolumeMaterial"},
+  {"class":"Material","path":"/Engine/EngineMaterials/WorldGridMaterial"},
+  {"class":"Material","path":"/Engine/EngineSky/M_Sky_Panning_Clouds2"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/BT/Shared/IC_Leaderboard"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/BT/Shared/IC_PracticeMode"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/BT/Shared/IC_checkpoint"},
+  {"class":"LandscapeLayerInfoObject","path":"/Game/Maps/BT-Swampruins/Ground_LayerInfo"},
+  {"class":"LandscapeLayerInfoObject","path":"/Game/Maps/BT-Swampruins/Moss_LayerInfo"},
+  {"class":"LandscapeLayerInfoObject","path":"/Game/Maps/BT-Swampruins/Mountain_LayerInfo"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Environments/ShellResources/Materials/Castle/M_Shell_Brick_C"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Environments/ShellResources/Materials/Castle/M_Shell_Wood"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Tutorials/Materials/M_Tut_FrameIcon"},
+  {"class":"Class","path":"/Script/Engine"},
+  {"class":"Class","path":"/Script/UnrealTournament"}
+ ]
+}

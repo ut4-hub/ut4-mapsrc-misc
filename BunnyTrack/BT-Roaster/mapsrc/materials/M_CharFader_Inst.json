@@ -1,0 +1,24 @@
+{
+  "name": "M_CharFader_Inst",
+  "target": "/Game/BT/Gamemode/M_CharFader_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_CharFader_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_CharFader'",
+        "ObjectPath": "UnrealTournament/Content/BT/Gamemode/M_CharFader.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

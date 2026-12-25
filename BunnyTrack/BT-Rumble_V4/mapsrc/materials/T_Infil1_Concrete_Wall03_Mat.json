@@ -1,0 +1,40 @@
+{
+  "name": "T_Infil1_Concrete_Wall03_Mat",
+  "target": "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Concrete/Textures/T_Infil1_Concrete_Wall03_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Concrete/Textures/T_Infil1_Concrete_Wall03_n.T_Infil1_Concrete_Wall03_n"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "T_Infil1_Concrete_Wall03_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'T_Infil1_Concrete_Wall03_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Concrete/Textures/T_Infil1_Concrete_Wall03_Mat.1"
+        }
+      ],
+      "StateId": "B7630263-4BC3FBED-C66747BA-2FC8E179"
+    }
+  }
+}

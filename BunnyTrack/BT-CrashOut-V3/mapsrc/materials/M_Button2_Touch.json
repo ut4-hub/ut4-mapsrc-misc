@@ -1,0 +1,145 @@
+{
+  "name": "M_Button2_Touch",
+  "target": "/Game/BT/Map/Material/M_Button2_Touch",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BT/Map/Textures/TextureTouchObj1.TextureTouchObj1",
+    "/Game/RestrictedAssets/Weapons/Weapon_Base_Effects/Textures/T_stripes_01.T_stripes_01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Button2_Touch",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_27",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "EditorX": 176,
+      "EditorY": 32,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Button2_Touch:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_Button2_Touch.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Button2_Touch:MaterialExpressionVectorParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_Button2_Touch.11"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Button2_Touch:MaterialExpressionTextureSample_20'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_Button2_Touch.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Button2_Touch:MaterialExpressionTextureSample_26'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_Button2_Touch.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Button2_Touch:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_Button2_Touch.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Button2_Touch:MaterialExpressionTextureSample_24'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_Button2_Touch.9"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Button2_Touch:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_Button2_Touch.7"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Button2_Touch:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_Button2_Touch.14"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Button2_Touch:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_Button2_Touch.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Button2_Touch:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_Button2_Touch.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Button2_Touch:MaterialExpressionVectorParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_Button2_Touch.12"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Button2_Touch:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_Button2_Touch.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Button2_Touch:MaterialExpressionMaterialFunctionCall_16'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_Button2_Touch.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Button2_Touch:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_Button2_Touch.6"
+        },
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "C9EE4BD6-4065C442-7A521F95-79D6C328",
+          "Function": {
+            "ObjectName": "MaterialFunction'Distance_Blend'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Particles/Distance_Blend"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "26B03A4B-4B4DB62A-086638A5-022987F6"
+    }
+  }
+}

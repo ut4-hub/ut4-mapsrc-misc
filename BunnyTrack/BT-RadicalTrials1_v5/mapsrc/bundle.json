@@ -1,0 +1,13 @@
+{
+ "file": "BT-RadicalTrials1_v5.mapsrc-bundle.tar.gz",
+ "files": 42,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:d2e8656068ee42076a4c60253e4f13fbfdba24fe733b33863a04e155c6dfd704",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:bt-radicaltrials1_v5-v1"
+ },
+ "sha256": "9b2e858503ae498dc884637796883bd220332e2d0679d79d40e39aea48dd244e",
+ "size": 3706128
+}

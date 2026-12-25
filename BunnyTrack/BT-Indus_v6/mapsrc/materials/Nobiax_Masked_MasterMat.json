@@ -1,0 +1,113 @@
+{
+  "name": "Nobiax_Masked_MasterMat",
+  "target": "/Game/Maps/DM-Campgrounds/Mats/secret/Cannabis/Nobiax_Masked_MasterMat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Campgrounds/Mats/secret/Cannabis/canna-diffuse.canna-diffuse",
+    "/Game/Maps/DM-Campgrounds/Mats/secret/Cannabis/canna-normal.canna-normal",
+    "/Game/Maps/DM-Campgrounds/Mats/secret/Cannabis/canna-specular.canna-specular"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Nobiax_Masked_MasterMat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_6",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Nobiax_Masked_MasterMat:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Campgrounds/Mats/secret/Cannabis/Nobiax_Masked_MasterMat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Nobiax_Masked_MasterMat:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Campgrounds/Mats/secret/Cannabis/Nobiax_Masked_MasterMat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Nobiax_Masked_MasterMat:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Campgrounds/Mats/secret/Cannabis/Nobiax_Masked_MasterMat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Nobiax_Masked_MasterMat:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Campgrounds/Mats/secret/Cannabis/Nobiax_Masked_MasterMat.1"
+        }
+      ],
+      "StateId": "4D4C54D1-4A3D6B52-B86E7481-B174368C"
+    }
+  }
+}

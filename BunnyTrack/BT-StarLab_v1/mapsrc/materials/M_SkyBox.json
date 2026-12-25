@@ -1,0 +1,112 @@
+{
+  "name": "M_SkyBox",
+  "target": "/Game/Maps/BT-StarLab/M_SkyBox",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Space/Textures/StarNebular.StarNebular",
+    "/Game/RestrictedAssets/Environments/Space/Textures/T_StarNoise_M.T_StarNoise_M",
+    "/Game/RestrictedAssets/Environments/Space/Textures/T_Stars_D.T_Stars_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_SkyBox",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_SkyBox:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-StarLab/M_SkyBox.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SkyBox:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-StarLab/M_SkyBox.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SkyBox:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-StarLab/M_SkyBox.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_SkyBox:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-StarLab/M_SkyBox.8"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SkyBox:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-StarLab/M_SkyBox.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_SkyBox:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-StarLab/M_SkyBox.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SkyBox:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-StarLab/M_SkyBox.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_SkyBox:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-StarLab/M_SkyBox.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_SkyBox:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-StarLab/M_SkyBox.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_SkyBox:MaterialExpressionVectorParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-StarLab/M_SkyBox.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SkyBox:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-StarLab/M_SkyBox.3"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SkyBox:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-StarLab/M_SkyBox.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_SkyBox:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-StarLab/M_SkyBox.10"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "66D1D742-41726CDB-4065C4A8-62BFBE78"
+    }
+  }
+}

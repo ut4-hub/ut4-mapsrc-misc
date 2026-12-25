@@ -1,0 +1,77 @@
+{
+  "name": "M_Malcom_head_Inst",
+  "target": "/Game/RestrictedAssets/Character/Malcom_New/Materials/M_Malcom_head_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Malcom_head_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Malcom_head'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Character/Malcom_New/Materials/M_Malcom_Head.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "BaseColorBrightness",
+          "ParameterValue": 1.35,
+          "ExpressionGUID": "A9FB5436-41C695B0-C06BA587-E02BE916"
+        },
+        {
+          "ParameterName": "FakeSubSurfShadowingPower",
+          "ParameterValue": 8.0,
+          "ExpressionGUID": "BB5AF772-4BC24484-0B30C1B3-0B5F4FAF"
+        },
+        {
+          "ParameterName": "OpacityMax",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "FF4321C3-4BF42BA7-C8C1BE82-43286C34"
+        },
+        {
+          "ParameterName": "OpacityMin",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "04732B79-48979F72-85CDECBF-0499C80B"
+        },
+        {
+          "ParameterName": "PoreFlatness",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "579C81B6-4AAF0BB0-06BCA9AE-12DF8239"
+        },
+        {
+          "ParameterName": "PoreTiling",
+          "ParameterValue": 30.0,
+          "ExpressionGUID": "16E2B627-4E32BA4C-82AF4DA7-EC448B2F"
+        },
+        {
+          "ParameterName": "RoughnessMax",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "7C193D37-49392C19-DC8E75A0-652E6B78"
+        },
+        {
+          "ParameterName": "RoughnessMin",
+          "ParameterValue": 0.45,
+          "ExpressionGUID": "F730ED5A-4097CB56-0BDF4AB8-14E67D93"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "BaseColorRimTint",
+          "ParameterValue": {
+            "R": 0.844437,
+            "G": 0.883327,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "EDF2FF"
+          },
+          "ExpressionGUID": "77D87260-4EE3B852-EEAD1F80-12D59975"
+        }
+      ]
+    }
+  }
+}

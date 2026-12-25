@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "AlQuebus",
+ "counts": {
+  "actors": 436,
+  "bundle_files": 108,
+  "exports": 1323,
+  "external_packages": 19,
+  "materials": 7
+ },
+ "exported_utc": "2026-12-25T04:57:54Z",
+ "map": "BT-Oneshot",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "092e63de66c8b83bbb94a0d3dc9dbcb4",
+  "name": "BT-Oneshot-WindowsNoEditor.pak",
+  "sha256": "e06e127ab8aef8588ead4520a26be94038ddad8a1d8b496fe30634481bd22ecf"
+ },
+ "source_url": "https://utcustomcontent.com/version/1044/file",
+ "title": "BT-Oneshot",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

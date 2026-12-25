@@ -1,0 +1,13 @@
+{
+ "file": "BT-Welcome_v5.mapsrc-bundle.tar.gz",
+ "files": 92,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:e4c592273cc7860b1960bb2cca43e5f29be92edea0b7a2b5169cc8eb20afd37b",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:bt-welcome_v5-v1"
+ },
+ "sha256": "cfa69f1172a53014144e074d63cadb0adab6b951e8753d87bfcfe1a8ab37f536",
+ "size": 24959266
+}

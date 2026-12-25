@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BT Dev Team",
+ "counts": {
+  "actors": 592,
+  "bundle_files": 199,
+  "exports": 2788,
+  "external_packages": 53,
+  "materials": 35
+ },
+ "exported_utc": "2026-12-25T05:16:33Z",
+ "map": "BT-RansomKek",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "890ad116acdb0a575dae2426946a8f0e",
+  "name": "BT-RansomKek-WindowsNoEditor.pak",
+  "sha256": "f3a0f63950301704492d7c5e046da21cb824ea93b0c14ae1c2c9dd5d29b0a26f"
+ },
+ "source_url": "https://utcustomcontent.com/version/4379/file",
+ "title": "RansomKeK",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

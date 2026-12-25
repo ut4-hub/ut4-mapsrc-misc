@@ -1,0 +1,133 @@
+{
+  "name": "Decal_GreenGrimeStreaks_Mat",
+  "target": "/Game/Maps/BT-Indus/Dressing/Decals/Decal_GreenGrimeStreaks_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/BT-Indus/Dressing/Decals/Decal_GreenGrimeStreaks_2k_nY+.Decal_GreenGrimeStreaks_2k_nY+",
+    "/Game/Maps/BT-Indus/Dressing/Decals/Decal_GreenGrimeStreaks_2k_p.Decal_GreenGrimeStreaks_2k_p",
+    "/Game/Maps/BT-Indus/Dressing/Decals/Decal_GreenGrimeStreaks_2k_s.Decal_GreenGrimeStreaks_2k_s",
+    "/Game/Maps/BT-Indus/Dressing/Decals/Decal_GreenGrimeStreaks_2k_t.Decal_GreenGrimeStreaks_2k_t"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Decal_GreenGrimeStreaks_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticComponentMaskParameter_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "EditorX": 416,
+      "EditorY": -176,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Decal_GreenGrimeStreaks_Mat:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/Decals/Decal_GreenGrimeStreaks_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Decal_GreenGrimeStreaks_Mat:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/Decals/Decal_GreenGrimeStreaks_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'Decal_GreenGrimeStreaks_Mat:MaterialExpressionStaticComponentMaskParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/Decals/Decal_GreenGrimeStreaks_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Decal_GreenGrimeStreaks_Mat:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/Decals/Decal_GreenGrimeStreaks_Mat.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Decal_GreenGrimeStreaks_Mat:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/Decals/Decal_GreenGrimeStreaks_Mat.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Decal_GreenGrimeStreaks_Mat:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/Decals/Decal_GreenGrimeStreaks_Mat.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Decal_GreenGrimeStreaks_Mat:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/Decals/Decal_GreenGrimeStreaks_Mat.5"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "B3AA2584-43CE0273-7547CC9C-A41329EB"
+    }
+  }
+}

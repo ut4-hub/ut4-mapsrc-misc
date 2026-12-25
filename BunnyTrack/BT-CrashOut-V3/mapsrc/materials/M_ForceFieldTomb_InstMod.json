@@ -1,0 +1,37 @@
+{
+  "name": "M_ForceFieldTomb_InstMod",
+  "target": "/Game/MetalCustom/Maps/BT-CrashOut/M_ForceFieldTomb_InstMod",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_ForceFieldTomb_InstMod",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_ForceFieldTomb'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Materials/LostTomb/M_ForceFieldTomb"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.1,
+            "G": 0.505,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "59BDFF"
+          },
+          "ExpressionGUID": "4207E8EB-4B065C8F-D14B428C-E3C835F8"
+        }
+      ]
+    }
+  }
+}

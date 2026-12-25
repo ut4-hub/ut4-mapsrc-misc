@@ -1,0 +1,158 @@
+{
+  "name": "M_Landscape",
+  "target": "/Game/Maps/BT-Swampruins/M_Landscape",
+  "type": "Material",
+  "textureRefs": [
+    "/Engine/EngineMaterials/FlatNormal.FlatNormal",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Mud02_A.T_Mud02_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Mud02_N.T_Mud02_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_MossMesh_Ground_A.T_MossMesh_Ground_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_MossMesh_Ground_N.T_MossMesh_Ground_N",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Environment/Textures/T_Cave_MountainRock_D.T_Cave_MountainRock_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Landscape",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeLayerBlend_11",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeLayerBlend_12",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Swampruins/M_Landscape.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Landscape:MaterialExpressionTextureSampleParameter2D_15'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Swampruins/M_Landscape.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Swampruins/M_Landscape.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'M_Landscape:MaterialExpressionLandscapeLayerCoords_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Swampruins/M_Landscape.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'M_Landscape:MaterialExpressionLandscapeLayerBlend_11'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Swampruins/M_Landscape.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Landscape:MaterialExpressionTextureSampleParameter2D_16'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Swampruins/M_Landscape.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Swampruins/M_Landscape.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Landscape:MaterialExpressionTextureSampleParameter2D_17'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Swampruins/M_Landscape.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Swampruins/M_Landscape.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Landscape:MaterialExpressionTextureSampleParameter2D_18'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Swampruins/M_Landscape.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'M_Landscape:MaterialExpressionLandscapeLayerBlend_12'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Swampruins/M_Landscape.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Landscape:MaterialExpressionTextureSampleParameter2D_19'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Swampruins/M_Landscape.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Landscape:MaterialExpressionTextureSampleParameter2D_20'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Swampruins/M_Landscape.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Landscape:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Swampruins/M_Landscape.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Landscape:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Swampruins/M_Landscape.15"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Landscape:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Swampruins/M_Landscape.16"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "7FE8EEA1-44CD43CC-9910F0AC-CC11A5EE"
+    }
+  }
+}

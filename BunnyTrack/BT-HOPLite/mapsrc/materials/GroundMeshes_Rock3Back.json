@@ -1,0 +1,63 @@
+{
+  "name": "GroundMeshes_Rock3Back",
+  "target": "/Game/BT/GroundMeshes_Rock3Back",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Anton/Rock3_N.Rock3_N",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Anton/Rock_3_D.Rock_3_D",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Anton/Rock_3_M.Rock_3_M"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "GroundMeshes_Rock3Back",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Dirt'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Dirt"
+      },
+      "Parent": {
+        "ObjectName": "Material'GroundMeshes'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/Anton/GroundMeshes"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "UVscale",
+          "ParameterValue": 323.9273,
+          "ExpressionGUID": "1742F8ED-4B0754FC-8E164CAD-7D35B502"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "D",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Rock_3_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Anton/Rock_3_D"
+          },
+          "ExpressionGUID": "4ECBCDC6-45A85144-728A1B82-215733DC"
+        },
+        {
+          "ParameterName": "M",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Rock_3_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Anton/Rock_3_M"
+          },
+          "ExpressionGUID": "DB428385-46396B73-0264C293-B6538F31"
+        },
+        {
+          "ParameterName": "N",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Rock3_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Anton/Rock3_N"
+          },
+          "ExpressionGUID": "6AA7236E-4CC6E976-573194AD-D2FE9226"
+        }
+      ]
+    }
+  }
+}

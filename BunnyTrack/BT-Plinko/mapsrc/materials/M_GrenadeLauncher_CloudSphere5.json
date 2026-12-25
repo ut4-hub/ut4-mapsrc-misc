@@ -1,0 +1,157 @@
+{
+  "name": "M_GrenadeLauncher_CloudSphere5",
+  "target": "/Game/_Ransom/Maps/DM-Speed/Materials/Skybox/M_GrenadeLauncher_CloudSphere5",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_BioRifle/Textures/T_FX_VehicleSpawnDist.T_FX_VehicleSpawnDist"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_GrenadeLauncher_CloudSphere5",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_29",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_31",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "TwoSided": true,
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithParticleSprites": true,
+      "bUsedWithBeamTrails": true,
+      "bUsedWithMeshParticles": true,
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "EditorX": 432,
+      "EditorY": 16,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_GrenadeLauncher_CloudSphere5:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/_Ransom/Maps/DM-Speed/Materials/Skybox/M_GrenadeLauncher_CloudSphere5.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_GrenadeLauncher_CloudSphere5:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/_Ransom/Maps/DM-Speed/Materials/Skybox/M_GrenadeLauncher_CloudSphere5.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_GrenadeLauncher_CloudSphere5:MaterialExpressionTextureSample_16'",
+          "ObjectPath": "UnrealTournament/Content/_Ransom/Maps/DM-Speed/Materials/Skybox/M_GrenadeLauncher_CloudSphere5.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_GrenadeLauncher_CloudSphere5:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/_Ransom/Maps/DM-Speed/Materials/Skybox/M_GrenadeLauncher_CloudSphere5.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_GrenadeLauncher_CloudSphere5:MaterialExpressionTextureSample_15'",
+          "ObjectPath": "UnrealTournament/Content/_Ransom/Maps/DM-Speed/Materials/Skybox/M_GrenadeLauncher_CloudSphere5.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "7738F7EB-435A7191-1B778EB2-95483F58"
+    }
+  }
+}

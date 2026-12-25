@@ -1,0 +1,101 @@
+{
+  "name": "M_Cobwebs_NonEmis",
+  "target": "/Game/MetalCustom/Maps/BT-CrashOut/M_Cobwebs_NonEmis",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/FacingWorlds/Halloween/T_Cob_Web_Sheet_Mask.T_Cob_Web_Sheet_Mask",
+    "/Game/RestrictedAssets/Environments/FacingWorlds/Halloween/T_CobWebs_01.T_CobWebs_01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Cobwebs_NonEmis",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_8",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Cobwebs_NonEmis:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/M_Cobwebs_NonEmis.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Cobwebs_NonEmis:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/M_Cobwebs_NonEmis.2"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "StateId": "5FF21F5C-41914418-A7F10799-467869AC"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "timiimit",
+ "counts": {
+  "actors": 197,
+  "bundle_files": 62,
+  "exports": 2712,
+  "external_packages": 41,
+  "materials": 14
+ },
+ "exported_utc": "2026-12-25T04:58:07Z",
+ "map": "BT-Rooms",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "5e53bc97ede64012ce9db8738b296489",
+  "name": "BT-Rooms-WindowsNoEditor.pak",
+  "sha256": "dd4f93c9f403cb3eb3008fc5f4bc1ea4e82e30c5586ae23c7991dbf096212c43"
+ },
+ "source_url": "https://utcustomcontent.com/version/4143/file",
+ "title": "BT Rooms",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

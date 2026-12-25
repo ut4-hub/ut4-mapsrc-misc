@@ -1,0 +1,19 @@
+{
+ "packages": [
+  {"class":"Material","path":"/Engine/EngineMaterials/WorldGridMaterial"},
+  {"class":"Material","path":"/Engine/EngineSky/M_Sky_Panning_Clouds2"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/BT/Shared/IC_PracticeMode"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/BT/Shared/IC_checkpoint"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Environments/ShellResources/Materials/Castle/M_Shell_Brick_D"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Environments/ShellResources/Materials/Castle/M_Shell_Flagstones"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Environments/ShellResources/Materials/Castle/M_Shell_Plank"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Environments/ShellResources/Materials/Castle/M_Shell_Plaster_B"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Environments/ShellResources/Materials/Castle/M_Shell_Roof"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Environments/ShellResources/Materials/Natural/M_Shell_Rock_B_Scale2"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Environments/ShellResources/Meshes/Rocks/S_Shell_Rock"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Environments/ShellResources/Meshes/S_Gate"},
+  {"class":"Font","path":"/Game/RestrictedAssets/Fonts/fntAmbex36"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Tutorials/Materials/M_Tut_FrameIcon"},
+  {"class":"Class","path":"/Script/Engine"}
+ ]
+}

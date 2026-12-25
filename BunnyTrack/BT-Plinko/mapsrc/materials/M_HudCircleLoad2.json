@@ -1,0 +1,116 @@
+{
+  "name": "M_HudCircleLoad2",
+  "target": "/Game/BT/Gamemode/M_HudCircleLoad2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BT/Gamemode/T_HUD_Circle.T_HUD_Circle"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_HudCircleLoad2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_30",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_UI",
+      "BlendMode": "BLEND_Translucent",
+      "EditorX": 384,
+      "EditorY": 128,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_HudCircleLoad2:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/BT/Gamemode/M_HudCircleLoad2.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_HudCircleLoad2:MaterialExpressionTextureSample_30'",
+          "ObjectPath": "UnrealTournament/Content/BT/Gamemode/M_HudCircleLoad2.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_HudCircleLoad2:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/BT/Gamemode/M_HudCircleLoad2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HudCircleLoad2:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/BT/Gamemode/M_HudCircleLoad2.3"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_HudCircleLoad2:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/BT/Gamemode/M_HudCircleLoad2.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_HudCircleLoad2:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/BT/Gamemode/M_HudCircleLoad2.6"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "5E28F255-4817E6E7-2D027C9A-2F7126C6",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorToRadialValue'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorToRadialValue"
+          }
+        },
+        {
+          "StateId": "FDF0E218-49F6EE8B-E9059C85-221B2F68",
+          "Function": {
+            "ObjectName": "MaterialFunction'Pi'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/Pi"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "711B3919-4D21F4CC-B8C92488-8D59BA10"
+    }
+  }
+}

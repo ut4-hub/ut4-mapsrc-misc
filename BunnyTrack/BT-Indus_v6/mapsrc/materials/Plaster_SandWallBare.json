@@ -1,0 +1,50 @@
+{
+  "name": "Plaster_SandWallBare",
+  "target": "/Game/Maps/BT-Indus/Materials/Plaster_SandWallBare",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/BT-Indus/Textures/Concrete_FlatSurface_2k_n.Concrete_FlatSurface_2k_n",
+    "/Game/Maps/BT-Indus/Textures/Plaster_SandWallBare_1k_alb.Plaster_SandWallBare_1k_alb"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Plaster_SandWallBare",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'IndusMasterMaterial'",
+        "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/IndusMasterMaterial.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "MacroContrast",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "4E40A407-4CDB4AB6-68CECEB4-940869DE"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Plaster_SandWallBare_1k_alb'",
+            "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Textures/Plaster_SandWallBare_1k_alb.0"
+          },
+          "ExpressionGUID": "C1E6D44F-46768F09-DBB29D82-C7B199C6"
+        },
+        {
+          "ParameterName": "Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Concrete_FlatSurface_2k_n'",
+            "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Textures/Concrete_FlatSurface_2k_n.0"
+          },
+          "ExpressionGUID": "EE7DCDFB-40B227FA-AD1A059E-CF24DA43"
+        }
+      ]
+    }
+  }
+}

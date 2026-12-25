@@ -1,0 +1,52 @@
+{
+  "name": "M_HoloEffect_KillArea",
+  "target": "/Game/RestrictedAssets/Weapons/Weapon_Base_Effects/Materials/M_HoloEffect_KillArea",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_HoloEffect_KillArea",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_HoloEffect'",
+        "ObjectPath": "/Game/RestrictedAssets/Weapons/Weapon_Base_Effects/Materials/M_HoloEffect"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "EdgeAmountFar",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "9191E053-4958380F-DBD1AA8D-BE3ED05D"
+        },
+        {
+          "ParameterName": "EdgeAmountNear",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "25BF9890-439A6A8B-C7CFFD8E-1009C23B"
+        },
+        {
+          "ParameterName": "othersize",
+          "ParameterValue": 100.0,
+          "ExpressionGUID": "E54AD441-4761A04B-29386292-6DA379ED"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "FF0000"
+          },
+          "ExpressionGUID": "807B1DF1-4C29E4DF-C829BD8D-4D55E95A"
+        }
+      ]
+    }
+  }
+}

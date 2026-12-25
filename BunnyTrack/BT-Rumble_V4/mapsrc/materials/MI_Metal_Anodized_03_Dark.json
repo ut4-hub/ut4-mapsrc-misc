@@ -1,0 +1,64 @@
+{
+  "name": "MI_Metal_Anodized_03_Dark",
+  "target": "/Game/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Metal/MI_Metal_Anodized_03_Dark",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Metal_Anodized_03_Dark",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Metal'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Metal/M_Metal.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Dirt (Roughness Min)",
+          "ParameterValue": 0.13,
+          "ExpressionGUID": "D90B9415-4311B3D0-DE40C9A4-4A96B569"
+        },
+        {
+          "ParameterName": "Roughness Overall",
+          "ParameterValue": 0.35,
+          "ExpressionGUID": "BAE12B96-42EE4D4D-466DCAA7-074B19F1"
+        },
+        {
+          "ParameterName": "Specular",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "87BCFE45-45C9C930-28A828B8-B2D017A6"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Base Color",
+          "ParameterValue": {
+            "R": 0.1995,
+            "G": 0.1995,
+            "B": 0.21,
+            "A": 1.0,
+            "Hex": "7B7B7E"
+          },
+          "ExpressionGUID": "DDE94FF6-434E046B-63F0ACA6-C2A47A76"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Dirt Texture",
+        "value": false,
+        "overridden": true,
+        "guid": "6BD63EDB45D1B4FABF0FDBA1FD0E28B1"
+      }
+    ],
+    "componentMasks": []
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "name": "M_Shell_BorderDark",
+  "target": "/Game/Maps/BT-2P-DualRun/M_Shell_BorderDark",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Shell_BorderDark",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Plastic'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Plastic"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Shell_Master'",
+        "ObjectPath": "UnrealTournament/Content/Maps/BT-2P-DualRun/M_Shell_Master.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "DetailScale",
+          "ParameterValue": 0.4,
+          "ExpressionGUID": "5E2100D8-45AE254D-741834AF-9B646CF8"
+        },
+        {
+          "ParameterName": "Rougness",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "70BB3321-4EFCBB5F-F93B3890-6056C604"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "ColorBG",
+          "ParameterValue": {
+            "R": 0.025,
+            "G": 0.025,
+            "B": 0.025,
+            "A": 1.0,
+            "Hex": "2B2B2B"
+          },
+          "ExpressionGUID": "28058905-4609DFCA-FDA6B2BF-BF6FB457"
+        },
+        {
+          "ParameterName": "ColorDetail",
+          "ParameterValue": {
+            "R": 0.26,
+            "G": 0.26,
+            "B": 0.26,
+            "A": 1.0,
+            "Hex": "8B8B8B"
+          },
+          "ExpressionGUID": "8959B802-4850A3E8-FBA3FA84-9AD47FC7"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UseDetail",
+        "value": false,
+        "overridden": true,
+        "guid": "FAEF261446371DB6120988880C2FCF5F"
+      }
+    ],
+    "componentMasks": []
+  }
+}

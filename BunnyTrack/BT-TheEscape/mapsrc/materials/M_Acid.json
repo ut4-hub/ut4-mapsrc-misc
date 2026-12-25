@@ -1,0 +1,271 @@
+{
+  "name": "M_Acid",
+  "target": "/Game/MyContent/Materials/M_Acid",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Acid",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDivide_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "WorldDisplacement": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_9",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "TessellationMultiplier": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bScreenSpaceReflections": true,
+      "TwoSided": true,
+      "TranslucencyLightingMode": "TLM_Surface",
+      "bUseEmissiveForDynamicAreaLighting": true,
+      "bUsedWithStaticLighting": true,
+      "D3D11TessellationMode": "MTM_PNTriangles",
+      "bEnableCrackFreeDisplacement": true,
+      "MaxDisplacement": 10.0,
+      "EditorX": 912,
+      "EditorY": 96,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Acid:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_Acid.19"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Acid:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_Acid.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Acid:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_Acid.20"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Acid:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_Acid.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Acid:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_Acid.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Acid:MaterialExpressionVectorParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_Acid.22"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Acid:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_Acid.15"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Acid:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_Acid.16"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Acid:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_Acid.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Acid:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_Acid.17"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Acid:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_Acid.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Acid:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_Acid.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Acid:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_Acid.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Acid:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_Acid.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Acid:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_Acid.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Acid:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_Acid.10"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Acid:MaterialExpressionScalarParameter_30'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_Acid.13"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Acid:MaterialExpressionVectorParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_Acid.18"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Acid:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_Acid.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Acid:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_Acid.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Acid:MaterialExpressionScalarParameter_33'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_Acid.14"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Acid:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_Acid.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "E6A85460-4E707DD6-EBF457B4-A3E80A43",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat3'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat3"
+          }
+        },
+        {
+          "StateId": "E6A85460-4E707DD6-EBF457B4-A3E80A43",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat3'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat3"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "90E1EC8C-4515BB03-458BE2A5-2AB9225F"
+    }
+  }
+}

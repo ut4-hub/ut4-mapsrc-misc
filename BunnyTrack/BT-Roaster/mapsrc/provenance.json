@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Hyp3-R",
+ "counts": {
+  "actors": 584,
+  "bundle_files": 391,
+  "exports": 2362,
+  "external_packages": 25,
+  "materials": 27
+ },
+ "exported_utc": "2026-12-25T05:16:40Z",
+ "map": "BT-Roaster",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "b52e154d2e73070ccb350d4c5ee291c7",
+  "name": "BT-Roaster-WindowsNoEditor.pak",
+  "sha256": "361b7f59ad712c4fb6c16eb5a7b8c390ff55cf242a90524565332afea2ed0178"
+ },
+ "source_url": "https://utcustomcontent.com/version/1036/file",
+ "title": "BT_Roaster",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

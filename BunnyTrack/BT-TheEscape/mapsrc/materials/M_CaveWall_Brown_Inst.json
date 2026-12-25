@@ -1,0 +1,57 @@
+{
+  "name": "M_CaveWall_Brown_Inst",
+  "target": "/Game/MyContent/Materials/M_CaveWall_Brown_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_CaveWall_Brown_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_CaveWall'",
+        "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_CaveWall.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Fade Distance",
+          "ParameterValue": 100.0,
+          "ExpressionGUID": "A6E3A7E4-4DCBB5F5-3B3FA0A5-23CD4011"
+        },
+        {
+          "ParameterName": "Far Tesselation",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "185E8799-47299E6E-7084929A-768706C3"
+        },
+        {
+          "ParameterName": "Near Tesselation",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "A0FC6E22-4998FFA1-36312EBE-A55A87AF"
+        },
+        {
+          "ParameterName": "Minimum Roughness",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "8764B058-41A11516-04A41283-A6D4D9BC"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color10",
+          "ParameterValue": {
+            "R": 0.11,
+            "G": 0.11,
+            "B": 0.11,
+            "A": 1.0,
+            "Hex": "5D5D5D"
+          },
+          "ExpressionGUID": "E208C8DB-490DD75C-8FFF81B5-08C2ADEE"
+        }
+      ]
+    }
+  }
+}

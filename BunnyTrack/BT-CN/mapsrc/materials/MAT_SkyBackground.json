@@ -1,0 +1,140 @@
+{
+  "name": "MAT_SkyBackground",
+  "target": "/Game/SOLUS/Environment/FX/Sky/Materials/MAT_SkyBackground",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/SOLUS/Environment/FX/Sky/Textures/TX_Sky_Stars.TX_Sky_Stars"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MAT_SkyBackground",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_SkyBackground:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/FX/Sky/Materials/MAT_SkyBackground.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MAT_SkyBackground:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/FX/Sky/Materials/MAT_SkyBackground.10"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MAT_SkyBackground:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/FX/Sky/Materials/MAT_SkyBackground.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_SkyBackground:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/FX/Sky/Materials/MAT_SkyBackground.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_SkyBackground:MaterialExpressionMaterialFunctionCall_11'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/FX/Sky/Materials/MAT_SkyBackground.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_SkyBackground:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/FX/Sky/Materials/MAT_SkyBackground.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_SkyBackground:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/FX/Sky/Materials/MAT_SkyBackground.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MAT_SkyBackground:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/FX/Sky/Materials/MAT_SkyBackground.12"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_SkyBackground:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/FX/Sky/Materials/MAT_SkyBackground.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_SkyBackground:MaterialExpressionMaterialFunctionCall_12'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/FX/Sky/Materials/MAT_SkyBackground.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_SkyBackground:MaterialExpressionMaterialFunctionCall_13'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/FX/Sky/Materials/MAT_SkyBackground.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionCollectionParameter'MAT_SkyBackground:MaterialExpressionCollectionParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/FX/Sky/Materials/MAT_SkyBackground.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "90432DD2-40BB64E9-883CE99D-2E94FC2B",
+          "Function": {
+            "ObjectName": "MaterialFunction'SolusWaveAnimation'",
+            "ObjectPath": "UnrealTournament/Content/SOLUS/General/Materials/SolusWaveAnimation.0"
+          }
+        },
+        {
+          "StateId": "55269380-4EA96729-61562880-8CE578F5",
+          "Function": {
+            "ObjectName": "MaterialFunction'SolusColorByZ'",
+            "ObjectPath": "UnrealTournament/Content/SOLUS/General/Materials/SolusColorByZ.0"
+          }
+        }
+      ],
+      "MaterialParameterCollectionInfos": [
+        {
+          "StateId": "4F3A8036-406A4F54-17878EBD-ED54B9C8",
+          "ParameterCollection": {
+            "ObjectName": "MaterialParameterCollection'SolusMainMaterialCollection'",
+            "ObjectPath": "UnrealTournament/Content/SOLUS/General/Materials/SolusMainMaterialCollection.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "E4D1DD34-4B3BEE59-93300F93-0C589D28"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BT Dev Team",
+ "counts": {
+  "actors": 74,
+  "bundle_files": 91,
+  "exports": 700,
+  "external_packages": 13,
+  "materials": 6
+ },
+ "exported_utc": "2026-12-25T04:57:43Z",
+ "map": "BT-Further",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "4613baa53b84dfe5acfbb94fa6a99f2d",
+  "name": "BT-Further-WindowsNoEditor.pak",
+  "sha256": "649c177ee619ce7d75873f732ec07c660d024310afd8981b7beeea3dc6a6753f"
+ },
+ "source_url": "https://utcustomcontent.com/version/4424/file",
+ "title": "BT-Further",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

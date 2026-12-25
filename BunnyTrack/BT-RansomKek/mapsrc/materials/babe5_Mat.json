@@ -1,0 +1,43 @@
+{
+  "name": "babe5_Mat",
+  "target": "/Game/voss/maps/BT-crypt/babe5_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/voss/maps/BT-crypt/babe5.babe5"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "babe5_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'babe5_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/voss/maps/BT-crypt/babe5_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D1F7064B-486CA11B-C88D9A84-F5924FB3"
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "name": "M_AsteroidsTilingBelt_Liandri02",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/Planets/M_AsteroidsTilingBelt_Liandri02",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_AsteroidsTilingBelt_Liandri02",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_AsteroidsTiling'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Space/Materials/M_AsteroidsTiling.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Opacity",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "ABB263DB-4E04D0E5-4336AEB7-FAE97826"
+        },
+        {
+          "ParameterName": "OpacityMax",
+          "ParameterValue": 0.362832,
+          "ExpressionGUID": "F661C0EE-40C44195-34FC1CA3-139DAF42"
+        },
+        {
+          "ParameterName": "PanSpeed",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "A84839C1-474298A1-9EBCCAA0-D4E458E7"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "1E968809-46E8593D-E66C28B9-6B0D07D8"
+        },
+        {
+          "ParameterName": "StripeTile",
+          "ParameterValue": 1.482519,
+          "ExpressionGUID": "E23B1082-42DB5F20-CE2BC2A0-DFD85206"
+        },
+        {
+          "ParameterName": "TileX",
+          "ParameterValue": 1.736655,
+          "ExpressionGUID": "9C52E356-4AAB2664-7654E1B7-9B5E111D"
+        },
+        {
+          "ParameterName": "TileY",
+          "ParameterValue": 1.4692763,
+          "ExpressionGUID": "72F29290-40F2DD4A-26FA9A84-942BBB05"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.14,
+            "G": 0.137848,
+            "B": 0.1372,
+            "A": 1.0,
+            "Hex": "686867"
+          },
+          "ExpressionGUID": "B98288B9-4118AD76-B04787B4-575447B6"
+        },
+        {
+          "ParameterName": "EmissiveColor",
+          "ParameterValue": {
+            "R": 0.385,
+            "G": 0.165388,
+            "B": 0.041119,
+            "A": 1.0,
+            "Hex": "A77139"
+          },
+          "ExpressionGUID": "EC595129-46DC27D5-1083CB93-C0262CDE"
+        }
+      ]
+    }
+  }
+}

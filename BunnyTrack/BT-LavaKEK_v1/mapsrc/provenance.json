@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BT Dev Team",
+ "counts": {
+  "actors": 1033,
+  "bundle_files": 221,
+  "exports": 4023,
+  "external_packages": 56,
+  "materials": 25
+ },
+ "exported_utc": "2026-12-25T05:16:25Z",
+ "map": "BT-LavaKEK_v1",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "d307589319699d3826a6f3369d78bdcd",
+  "name": "BT-LavaKEK_v1-WindowsNoEditor.pak",
+  "sha256": "99eb6a7bb084ded640ee4cd1de6c1a7f57b21e864c9f81a9922c08f3e69b49eb"
+ },
+ "source_url": "https://utcustomcontent.com/version/901/file",
+ "title": "BT Lavak3k",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BT Dev Team",
+ "counts": {
+  "actors": 170,
+  "bundle_files": 82,
+  "exports": 731,
+  "external_packages": 15,
+  "materials": 1
+ },
+ "exported_utc": "2026-12-25T04:58:04Z",
+ "map": "BT-RadicalTrials2_v4",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "456322e3eb84b23d52bb97166753d4c2",
+  "name": "BT-RadicalTrials2_v4-WindowsNoEditor.pak",
+  "sha256": "b99f4beec9a1483e35aa4d0f16dcf19c92dfdc8795282ca11d5f26ef6f478cfb"
+ },
+ "source_url": "https://utcustomcontent.com/version/853/file",
+ "title": "BT RadicalTrials2 v4",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "file": "BT-Summit.mapsrc-bundle.tar.gz",
+ "files": 555,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:65ef68ddd9fe973c2cd2d5c4ee18028d4e8ce70e63b3a3cfde141daaececf1df",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:bt-summit-v1"
+ },
+ "sha256": "535267bd6a83aae177a2b7070c07936647fc637c49061342069de6369f863155",
+ "size": 16327318
+}

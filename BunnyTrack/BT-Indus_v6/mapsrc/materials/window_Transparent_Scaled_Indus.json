@@ -1,0 +1,34 @@
+{
+  "name": "window_Transparent_Scaled_Indus",
+  "target": "/Game/Maps/BT-Indus/Dressing/window_ghetto_clean_pro/window_Transparent_Scaled_Indus",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "window_Transparent_Scaled_Indus",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'window_ghetto_clean_pro_Transparent'",
+        "ObjectPath": "UnrealTournament/Content/a_Materials77/OLD/window_ghetto_clean_pro/window_ghetto_clean_pro_Transparent.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "U_tiling",
+          "ParameterValue": 2.022285,
+          "ExpressionGUID": "CCE83061-4D4F4927-C36C948A-36EA6D8E"
+        },
+        {
+          "ParameterName": "V_tiling",
+          "ParameterValue": 1.015723,
+          "ExpressionGUID": "AB1363D2-46CF26B8-DABDC8BD-6865061F"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

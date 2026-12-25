@@ -1,0 +1,13 @@
+{
+ "file": "BT-Ancient_Halls.mapsrc-bundle.tar.gz",
+ "files": 137,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:0c61b37471c40b45414cdd350016a412a7309bbc64db2eb444e00431d79eacd6",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:bt-ancient_halls-v1"
+ },
+ "sha256": "de7feba7a09c06fbde9a99673475741b50680e0d9e4eeb5db0b8afb29bc8eba9",
+ "size": 26238674
+}

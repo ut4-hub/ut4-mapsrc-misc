@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BT Dev Team",
+ "counts": {
+  "actors": 1699,
+  "bundle_files": 92,
+  "exports": 3691,
+  "external_packages": 131,
+  "materials": 9
+ },
+ "exported_utc": "2026-12-25T04:58:25Z",
+ "map": "BT-Welcome_v5",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "f62abaff682686814cdd34bce5466388",
+  "name": "BT-Welcome_v5-WindowsNoEditor.pak",
+  "sha256": "ac3caeb949acb960626cc05d97ad4a9b58055241c95f9912e55412d7c1caeac0"
+ },
+ "source_url": "https://utcustomcontent.com/version/891/file",
+ "title": "BT MovementTraining",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

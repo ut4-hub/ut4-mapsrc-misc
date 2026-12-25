@@ -1,0 +1,40 @@
+{
+  "name": "M_Decal_LI_9_Inst_Inst",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Decals/M_Decal_LI_9_Inst_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Decal_LI_9_Inst_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_Decal_LI_9_Inst'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Decals/M_Decal_LI_9_Inst"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.938417,
+            "B": 0.780683,
+            "A": 1.0,
+            "Hex": "FFF8E5"
+          },
+          "ExpressionGUID": "49881FAF-4584B745-2BC44D80-259215B1"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    }
+  }
+}

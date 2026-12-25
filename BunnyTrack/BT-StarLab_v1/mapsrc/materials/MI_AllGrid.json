@@ -1,0 +1,65 @@
+{
+  "name": "MI_AllGrid",
+  "target": "/Game/Maps/BT-StarLab/MI_AllGrid",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_AllGrid",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Base'",
+        "ObjectPath": "UnrealTournament/Content/Maps/BT-StarLab/M_Base.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Brightness",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "88D31A03-4C67BA39-D8DDF483-E9FE4DC7"
+        },
+        {
+          "ParameterName": "Diffuse Mult",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "DF600CB1-4666F931-75D264A7-76BA8511"
+        },
+        {
+          "ParameterName": "Emissive Mult",
+          "ParameterValue": 0.25,
+          "ExpressionGUID": "CB0B2843-41FADC2A-F9ACD591-86111CF0"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 20.0,
+          "ExpressionGUID": "42B0200E-408E1305-8EB45DB9-5D15A3C8"
+        },
+        {
+          "ParameterName": "Specular",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "7CDD8766-493E62F3-A291878F-E3266489"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.7,
+            "G": 0.82,
+            "B": 1.0,
+            "A": 0.0,
+            "Hex": "DAEAFF"
+          },
+          "ExpressionGUID": "401AB653-422BB223-8A9800BF-6E6D9C50"
+        }
+      ],
+      "LightmassSettings": {
+        "DiffuseBoost": 2.5
+      }
+    }
+  }
+}

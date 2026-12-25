@@ -1,0 +1,34 @@
+{
+  "name": "fence_77_medium",
+  "target": "/Game/Maps/BT-Indus/Materials/fence_77_medium",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "fence_77_medium",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'fence_77'",
+        "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/fence_77.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "U_tiling",
+          "ParameterValue": 7.0,
+          "ExpressionGUID": "2F14A3DE-486D3049-BD2D98BE-69649442"
+        },
+        {
+          "ParameterName": "V_tiling",
+          "ParameterValue": 7.0,
+          "ExpressionGUID": "585EA660-434BCC3B-0A19F7B8-EB126BB7"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BT Dev Team",
+ "counts": {
+  "actors": 4004,
+  "bundle_files": 657,
+  "exports": 9696,
+  "external_packages": 90,
+  "materials": 94
+ },
+ "exported_utc": "2026-12-25T05:16:15Z",
+ "map": "BT-Indus_v6",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "3f0344314c86c648accd592c85bf8e77",
+  "name": "BT-Indus_v6-WindowsNoEditor.pak",
+  "sha256": "8a5dbc8f3860261674eee874f50fff5cb632aa27746eadfc52cb4d874881dc9b"
+ },
+ "source_url": "https://utcustomcontent.com/version/858/file",
+ "title": "BT Indus12",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

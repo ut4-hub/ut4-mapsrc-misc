@@ -1,0 +1,83 @@
+{
+  "name": "M_I_Lines_TextBoard",
+  "target": "/Game/timiimit/Materials/M_I_Lines_TextBoard",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_I_Lines_TextBoard",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Lines'",
+        "ObjectPath": "UnrealTournament/Content/timiimit/Materials/M_Lines.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Count",
+          "ParameterValue": 0.046284,
+          "ExpressionGUID": "491DDD56-418AFE70-F74105A5-F8E3CE8D"
+        },
+        {
+          "ParameterName": "Max Strength",
+          "ParameterValue": 8.364462,
+          "ExpressionGUID": "9F51C487-473774D2-3D48A5AD-AB75B228"
+        },
+        {
+          "ParameterName": "Min Strength",
+          "ParameterValue": 2.130835,
+          "ExpressionGUID": "095AEF0F-4E908B4A-63FECF95-FFA54EC7"
+        },
+        {
+          "ParameterName": "Noise Move Speed",
+          "ParameterValue": 9000.0,
+          "ExpressionGUID": "862A29EF-44E815A1-2F9B28AD-AABC6E9E"
+        },
+        {
+          "ParameterName": "Noise Size",
+          "ParameterValue": 0.05,
+          "ExpressionGUID": "3A47A5C9-464045B5-FE5F0FBA-2AE44605"
+        },
+        {
+          "ParameterName": "Z Move Speed",
+          "ParameterValue": 20.0,
+          "ExpressionGUID": "1CF353F4-44780236-F17BC8B4-E0ECA8F2"
+        },
+        {
+          "ParameterName": "Z Offset",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "2352D521-47B597CF-507013BE-EB0D7784"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "41C7A738-4B05E5D4-15F5DAAC-34C38C1C"
+        },
+        {
+          "ParameterName": "Edge Color",
+          "ParameterValue": {
+            "R": 0.545,
+            "G": 0.545,
+            "B": 0.545,
+            "A": 1.0,
+            "Hex": "C3C3C3"
+          },
+          "ExpressionGUID": "8ED7CCC0-49345DAE-4D8BD1AA-186A194D"
+        }
+      ]
+    }
+  }
+}

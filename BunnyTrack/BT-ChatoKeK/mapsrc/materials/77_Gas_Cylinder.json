@@ -1,0 +1,83 @@
+{
+  "name": "77_Gas_Cylinder",
+  "target": "/Game/Maps/BT-Indus/Materials/77_Gas_Cylinder",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/BT-Indus/Textures/Gascylinder_Diffuse.Gascylinder_Diffuse",
+    "/Game/Maps/BT-Indus/Textures/Gascylinder_Normal.Gascylinder_Normal",
+    "/Game/Maps/BT-Indus/Textures/Gascylinder_Specular.Gascylinder_Specular"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "77_Gas_Cylinder",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_9",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_8",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'77_Gas_Cylinder:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/77_Gas_Cylinder.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'77_Gas_Cylinder:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/77_Gas_Cylinder.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'77_Gas_Cylinder:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/77_Gas_Cylinder.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "305B5B4A-45DF9B7C-506479A9-647FF308"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BT Dev Team",
+ "counts": {
+  "actors": 3790,
+  "bundle_files": 177,
+  "exports": 7888,
+  "external_packages": 42,
+  "materials": 11
+ },
+ "exported_utc": "2026-12-25T05:16:21Z",
+ "map": "BT-LTTT",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "79a3a2e08af182131105014b4b258f56",
+  "name": "BT-LTTT-WindowsNoEditor.pak",
+  "sha256": "447448a485e14119678148ca2131247424a9f19f2dd70d70c7e56f369b31575d"
+ },
+ "source_url": "https://utcustomcontent.com/version/2511/file",
+ "title": "BT-LTTT",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

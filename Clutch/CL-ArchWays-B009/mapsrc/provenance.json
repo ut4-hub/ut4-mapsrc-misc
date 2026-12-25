@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "DarkHell",
+ "counts": {
+  "actors": 1599,
+  "bundle_files": 357,
+  "exports": 3966,
+  "external_packages": 180,
+  "materials": 40
+ },
+ "exported_utc": "2026-12-25T05:16:55Z",
+ "map": "CL-ArchWays-B009",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "855776d6bf68c0093bf07947521ebda9",
+  "name": "CL-ArchWays-B009-WindowsNoEditor.pak",
+  "sha256": "e83ed0d72bb2cac406b2988398fd43659a0ace95494af35ab9b64fc212100c84"
+ },
+ "source_url": "https://utcustomcontent.com/version/4160/file",
+ "title": "ArchWays Beta 0.0.9 Playtest",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

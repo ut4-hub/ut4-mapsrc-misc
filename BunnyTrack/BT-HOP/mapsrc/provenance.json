@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Sebastien_Klof",
+ "counts": {
+  "actors": 462,
+  "bundle_files": 1308,
+  "exports": 5831,
+  "external_packages": 30,
+  "materials": 23
+ },
+ "exported_utc": "2026-12-25T05:16:07Z",
+ "map": "BT-HOP",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "53ba0108847d0c134dbe4486a334eb04",
+  "name": "BT-HOP-WindowsNoEditor.pak",
+  "sha256": "ed7888685298f46b4dee24a42d13f64b705276e364d4fc2372addeb1f148aacf"
+ },
+ "source_url": "https://utcustomcontent.com/version/2602/file",
+ "title": "BT_H.O.P ",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

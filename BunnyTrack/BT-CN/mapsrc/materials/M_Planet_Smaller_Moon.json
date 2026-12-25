@@ -1,0 +1,56 @@
+{
+  "name": "M_Planet_Smaller_Moon",
+  "target": "/Game/Maps/BT-CouilleNoire/M_Planet_Smaller_Moon",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Planet_Smaller_Moon",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_Planet_Smaller'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/Planets/M_Planet_Smaller.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "FesnelBaseRflFrac",
+          "ParameterValue": 61.841328,
+          "ExpressionGUID": "ECA9F246-41138461-60F97F97-5913643C"
+        },
+        {
+          "ParameterName": "FesnelBrightness",
+          "ParameterValue": 1.446483,
+          "ExpressionGUID": "634BA796-4A5DB136-B17C6C99-D341121A"
+        },
+        {
+          "ParameterName": "MountainLevel",
+          "ParameterValue": 0.765631,
+          "ExpressionGUID": "F17E5535-46EB7EFD-531D49A5-4DD262A9"
+        },
+        {
+          "ParameterName": "OceanLevel",
+          "ParameterValue": 0.009174,
+          "ExpressionGUID": "CD9A285E-45A8998C-26CFB3A5-82CA37A7"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UseEmissiveDiffuse",
+        "value": true,
+        "overridden": true,
+        "guid": "A1B5EF1147B6C11DD4A0A8B053C6639C"
+      }
+    ],
+    "componentMasks": []
+  }
+}

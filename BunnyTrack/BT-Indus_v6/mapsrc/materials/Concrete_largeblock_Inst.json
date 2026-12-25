@@ -1,0 +1,34 @@
+{
+  "name": "Concrete_largeblock_Inst",
+  "target": "/Game/Maps/BT-Indus/Dressing/COncrete_largeBlock/Concrete_largeblock_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Concrete_largeblock_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'Concrete_largeblock'",
+        "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/COncrete_largeBlock/Concrete_largeblock.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "U_tiling",
+          "ParameterValue": 0.25,
+          "ExpressionGUID": "6F70EF54-4136237A-76E0D785-63292C48"
+        },
+        {
+          "ParameterName": "V_tiling",
+          "ParameterValue": 0.25,
+          "ExpressionGUID": "06CD6D38-43A22649-D6BAA490-050B7C69"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

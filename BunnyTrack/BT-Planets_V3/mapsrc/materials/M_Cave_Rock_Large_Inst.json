@@ -1,0 +1,180 @@
+{
+  "name": "M_Cave_Rock_Large_Inst",
+  "target": "/Game/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock_Large_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Environment/Textures/Rock/T_Cave_Rock_Large_M.T_Cave_Rock_Large_M",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Environment/Textures/Rock/T_Cave_Rock_Large_N.T_Cave_Rock_Large_N",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Environment/Textures/Rock/T_CaveRock_Detail_N_2.T_CaveRock_Detail_N_2"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Cave_Rock_Large_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Cave_Rock'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "BaseScale",
+          "ParameterValue": 16.0,
+          "ExpressionGUID": "C3834E95-47DE8F3E-2601318D-D9711826"
+        },
+        {
+          "ParameterName": "DetailScale",
+          "ParameterValue": 15.0,
+          "ExpressionGUID": "C0B83F45-497F6433-5F811AB3-6D2616AE"
+        },
+        {
+          "ParameterName": "Diffuse Brightness",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "873275BE-45C96EB2-1EDF38BA-00601BD5"
+        },
+        {
+          "ParameterName": "CoreDarkness",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "97E3A29A-42BCB65B-48AAA596-1782E8F7"
+        },
+        {
+          "ParameterName": "EdgeBrightness",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "01378D15-4CC377D3-3698799A-45ECDE3F"
+        },
+        {
+          "ParameterName": "EdgePower",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "FE2F238B-450C20AD-5810749F-C9B4127D"
+        },
+        {
+          "ParameterName": "SnowBlendFactor",
+          "ParameterValue": 0.4,
+          "ExpressionGUID": "54933E08-4B9C9BFB-246B40A0-2572C97D"
+        },
+        {
+          "ParameterName": "WetDripsBlend",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "837F856F-45501683-ED8AE9BB-C7016E3E"
+        },
+        {
+          "ParameterName": "WetDripsScale",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "9E5736B6-47586E6F-A390858C-D1160B3B"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "DetailNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CaveRock_Detail_N_2'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Textures/Rock/T_CaveRock_Detail_N_2.0"
+          },
+          "ExpressionGUID": "E75EEA33-4473545F-A330C09A-21E2A9A2"
+        },
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Cave_Rock_Large_M'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Textures/Rock/T_Cave_Rock_Large_M.0"
+          },
+          "ExpressionGUID": "F5180552-44EB6577-E824048A-A0247163"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Cave_Rock_Large_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Textures/Rock/T_Cave_Rock_Large_N.0"
+          },
+          "ExpressionGUID": "1E78B7FC-49757731-16B08C81-83A93DC6"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "AOTint",
+          "ParameterValue": {
+            "R": 0.63716817,
+            "G": 0.53911805,
+            "B": 0.50752693,
+            "A": 1.0,
+            "Hex": "D1C2BD"
+          },
+          "ExpressionGUID": "D67A9B17-4FB68DB6-0F662AB1-9344FCFA"
+        },
+        {
+          "ParameterName": "Rock Colour",
+          "ParameterValue": {
+            "R": 0.7,
+            "G": 0.7,
+            "B": 0.7,
+            "A": 1.0,
+            "Hex": "DADADA"
+          },
+          "ExpressionGUID": "85E4F8F8-45885A65-ACA4A681-7FE2CA8E"
+        },
+        {
+          "ParameterName": "Normal Intensity",
+          "ParameterValue": {
+            "R": 1.5,
+            "G": 1.5,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "B9EABAA6-420ACFE7-DA35AE94-B187DD4E"
+        },
+        {
+          "ParameterName": "LichenColour",
+          "ParameterValue": {
+            "R": 4.823345,
+            "G": 5.0,
+            "B": 4.1618476,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "B8A57313-4BC88B23-10C72A99-278570DA"
+        },
+        {
+          "ParameterName": "Striation Colour",
+          "ParameterValue": {
+            "R": 5.0,
+            "G": 4.4999995,
+            "B": 4.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "E5A23D65-478B4518-C0F6E1B8-1809BC2F"
+        },
+        {
+          "ParameterName": "WetDripsNormalBlend",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.2,
+            "A": 1.0,
+            "Hex": "00007C"
+          },
+          "ExpressionGUID": "D42E7A53-445D938F-CB8BEEA1-ECDF3836"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "WetDrips",
+        "value": true,
+        "overridden": true,
+        "guid": "0BAF7947424D74F65EF544B2BC672936"
+      },
+      {
+        "name": "FuzzyShading",
+        "value": true,
+        "overridden": true,
+        "guid": "40F788774F093645203450985A1E70FF"
+      }
+    ],
+    "componentMasks": []
+  }
+}

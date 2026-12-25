@@ -1,0 +1,18 @@
+{
+ "packages": [
+  {"class":"Material","path":"/Engine/EngineSky/M_Sky_Panning_Clouds2"},
+  {"class":"StaticMesh","path":"/Engine/MapTemplates/SM_Template_Map_Floor"},
+  {"class":"CurveFloat","path":"/Game/BT/Map/Blueprints/BP_BT_Generic_Lift_Encroach"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/BT/Shared/IC_Leaderboard"},
+  {"class":"CurveFloat","path":"/Game/RestrictedAssets/Blueprints/Lift/Generic_Lift"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Blueprints/Lift/M_LiftPreview"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Blueprints/Lift/Meshes/SM_GenericLift"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Environments/ShellResources/Materials/WallRun/M_WR_Glass_c"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Environments/ShellResources/Meshes/Generic/SM_Sheet_500"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Materials/PM_ProcRocks"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Tutorials/Materials/M_Tut_Environment_Floor_B"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Tutorials/Materials/M_Tut_FrameIcon"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Tutorials/Materials/M_Tut_Logo_Score_B"},
+  {"class":"Class","path":"/Script/Engine"}
+ ]
+}

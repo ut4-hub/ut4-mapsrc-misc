@@ -1,0 +1,261 @@
+{
+  "name": "M_FaceRock_RK_Light3",
+  "target": "/Game/RestrictedAssets/Environments/FacingWorlds/Materials/M_FaceRock_RK_Light3",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_GDC_Tiling_MuddyRocks_01_D.T_GDC_Tiling_MuddyRocks_01_D",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/RockDecal10baseColor.RockDecal10baseColor",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_Rock05_N.T_Rock05_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_Rock_Gen_RK_01_M.T_Rock_Gen_RK_01_M",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_Rock_Gen_RK_01_N.T_Rock_Gen_RK_01_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Stone02_N.T_Stone02_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Stone04_A.T_Stone04_A"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_FaceRock_RK_Light3",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_FaceRock_Master_1'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/FacingWorlds/Materials/M_FaceRock_Master_1"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Albedo1 RoughnessMax",
+          "ParameterValue": 111.0,
+          "ExpressionGUID": "B12E080D-49F91813-0E20D09D-28165FD0"
+        },
+        {
+          "ParameterName": "Albedo1 RoughnessMin",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "C3BABD56-466E8641-4422A9A2-EAEEB0EA"
+        },
+        {
+          "ParameterName": "Albedo1 Tiling",
+          "ParameterValue": 11.0,
+          "ExpressionGUID": "3C77D5A9-4D3FDBFC-967DEFB1-C000FFBA"
+        },
+        {
+          "ParameterName": "Albedo2 RoughnessMax",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "64073C7F-4A330E7F-CB4D9A89-6009D783"
+        },
+        {
+          "ParameterName": "Albedo2 RoughnessMin",
+          "ParameterValue": 0.75,
+          "ExpressionGUID": "F772ABFF-46933046-D5BD078D-91BBFB0D"
+        },
+        {
+          "ParameterName": "Albedo2 Tiling",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "4DB4D719-4C34C956-D504F48A-F470941C"
+        },
+        {
+          "ParameterName": "AlbedoDesaturation",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "7A1A4B6E-40FB72BD-D9466F9F-B1E3AB55"
+        },
+        {
+          "ParameterName": "AOPower",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "B85CE698-4415DF60-6148EB92-BD635574"
+        },
+        {
+          "ParameterName": "CavityPower",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "BC83A751-4A2EAB5E-F3BD76BC-2A20BE52"
+        },
+        {
+          "ParameterName": "DetailNormal Tiling",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "57AD127D-4029340C-579E5AAB-DA0AC539"
+        },
+        {
+          "ParameterName": "DetailNormal2 Tiling",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "7F177F02-4A00B1AF-CED80287-38A34B7B"
+        },
+        {
+          "ParameterName": "EdgePower",
+          "ParameterValue": 12.0,
+          "ExpressionGUID": "C6B78966-47A9FE45-1EC7A699-C01E5F59"
+        },
+        {
+          "ParameterName": "Moss RoughnessMax",
+          "ParameterValue": 100.0,
+          "ExpressionGUID": "BFFA6B6E-4B89766A-EE35E880-99AACE77"
+        },
+        {
+          "ParameterName": "Moss RoughnessMin",
+          "ParameterValue": 100.0,
+          "ExpressionGUID": "6690A5A6-4A9FD713-51825596-F203F57B"
+        },
+        {
+          "ParameterName": "MossTiling",
+          "ParameterValue": 12.0,
+          "ExpressionGUID": "B51A5933-4656AFBE-6C42A1A3-F263450C"
+        },
+        {
+          "ParameterName": "UpVector Blend Sharpness",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "C7DF072E-42B69B0A-1186C6A6-86F58F7C"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo1",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Stone04_A'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Stone04_A"
+          },
+          "ExpressionGUID": "B98D8D37-4C554BE3-F3A418AA-5778A4DE"
+        },
+        {
+          "ParameterName": "Albedo2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'RockDecal10baseColor'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/RockDecal10baseColor"
+          },
+          "ExpressionGUID": "9D087431-48780772-D35AADA8-E64F6B58"
+        },
+        {
+          "ParameterName": "DetailNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Stone02_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Stone02_N"
+          },
+          "ExpressionGUID": "855F34A2-48CAD1C9-AC4528A9-1C9C7291"
+        },
+        {
+          "ParameterName": "DetailNormal2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Rock05_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_Rock05_N"
+          },
+          "ExpressionGUID": "B78FEB75-4661D488-EE326AB0-A89FD77D"
+        },
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Rock_Gen_RK_01_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_Rock_Gen_RK_01_M"
+          },
+          "ExpressionGUID": "62015CE0-4FA2BA85-594B49AA-F5C345F0"
+        },
+        {
+          "ParameterName": "MossAlbedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_GDC_Tiling_MuddyRocks_01_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_GDC_Tiling_MuddyRocks_01_D"
+          },
+          "ExpressionGUID": "50522E11-40198EB1-9AE66885-535A9053"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Rock_Gen_RK_01_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_Rock_Gen_RK_01_N"
+          },
+          "ExpressionGUID": "66D7663B-4637D149-25ADEE87-954F8A2A"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "CavityTint",
+          "ParameterValue": {
+            "R": 0.13,
+            "G": 0.13,
+            "B": 0.13,
+            "A": 1.0,
+            "Hex": "656565"
+          },
+          "ExpressionGUID": "1F5D7ACA-4C0EF517-03F6F1B5-C221C0E3"
+        },
+        {
+          "ParameterName": "Edge Tint",
+          "ParameterValue": {
+            "R": 0.135,
+            "G": 0.133349,
+            "B": 0.13095,
+            "A": 1.0,
+            "Hex": "676665"
+          },
+          "ExpressionGUID": "04E94FBC-46DE7F0E-0CEA6AA4-B90EFA98"
+        },
+        {
+          "ParameterName": "Moss Fresnel Power",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "000000"
+          },
+          "ExpressionGUID": "059E54B8-47279D36-780F81B2-4625B945"
+        },
+        {
+          "ParameterName": "Moss Tint",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "000000"
+          },
+          "ExpressionGUID": "8A8A3FBB-4FFA7E27-CA9A7096-3F5517F3"
+        },
+        {
+          "ParameterName": "NormalStrength",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "90A0D2CF-4EA0FC54-74AD24A1-0DE9A675"
+        },
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.921899,
+            "G": 0.948184,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "F7FAFF"
+          },
+          "ExpressionGUID": "37FAA8E3-47D0741A-63B03AA6-D24B5010"
+        },
+        {
+          "ParameterName": "Tint2",
+          "ParameterValue": {
+            "R": 0.482447,
+            "G": 0.474508,
+            "B": 0.5,
+            "A": 1.0,
+            "Hex": "B9B7BC"
+          },
+          "ExpressionGUID": "10734978-499E2450-0EF2D5B2-407A259E"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Up Vector",
+        "value": true,
+        "overridden": true,
+        "guid": "B64800B444AAA90673EE62ACD786551D"
+      }
+    ],
+    "componentMasks": []
+  }
+}

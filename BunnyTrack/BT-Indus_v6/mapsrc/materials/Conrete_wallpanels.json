@@ -1,0 +1,106 @@
+{
+  "name": "Conrete_wallpanels",
+  "target": "/Game/Maps/BT-Indus/Dressing/Concrete_panels/Conrete_wallpanels",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/BT-Indus/Dressing/Concrete_panels/Concrete_panels_Base_Color.Concrete_panels_Base_Color",
+    "/Game/Maps/BT-Indus/Dressing/Concrete_panels/Concrete_panels_Height.Concrete_panels_Height",
+    "/Game/Maps/BT-Indus/Dressing/Concrete_panels/Concrete_panels_Normal.Concrete_panels_Normal",
+    "/Game/Maps/BT-Indus/Dressing/Concrete_panels/Concrete_panels_Roughness.Concrete_panels_Roughness",
+    "/Game/Maps/BT-Indus/Dressing/Concrete_panels/concrete_wallpanelholes_1k_s.concrete_wallpanelholes_1k_s"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Conrete_wallpanels",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'77_MASTER'",
+        "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/77_MASTER.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Parallax Power",
+          "ParameterValue": 0.01,
+          "ExpressionGUID": "E485E1AA-4F4C3B1F-B30E8093-84BB078F"
+        },
+        {
+          "ParameterName": "Specular",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "62FFD5DB-4F160DDC-8D9032AB-E1266841"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Concrete_panels_Base_Color'",
+            "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/Concrete_panels/Concrete_panels_Base_Color.0"
+          },
+          "ExpressionGUID": "6434FE54-4EA1EB39-9D6B8DB6-0C7C5E44"
+        },
+        {
+          "ParameterName": "Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Concrete_panels_Normal'",
+            "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/Concrete_panels/Concrete_panels_Normal.0"
+          },
+          "ExpressionGUID": "B8AFD955-42C82E8B-0BA4E9A4-C5582C23"
+        },
+        {
+          "ParameterName": "Height Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Concrete_panels_Height'",
+            "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/Concrete_panels/Concrete_panels_Height.0"
+          },
+          "ExpressionGUID": "F3746716-4BFF96ED-18FE628F-4D295355"
+        },
+        {
+          "ParameterName": "Roughness Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Concrete_panels_Roughness'",
+            "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/Concrete_panels/Concrete_panels_Roughness.0"
+          },
+          "ExpressionGUID": "8FF05398-47D8E735-80AFA5BE-76F79FF4"
+        },
+        {
+          "ParameterName": "Specular Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'concrete_wallpanelholes_1k_s'",
+            "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/Concrete_panels/concrete_wallpanelholes_1k_s.0"
+          },
+          "ExpressionGUID": "40C7FD2C-4A4412D2-76A88DBE-35F0A471"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UseAOTexture",
+        "value": false,
+        "overridden": true,
+        "guid": "D66B339446959D7456DF93AE694A90B6"
+      },
+      {
+        "name": "UseNormalTexture",
+        "value": true,
+        "overridden": true,
+        "guid": "CA7E39B24EFF8C1C230A02A1C00CAB44"
+      },
+      {
+        "name": "UseSpecularTexture",
+        "value": true,
+        "overridden": true,
+        "guid": "256DA4B545920D83A5449DAFF95586D6"
+      }
+    ],
+    "componentMasks": []
+  }
+}

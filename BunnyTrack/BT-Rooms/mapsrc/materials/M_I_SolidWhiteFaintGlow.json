@@ -1,0 +1,53 @@
+{
+  "name": "M_I_SolidWhiteFaintGlow",
+  "target": "/Game/timiimit/Materials/M_I_SolidWhiteFaintGlow",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_I_SolidWhiteFaintGlow",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_GlowingSolidColor'",
+        "ObjectPath": "UnrealTournament/Content/timiimit/Materials/M_GlowingSolidColor.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Emissive Multiplier",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "A00351F0-4E5C1820-2CBA33AF-695AD098"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Base Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 0.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "41F27461-430860D4-AB65CAA6-B5041281"
+        },
+        {
+          "ParameterName": "Emissive Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 0.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "11CB50B5-499381A8-C3BD5A83-154ED718"
+        }
+      ]
+    }
+  }
+}

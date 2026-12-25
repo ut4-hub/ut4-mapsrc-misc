@@ -1,0 +1,76 @@
+{
+  "name": "MAT_FX_CloudMaster_Inst02",
+  "target": "/Game/SOLUS/Environment/FX/General/Materials/MAT_FX_CloudMaster_Inst02",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MAT_FX_CloudMaster_Inst02",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'MAT_FX_CloudMaster'",
+        "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/FX/General/Materials/MAT_FX_CloudMaster.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Brightness",
+          "ParameterValue": 0.4,
+          "ExpressionGUID": "D43604E7-4CAF9C1D-E1C5E09C-486DF864"
+        },
+        {
+          "ParameterName": "DepthFadeRange",
+          "ParameterValue": 1536.0,
+          "ExpressionGUID": "D45817FA-4B1F5729-E5BD2B8D-F39F1607"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UseDepthFade",
+        "value": true,
+        "overridden": true,
+        "guid": "FE17157142237B6152B107B507A69D4C"
+      },
+      {
+        "name": "UsedInParticle",
+        "value": true,
+        "overridden": true,
+        "guid": "892F8E0A420AF1E302D2E2AD5E462533"
+      },
+      {
+        "name": "UseDustOverlay",
+        "value": true,
+        "overridden": true,
+        "guid": "78A8371242BC9B949E92E3855479CD5E"
+      },
+      {
+        "name": "UseGeneralColor",
+        "value": true,
+        "overridden": true,
+        "guid": "904277364F43B052B028CA97F4C168EB"
+      },
+      {
+        "name": "UsePixelDepth",
+        "value": true,
+        "overridden": true,
+        "guid": "C81F2CCE43ECF3B637C80A83D952448C"
+      },
+      {
+        "name": "UseWindBrightnessControl",
+        "value": true,
+        "overridden": true,
+        "guid": "FADF5D964B146EA9E7496BA236F76481"
+      }
+    ],
+    "componentMasks": []
+  }
+}

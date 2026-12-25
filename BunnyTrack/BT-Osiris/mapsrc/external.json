@@ -1,0 +1,15 @@
+{
+ "packages": [
+  {"class":"PhysicalMaterial","path":"/Engine/EngineMaterials/DefaultPhysicalMaterial"},
+  {"class":"Material","path":"/Engine/EngineMaterials/WorldGridMaterial"},
+  {"class":"Material","path":"/Engine/EngineSky/M_Sky_Panning_Clouds2"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/BT/Shared/IC_Leaderboard"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/BT/Shared/IC_PracticeMode"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/BT/Shared/IC_checkpoint"},
+  {"class":"SoundCue","path":"/Game/My_Projects/Maps/BT/BT_Osiris/Sounds/Ancient_Egyptian_Music_Cue"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Environments/ShellResources/Materials/Misc/M_Shell_Water_B"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Sand/Materials/SAND01"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Tutorials/Materials/M_Tut_FrameIcon"},
+  {"class":"Class","path":"/Script/Engine"}
+ ]
+}

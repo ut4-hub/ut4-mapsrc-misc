@@ -1,0 +1,410 @@
+{
+  "name": "MASTER_Sky_Material",
+  "target": "/Game/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/BT-Radioactive/MasterSky/T_UDK_Sky_CloudMask03.T_UDK_Sky_CloudMask03",
+    "/Game/Maps/BT-Radioactive/MasterSky/TilingNoise05.TilingNoise05"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MASTER_Sky_Material",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.4238
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_8",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MASTER_Sky_Material:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.28"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MASTER_Sky_Material:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.19"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MASTER_Sky_Material:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MASTER_Sky_Material:MaterialExpressionStaticSwitchParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.31"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MASTER_Sky_Material:MaterialExpressionStaticSwitchParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.30"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MASTER_Sky_Material:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MASTER_Sky_Material:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.27"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MASTER_Sky_Material:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.39"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MASTER_Sky_Material:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MASTER_Sky_Material:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.34"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MASTER_Sky_Material:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.12"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MASTER_Sky_Material:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.15"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MASTER_Sky_Material:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MASTER_Sky_Material:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MASTER_Sky_Material:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MASTER_Sky_Material:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.33"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MASTER_Sky_Material:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.10"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MASTER_Sky_Material:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.24"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MASTER_Sky_Material:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MASTER_Sky_Material:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'MASTER_Sky_Material:MaterialExpressionTextureObjectParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.32"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MASTER_Sky_Material:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.25"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MASTER_Sky_Material:MaterialExpressionVectorParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.50"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MASTER_Sky_Material:MaterialExpressionVectorParameter_37'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.44"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MASTER_Sky_Material:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.35"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MASTER_Sky_Material:MaterialExpressionVectorParameter_36'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.43"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MASTER_Sky_Material:MaterialExpressionVectorParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.49"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MASTER_Sky_Material:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.23"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MASTER_Sky_Material:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MASTER_Sky_Material:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MASTER_Sky_Material:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MASTER_Sky_Material:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MASTER_Sky_Material:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MASTER_Sky_Material:MaterialExpressionVectorParameter_35'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.42"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MASTER_Sky_Material:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.48"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MASTER_Sky_Material:MaterialExpressionVectorParameter_34'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.41"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MASTER_Sky_Material:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.47"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MASTER_Sky_Material:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.22"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MASTER_Sky_Material:MaterialExpressionVectorParameter_32'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.40"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MASTER_Sky_Material:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.46"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MASTER_Sky_Material:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MASTER_Sky_Material:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MASTER_Sky_Material:MaterialExpressionVectorParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.37"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MASTER_Sky_Material:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MASTER_Sky_Material:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.20"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MASTER_Sky_Material:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.17"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MASTER_Sky_Material:MaterialExpressionVectorParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.51"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MASTER_Sky_Material:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.38"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MASTER_Sky_Material:MaterialExpressionVectorParameter_39'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.45"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MASTER_Sky_Material:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.36"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MASTER_Sky_Material:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Radioactive/MasterSky/MASTER_Sky_Material.18"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "79A7FECF-4B3AC3AF-60430CB8-B0B29AED",
+          "Function": {
+            "ObjectName": "MaterialFunction'CloudDensityShadowing'",
+            "ObjectPath": "Engine/Content/MapTemplates/CloudDensityShadowing.4"
+          }
+        },
+        {
+          "StateId": "A29A9D46-4E8AB56C-168A60A9-EFD8AB55",
+          "Function": {
+            "ObjectName": "MaterialFunction'CloudShadowSample'",
+            "ObjectPath": "Engine/Content/MapTemplates/CloudShadowSample.0"
+          }
+        },
+        {
+          "StateId": "E544504E-425F576C-A64922BD-6BB3787C",
+          "Function": {
+            "ObjectName": "MaterialFunction'CloudShadowSample4Iterations'",
+            "ObjectPath": "Engine/Content/MapTemplates/CloudShadowSample4Iterations.4"
+          }
+        },
+        {
+          "StateId": "51DA42C1-410A2A60-5A67CDBB-FD3430AA",
+          "Function": {
+            "ObjectName": "MaterialFunction'CloudHemisphereShadowing'",
+            "ObjectPath": "Engine/Content/MapTemplates/CloudHemisphereShadowing.5"
+          }
+        },
+        {
+          "StateId": "A29A9D46-4E8AB56C-168A60A9-EFD8AB55",
+          "Function": {
+            "ObjectName": "MaterialFunction'CloudShadowSample'",
+            "ObjectPath": "Engine/Content/MapTemplates/CloudShadowSample.0"
+          }
+        },
+        {
+          "StateId": "03AA717A-494E76B1-42B0C7AD-666FE33F",
+          "Function": {
+            "ObjectName": "MaterialFunction'CloudShadowSample4Iterations_Hem'",
+            "ObjectPath": "Engine/Content/MapTemplates/CloudShadowSample4Iterations_Hem.5"
+          }
+        },
+        {
+          "StateId": "51DA42C1-410A2A60-5A67CDBB-FD3430AA",
+          "Function": {
+            "ObjectName": "MaterialFunction'CloudHemisphereShadowing'",
+            "ObjectPath": "Engine/Content/MapTemplates/CloudHemisphereShadowing.5"
+          }
+        },
+        {
+          "StateId": "A29A9D46-4E8AB56C-168A60A9-EFD8AB55",
+          "Function": {
+            "ObjectName": "MaterialFunction'CloudShadowSample'",
+            "ObjectPath": "Engine/Content/MapTemplates/CloudShadowSample.0"
+          }
+        },
+        {
+          "StateId": "03AA717A-494E76B1-42B0C7AD-666FE33F",
+          "Function": {
+            "ObjectName": "MaterialFunction'CloudShadowSample4Iterations_Hem'",
+            "ObjectPath": "Engine/Content/MapTemplates/CloudShadowSample4Iterations_Hem.5"
+          }
+        },
+        {
+          "StateId": "B139106B-469141B1-A6D9DA82-8C0B56FD",
+          "Function": {
+            "ObjectName": "MaterialFunction'CloudRimLighting'",
+            "ObjectPath": "Engine/Content/MapTemplates/CloudRimLighting.1"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "4AD06548-4FC70C4E-F72A9EAA-B97FFE05"
+    }
+  }
+}

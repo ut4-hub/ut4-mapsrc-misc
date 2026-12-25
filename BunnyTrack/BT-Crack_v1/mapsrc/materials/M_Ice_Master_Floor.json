@@ -1,0 +1,64 @@
+{
+  "name": "M_Ice_Master_Floor",
+  "target": "/Game/Maps/BT-Crack/IceShader/M_Ice_Master_Floor",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Ice_Master_Floor",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Ice_Master'",
+        "ObjectPath": "UnrealTournament/Content/Maps/BT-Crack/IceShader/M_Ice_Master.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Bubble_Tiling_01",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "64A718B6-4FC2E58C-D249459C-18517EBC"
+        },
+        {
+          "ParameterName": "Bubble_Tiling_02",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "3394C406-46EC1925-38B5F38C-4ACA566E"
+        },
+        {
+          "ParameterName": "Distance_Blend_End",
+          "ParameterValue": 6000.0,
+          "ExpressionGUID": "C188D6DF-4883DC1F-657BD181-75955C13"
+        },
+        {
+          "ParameterName": "Distance_Blend_Max",
+          "ParameterValue": 0.75,
+          "ExpressionGUID": "384B9FD3-41B34BAC-33F75399-C4F8F475"
+        },
+        {
+          "ParameterName": "Distance_Blend_Start",
+          "ParameterValue": 600.0,
+          "ExpressionGUID": "4746F275-4EE25973-444F9CBA-1D37541C"
+        },
+        {
+          "ParameterName": "Subsurface_Cracks_Tiling",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "0DC52DA0-421D177A-6560D4B2-9D4DFB5D"
+        },
+        {
+          "ParameterName": "Surface_Color_Tiling",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "83845033-41D51D29-1850CAAD-4B9C829C"
+        },
+        {
+          "ParameterName": "Surface_Color_Tiling_03",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "69272347-4223FD29-E415C882-E894A2F4"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "name": "M_Malcom_Hair",
+  "target": "/Game/RestrictedAssets/Character/Malcom_New/Materials/M_Malcom_Hair",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Character/Malcom_New/Textures/T_Malcolm_Hair_D.T_Malcolm_Hair_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Malcom_Hair",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "ShadingModel": "MSM_Unlit",
+      "OpacityMaskClipValue": 0.1,
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 112,
+      "EditorY": -48,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Malcom_Hair:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Character/Malcom_New/Materials/M_Malcom_Hair.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Malcom_Hair:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Character/Malcom_New/Materials/M_Malcom_Hair.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Malcom_Hair:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Character/Malcom_New/Materials/M_Malcom_Hair.3"
+        },
+        null,
+        null,
+        null
+      ],
+      "StateId": "82899EF9-452B5661-88053194-4F5F72EE"
+    }
+  }
+}

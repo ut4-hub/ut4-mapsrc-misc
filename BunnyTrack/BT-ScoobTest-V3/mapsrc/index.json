@@ -1,0 +1,54 @@
+{
+ "blitz": {
+  "delivery_points": [],
+  "door_links": [],
+  "flag_spawners": [],
+  "rally_points": [],
+  "team_doors": []
+ },
+ "cameras": [],
+ "class_counts": {
+  "AtmosphericFog": 1,
+  "BP_BTGate_C": 2,
+  "BP_BTLeaderBoard_C": 2,
+  "BP_BT_Generic_Lift_Encroach_C": 1,
+  "BP_Sky_Sphere_C": 1,
+  "BlockingVolume": 1,
+  "DirectionalLight": 1,
+  "Generic_Lift_C": 1,
+  "InstancedFoliageActor": 1,
+  "PhysicsVolume": 1,
+  "PlayerStart": 6,
+  "SkyLight": 1,
+  "StaticMeshActor": 29,
+  "UTWorldSettings": 1
+ },
+ "fog_sky": [
+  "AtmosphericFog2",
+  "SkySphere2"
+ ],
+ "jump_pads_lifts": [
+  "BP_BT_Generic_Lift_Encroach_1148",
+  "Generic_Lift_848"
+ ],
+ "lights": [
+  "LightSource2",
+  "SkyLight2"
+ ],
+ "pickups": [],
+ "player_starts": [
+  "PlayerStart",
+  "PlayerStart2",
+  "PlayerStart3",
+  "PlayerStart4",
+  "PlayerStart5",
+  "PlayerStart6"
+ ],
+ "post_process": [],
+ "reflection_captures": [],
+ "static_mesh_actors": 29,
+ "volumes": [
+  "BlockingVolume_3",
+  "PhysicsVolume_1"
+ ]
+}

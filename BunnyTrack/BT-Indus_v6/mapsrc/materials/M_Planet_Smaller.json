@@ -1,0 +1,320 @@
+{
+  "name": "M_Planet_Smaller",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/Planets/M_Planet_Smaller",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Planet_Smaller",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Planet'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Space/Materials/M_Planet"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "FesnelBaseRflFrac",
+          "ParameterValue": 0.423057,
+          "ExpressionGUID": "ECA9F246-41138461-60F97F97-5913643C"
+        },
+        {
+          "ParameterName": "FesnelBrightness",
+          "ParameterValue": 0.703159,
+          "ExpressionGUID": "634BA796-4A5DB136-B17C6C99-D341121A"
+        },
+        {
+          "ParameterName": "FesnelExponent",
+          "ParameterValue": 0.609103,
+          "ExpressionGUID": "162E4533-424485A8-72E75AA1-177ABFF5"
+        },
+        {
+          "ParameterName": "CityLevel",
+          "ParameterValue": 0.61943,
+          "ExpressionGUID": "75F45DC0-46D585E3-FE7334BD-81BC7CB4"
+        },
+        {
+          "ParameterName": "CityLightBrightness",
+          "ParameterValue": 58.614803,
+          "ExpressionGUID": "E86E785D-41E5B929-83A6A384-1B1487F3"
+        },
+        {
+          "ParameterName": "CityLightScale",
+          "ParameterValue": 15.307658,
+          "ExpressionGUID": "985B8F65-4BDD209F-88CF1AA6-86677C47"
+        },
+        {
+          "ParameterName": "CityLightScaleMacro",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "AB2E15E4-4C894583-5EECB9BA-A5AA86A6"
+        },
+        {
+          "ParameterName": "CityTransition",
+          "ParameterValue": 0.205447,
+          "ExpressionGUID": "4BEDB350-49F6DDFE-A8110A90-DAF906BF"
+        },
+        {
+          "ParameterName": "CloudHeight",
+          "ParameterValue": 4.384512,
+          "ExpressionGUID": "DC3FDA8A-452EB77B-1EC3EC8D-8C6E4978"
+        },
+        {
+          "ParameterName": "CloudHeight2",
+          "ParameterValue": 0.78224,
+          "ExpressionGUID": "6DF96E7A-425A5194-E0A395B2-F07FF65E"
+        },
+        {
+          "ParameterName": "CloudHeight3",
+          "ParameterValue": -0.201789,
+          "ExpressionGUID": "6C9DB30C-46E1BDDE-A315CAAB-48FA299C"
+        },
+        {
+          "ParameterName": "CloudShadowHigh",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "03D9C317-47BEB165-53C53DA6-07F9D865"
+        },
+        {
+          "ParameterName": "CloudShadowLOW",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "08009BB9-46BA1955-961A49A8-077D137F"
+        },
+        {
+          "ParameterName": "DetailCloudScale",
+          "ParameterValue": 35.011505,
+          "ExpressionGUID": "7B60278A-4149476F-C4972C84-EBE689E6"
+        },
+        {
+          "ParameterName": "DetailCloudScale2",
+          "ParameterValue": 550.09656,
+          "ExpressionGUID": "69111AA2-4113E082-B2AB42A3-49DD696F"
+        },
+        {
+          "ParameterName": "BeachLevel",
+          "ParameterValue": 1.519332,
+          "ExpressionGUID": "0B46C812-450B0EF5-A1EFACA5-83415C69"
+        },
+        {
+          "ParameterName": "HeightMap2Height",
+          "ParameterValue": -0.10354,
+          "ExpressionGUID": "FC6EA496-4F7E0E66-80110AB1-5863753F"
+        },
+        {
+          "ParameterName": "HeightMap2Scale",
+          "ParameterValue": 13.0,
+          "ExpressionGUID": "A87ED795-47E88B39-DD3356BD-3211457A"
+        },
+        {
+          "ParameterName": "HeightMap3Height",
+          "ParameterValue": 0.01885,
+          "ExpressionGUID": "F9BD385C-4E1ED50E-23614FA7-984BA837"
+        },
+        {
+          "ParameterName": "HeightMap3Scale",
+          "ParameterValue": 107.037384,
+          "ExpressionGUID": "D4BD54C4-4ED66784-528F0399-4733E5BE"
+        },
+        {
+          "ParameterName": "landTransition",
+          "ParameterValue": 0.308817,
+          "ExpressionGUID": "BAB36604-4A1E5C76-954EB3B4-4925EDBD"
+        },
+        {
+          "ParameterName": "DetailNormalIntensity",
+          "ParameterValue": 0.451327,
+          "ExpressionGUID": "760A6045-4F3AFAD1-C7B56295-6AE2CDE6"
+        },
+        {
+          "ParameterName": "LandDetailScale",
+          "ParameterValue": 786.56366,
+          "ExpressionGUID": "58776B4A-47CCB326-0FABE78F-AF3CDCD0"
+        },
+        {
+          "ParameterName": "NormalIntensity",
+          "ParameterValue": -0.040609,
+          "ExpressionGUID": "72A831E3-482C6A7D-5F182F81-7B5155DB"
+        },
+        {
+          "ParameterName": "OceanNormalIntensity",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "AD16ABAC-4A61DF83-0E083193-89FA3501"
+        },
+        {
+          "ParameterName": "OceanNormalScale",
+          "ParameterValue": 39.004616,
+          "ExpressionGUID": "FFACFCCF-44CC117E-0F6F9AB9-5B59713B"
+        },
+        {
+          "ParameterName": "ShadowFalloffPower",
+          "ParameterValue": 2.802984,
+          "ExpressionGUID": "8B407818-4457647C-BA8786BF-DA6ADAA3"
+        },
+        {
+          "ParameterName": "ShadowPositionx",
+          "ParameterValue": -1.493056,
+          "ExpressionGUID": "5B4D6918-4699A87F-67AA8BB2-2C363DD9"
+        },
+        {
+          "ParameterName": "ShadowPositiony",
+          "ParameterValue": -0.681416,
+          "ExpressionGUID": "21AFEDC1-45302EEA-4473F79F-F282E8BF"
+        },
+        {
+          "ParameterName": "ShadowSize",
+          "ParameterValue": 2.079453,
+          "ExpressionGUID": "DE10E7CD-43B240F7-87A9888A-45369A16"
+        },
+        {
+          "ParameterName": "RoughnessClouds",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "66BC0E7A-46D310C2-AF9A6B98-2BE93567"
+        },
+        {
+          "ParameterName": "RoughnessLandHigh",
+          "ParameterValue": 1.927261,
+          "ExpressionGUID": "1CBDBCA2-48940044-F1ADFFAE-CA394934"
+        },
+        {
+          "ParameterName": "RoughnessLandLow",
+          "ParameterValue": -11.015939,
+          "ExpressionGUID": "AD2E5E23-44A61540-93E77783-17C366DF"
+        },
+        {
+          "ParameterName": "RoughnessWater",
+          "ParameterValue": 0.250245,
+          "ExpressionGUID": "00F522E5-498EF063-4B62759D-AE3C4CCF"
+        },
+        {
+          "ParameterName": "RotationSpeed",
+          "ParameterValue": 0.0005,
+          "ExpressionGUID": "13EA2F9B-44E8456C-2A317E8A-4A890293"
+        },
+        {
+          "ParameterName": "VertexOffset",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "14521F99-4755ABCB-073462BD-A2F16749"
+        },
+        {
+          "ParameterName": "NormalIntensityMacro",
+          "ParameterValue": 0.40997,
+          "ExpressionGUID": "0A97EF64-49521BC6-BED0E58C-88C268F9"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "FresnelColor",
+          "ParameterValue": {
+            "R": 0.92,
+            "G": 1.0,
+            "B": 0.973034,
+            "A": 1.0,
+            "Hex": "F6FFFC"
+          },
+          "ExpressionGUID": "FEE0D79C-4F949F85-D226CC96-4D270845"
+        },
+        {
+          "ParameterName": "BeachColor1",
+          "ParameterValue": {
+            "R": 0.465,
+            "G": 0.423183,
+            "B": 0.392925,
+            "A": 1.0,
+            "Hex": "B6AEA8"
+          },
+          "ExpressionGUID": "BB56E18B-4F450325-9F8CE784-0806B399"
+        },
+        {
+          "ParameterName": "CloudColor3",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.0,
+            "B": 0.006121,
+            "A": 1.0,
+            "Hex": "FF0012"
+          },
+          "ExpressionGUID": "F158AC61-4F2D5110-CEDF43A8-59F40323"
+        },
+        {
+          "ParameterName": "SunDirection",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "0000FF"
+          },
+          "ExpressionGUID": "AD8FDB5E-4EE18037-A560FEA6-3F090402"
+        },
+        {
+          "ParameterName": "PlanetShadowColor",
+          "ParameterValue": {
+            "R": 0.207436,
+            "G": 0.285679,
+            "B": 0.335,
+            "A": 1.0,
+            "Hex": "7E929D"
+          },
+          "ExpressionGUID": "55592D20-42F4D3E2-0DD0E5A0-224166AF"
+        },
+        {
+          "ParameterName": "Planet Ambient Color",
+          "ParameterValue": {
+            "R": 0.31,
+            "G": 0.31,
+            "B": 0.31,
+            "A": 1.0,
+            "Hex": "979797"
+          },
+          "ExpressionGUID": "8B5E78B5-46C48C2E-8A04D9B0-175B3720"
+        },
+        {
+          "ParameterName": "Water1",
+          "ParameterValue": {
+            "R": 0.105,
+            "G": 0.105,
+            "B": 0.105,
+            "A": 1.0,
+            "Hex": "5B5B5B"
+          },
+          "ExpressionGUID": "D60002A4-4863664F-1856729F-86A591AA"
+        },
+        {
+          "ParameterName": "Water2",
+          "ParameterValue": {
+            "R": 0.125454,
+            "G": 0.133707,
+            "B": 0.135,
+            "A": 1.0,
+            "Hex": "636667"
+          },
+          "ExpressionGUID": "1399FA9F-4CEE7DAF-7B8E18A6-1AF44D74"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UseCityLights",
+        "value": false,
+        "overridden": true,
+        "guid": "0C2043AD4D81FB423691E48236C4A474"
+      },
+      {
+        "name": "UseEmissiveDiffuse",
+        "value": true,
+        "overridden": true,
+        "guid": "A1B5EF1147B6C11DD4A0A8B053C6639C"
+      }
+    ],
+    "componentMasks": []
+  }
+}

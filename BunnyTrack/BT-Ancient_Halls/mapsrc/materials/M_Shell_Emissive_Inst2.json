@@ -1,0 +1,37 @@
+{
+  "name": "M_Shell_Emissive_Inst2",
+  "target": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Misc/M_Shell_Emissive_Inst2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Shell_Emissive_Inst2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Shell_Emissive'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Misc/M_Shell_Emissive"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.055,
+            "G": 1.0,
+            "B": 0.19294,
+            "A": 1.0,
+            "Hex": "42FF79"
+          },
+          "ExpressionGUID": "20FDC269-42AF1FEE-EFD94285-0325F7BF"
+        }
+      ]
+    }
+  }
+}

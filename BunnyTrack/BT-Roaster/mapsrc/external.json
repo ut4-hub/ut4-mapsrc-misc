@@ -1,0 +1,29 @@
+{
+ "packages": [
+  {"class":"Material","path":"/Engine/BasicShapes/BasicShapeMaterial"},
+  {"class":"StaticMesh","path":"/Engine/BasicShapes/Cube"},
+  {"class":"Material","path":"/Engine/EngineMaterials/WorldGridMaterial"},
+  {"class":"Material","path":"/Engine/EngineSky/M_Sky_Panning_Clouds2"},
+  {"class":"CurveFloat","path":"/Game/BT/Map/Blueprints/BP_BTMultiMover"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/BT/Map/Blueprints/BT_Triggerable"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/BT/Shared/IC_Leaderboard"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/BT/Shared/IC_PracticeMode"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/BT/Shared/IC_checkpoint"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/My_Projects/BT_Maps/BT-Roaster/BT_TriggerKeyPickup_Child"},
+  {"class":"SoundWave","path":"/Game/RestrictedAssets/Audio/Ambient/Fire/A_Fire_Small01"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Effects/M_TransparentGrey"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/Decals/M_Chill_Decal_Ornate"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Environments/Chill/ProtoType/Meshes/Statues/Chill_Deco_1_TEST"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Environments/Industrial/Foliage/SM_Ivy01"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Environments/Industrial/Foliage/SM_Ivy03"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Environments/Industrial/Foliage/SM_Ivy_BigPatch"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Environments/Materials/Blank_concrete3"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Environments/Outside/Meshes/Gate/SM_Castle_Gate_Whole_Large"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Pickups/Armor/Armor_ShieldBelt"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Pickups/Powerups/BP_Invis"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Tutorials/Materials/M_Tut_FrameIcon"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Tutorials/Materials/M_Tut_WeaponGateField"},
+  {"class":"Class","path":"/Script/CoreUObject"},
+  {"class":"Class","path":"/Script/Engine"}
+ ]
+}

@@ -1,0 +1,201 @@
+{
+  "name": "MAT_FX_CloudMaster",
+  "target": "/Game/SOLUS/Environment/FX/General/Materials/MAT_FX_CloudMaster",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/SOLUS/Environment/FX/General/Textures/TX_FX_SmokeCloud01.TX_FX_SmokeCloud01",
+    "/Game/SOLUS/General/Textures/TX_General_CloudsHQ01_D.TX_General_CloudsHQ01_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MAT_FX_CloudMaster",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_9",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "TwoSided": true,
+      "bUsedWithParticleSprites": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MAT_FX_CloudMaster:MaterialExpressionStaticSwitchParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/FX/General/Materials/MAT_FX_CloudMaster.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MAT_FX_CloudMaster:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/FX/General/Materials/MAT_FX_CloudMaster.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MAT_FX_CloudMaster:MaterialExpressionStaticSwitchParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/FX/General/Materials/MAT_FX_CloudMaster.16"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MAT_FX_CloudMaster:MaterialExpressionStaticSwitchParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/FX/General/Materials/MAT_FX_CloudMaster.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_FX_CloudMaster:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/FX/General/Materials/MAT_FX_CloudMaster.21"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_FX_CloudMaster:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/FX/General/Materials/MAT_FX_CloudMaster.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MAT_FX_CloudMaster:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/FX/General/Materials/MAT_FX_CloudMaster.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_FX_CloudMaster:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/FX/General/Materials/MAT_FX_CloudMaster.23"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MAT_FX_CloudMaster:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/FX/General/Materials/MAT_FX_CloudMaster.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MAT_FX_CloudMaster:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/FX/General/Materials/MAT_FX_CloudMaster.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_FX_CloudMaster:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/FX/General/Materials/MAT_FX_CloudMaster.6"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MAT_FX_CloudMaster:MaterialExpressionStaticSwitchParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/FX/General/Materials/MAT_FX_CloudMaster.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_FX_CloudMaster:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/FX/General/Materials/MAT_FX_CloudMaster.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_FX_CloudMaster:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/FX/General/Materials/MAT_FX_CloudMaster.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MAT_FX_CloudMaster:MaterialExpressionStaticSwitchParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/FX/General/Materials/MAT_FX_CloudMaster.19"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_FX_CloudMaster:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/FX/General/Materials/MAT_FX_CloudMaster.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_FX_CloudMaster:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/FX/General/Materials/MAT_FX_CloudMaster.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionCollectionParameter'MAT_FX_CloudMaster:MaterialExpressionCollectionParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/FX/General/Materials/MAT_FX_CloudMaster.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionCollectionParameter'MAT_FX_CloudMaster:MaterialExpressionCollectionParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/FX/General/Materials/MAT_FX_CloudMaster.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MAT_FX_CloudMaster:MaterialExpressionStaticSwitchParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/FX/General/Materials/MAT_FX_CloudMaster.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MAT_FX_CloudMaster:MaterialExpressionStaticSwitchParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/FX/General/Materials/MAT_FX_CloudMaster.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionCollectionParameter'MAT_FX_CloudMaster:MaterialExpressionCollectionParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/FX/General/Materials/MAT_FX_CloudMaster.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionCollectionParameter'MAT_FX_CloudMaster:MaterialExpressionCollectionParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/FX/General/Materials/MAT_FX_CloudMaster.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_FX_CloudMaster:MaterialExpressionMaterialFunctionCall_16'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/FX/General/Materials/MAT_FX_CloudMaster.5"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "00BA291F-4E9C70C5-9E85B892-AD48C296",
+          "Function": {
+            "ObjectName": "MaterialFunction'SolusPixelDepth'",
+            "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/FX/General/Materials/SolusPixelDepth.0"
+          }
+        }
+      ],
+      "MaterialParameterCollectionInfos": [
+        {
+          "StateId": "4F3A8036-406A4F54-17878EBD-ED54B9C8",
+          "ParameterCollection": {
+            "ObjectName": "MaterialParameterCollection'SolusMainMaterialCollection'",
+            "ObjectPath": "UnrealTournament/Content/SOLUS/General/Materials/SolusMainMaterialCollection.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F4449357-42EC2417-EBF7DEB6-8B77CA52"
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "name": "fence_77_GT",
+  "target": "/Game/a_Materials77/OLD/Fence_GT/fence_77_GT",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/a_Materials77/OLD/Fence_GT/Misc_Chainlink_2k_d.Misc_Chainlink_2k_d",
+    "/Game/a_Materials77/OLD/Fence_GT/Misc_Chainlink_2k_nY+.Misc_Chainlink_2k_nY+",
+    "/Game/a_Materials77/OLD/Fence_GT/Misc_Chainlink_2k_s.Misc_Chainlink_2k_s",
+    "/Game/a_Materials77/OLD/Fence_GT/Misc_Chainlink_2k_t.Misc_Chainlink_2k_t"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "fence_77_GT",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_8",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 176,
+      "EditorY": -48,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'fence_77_GT:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/a_Materials77/OLD/Fence_GT/fence_77_GT.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'fence_77_GT:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/a_Materials77/OLD/Fence_GT/fence_77_GT.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'fence_77_GT:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/a_Materials77/OLD/Fence_GT/fence_77_GT.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'fence_77_GT:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/a_Materials77/OLD/Fence_GT/fence_77_GT.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'fence_77_GT:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/a_Materials77/OLD/Fence_GT/fence_77_GT.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'fence_77_GT:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/a_Materials77/OLD/Fence_GT/fence_77_GT.3"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'fence_77_GT:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/a_Materials77/OLD/Fence_GT/fence_77_GT.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "C9BCF9F5-45BDB480-39A59EB6-B8A33FAE",
+          "Function": {
+            "ObjectName": "MaterialFunction'RotateVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Vectors/RotateVector"
+          }
+        }
+      ],
+      "StateId": "8FD39B0C-4E5A180F-8861F185-09D6188D"
+    }
+  }
+}

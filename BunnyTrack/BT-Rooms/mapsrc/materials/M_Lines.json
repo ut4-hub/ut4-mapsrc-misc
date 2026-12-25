@@ -1,0 +1,108 @@
+{
+  "name": "M_Lines",
+  "target": "/Game/timiimit/Materials/M_Lines",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Lines",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Lines:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/timiimit/Materials/M_Lines.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Lines:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/timiimit/Materials/M_Lines.10"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Lines:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/timiimit/Materials/M_Lines.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Lines:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/timiimit/Materials/M_Lines.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Lines:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/timiimit/Materials/M_Lines.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Lines:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/timiimit/Materials/M_Lines.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Lines:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/timiimit/Materials/M_Lines.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Lines:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/timiimit/Materials/M_Lines.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Lines:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/timiimit/Materials/M_Lines.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Lines:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/timiimit/Materials/M_Lines.3"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "BD4BE565-46D18FFF-10592BBC-7C9E8CE3"
+    }
+  }
+}

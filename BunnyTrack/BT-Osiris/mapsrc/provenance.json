@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Hyp3-R",
+ "counts": {
+  "actors": 153,
+  "bundle_files": 328,
+  "exports": 2671,
+  "external_packages": 11,
+  "materials": 8
+ },
+ "exported_utc": "2026-12-25T04:57:57Z",
+ "map": "BT-Osiris",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "c37dd46f5a21b43de34d5b06ae14bff1",
+  "name": "BT-Osiris-WindowsNoEditor.pak",
+  "sha256": "0d066806b414360752b888b595457d86804de01300f2922691e9d26b584e6f67"
+ },
+ "source_url": "https://utcustomcontent.com/version/2655/file",
+ "title": "BT-Osiris",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

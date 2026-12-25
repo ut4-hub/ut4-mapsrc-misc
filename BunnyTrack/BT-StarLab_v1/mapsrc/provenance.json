@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BT Dev Team",
+ "counts": {
+  "actors": 145,
+  "bundle_files": 158,
+  "exports": 985,
+  "external_packages": 24,
+  "materials": 25
+ },
+ "exported_utc": "2026-12-25T05:16:46Z",
+ "map": "BT-StarLab_v1",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "82a936d5d129c0044c9cb8dc06ffc92f",
+  "name": "BT-StarLab_v1-WindowsNoEditor.pak",
+  "sha256": "8cb52b09960ca13dea84e73e193e94ad2aabf51005494d8942a267334394a243"
+ },
+ "source_url": "https://utcustomcontent.com/version/4009/file",
+ "title": "BT StarLab",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

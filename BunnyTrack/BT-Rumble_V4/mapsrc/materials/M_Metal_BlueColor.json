@@ -1,0 +1,85 @@
+{
+  "name": "M_Metal_BlueColor",
+  "target": "/Game/RestrictedAssets/Environments/FacingWorlds/Materials/M_Metal_BlueColor",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/FacingWorlds/Textures/T_Facefloor1_D.T_Facefloor1_D",
+    "/Game/RestrictedAssets/Environments/FacingWorlds/Textures/T_FaceWall01_N.T_FaceWall01_N",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Cream_Painted_Metal_N.T_Cream_Painted_Metal_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Metal_BlueColor",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Concrete_RK_Color_MASTER'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/M_Concrete_RK_Color_MASTER.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Metal",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "045C2339-486BE5A3-19A470AA-5A22EA6F"
+        },
+        {
+          "ParameterName": "RoughnessMAX",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "6B815ED7-4F272710-9B284C88-588F3783"
+        },
+        {
+          "ParameterName": "RoughnessMIN",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "D55B767D-44B6983D-30222CBA-028DA30E"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Facefloor1_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/FacingWorlds/Textures/T_Facefloor1_D.0"
+          },
+          "ExpressionGUID": "5E1BC8B5-4AB38763-404CBDA5-E6F0B9A0"
+        },
+        {
+          "ParameterName": "Main Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Cream_Painted_Metal_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Cream_Painted_Metal_N"
+          },
+          "ExpressionGUID": "F928748F-4BA77AB5-AD2E75A3-CD612957"
+        },
+        {
+          "ParameterName": "Main_Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_FaceWall01_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/FacingWorlds/Textures/T_FaceWall01_N.0"
+          },
+          "ExpressionGUID": "6A361C1D-4BF605B0-741FFE90-8BB7D5B7"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint Color",
+          "ParameterValue": {
+            "R": 0.164049,
+            "G": 0.293117,
+            "B": 0.425,
+            "A": 1.0,
+            "Hex": "7193AF"
+          },
+          "ExpressionGUID": "12196849-4257F6B8-CBCF9496-BE80F4C5"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "M_Ivy_MASTER_Inst",
+  "target": "/Game/My_Projects/BT_Maps/BT-Roaster/Mats/M_Ivy_MASTER_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Ivy_MASTER_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Ivy_MASTER'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Foliage/M_Ivy_MASTER"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "SpecularMax",
+          "ParameterValue": 0.036529,
+          "ExpressionGUID": "E5E29E82-4EB9D01D-5B2B358B-840BDB1D"
+        },
+        {
+          "ParameterName": "SpecularMIn",
+          "ParameterValue": 0.185526,
+          "ExpressionGUID": "BEC17D93-43C57811-3257E7A5-0577247A"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

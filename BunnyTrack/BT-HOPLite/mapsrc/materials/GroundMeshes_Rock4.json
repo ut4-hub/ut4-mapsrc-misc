@@ -1,0 +1,53 @@
+{
+  "name": "GroundMeshes_Rock4",
+  "target": "/Game/BT/GroundMeshes_Rock4",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Anton/Rock_01_N.Rock_01_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "GroundMeshes_Rock4",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Dirt'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Dirt"
+      },
+      "Parent": {
+        "ObjectName": "Material'GroundMeshes'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/Anton/GroundMeshes"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "N",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Rock_01_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Anton/Rock_01_N"
+          },
+          "ExpressionGUID": "6AA7236E-4CC6E976-573194AD-D2FE9226"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "TopColor",
+          "ParameterValue": {
+            "R": 0.425,
+            "G": 0.294022,
+            "B": 0.193349,
+            "A": 1.0,
+            "Hex": "AF947A"
+          },
+          "ExpressionGUID": "ADE7D777-4979615A-98F4F3BD-DA1D3B5B"
+        }
+      ]
+    }
+  }
+}

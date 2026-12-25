@@ -1,0 +1,37 @@
+{
+  "name": "Decal_RustyGrimeStreaks_Mat_Inst",
+  "target": "/Game/Maps/BT-Indus/Dressing/Decals/Decal_RustyGrimeStreaks_Mat_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Decal_RustyGrimeStreaks_Mat_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Decal_GreenGrimeStreaks_Mat'",
+        "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/Decals/Decal_GreenGrimeStreaks_Mat.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.2167,
+            "G": 0.2134,
+            "B": 0.22,
+            "A": 1.0,
+            "Hex": "807F81"
+          },
+          "ExpressionGUID": "F951F351-469834EF-4F2285BF-4AD45D1D"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "name": "M_Crystal_CouilleNoire",
+  "target": "/Game/Maps/BT-CouilleNoire/M_Crystal_CouilleNoire",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Crystal_CouilleNoire",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Crystal'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/Crystal/M_Crystal"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "LerpHi",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "90E5A147-4D4610B4-358396AF-F2E15F04"
+        },
+        {
+          "ParameterName": "LerpLow",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "37877497-42F37A35-6743BEA1-A3787DF6"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.100625,
+            "G": 0.805,
+            "B": 0.100625,
+            "A": 1.0,
+            "Hex": "59E859"
+          },
+          "ExpressionGUID": "9DD990CC-4BFD616B-A031A4B3-5E718521"
+        },
+        {
+          "ParameterName": "ss1",
+          "ParameterValue": {
+            "R": 0.661487,
+            "G": 1.0,
+            "B": 0.482825,
+            "A": 1.0,
+            "Hex": "D5FFB9"
+          },
+          "ExpressionGUID": "91329D50-49559BBD-294393A1-96F076EC"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+ "file": "BT-Rumble_V4.mapsrc-bundle.tar.gz",
+ "files": 639,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:b5557ed39534c3d02ba7539d5ba40812c9ad995a51ce5e49703aaab2231d33d6",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:bt-rumble_v4-v1"
+ },
+ "sha256": "7bf3e5706059dbd0219d42668ab41855ab4769b6943ade447670e3fd8aa62b5a",
+ "size": 121363991
+}

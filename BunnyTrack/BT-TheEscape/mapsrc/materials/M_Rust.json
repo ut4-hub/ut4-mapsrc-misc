@@ -1,0 +1,125 @@
+{
+  "name": "M_Rust",
+  "target": "/Game/MyContent/Materials/M_Rust",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Rust",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_CaveWall'",
+        "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_CaveWall.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Fade Distance",
+          "ParameterValue": 3000.0,
+          "ExpressionGUID": "A6E3A7E4-4DCBB5F5-3B3FA0A5-23CD4011"
+        },
+        {
+          "ParameterName": "Far Tesselation",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "185E8799-47299E6E-7084929A-768706C3"
+        },
+        {
+          "ParameterName": "Max Detail Height",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "8C844773-4E0723E8-70CA709F-A13537A2"
+        },
+        {
+          "ParameterName": "Max Height",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "C024279C-4234A614-465298A4-9C819F77"
+        },
+        {
+          "ParameterName": "Min Detail Height",
+          "ParameterValue": -1.0,
+          "ExpressionGUID": "C12B8BB5-4E55CB69-4470868A-764A0FD0"
+        },
+        {
+          "ParameterName": "Min Height",
+          "ParameterValue": -1.0,
+          "ExpressionGUID": "9AE1E077-46FEE016-02968082-C31C0294"
+        },
+        {
+          "ParameterName": "Near Tesselation",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "A0FC6E22-4998FFA1-36312EBE-A55A87AF"
+        },
+        {
+          "ParameterName": "Detail Opacity",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "48AE067F-4BADDE46-B292D4B9-932007C7"
+        },
+        {
+          "ParameterName": "Detail Scale",
+          "ParameterValue": 0.879816,
+          "ExpressionGUID": "F825EE67-4F77845D-7C17D194-0DEF18DD"
+        },
+        {
+          "ParameterName": "Minimum Roughness",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "8764B058-41A11516-04A41283-A6D4D9BC"
+        },
+        {
+          "ParameterName": "Scale",
+          "ParameterValue": 0.01,
+          "ExpressionGUID": "E93BD903-4C37718B-072114B8-B805016A"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color00",
+          "ParameterValue": {
+            "R": 0.355,
+            "G": 0.09264528,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "A15600"
+          },
+          "ExpressionGUID": "FD2C52AA-4A13D5FF-5100DE99-889B465A"
+        },
+        {
+          "ParameterName": "Color01",
+          "ParameterValue": {
+            "R": 0.54,
+            "G": 0.1528079,
+            "B": 0.03610541,
+            "A": 1.0,
+            "Hex": "C26D35"
+          },
+          "ExpressionGUID": "584EA8DB-48252F10-110C4EB1-60D47B6E"
+        },
+        {
+          "ParameterName": "Color10",
+          "ParameterValue": {
+            "R": 0.11,
+            "G": 0.11,
+            "B": 0.11,
+            "A": 1.0,
+            "Hex": "5D5D5D"
+          },
+          "ExpressionGUID": "E208C8DB-490DD75C-8FFF81B5-08C2ADEE"
+        },
+        {
+          "ParameterName": "Color11",
+          "ParameterValue": {
+            "R": 0.165,
+            "G": 0.11808931,
+            "B": 0.10395,
+            "A": 1.0,
+            "Hex": "71605B"
+          },
+          "ExpressionGUID": "2B17B10E-49092FD0-B3A57495-C28B961E"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "name": "concrete_svgconcreteblocksdirty",
+  "target": "/Game/Maps/BT-Indus/Materials/concrete_svgconcreteblocksdirty",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/BT-Indus/Textures/concrete_svgconcreteblocksdirty_1k_alb.concrete_svgconcreteblocksdirty_1k_alb",
+    "/Game/Maps/BT-Indus/Textures/concrete_svgconcreteblocksdirty_1k_ao.concrete_svgconcreteblocksdirty_1k_ao",
+    "/Game/Maps/BT-Indus/Textures/concrete_svgconcreteblocksdirty_1k_h.concrete_svgconcreteblocksdirty_1k_h",
+    "/Game/Maps/BT-Indus/Textures/concrete_svgconcreteblocksdirty_1k_n.concrete_svgconcreteblocksdirty_1k_n"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "concrete_svgconcreteblocksdirty",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'IndusMasterMaterial'",
+        "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/IndusMasterMaterial.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Parallax Power",
+          "ParameterValue": 0.01,
+          "ExpressionGUID": "7847C701-437B859E-2B2E1FA7-A576161D"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'concrete_svgconcreteblocksdirty_1k_alb'",
+            "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Textures/concrete_svgconcreteblocksdirty_1k_alb.0"
+          },
+          "ExpressionGUID": "C1E6D44F-46768F09-DBB29D82-C7B199C6"
+        },
+        {
+          "ParameterName": "AmbientOcclusion_Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'concrete_svgconcreteblocksdirty_1k_ao'",
+            "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Textures/concrete_svgconcreteblocksdirty_1k_ao.0"
+          },
+          "ExpressionGUID": "688E2F12-4A770EE3-936358AB-F131F988"
+        },
+        {
+          "ParameterName": "Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'concrete_svgconcreteblocksdirty_1k_n'",
+            "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Textures/concrete_svgconcreteblocksdirty_1k_n.0"
+          },
+          "ExpressionGUID": "EE7DCDFB-40B227FA-AD1A059E-CF24DA43"
+        },
+        {
+          "ParameterName": "Height Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'concrete_svgconcreteblocksdirty_1k_h'",
+            "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Textures/concrete_svgconcreteblocksdirty_1k_h.0"
+          },
+          "ExpressionGUID": "EBA75145-44B262D2-A97164AC-7F7C8038"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Ambient Occlusion On",
+        "value": true,
+        "overridden": true,
+        "guid": "78C83E8F44737E9C8AC127BA8F36DA49"
+      }
+    ],
+    "componentMasks": []
+  }
+}

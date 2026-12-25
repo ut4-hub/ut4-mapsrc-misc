@@ -1,0 +1,143 @@
+{
+  "name": "M_Forcefield_AirRace",
+  "target": "/Game/Maps/BT-Airrace/M_Forcefield_AirRace",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/T_Gem_M.T_Gem_M",
+    "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_ShockRifle/Textures/T_Caustics_2.T_Caustics_2",
+    "/Game/RestrictedAssets/Weapons/Weapon_Base_Effects/Textures/T_stripes_01.T_stripes_01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Forcefield_AirRace",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Energy'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Energy"
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "EditorX": -592,
+      "EditorY": 128,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Forcefield_AirRace:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Airrace/M_Forcefield_AirRace.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Forcefield_AirRace:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Airrace/M_Forcefield_AirRace.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Forcefield_AirRace:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Airrace/M_Forcefield_AirRace.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Forcefield_AirRace:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Airrace/M_Forcefield_AirRace.8"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Forcefield_AirRace:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Airrace/M_Forcefield_AirRace.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Forcefield_AirRace:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Airrace/M_Forcefield_AirRace.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Forcefield_AirRace:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Airrace/M_Forcefield_AirRace.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Forcefield_AirRace:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Airrace/M_Forcefield_AirRace.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Forcefield_AirRace:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Airrace/M_Forcefield_AirRace.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "27042758-4D037C38-6A8326BA-756B6AEF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MultiplyAdd'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/MultiplyAdd"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F910400B-4AD52487-9BF978AC-966FE6CE"
+    }
+  }
+}

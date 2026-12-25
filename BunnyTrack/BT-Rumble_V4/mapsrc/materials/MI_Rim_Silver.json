@@ -1,0 +1,67 @@
+{
+  "name": "MI_Rim_Silver",
+  "target": "/Game/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Rim/MI_Rim_Silver",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Rim_Silver",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Rim'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Rim/M_Rim.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Dirt Scale",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "AD7398C7-4B29C8DA-8D299D8B-06245202"
+        },
+        {
+          "ParameterName": "Dirt (Min)",
+          "ParameterValue": 0.342202,
+          "ExpressionGUID": "D90B9415-4311B3D0-DE40C9A4-4A96B569"
+        },
+        {
+          "ParameterName": "Metal (Max)",
+          "ParameterValue": 0.275926,
+          "ExpressionGUID": "04B5875C-424BB7E8-5C8505B3-E8E6D625"
+        },
+        {
+          "ParameterName": "Roughness Overall",
+          "ParameterValue": 1.245481,
+          "ExpressionGUID": "BAE12B96-42EE4D4D-466DCAA7-074B19F1"
+        },
+        {
+          "ParameterName": "Metallic",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "B21E18C9-4D6CC174-0AB6A6AD-9D371158"
+        },
+        {
+          "ParameterName": "Specular",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "87BCFE45-45C9C930-28A828B8-B2D017A6"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Base Color",
+          "ParameterValue": {
+            "R": 0.921582,
+            "G": 0.921582,
+            "B": 0.938686,
+            "A": 1.0,
+            "Hex": "F6F6F8"
+          },
+          "ExpressionGUID": "DDE94FF6-434E046B-63F0ACA6-C2A47A76"
+        }
+      ]
+    }
+  }
+}

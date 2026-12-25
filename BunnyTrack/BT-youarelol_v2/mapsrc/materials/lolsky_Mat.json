@@ -1,0 +1,42 @@
+{
+  "name": "lolsky_Mat",
+  "target": "/Game/Maps/BT-youarelol/lolsky_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/BT-youarelol/lolsky.lolsky"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "lolsky_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'lolsky_Mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-youarelol/lolsky_Mat.1"
+        }
+      ],
+      "StateId": "7A3E87E6-49442098-6524E6BC-34C525DB"
+    }
+  }
+}

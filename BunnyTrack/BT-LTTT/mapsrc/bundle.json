@@ -1,0 +1,13 @@
+{
+ "file": "BT-LTTT.mapsrc-bundle.tar.gz",
+ "files": 177,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:3d02cf9eca9319b16cf51ccffdf4778e4d6d19cd49b072d456f9bbae599b40f8",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:bt-lttt-v1"
+ },
+ "sha256": "80e064a518ffb22fd6f7d3e02dc03378fd4fa7bc6b9269e5f0c070b7a68b7c25",
+ "size": 60232849
+}

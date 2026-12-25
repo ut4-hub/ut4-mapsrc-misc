@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Sebastien_Klof",
+ "counts": {
+  "actors": 218,
+  "bundle_files": 319,
+  "exports": 2630,
+  "external_packages": 31,
+  "materials": 10
+ },
+ "exported_utc": "2026-12-25T04:58:21Z",
+ "map": "BT-Training_Grounds",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "42b4aae8dadfa087a3232d5ae739a1bf",
+  "name": "BT-Training_Grounds-WindowsNoEditor.pak",
+  "sha256": "9196b38ab94ab7b034c0c598640ef6ee6695511c24bd4e6cda6325f9b5b6cd67"
+ },
+ "source_url": "https://utcustomcontent.com/version/4097/file",
+ "title": null,
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "blitz": {
+  "delivery_points": [],
+  "door_links": [],
+  "flag_spawners": [],
+  "rally_points": [],
+  "team_doors": []
+ },
+ "cameras": [],
+ "class_counts": {
+  "AtmosphericFog": 1,
+  "BP_BTCheckPoint_C": 14,
+  "BP_BTGate_C": 2,
+  "BP_BTKillZone_C": 6,
+  "BP_BTLeaderBoard_C": 1,
+  "BP_Sky_Sphere_C": 1,
+  "BT_KillZone2_C": 1,
+  "BaseJumpPad_C": 1,
+  "BlockingVolume": 4,
+  "DirectionalLight": 1,
+  "ExponentialHeightFog": 1,
+  "InstancedFoliageActor": 1,
+  "LightmassImportanceVolume": 1,
+  "PlayerStart": 20,
+  "PointLight": 17,
+  "StaticMeshActor": 1,
+  "UTWorldSettings": 1
+ },
+ "fog_sky": [
+  "AtmosphericFog_1",
+  "SkySphere_2",
+  "ExponentialHeightFog_1"
+ ],
+ "jump_pads_lifts": [
+  "BaseJumpPad_748"
+ ],
+ "lights": [
+  "LightSource",
+  "PointLight10",
+  "PointLight11",
+  "PointLight12",
+  "PointLight13",
+  "PointLight14",
+  "PointLight15",
+  "PointLight16",
+  "PointLight17",
+  "PointLight18",
+  "PointLight2",
+  "PointLight3",
+  "PointLight4",
+  "PointLight5",
+  "PointLight6",
+  "PointLight7",
+  "PointLight8",
+  "PointLight9"
+ ],
+ "pickups": [],
+ "player_starts": [
+  "PlayerStart10",
+  "PlayerStart11",
+  "PlayerStart12",
+  "PlayerStart13",
+  "PlayerStart14",
+  "PlayerStart15",
+  "PlayerStart16",
+  "PlayerStart17",
+  "PlayerStart18",
+  "PlayerStart19",
+  "PlayerStart20",
+  "PlayerStart21",
+  "PlayerStart22",
+  "PlayerStart23",
+  "PlayerStart24",
+  "PlayerStart6",
+  "PlayerStart7",
+  "PlayerStart8",
+  "PlayerStart9",
+  "PlayerStart_5"
+ ],
+ "post_process": [],
+ "reflection_captures": [],
+ "static_mesh_actors": 1,
+ "volumes": [
+  "BlockingVolume2",
+  "BlockingVolume3_4",
+  "BlockingVolume4_11",
+  "BlockingVolume_2",
+  "LightmassImportanceVolume_1"
+ ]
+}

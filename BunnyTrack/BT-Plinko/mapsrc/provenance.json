@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "ransom",
+ "counts": {
+  "actors": 217,
+  "bundle_files": 102,
+  "exports": 627,
+  "external_packages": 15,
+  "materials": 8
+ },
+ "exported_utc": "2026-12-25T04:58:01Z",
+ "map": "BT-Plinko",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "08fcf031b9e3d97a80e24d73255b647b",
+  "name": "BT-Plinko-WindowsNoEditor.pak",
+  "sha256": "d6ad3aa5b90fe1c4dc3b8e6b53ad6fc146f233b01aec869a367e070724c1f1e9"
+ },
+ "source_url": "https://utcustomcontent.com/version/1056/file",
+ "title": "BT-Plinko",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

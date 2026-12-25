@@ -1,0 +1,24 @@
+{
+ "packages": [
+  {"class":"Material","path":"/Engine/EngineMaterials/WorldGridMaterial"},
+  {"class":"Material","path":"/Engine/EngineSky/M_Sky_Panning_Clouds2"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/BT/Gamemode/BT_Game"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/BT/Shared/IC_Leaderboard"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/BT/Shared/IC_PracticeMode"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/BT/Shared/IC_checkpoint"},
+  {"class":"CurveFloat","path":"/Game/RestrictedAssets/Blueprints/JumpPad/BaseJumpPad"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Blueprints/JumpPad/JumpPadMat"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Blueprints/JumpPad/M_JumpPad_Cone"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Environments/Liandri/Meshes/Drill/drill"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Environments/Outside/Materials/Stone/MI_Castle_Bridge_Stone_03_Darker"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Environments/Outside/Meshes/Background/FrozenWaterfall/SM_WFrozen_01"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Environments/ShellResources/Materials/Misc/M_Shell_Glass_E"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Environments/ShellResources/Materials/WallRun/MI_WR_Glass_01"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Tutorials/Materials/M_Tut_Environment_Floor"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Tutorials/Materials/M_Tut_Environment_Floor_B"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Tutorials/Materials/M_Tut_Environment_Wall_C"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Tutorials/Materials/M_Tut_FrameIcon"},
+  {"class":"Class","path":"/Script/CoreUObject"},
+  {"class":"Class","path":"/Script/Engine"}
+ ]
+}

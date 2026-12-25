@@ -1,0 +1,64 @@
+{
+  "name": "T_Concrete_Wall_09_Mat",
+  "target": "/Game/RestrictedAssets/Environments/Textures/Concrete/T_Concrete_Wall_09_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Textures/Concrete/T_Concrete_Wall_09_D.T_Concrete_Wall_09_D",
+    "/Game/RestrictedAssets/Environments/Textures/Concrete/T_Concrete_Wall_09_N.T_Concrete_Wall_09_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "T_Concrete_Wall_09_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'T_Concrete_Wall_09_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Concrete/T_Concrete_Wall_09_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'T_Concrete_Wall_09_Mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Concrete/T_Concrete_Wall_09_Mat.2"
+        }
+      ],
+      "StateId": "7F71F2B9-426E7FF7-596D5D91-B74CC6A3"
+    }
+  }
+}

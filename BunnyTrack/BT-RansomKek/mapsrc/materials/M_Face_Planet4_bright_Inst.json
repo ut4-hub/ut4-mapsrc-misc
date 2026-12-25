@@ -1,0 +1,58 @@
+{
+  "name": "M_Face_Planet4_bright_Inst",
+  "target": "/Game/RestrictedAssets/Environments/FacingWorlds/Skies/Materials/M_Face_Planet4_bright_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Face_Planet4_bright_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_Face_Planet4'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/FacingWorlds/Skies/Materials/M_Face_Planet4.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "FesnelBrightness",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "634BA796-4A5DB136-B17C6C99-D341121A"
+        },
+        {
+          "ParameterName": "FesnelExponent",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "162E4533-424485A8-72E75AA1-177ABFF5"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UseCityLights",
+        "value": false,
+        "overridden": true,
+        "guid": "0C2043AD4D81FB423691E48236C4A474"
+      },
+      {
+        "name": "UseEntireHeihtforVetexoffset",
+        "value": true,
+        "overridden": true,
+        "guid": "70D2CCD245636A22C099128097C18CDB"
+      },
+      {
+        "name": "UseEmissiveDiffuse",
+        "value": true,
+        "overridden": true,
+        "guid": "A1B5EF1147B6C11DD4A0A8B053C6639C"
+      }
+    ],
+    "componentMasks": []
+  }
+}

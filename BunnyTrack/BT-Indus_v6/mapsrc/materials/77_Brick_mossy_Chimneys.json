@@ -1,0 +1,34 @@
+{
+  "name": "77_Brick_mossy_Chimneys",
+  "target": "/Game/a_Materials77/OLD/Brick_mossy/77_Brick_mossy_Chimneys",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "77_Brick_mossy_Chimneys",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'77_Brick_mossy'",
+        "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Dressing/Brick_mossy/77_Brick_mossy.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "U_tiling",
+          "ParameterValue": 8.0,
+          "ExpressionGUID": "6F70EF54-4136237A-76E0D785-63292C48"
+        },
+        {
+          "ParameterName": "V_tiling",
+          "ParameterValue": 8.0,
+          "ExpressionGUID": "06CD6D38-43A22649-D6BAA490-050B7C69"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

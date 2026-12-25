@@ -1,0 +1,72 @@
+{
+ "blitz": {
+  "delivery_points": [],
+  "door_links": [],
+  "flag_spawners": [],
+  "rally_points": [],
+  "team_doors": []
+ },
+ "cameras": [
+  "CameraActor_0",
+  "UTSpectatorCamera_1"
+ ],
+ "class_counts": {
+  "BP_BTCheckPoint_C": 3,
+  "BP_BTGate_C": 2,
+  "BP_BTLeaderBoard_C": 1,
+  "BP_Sky_Sphere_C": 1,
+  "BlockingVolume": 14,
+  "CameraActor": 1,
+  "DirectionalLight": 1,
+  "InstancedFoliageActor": 1,
+  "LandscapeGizmoActiveActor": 1,
+  "LightmassImportanceVolume": 1,
+  "PlayerStart": 1,
+  "PointLight": 6,
+  "SkyLight": 1,
+  "StaticMeshActor": 1,
+  "UTPainVolume": 2,
+  "UTSpectatorCamera": 1,
+  "UTWorldSettings": 1
+ },
+ "fog_sky": [
+  "BP_Sky_Sphere_116"
+ ],
+ "jump_pads_lifts": [],
+ "lights": [
+  "LightSource",
+  "PointLight2",
+  "PointLight3",
+  "PointLight4",
+  "PointLight5",
+  "PointLight6",
+  "PointLight7",
+  "SkyLight_1"
+ ],
+ "pickups": [],
+ "player_starts": [
+  "PlayerStart"
+ ],
+ "post_process": [],
+ "reflection_captures": [],
+ "static_mesh_actors": 1,
+ "volumes": [
+  "BlockingVolume10",
+  "BlockingVolume11",
+  "BlockingVolume12_5",
+  "BlockingVolume13",
+  "BlockingVolume14",
+  "BlockingVolume2",
+  "BlockingVolume3",
+  "BlockingVolume4_7",
+  "BlockingVolume5_13",
+  "BlockingVolume6",
+  "BlockingVolume7",
+  "BlockingVolume8",
+  "BlockingVolume9",
+  "BlockingVolume_1",
+  "LightmassImportanceVolume_1",
+  "UTPainVolume2",
+  "UTPainVolume_1"
+ ]
+}

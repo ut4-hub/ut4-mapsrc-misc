@@ -1,0 +1,203 @@
+{
+  "name": "M_AsteroidsTiling",
+  "target": "/Game/RestrictedAssets/Environments/Space/Materials/M_AsteroidsTiling",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Space/Textures/T_AsteriodTiling_M.T_AsteriodTiling_M",
+    "/Game/RestrictedAssets/Environments/Space/Textures/T_AsteriodTiling_M2.T_AsteriodTiling_M2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_AsteroidsTiling",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_37",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_40",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_21",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "TwoSided": true,
+      "TranslucencyLightingMode": "TLM_Surface",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AsteroidsTiling:MaterialExpressionScalarParameter_37'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Space/Materials/M_AsteroidsTiling.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_AsteroidsTiling:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Space/Materials/M_AsteroidsTiling.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_AsteroidsTiling:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Space/Materials/M_AsteroidsTiling.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_AsteroidsTiling:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Space/Materials/M_AsteroidsTiling.10"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_AsteroidsTiling:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Space/Materials/M_AsteroidsTiling.12"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AsteroidsTiling:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Space/Materials/M_AsteroidsTiling.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AsteroidsTiling:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Space/Materials/M_AsteroidsTiling.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AsteroidsTiling:MaterialExpressionScalarParameter_34'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Space/Materials/M_AsteroidsTiling.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_AsteroidsTiling:MaterialExpressionVectorParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Space/Materials/M_AsteroidsTiling.15"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AsteroidsTiling:MaterialExpressionScalarParameter_44'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Space/Materials/M_AsteroidsTiling.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AsteroidsTiling:MaterialExpressionScalarParameter_45'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Space/Materials/M_AsteroidsTiling.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_AsteroidsTiling:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Space/Materials/M_AsteroidsTiling.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AsteroidsTiling:MaterialExpressionScalarParameter_35'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Space/Materials/M_AsteroidsTiling.3"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AsteroidsTiling:MaterialExpressionScalarParameter_40'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Space/Materials/M_AsteroidsTiling.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AsteroidsTiling:MaterialExpressionScalarParameter_41'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Space/Materials/M_AsteroidsTiling.6"
+        },
+        null
+      ],
+      "StateId": "6116E7A4-415FA681-7850E2B6-09BFA747"
+    }
+  }
+}

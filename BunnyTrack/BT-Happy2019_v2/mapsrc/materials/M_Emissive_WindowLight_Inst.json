@@ -1,0 +1,37 @@
+{
+  "name": "M_Emissive_WindowLight_Inst",
+  "target": "/Game/Maps/BT-2019/M_Emissive_WindowLight_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Emissive_WindowLight_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_Emissive_WindowLight'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/RK/M_Emissive_WindowLight"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Emissive Color",
+          "ParameterValue": {
+            "R": 7.0,
+            "G": 0.1,
+            "B": 0.03,
+            "A": 1.0,
+            "Hex": "FF5930"
+          },
+          "ExpressionGUID": "0294BC2C-481E5D83-856463BD-AB1FF08B"
+        }
+      ]
+    }
+  }
+}

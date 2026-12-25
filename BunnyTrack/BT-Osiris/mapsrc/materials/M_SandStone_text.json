@@ -1,0 +1,106 @@
+{
+  "name": "M_SandStone_text",
+  "target": "/Game/My_Projects/Maps/BT/BT_Osiris/Mats/M_SandStone_text",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/My_Projects/Maps/BT/BT_Osiris/Mats/hieroglyphs-wallpapers-28630-1214157.hieroglyphs-wallpapers-28630-1214157",
+    "/Game/My_Projects/Maps/BT/BT_Osiris/Mats/NormalMap.NormalMap",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleWall/T_Plaster_01_A.T_Plaster_01_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleWall/T_Plaster_01_N.T_Plaster_01_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_SandStone_text",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_7"
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "EditorX": 736,
+      "EditorY": 32,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_SandStone_text:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/My_Projects/Maps/BT/BT_Osiris/Mats/M_SandStone_text.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_SandStone_text:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/My_Projects/Maps/BT/BT_Osiris/Mats/M_SandStone_text.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_SandStone_text:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/My_Projects/Maps/BT/BT_Osiris/Mats/M_SandStone_text.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_SandStone_text:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/My_Projects/Maps/BT/BT_Osiris/Mats/M_SandStone_text.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_SandStone_text:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/My_Projects/Maps/BT/BT_Osiris/Mats/M_SandStone_text.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_SandStone_text:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/My_Projects/Maps/BT/BT_Osiris/Mats/M_SandStone_text.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_SandStone_text:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/My_Projects/Maps/BT/BT_Osiris/Mats/M_SandStone_text.6"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "251F769F-4936D45E-5F61EEB2-9FEEEA71",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_WorldHeight'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Tuba/Materials/MF/MF_WorldHeight"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "851FA14D-47A8E737-EB00C5AB-B7F7AC9E"
+    }
+  }
+}

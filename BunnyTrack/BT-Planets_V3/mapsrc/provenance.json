@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "thinking",
+ "counts": {
+  "actors": 189,
+  "bundle_files": 231,
+  "exports": 555,
+  "external_packages": 20,
+  "materials": 32
+ },
+ "exported_utc": "2026-12-25T05:16:29Z",
+ "map": "BT-Planets_V3",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "8d78f01262055829dc96bc4337d799e7",
+  "name": "BT-Planets_V3-WindowsNoEditor.pak",
+  "sha256": "e86797558ff279c8e83316a3ce95d3a312fb2555c128a797248a6611606117cd"
+ },
+ "source_url": "https://utcustomcontent.com/version/955/file",
+ "title": "BT-Planets_V3",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

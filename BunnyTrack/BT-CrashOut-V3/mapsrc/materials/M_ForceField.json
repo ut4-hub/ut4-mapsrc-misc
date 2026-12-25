@@ -1,0 +1,172 @@
+{
+  "name": "M_ForceField",
+  "target": "/Game/BT/Map/Material/M_ForceField",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/T_Gem_M.T_Gem_M",
+    "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_ShockRifle/Textures/T_Caustics_2.T_Caustics_2",
+    "/Game/RestrictedAssets/Weapons/Weapon_Base_Effects/Textures/T_stripes_01.T_stripes_01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_ForceField",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Energy'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Energy"
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "EditorX": -1248,
+      "EditorY": -128,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ForceField:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_ForceField.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_ForceField:MaterialExpressionVectorParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_ForceField.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_ForceField:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_ForceField.13"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ForceField:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_ForceField.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_ForceField:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_ForceField.11"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ForceField:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_ForceField.9"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ForceField:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_ForceField.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_ForceField:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_ForceField.12"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ForceField:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_ForceField.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ForceField:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_ForceField.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ForceField:MaterialExpressionScalarParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_ForceField.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_ForceField:MaterialExpressionVectorParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_ForceField.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_ForceField:MaterialExpressionVectorParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_ForceField.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_ForceField:MaterialExpressionVectorParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_ForceField.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ForceField:MaterialExpressionScalarParameter_31'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_ForceField.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ForceField:MaterialExpressionScalarParameter_32'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_ForceField.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ForceField:MaterialExpressionScalarParameter_33'",
+          "ObjectPath": "UnrealTournament/Content/BT/Map/Material/M_ForceField.7"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "0B5D661E-4E027C6E-96088CA3-77590BAF"
+    }
+  }
+}

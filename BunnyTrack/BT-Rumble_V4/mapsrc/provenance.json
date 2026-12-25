@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "thinking",
+ "counts": {
+  "actors": 2298,
+  "bundle_files": 639,
+  "exports": 6276,
+  "external_packages": 61,
+  "materials": 62
+ },
+ "exported_utc": "2026-12-25T05:16:44Z",
+ "map": "BT-Rumble_V4",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "45a39876543422a04b2047d97631ba49",
+  "name": "BT-Rumble_V4-WindowsNoEditor.pak",
+  "sha256": "46d365c02d52a27c4f0621f78f78f9ca22d00222f05dc4ed827c9f1c295934d5"
+ },
+ "source_url": "https://utcustomcontent.com/version/1007/file",
+ "title": "BT-Rumble_V5",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

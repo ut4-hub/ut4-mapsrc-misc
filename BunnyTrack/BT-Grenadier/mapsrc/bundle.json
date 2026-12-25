@@ -1,0 +1,13 @@
+{
+ "file": "BT-Grenadier.mapsrc-bundle.tar.gz",
+ "files": 183,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:b1ffef4e80f8317c9c9851bc14c29a64b6b723c8f2085c084e1f43336673f530",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:bt-grenadier-v1"
+ },
+ "sha256": "e231624892faa8c1cca279f799a0365356a768d2da0af0a2c3969eb919779ec7",
+ "size": 32626808
+}

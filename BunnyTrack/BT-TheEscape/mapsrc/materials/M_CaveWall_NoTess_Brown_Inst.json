@@ -1,0 +1,29 @@
+{
+  "name": "M_CaveWall_NoTess_Brown_Inst",
+  "target": "/Game/MyContent/Materials/M_CaveWall_NoTess_Brown_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_CaveWall_NoTess_Brown_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_CaveWall_NoTess'",
+        "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_CaveWall_NoTess.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Minimum Roughness",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "8764B058-41A11516-04A41283-A6D4D9BC"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

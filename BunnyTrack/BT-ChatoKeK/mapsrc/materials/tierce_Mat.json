@@ -1,0 +1,43 @@
+{
+  "name": "tierce_Mat",
+  "target": "/Game/Maps/BT-ChatoKeK/tierce_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/BT-ChatoKeK/tierce.tierce"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "tierce_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'tierce_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-ChatoKeK/tierce_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "43D047ED-49E618A3-840DB8B4-2BD2C0F0"
+    }
+  }
+}

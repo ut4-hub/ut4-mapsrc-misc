@@ -1,0 +1,37 @@
+{
+  "name": "M_Decal_Stain_Inst",
+  "target": "/Game/Maps/BT-Indus/Materials/M_Decal_Stain_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Decal_Stain_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Decal_Stain'",
+        "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/M_Decal_Stain.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 1.0,
+            "B": 0.105882,
+            "A": 1.0,
+            "Hex": "00FF5B"
+          },
+          "ExpressionGUID": "8BC287CC-4BC7EA7A-57AE5482-BB7F4150"
+        }
+      ]
+    }
+  }
+}

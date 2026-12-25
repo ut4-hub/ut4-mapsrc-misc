@@ -1,0 +1,87 @@
+{
+  "name": "M_CobbleStone_Smooth-edit_Inst",
+  "target": "/Game/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_CobbleStone_Smooth-edit_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_CobbleStone_Smooth-edit'",
+        "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "TurbulenceSpeed",
+          "ParameterValue": 1.25,
+          "ExpressionGUID": "180A08C2-47A5AFB9-89BEF48B-58550390"
+        },
+        {
+          "ParameterName": "WaveCoordScale",
+          "ParameterValue": 0.001,
+          "ExpressionGUID": "E9A6CFBB-4E26E943-45B2BFA8-8A06A114"
+        },
+        {
+          "ParameterName": "WaveScalePrimary",
+          "ParameterValue": 7.0,
+          "ExpressionGUID": "E1948EA0-486CA881-C6A211AF-559E3298"
+        },
+        {
+          "ParameterName": "WaveScaleSecondary",
+          "ParameterValue": 0.04,
+          "ExpressionGUID": "9AC41187-4A442D6A-B958FAB6-96EB8CCD"
+        },
+        {
+          "ParameterName": "WindPower",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "D0744EA4-44EDC6DA-0ABDFD91-87508470"
+        },
+        {
+          "ParameterName": "WindXfactor",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "27800DA2-4E0BF773-E259A4AF-75B71DC0"
+        },
+        {
+          "ParameterName": "WindYfactor",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "A45D9AF2-46059D9E-F4AAD8B5-EC753B16"
+        },
+        {
+          "ParameterName": "WindZfactor",
+          "ParameterValue": 1.1,
+          "ExpressionGUID": "54767E52-46543EA1-15F33D9E-06F1EACD"
+        },
+        {
+          "ParameterName": "UVScale",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "06E76575-471B1A3D-8E0F0294-5B92DD35"
+        },
+        {
+          "ParameterName": "WindStrength",
+          "ParameterValue": 15.0,
+          "ExpressionGUID": "C515DDE2-48FC2756-2E5D4F91-70FE0BAB"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "WindDirection",
+          "ParameterValue": {
+            "R": 15.739,
+            "G": 4.268999,
+            "B": -6.96,
+            "A": 0.0,
+            "Hex": "FFFF00"
+          },
+          "ExpressionGUID": "B4427CEC-4ABA877C-5C3E03B8-2F501BF5"
+        }
+      ]
+    }
+  }
+}

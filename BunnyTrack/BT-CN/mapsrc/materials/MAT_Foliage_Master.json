@@ -1,0 +1,370 @@
+{
+  "name": "MAT_Foliage_Master",
+  "target": "/Game/SOLUS/Environment/Flora/Materials/MAT_Foliage_Master",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/SOLUS/General/Textures/TX_General_Clouds01_D.TX_General_Clouds01_D",
+    "/Game/SOLUS/General/Textures/TX_General_Normal_N.TX_General_Normal_N",
+    "/Game/SOLUS/General/Textures/TX_General_White_D.TX_General_White_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MAT_Foliage_Master",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_7",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_7",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDivide_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_8",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "ShadingModel": "MSM_Subsurface",
+      "OpacityMaskClipValue": 0.2,
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bEnableSeparateTranslucency": false,
+      "TwoSided": true,
+      "bTangentSpaceNormal": false,
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Foliage_Master:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Flora/Materials/MAT_Foliage_Master.18"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MAT_Foliage_Master:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Flora/Materials/MAT_Foliage_Master.21"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MAT_Foliage_Master:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Flora/Materials/MAT_Foliage_Master.22"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Foliage_Master:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Flora/Materials/MAT_Foliage_Master.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Foliage_Master:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Flora/Materials/MAT_Foliage_Master.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'MAT_Foliage_Master:MaterialExpressionStaticComponentMaskParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Flora/Materials/MAT_Foliage_Master.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_Foliage_Master:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Flora/Materials/MAT_Foliage_Master.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_Foliage_Master:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Flora/Materials/MAT_Foliage_Master.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MAT_Foliage_Master:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Flora/Materials/MAT_Foliage_Master.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MAT_Foliage_Master:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Flora/Materials/MAT_Foliage_Master.30"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Foliage_Master:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Flora/Materials/MAT_Foliage_Master.16"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Foliage_Master:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Flora/Materials/MAT_Foliage_Master.17"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Foliage_Master:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Flora/Materials/MAT_Foliage_Master.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_Foliage_Master:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Flora/Materials/MAT_Foliage_Master.24"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Foliage_Master:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Flora/Materials/MAT_Foliage_Master.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MAT_Foliage_Master:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Flora/Materials/MAT_Foliage_Master.31"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionCollectionParameter'MAT_Foliage_Master:MaterialExpressionCollectionParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Flora/Materials/MAT_Foliage_Master.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MAT_Foliage_Master:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Flora/Materials/MAT_Foliage_Master.32"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_Foliage_Master:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Flora/Materials/MAT_Foliage_Master.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionCollectionParameter'MAT_Foliage_Master:MaterialExpressionCollectionParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Flora/Materials/MAT_Foliage_Master.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'MAT_Foliage_Master:MaterialExpressionStaticComponentMaskParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Flora/Materials/MAT_Foliage_Master.20"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_Foliage_Master:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Flora/Materials/MAT_Foliage_Master.28"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Foliage_Master:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Flora/Materials/MAT_Foliage_Master.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionCollectionParameter'MAT_Foliage_Master:MaterialExpressionCollectionParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Flora/Materials/MAT_Foliage_Master.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MAT_Foliage_Master:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Flora/Materials/MAT_Foliage_Master.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionCollectionParameter'MAT_Foliage_Master:MaterialExpressionCollectionParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Flora/Materials/MAT_Foliage_Master.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Foliage_Master:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Flora/Materials/MAT_Foliage_Master.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Foliage_Master:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Flora/Materials/MAT_Foliage_Master.12"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_Foliage_Master:MaterialExpressionMaterialFunctionCall_17'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Flora/Materials/MAT_Foliage_Master.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_Foliage_Master:MaterialExpressionMaterialFunctionCall_18'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Flora/Materials/MAT_Foliage_Master.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_Foliage_Master:MaterialExpressionMaterialFunctionCall_21'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Flora/Materials/MAT_Foliage_Master.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_Foliage_Master:MaterialExpressionMaterialFunctionCall_22'",
+          "ObjectPath": "UnrealTournament/Content/SOLUS/Environment/Flora/Materials/MAT_Foliage_Master.8"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "C0134BC9-4FD996C5-5C5524B3-CCA7575F",
+          "Function": {
+            "ObjectName": "MaterialFunction'SolusWorldSpaceTexturing'",
+            "ObjectPath": "UnrealTournament/Content/SOLUS/General/Materials/SolusWorldSpaceTexturing.0"
+          }
+        },
+        {
+          "StateId": "55269380-4EA96729-61562880-8CE578F5",
+          "Function": {
+            "ObjectName": "MaterialFunction'SolusColorByZ'",
+            "ObjectPath": "UnrealTournament/Content/SOLUS/General/Materials/SolusColorByZ.0"
+          }
+        },
+        {
+          "StateId": "CD07918F-4F4F5115-A36559A1-8CDF41BC",
+          "Function": {
+            "ObjectName": "MaterialFunction'SolusFoliageWind'",
+            "ObjectPath": "UnrealTournament/Content/SOLUS/General/Materials/SolusFoliageWind.1"
+          }
+        },
+        {
+          "StateId": "CD07918F-4F4F5115-A36559A1-8CDF41BC",
+          "Function": {
+            "ObjectName": "MaterialFunction'SolusFoliageWind'",
+            "ObjectPath": "UnrealTournament/Content/SOLUS/General/Materials/SolusFoliageWind.1"
+          }
+        }
+      ],
+      "MaterialParameterCollectionInfos": [
+        {
+          "StateId": "4F3A8036-406A4F54-17878EBD-ED54B9C8",
+          "ParameterCollection": {
+            "ObjectName": "MaterialParameterCollection'SolusMainMaterialCollection'",
+            "ObjectPath": "UnrealTournament/Content/SOLUS/General/Materials/SolusMainMaterialCollection.0"
+          }
+        }
+      ],
+      "StateId": "DAF0B7EE-40DC0C89-C58FBEAF-D547AF89",
+      "LightmassSettings": {
+        "bCastShadowAsMasked": true
+      }
+    }
+  }
+}

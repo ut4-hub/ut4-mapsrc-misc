@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Sebastien_Klof",
+ "counts": {
+  "actors": 372,
+  "bundle_files": 183,
+  "exports": 3116,
+  "external_packages": 21,
+  "materials": 25
+ },
+ "exported_utc": "2026-12-25T04:57:46Z",
+ "map": "BT-Grenadier",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "f06fc9c81de89d23b2b19cf915e49cec",
+  "name": "BT-Grenadier-WindowsNoEditor.pak",
+  "sha256": "3debbc4600a1d991c42bc6de020f429a792aa43848c0ca22ac686b45c57e9c98"
+ },
+ "source_url": "https://utcustomcontent.com/version/4096/file",
+ "title": "Grenadier",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

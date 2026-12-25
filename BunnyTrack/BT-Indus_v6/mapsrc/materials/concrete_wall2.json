@@ -1,0 +1,58 @@
+{
+  "name": "concrete_wall2",
+  "target": "/Game/Maps/BT-Indus/Materials/concrete_wall2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/BT-Indus/Textures/concrete_wall2_1k_alb.concrete_wall2_1k_alb",
+    "/Game/Maps/BT-Indus/Textures/concrete_wall2_1k_n.concrete_wall2_1k_n"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "concrete_wall2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'IndusMasterMaterial'",
+        "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/IndusMasterMaterial.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'concrete_wall2_1k_alb'",
+            "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Textures/concrete_wall2_1k_alb.0"
+          },
+          "ExpressionGUID": "C1E6D44F-46768F09-DBB29D82-C7B199C6"
+        },
+        {
+          "ParameterName": "Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'concrete_wall2_1k_n'",
+            "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Textures/concrete_wall2_1k_n.0"
+          },
+          "ExpressionGUID": "EE7DCDFB-40B227FA-AD1A059E-CF24DA43"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Normal Power",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 0.5,
+            "A": 1.0,
+            "Hex": "FFFFBC"
+          },
+          "ExpressionGUID": "707177B7-449F26E6-B76FDCA8-544901EC"
+        }
+      ]
+    }
+  }
+}

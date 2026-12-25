@@ -1,0 +1,42 @@
+{
+  "name": "T_Number1_Mat",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Textures/T_Number1_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/T_Number1_D.T_Number1_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "T_Number1_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'T_Number1_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Textures/T_Number1_Mat.1"
+        }
+      ],
+      "StateId": "8BB36931-46E18EE2-238F2AB9-BB40B710"
+    }
+  }
+}

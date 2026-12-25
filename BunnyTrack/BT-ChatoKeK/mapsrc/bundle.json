@@ -1,0 +1,13 @@
+{
+ "file": "BT-ChatoKeK.mapsrc-bundle.tar.gz",
+ "files": 335,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:df0164ed0a1a7857a7bdb3d35ae2a8c442bf8d3427da6778f8f8538e66687565",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:bt-chatokek-v1"
+ },
+ "sha256": "a9a9666555a9df56538a9cc847654a5a246300a0ce3d36b1db512b9bf8881f64",
+ "size": 123721143
+}

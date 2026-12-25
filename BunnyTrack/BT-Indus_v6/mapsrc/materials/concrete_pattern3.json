@@ -1,0 +1,77 @@
+{
+  "name": "concrete_pattern3",
+  "target": "/Game/Maps/BT-Indus/Materials/concrete_pattern3",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/BT-Indus/Textures/concrete_pattern3_1k_alb.concrete_pattern3_1k_alb",
+    "/Game/Maps/BT-Indus/Textures/concrete_pattern3_1k_h.concrete_pattern3_1k_h",
+    "/Game/Maps/BT-Indus/Textures/concrete_pattern3_1k_n.concrete_pattern3_1k_n"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "concrete_pattern3",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'IndusMasterMaterial'",
+        "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Materials/IndusMasterMaterial.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "MacroContrast",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "4E40A407-4CDB4AB6-68CECEB4-940869DE"
+        },
+        {
+          "ParameterName": "Parallax Power",
+          "ParameterValue": 0.02,
+          "ExpressionGUID": "7847C701-437B859E-2B2E1FA7-A576161D"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'concrete_pattern3_1k_alb'",
+            "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Textures/concrete_pattern3_1k_alb.0"
+          },
+          "ExpressionGUID": "C1E6D44F-46768F09-DBB29D82-C7B199C6"
+        },
+        {
+          "ParameterName": "Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'concrete_pattern3_1k_n'",
+            "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Textures/concrete_pattern3_1k_n.0"
+          },
+          "ExpressionGUID": "EE7DCDFB-40B227FA-AD1A059E-CF24DA43"
+        },
+        {
+          "ParameterName": "Height Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'concrete_pattern3_1k_h'",
+            "ObjectPath": "UnrealTournament/Content/Maps/BT-Indus/Textures/concrete_pattern3_1k_h.0"
+          },
+          "ExpressionGUID": "EBA75145-44B262D2-A97164AC-7F7C8038"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Normal Power",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 0.5,
+            "A": 1.0,
+            "Hex": "FFFFBC"
+          },
+          "ExpressionGUID": "707177B7-449F26E6-B76FDCA8-544901EC"
+        }
+      ]
+    }
+  }
+}

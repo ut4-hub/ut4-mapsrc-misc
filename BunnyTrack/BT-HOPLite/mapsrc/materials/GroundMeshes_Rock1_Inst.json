@@ -1,0 +1,33 @@
+{
+  "name": "GroundMeshes_Rock1_Inst",
+  "target": "/Game/BT/GroundMeshes_Rock1_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "GroundMeshes_Rock1_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Dirt'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Dirt"
+      },
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'GroundMeshes_Rock1'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/MaterialInstance/GroundMeshes_Rock1"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "UVscale",
+          "ParameterValue": 52.25388,
+          "ExpressionGUID": "1742F8ED-4B0754FC-8E164CAD-7D35B502"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

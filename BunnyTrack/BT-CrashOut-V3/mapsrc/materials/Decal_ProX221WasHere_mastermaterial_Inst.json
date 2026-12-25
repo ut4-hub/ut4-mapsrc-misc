@@ -1,0 +1,49 @@
+{
+  "name": "Decal_ProX221WasHere_mastermaterial_Inst",
+  "target": "/Game/MetalCustom/Maps/BT-CrashOut/Decal_ProX221WasHere_mastermaterial_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/MetalCustom/Maps/BT-CrashOut/ProX221WasHere.ProX221WasHere"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Decal_ProX221WasHere_mastermaterial_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Decal_WasHere_mastermaterial'",
+        "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/Decal_WasHere_mastermaterial.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Texture2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'ProX221WasHere'",
+            "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/ProX221WasHere.0"
+          },
+          "ExpressionGUID": "0A2F092B-46359111-468073A7-DE69245E"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "000000"
+          },
+          "ExpressionGUID": "7D4F8066-4E92EC00-618587B2-8FF92302"
+        }
+      ]
+    }
+  }
+}

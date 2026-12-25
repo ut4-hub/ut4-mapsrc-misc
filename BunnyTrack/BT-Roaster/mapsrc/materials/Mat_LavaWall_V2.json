@@ -1,0 +1,118 @@
+{
+  "name": "Mat_LavaWall_V2",
+  "target": "/Game/My_Projects/BT_Maps/BT-Roaster/Mats/Mat_LavaWall_V2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Effects/Textures/Unsorted_MoveMe/T_Fire_Tiled_D.T_Fire_Tiled_D",
+    "/Game/My_Projects/BT_Maps/BT-Roaster/Textures/LavaWall_BaseColour_V2.LavaWall_BaseColour_V2",
+    "/Game/My_Projects/BT_Maps/BT-Roaster/Textures/LavaWall_EmissiveMask.LavaWall_EmissiveMask",
+    "/Game/My_Projects/BT_Maps/BT-Roaster/Textures/LavaWall_normal_V2.LavaWall_normal_V2",
+    "/Game/My_Projects/BT_Maps/BT-Roaster/Textures/LavaWall_RoughnessMetalic_V2.LavaWall_RoughnessMetalic_V2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Mat_LavaWall_V2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_7",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_6",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 480,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mat_LavaWall_V2:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/My_Projects/BT_Maps/BT-Roaster/Mats/Mat_LavaWall_V2.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mat_LavaWall_V2:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/My_Projects/BT_Maps/BT-Roaster/Mats/Mat_LavaWall_V2.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mat_LavaWall_V2:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/My_Projects/BT_Maps/BT-Roaster/Mats/Mat_LavaWall_V2.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mat_LavaWall_V2:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/My_Projects/BT_Maps/BT-Roaster/Mats/Mat_LavaWall_V2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mat_LavaWall_V2:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/My_Projects/BT_Maps/BT-Roaster/Mats/Mat_LavaWall_V2.2"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "1162FA4F-43CB268F-DD0C1C98-01B3710C"
+    }
+  }
+}

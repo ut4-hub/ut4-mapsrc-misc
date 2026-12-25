@@ -1,0 +1,74 @@
+{
+ "blitz": {
+  "delivery_points": [],
+  "door_links": [],
+  "flag_spawners": [],
+  "rally_points": [],
+  "team_doors": []
+ },
+ "cameras": [
+  "UTSpectatorCamera_1"
+ ],
+ "class_counts": {
+  "BP_BTCheckPoint_C": 4,
+  "BP_BTGate_C": 2,
+  "BP_BTKeyBase_C": 1,
+  "BP_BTLeaderBoard_C": 1,
+  "BP_ForceField2_C": 25,
+  "BT-Oneshot_C": 1,
+  "BT_Mover2_C": 3,
+  "BT_MoverSynchronizer_2_C": 1,
+  "DecalActor": 4,
+  "LightmassImportanceVolume": 1,
+  "PainCausingVolume": 11,
+  "PointLight": 7,
+  "RadialForceActor": 72,
+  "RadialForceActor2_Blueprint_C": 1,
+  "SkyLight": 1,
+  "StaticMeshActor": 291,
+  "UTCustomPhysicsVolume": 6,
+  "UTPlayerStart": 2,
+  "UTSpectatorCamera": 1,
+  "UTWorldSettings": 1
+ },
+ "fog_sky": [],
+ "jump_pads_lifts": [],
+ "lights": [
+  "PointLight2",
+  "PointLight3",
+  "PointLight4",
+  "PointLight5",
+  "PointLight6",
+  "PointLight7",
+  "PointLight_10",
+  "SkyLight_1"
+ ],
+ "pickups": [],
+ "player_starts": [
+  "UTPlayerStart2_4",
+  "UTPlayerStart3"
+ ],
+ "post_process": [],
+ "reflection_captures": [],
+ "static_mesh_actors": 291,
+ "volumes": [
+  "LightmassImportanceVolume_1",
+  "BoxBrush42",
+  "BoxBrush46",
+  "PainCausingVolume2",
+  "PainCausingVolume3_8",
+  "PainCausingVolume4",
+  "PainCausingVolume5_3",
+  "PainCausingVolume6",
+  "PainCausingVolume7",
+  "PainCausingVolume8",
+  "PainCausingVolume9",
+  "PainCausingVolume_1",
+  "UTCustomPhysicsVolume2",
+  "UTCustomPhysicsVolume3",
+  "UTCustomPhysicsVolume4",
+  "UTCustomPhysicsVolume5_3",
+  "UTCustomPhysicsVolume6_6",
+  "UTCustomPhysicsVolume_1"
+ ]
+}

@@ -1,0 +1,104 @@
+{
+  "name": "M_CaveWall_NoTess",
+  "target": "/Game/MyContent/Materials/M_CaveWall_NoTess",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_CaveWall_NoTess",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDivide_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithStaticLighting": true,
+      "bEnableAdaptiveTessellation": false,
+      "MaxDisplacement": 1.0,
+      "EditorX": 912,
+      "EditorY": 96,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CaveWall_NoTess:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_CaveWall_NoTess.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_CaveWall_NoTess:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_CaveWall_NoTess.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CaveWall_NoTess:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_CaveWall_NoTess.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_CaveWall_NoTess:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_CaveWall_NoTess.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CaveWall_NoTess:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_CaveWall_NoTess.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_CaveWall_NoTess:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_CaveWall_NoTess.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_CaveWall_NoTess:MaterialExpressionVectorParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_CaveWall_NoTess.9"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CaveWall_NoTess:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_CaveWall_NoTess.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CaveWall_NoTess:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_CaveWall_NoTess.5"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "6AE7597C-48A94D36-DB1C53A5-8D77E550"
+    }
+  }
+}

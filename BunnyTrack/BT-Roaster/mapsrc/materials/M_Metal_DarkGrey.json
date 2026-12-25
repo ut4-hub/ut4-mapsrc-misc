@@ -1,0 +1,153 @@
+{
+  "name": "M_Metal_DarkGrey",
+  "target": "/Game/RestrictedAssets/Epic/Infiltrator/Env/Materials/Surfaces/Metal/M_Metal_DarkGrey",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Engine/EngineResources/WhiteSquareTexture.WhiteSquareTexture",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Materials/Textures/Metal/T_Metal_Dark01_S.T_Metal_Dark01_S",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Materials/Textures/Metal/T_Metal_Dark_D.T_Metal_Dark_D",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Materials/Textures/Metal/T_Metal_Tiling01_N.T_Metal_Tiling01_N",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Underground/Infrastructure/Textures/T_MetalTiling02_S.T_MetalTiling02_S"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Metal_DarkGrey",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Environment_Basic_Layered_MASTER'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/Master/Environment_Basic_Layered_MASTER.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "BaseMetalness",
+          "ParameterValue": 0.7,
+          "ExpressionGUID": "40BF8029-49F7A0DE-4BD8AC99-E4289E26"
+        },
+        {
+          "ParameterName": "BaseRoughnessMAX",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "585C49F6-482A67E9-61D11DAF-A2ECD782"
+        },
+        {
+          "ParameterName": "BaseRoughnessMIN",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "246D8105-4193A095-868E96A6-74E00D0C"
+        },
+        {
+          "ParameterName": "EdgeContrast",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "E5759B2B-43E99C50-E8AC2BBC-B08489C3"
+        },
+        {
+          "ParameterName": "EdgeMetalness",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "1426713D-4EE72067-B0C871A0-37349DF7"
+        },
+        {
+          "ParameterName": "EdgeRoughness",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "F91846D7-4900CE8B-188830BE-1E09554B"
+        },
+        {
+          "ParameterName": "Layer02Metalness",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "2E990B2E-48F8748D-F0A0CA94-95E218DD"
+        },
+        {
+          "ParameterName": "Layer02Roughness",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "74778EEC-480C01D8-22932482-AC345E0F"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "BaseColorTexture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_Dark_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/Textures/Metal/T_Metal_Dark_D.0"
+          },
+          "ExpressionGUID": "87CF0F31-40BD9359-1DD78689-D2526757"
+        },
+        {
+          "ParameterName": "BaseNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_Tiling01_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/Textures/Metal/T_Metal_Tiling01_N.0"
+          },
+          "ExpressionGUID": "5E2AEC7B-4C0CEF00-EEDE40AA-4849FF5E"
+        },
+        {
+          "ParameterName": "BaseRoughness",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_Dark01_S'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/Textures/Metal/T_Metal_Dark01_S.0"
+          },
+          "ExpressionGUID": "4E9EE471-45BB73B6-B03D90AB-210C048F"
+        },
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'WhiteSquareTexture'",
+            "ObjectPath": "/Engine/EngineResources/WhiteSquareTexture"
+          },
+          "ExpressionGUID": "7895F0FB-41593A0A-B5D019BA-B95248A7"
+        },
+        {
+          "ParameterName": "Layer02ColorTexture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_MetalTiling02_S'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/Infrastructure/Textures/T_MetalTiling02_S.0"
+          },
+          "ExpressionGUID": "3B7D4A30-4E663D63-457AAD8C-15D3C9E6"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "BaseColor",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 3.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "0C970249-403B7160-B5C6B5A1-6C9E72DA"
+        },
+        {
+          "ParameterName": "EdgeColor",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 0.5,
+            "Hex": "7FFFFFFF"
+          },
+          "ExpressionGUID": "FD5FF7B8-4638939C-432DB691-02C2F8E0"
+        },
+        {
+          "ParameterName": "MaskIntensity",
+          "ParameterValue": {
+            "R": 0.2,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "7CFFFF"
+          },
+          "ExpressionGUID": "6098BCF9-41CDD034-6A4B78BF-01B260BD"
+        },
+        {
+          "ParameterName": "Layer02Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 3.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "86E236CC-46942942-10B30B8E-D72FFB8C"
+        }
+      ]
+    }
+  }
+}

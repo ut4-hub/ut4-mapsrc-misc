@@ -1,0 +1,13 @@
+{
+ "file": "BT-ScoobTest-V3.mapsrc-bundle.tar.gz",
+ "files": 59,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:ac4eecf625f9d3a6217ad19357a538ffd029bfb6b125ee970609bd6c6366e5b7",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:bt-scoobtest-v3-v1"
+ },
+ "sha256": "c6b8794fc5e1ee49b83299f3a64ef8bcb40de2eb41affaf7bd73ee0daa7932ac",
+ "size": 24066147
+}

@@ -1,0 +1,100 @@
+{
+  "name": "lasertest",
+  "target": "/Game/Maps/BT-ChatoKeK/lasertest",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Weapons/BioRifle/New/RGBNoise.RGBNoise"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "lasertest",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_33",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_31",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "EditorX": 464,
+      "EditorY": -64,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'lasertest:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-ChatoKeK/lasertest.7"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'lasertest:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-ChatoKeK/lasertest.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'lasertest:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-ChatoKeK/lasertest.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'lasertest:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-ChatoKeK/lasertest.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'lasertest:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-ChatoKeK/lasertest.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'lasertest:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-ChatoKeK/lasertest.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'lasertest:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-ChatoKeK/lasertest.6"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'lasertest:MaterialExpressionVectorParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-ChatoKeK/lasertest.8"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "C1C7853A-44EB7213-BF5C2790-70BD547E"
+    }
+  }
+}

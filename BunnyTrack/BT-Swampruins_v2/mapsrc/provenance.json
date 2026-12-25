@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BT Dev Team",
+ "counts": {
+  "actors": 39,
+  "bundle_files": 1556,
+  "exports": 2015,
+  "external_packages": 15,
+  "materials": 5
+ },
+ "exported_utc": "2026-12-25T04:58:15Z",
+ "map": "BT-Swampruins_v2",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "494d45cbc7d33fa44628892c403906e9",
+  "name": "BT-Swampruins_v2-WindowsNoEditor.pak",
+  "sha256": "17be7bfb56fd77a6756624fa08ba5f9fc08861e8ad0ad54846fb61468a28a5e6"
+ },
+ "source_url": "https://utcustomcontent.com/version/885/file",
+ "title": "BT Swamp Ruins",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

@@ -1,0 +1,43 @@
+{
+  "name": "ransom_Mat",
+  "target": "/Game/Maps/BT-ChatoKeK/ransom_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/BT-ChatoKeK/ransom.ransom"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "ransom_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ransom_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-ChatoKeK/ransom_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "9FB5BA5F-46B3EDC8-0A0A14BC-E46AF67D"
+    }
+  }
+}

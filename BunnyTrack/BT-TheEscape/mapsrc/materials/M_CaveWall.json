@@ -1,0 +1,190 @@
+{
+  "name": "M_CaveWall",
+  "target": "/Game/MyContent/Materials/M_CaveWall",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_CaveWall",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDivide_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "WorldDisplacement": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_9",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "TessellationMultiplier": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "D3D11TessellationMode": "MTM_FlatTessellation",
+      "bEnableCrackFreeDisplacement": true,
+      "EditorX": 912,
+      "EditorY": 96,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CaveWall:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_CaveWall.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_CaveWall:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_CaveWall.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CaveWall:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_CaveWall.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_CaveWall:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_CaveWall.15"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CaveWall:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_CaveWall.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_CaveWall:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_CaveWall.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_CaveWall:MaterialExpressionVectorParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_CaveWall.17"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CaveWall:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_CaveWall.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CaveWall:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_CaveWall.12"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_CaveWall:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_CaveWall.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CaveWall:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_CaveWall.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CaveWall:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_CaveWall.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CaveWall:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_CaveWall.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CaveWall:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_CaveWall.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CaveWall:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_CaveWall.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CaveWall:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_CaveWall.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CaveWall:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/M_CaveWall.9"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "0B9F03A6-4F4A3B26-7B1F5784-4FA2FB6D"
+    }
+  }
+}

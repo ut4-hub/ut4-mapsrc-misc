@@ -1,0 +1,134 @@
+{
+  "name": "M_Cicada",
+  "target": "/Game/RestrictedAssets/Proto/UT3_Vehicles/VH_Cicada/Materials/M_Cicada",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Proto/UT3_Vehicles/VH_Cicada/Textures/T_VH_Cicada_D.T_VH_Cicada_D",
+    "/Game/RestrictedAssets/Proto/UT3_Vehicles/VH_Cicada/Textures/T_VH_Cicada_E.T_VH_Cicada_E",
+    "/Game/RestrictedAssets/Proto/UT3_Vehicles/VH_Cicada/Textures/T_VH_Cicada_M.T_VH_Cicada_M",
+    "/Game/RestrictedAssets/Proto/UT3_Vehicles/VH_Cicada/Textures/T_VH_Cicada_N.T_VH_Cicada_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Cicada",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Vehicle'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/PhysicalMaterials/PhysMat_Vehicle.0"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithSkeletalMesh": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Cicada:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Proto/UT3_Vehicles/VH_Cicada/Materials/M_Cicada.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Cicada:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Proto/UT3_Vehicles/VH_Cicada/Materials/M_Cicada.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Cicada:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Proto/UT3_Vehicles/VH_Cicada/Materials/M_Cicada.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Cicada:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Proto/UT3_Vehicles/VH_Cicada/Materials/M_Cicada.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "StateId": "FD4DD6BE-40EB9B6A-75331DA4-FA1767B9"
+    }
+  }
+}

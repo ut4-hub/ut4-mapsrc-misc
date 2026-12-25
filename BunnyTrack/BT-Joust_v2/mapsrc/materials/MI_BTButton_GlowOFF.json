@@ -1,0 +1,36 @@
+{
+  "name": "MI_BTButton_GlowOFF",
+  "target": "/Game/BT/Map/Material/Button/MI_BTButton_GlowOFF",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_BTButton_GlowOFF",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_BTButton_Glow'",
+        "ObjectPath": "UnrealTournament/Content/BT/Map/Material/Button/M_BTButton_Glow.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Pulse",
+        "value": true,
+        "overridden": true,
+        "guid": "87C54F8B46B32E7483F436B844A98938"
+      }
+    ],
+    "componentMasks": []
+  }
+}

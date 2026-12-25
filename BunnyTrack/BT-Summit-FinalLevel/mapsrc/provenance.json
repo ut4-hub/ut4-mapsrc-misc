@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "flow",
+ "counts": {
+  "actors": 218,
+  "bundle_files": 570,
+  "exports": 982,
+  "external_packages": 20,
+  "materials": 9
+ },
+ "exported_utc": "2026-12-25T04:58:13Z",
+ "map": "BT-Summit-FinalLevel",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "6a03b00f5aaef3f1c8ecec9b5367216e",
+  "name": "BT-Summit-FinalLevel-WindowsNoEditor.pak",
+  "sha256": "b4480aa808efab8d8c56e84ef47898d08dfcbfa5bf8fd8acb7c9833d5ded24b6"
+ },
+ "source_url": "https://utcustomcontent.com/version/7391/file",
+ "title": "BT-Summit_FinalObstacle",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

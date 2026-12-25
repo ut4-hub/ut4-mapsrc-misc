@@ -1,0 +1,674 @@
+{
+  "name": "M_CobbleStone_Smooth-edit",
+  "target": "/Game/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/AnimatedRopeNoise.AnimatedRopeNoise",
+    "/Game/StarterContent/Textures/T_CobbleStone_Smooth_D.T_CobbleStone_Smooth_D",
+    "/Game/StarterContent/Textures/T_CobbleStone_Smooth_M.T_CobbleStone_Smooth_M",
+    "/Game/StarterContent/Textures/T_CobbleStone_Smooth_N.T_CobbleStone_Smooth_N",
+    "/Game/StarterContent/Textures/T_Gradinet_01.T_Gradinet_01",
+    "/Game/StarterContent/Textures/T_MacroVariation.T_MacroVariation",
+    "/Game/StarterContent/Textures/T_Rock_Smooth_Granite_D.T_Rock_Smooth_Granite_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_CobbleStone_Smooth-edit",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionFeatureLevelSwitch_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_8",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionFeatureLevelSwitch_6",
+        "UseConstant": false,
+        "Constant": 0.4238
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_8",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_20",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_44",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "CustomizedUVs": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBumpOffset_22",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0
+        }
+      },
+      "NumCustomizedUVs": 6,
+      "bUsedWithStaticLighting": true,
+      "EditorX": -1280,
+      "EditorY": 240,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionFeatureLevelSwitch'M_CobbleStone_Smooth-edit:MaterialExpressionFeatureLevelSwitch_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionFeatureLevelSwitch'M_CobbleStone_Smooth-edit:MaterialExpressionFeatureLevelSwitch_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionFeatureLevelSwitch'M_CobbleStone_Smooth-edit:MaterialExpressionFeatureLevelSwitch_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.32"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_39'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.52"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_41'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.55"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CobbleStone_Smooth-edit:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_42'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.56"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.35"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CobbleStone_Smooth-edit:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_45'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.57"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_47'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.58"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CobbleStone_Smooth-edit:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_48'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.59"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_50'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.61"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CobbleStone_Smooth-edit:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_51'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.62"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_53'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.63"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CobbleStone_Smooth-edit:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_54'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.64"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_56'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.65"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CobbleStone_Smooth-edit:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.10"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_57'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.66"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_59'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.67"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CobbleStone_Smooth-edit:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.11"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_60'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.69"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_62'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.70"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CobbleStone_Smooth-edit:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.12"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_63'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.71"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_65'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.72"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CobbleStone_Smooth-edit:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.13"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_66'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.73"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_67'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.74"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CobbleStone_Smooth-edit:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.14"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_69'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.75"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSample_31'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.31"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_72'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.76"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_73'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.77"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CobbleStone_Smooth-edit:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.15"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.34"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.43"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.53"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.68"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.78"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_10'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.36"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_12'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.37"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_14'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.38"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_16'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.40"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_18'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.41"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_20'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.44"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_22'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.45"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.60"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.79"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_15'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.39"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_19'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.42"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_23'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.46"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_26'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.47"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_29'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.48"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_32'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.49"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_35'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.50"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_38'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.51"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSampleParameter2D_40'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.54"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.33"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSample_19'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.27"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSample_20'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.29"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_CobbleStone_Smooth-edit:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.30"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'M_CobbleStone_Smooth-edit:MaterialExpressionStaticComponentMaskParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CobbleStone_Smooth-edit:MaterialExpressionScalarParameter_32'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CobbleStone_Smooth-edit:MaterialExpressionScalarParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CobbleStone_Smooth-edit:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_CobbleStone_Smooth-edit:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CobbleStone_Smooth-edit:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.18"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CobbleStone_Smooth-edit:MaterialExpressionScalarParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CobbleStone_Smooth-edit:MaterialExpressionScalarParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CobbleStone_Smooth-edit:MaterialExpressionScalarParameter_30'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.21"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CobbleStone_Smooth-edit:MaterialExpressionScalarParameter_33'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.23"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CobbleStone_Smooth-edit:MaterialExpressionScalarParameter_34'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CobbleStone_Smooth-edit:MaterialExpressionScalarParameter_35'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_CobbleStone_Smooth-edit:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.80"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_CobbleStone_Smooth-edit:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/BT-Scoobmap/M_CobbleStone_Smooth-edit.81"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "7C506B1D-45AAC210-E43E889B-24F3D531",
+          "Function": {
+            "ObjectName": "MaterialFunction'TimeWithSpeedVariable'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/TimeWithSpeedVariable"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D8FEC6B9-4361B995-B805139F-D25219BA"
+    }
+  }
+}

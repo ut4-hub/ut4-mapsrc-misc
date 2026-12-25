@@ -1,0 +1,37 @@
+{
+  "name": "M_Gate_LowGrav",
+  "target": "/Game/Maps/BT-StarLab/M_Gate_LowGrav",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Gate_LowGrav",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Tut_WeaponGateField'",
+        "ObjectPath": "/Game/RestrictedAssets/Tutorials/Materials/M_Tut_WeaponGateField"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.2,
+            "G": 0.4,
+            "B": 0.8,
+            "A": 0.2,
+            "Hex": "337CAAE8"
+          },
+          "ExpressionGUID": "36060CE8-40F20318-3CBAF7AB-C93BA5FE"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BT Dev Team",
+ "counts": {
+  "actors": 661,
+  "bundle_files": 88,
+  "exports": 3669,
+  "external_packages": 30,
+  "materials": 21
+ },
+ "exported_utc": "2026-12-25T04:57:41Z",
+ "map": "BT-2P-DualRun",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "a489a48c37f4d3e5251491c8511c2050",
+  "name": "BT-2P-DualRun-WindowsNoEditor.pak",
+  "sha256": "42092c98aac1c31b86b3b665348daf9a1eeb9adc9ddc16bc7294a0b8cacdf23a"
+ },
+ "source_url": "https://utcustomcontent.com/version/1449/file",
+ "title": "BT 2P Dualrun",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

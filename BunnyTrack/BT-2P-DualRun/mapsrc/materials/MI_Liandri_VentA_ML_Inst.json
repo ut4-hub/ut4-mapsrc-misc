@@ -1,0 +1,80 @@
+{
+  "name": "MI_Liandri_VentA_ML_Inst",
+  "target": "/Game/Maps/BT-2P-DualRun/MI_Liandri_VentA_ML_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Engine/EngineMaterials/FlatNormal.FlatNormal"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Liandri_VentA_ML_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_Liandri_VentA_ML'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/Vents/MI_Liandri_VentA_ML"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "AO_DirtPower Local Mult",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "AB5C1F99-4BDFECBE-BDD6AB8B-C2FBB7FB"
+        },
+        {
+          "ParameterName": "Emissive Brightness",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "56C76CE4-4BD4545C-AA0FF9A2-2368399E"
+        },
+        {
+          "ParameterName": "Grime Mask Strength",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "29D852AC-4C283457-72090985-BD956030"
+        },
+        {
+          "ParameterName": "Metal01 Diffuse Strength",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "F735F44C-4FCA864D-3C6D5584-9A1D0811"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Paint01Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'FlatNormal'",
+            "ObjectPath": "/Engine/EngineMaterials/FlatNormal"
+          },
+          "ExpressionGUID": "20BB45B1-45E1FFF2-A86DF2B0-FAFFB2F0"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.025,
+            "G": 0.025,
+            "B": 0.025,
+            "A": 1.0,
+            "Hex": "2B2B2B"
+          },
+          "ExpressionGUID": "B5154A5D-47A11888-BC279893-AB922ADE"
+        },
+        {
+          "ParameterName": "Emissive Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 5.0,
+            "B": 10.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "13D3BB18-4FCA1090-467DD68A-1ACA6C42"
+        }
+      ]
+    }
+  }
+}
