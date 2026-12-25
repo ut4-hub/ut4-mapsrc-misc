@@ -1,0 +1,43 @@
+{
+  "name": "Deco_vlogo_Mat",
+  "target": "/Game/Converted/Unreal1/PlayrShp/Deco_vlogo_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Converted/Unreal1/PlayrShp/Deco_vlogo.Deco_vlogo"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Deco_vlogo_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Deco_vlogo_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Converted/Unreal1/PlayrShp/Deco_vlogo_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "2950C027-471CEADF-00421F93-02F3DFB1"
+    }
+  }
+}

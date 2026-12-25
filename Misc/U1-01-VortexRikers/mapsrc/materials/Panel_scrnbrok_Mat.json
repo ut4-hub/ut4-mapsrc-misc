@@ -1,0 +1,42 @@
+{
+  "name": "Panel_scrnbrok_Mat",
+  "target": "/Game/Converted/Unreal1/Vortex2/Panel_scrnbrok_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Converted/Unreal1/Vortex2/Panel_scrnbrok.Panel_scrnbrok"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Panel_scrnbrok_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Panel_scrnbrok_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Converted/Unreal1/Vortex2/Panel_scrnbrok_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "25EAE906-4B15587E-712997A4-80BAB16E"
+    }
+  }
+}

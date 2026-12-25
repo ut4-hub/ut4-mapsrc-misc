@@ -1,0 +1,42 @@
+{
+  "name": "Base_Fibrg_30_Mat",
+  "target": "/Game/Converted/Unreal1/Vortex2/Base_Fibrg_30_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Converted/Unreal1/Vortex2/Base_Fibrg_30.Base_Fibrg_30"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Base_Fibrg_30_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Base_Fibrg_30_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Converted/Unreal1/Vortex2/Base_Fibrg_30_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "C825FDE3-428D9F28-C84149BD-542D1952"
+    }
+  }
+}

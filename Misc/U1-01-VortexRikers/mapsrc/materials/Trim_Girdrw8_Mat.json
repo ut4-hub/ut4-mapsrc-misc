@@ -1,0 +1,116 @@
+{
+  "name": "Trim_Girdrw8_Mat",
+  "target": "/Game/Converted/Unreal1/PlayrShp/Trim_Girdrw8_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Converted/Unreal1/PlayrShp/Trim_Girdrw8.Trim_Girdrw8",
+    "/Game/Converted/Unreal1/PlayrShp/Trim_Girdrw8_png_m.Trim_Girdrw8_png_m",
+    "/Game/Converted/Unreal1/PlayrShp/Trim_Girdrw8_png_n.Trim_Girdrw8_png_n",
+    "/Game/Converted/Unreal1/PlayrShp/Trim_Girdrw8_png_o.Trim_Girdrw8_png_o"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Trim_Girdrw8_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_36",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_30",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_37",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_38",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 32,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Trim_Girdrw8_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Converted/Unreal1/PlayrShp/Trim_Girdrw8_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Trim_Girdrw8_Mat:MaterialExpressionTextureSample_36'",
+          "ObjectPath": "UnrealTournament/Content/Converted/Unreal1/PlayrShp/Trim_Girdrw8_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Trim_Girdrw8_Mat:MaterialExpressionTextureSample_37'",
+          "ObjectPath": "UnrealTournament/Content/Converted/Unreal1/PlayrShp/Trim_Girdrw8_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Trim_Girdrw8_Mat:MaterialExpressionTextureSample_38'",
+          "ObjectPath": "UnrealTournament/Content/Converted/Unreal1/PlayrShp/Trim_Girdrw8_Mat.4"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "3079D66B-41C6900C-9D8D10BA-8CDBF823"
+    }
+  }
+}

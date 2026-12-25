@@ -1,0 +1,42 @@
+{
+  "name": "Base_Blakmetl_Mat",
+  "target": "/Game/Converted/Unreal1/Vortex2/Base_Blakmetl_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Converted/Unreal1/Vortex2/Base_Blakmetl.Base_Blakmetl"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Base_Blakmetl_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Base_Blakmetl_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Converted/Unreal1/Vortex2/Base_Blakmetl_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "61D0B16A-41485E97-AE93EF9B-40BED05D"
+    }
+  }
+}

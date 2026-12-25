@@ -1,0 +1,57 @@
+{
+  "name": "Deco_Panelsbl_Mat",
+  "target": "/Game/Converted/Unreal1/PlayrShp/Deco_Panelsbl_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Converted/Unreal1/PlayrShp/Deco_Panelsbl.Deco_Panelsbl"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Deco_Panelsbl_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Deco_Panelsbl_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Converted/Unreal1/PlayrShp/Deco_Panelsbl_Mat.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "EC7A1EAA-4EF09F9B-A0436A99-4C05AC7F"
+    }
+  }
+}

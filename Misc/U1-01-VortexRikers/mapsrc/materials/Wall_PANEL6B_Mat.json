@@ -1,0 +1,79 @@
+{
+  "name": "Wall_PANEL6B_Mat",
+  "target": "/Game/Converted/Unreal1/PlayrShp/Wall_PANEL6B_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Converted/Unreal1/PlayrShp/Wall_PANEL6B.Wall_PANEL6B",
+    "/Game/Converted/Unreal1/PlayrShp/Wall_PANEL6B_png_n.Wall_PANEL6B_png_n"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Wall_PANEL6B_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_14",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_14",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Wall_PANEL6B_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Converted/Unreal1/PlayrShp/Wall_PANEL6B_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Wall_PANEL6B_Mat:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/Converted/Unreal1/PlayrShp/Wall_PANEL6B_Mat.2"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "39730AE2-4ECD7DE0-55DCAB95-EC8ADE19"
+    }
+  }
+}

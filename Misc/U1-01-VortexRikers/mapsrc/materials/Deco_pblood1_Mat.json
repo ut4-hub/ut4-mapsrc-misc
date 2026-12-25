@@ -1,0 +1,57 @@
+{
+  "name": "Deco_pblood1_Mat",
+  "target": "/Game/Converted/Unreal1/PlayrShp/Deco_pblood1_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Converted/Unreal1/PlayrShp/Deco_pblood1.Deco_pblood1"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Deco_pblood1_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Deco_pblood1_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Converted/Unreal1/PlayrShp/Deco_pblood1_Mat.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "EA29F4A0-4A6F9317-86EB3089-EAE3D7D5"
+    }
+  }
+}

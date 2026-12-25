@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "unrealxtx",
+ "counts": {
+  "actors": 670,
+  "bundle_files": 535,
+  "exports": 2030,
+  "external_packages": 66,
+  "materials": 134
+ },
+ "exported_utc": "2026-12-25T05:07:33Z",
+ "map": "U1-01-VortexRikers",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "07c2d0f515d498f4ca48ec5eed6fdd86",
+  "name": "U1-01-VortexRikers-WindowsNoEditor.pak",
+  "sha256": "6be24c1c6eeb81a945addbdca080222c939f323a49e678c87c79e6354cec0e10"
+ },
+ "source_url": "https://utcustomcontent.com/version/6463/file",
+ "title": "01- Vortex Rikers",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

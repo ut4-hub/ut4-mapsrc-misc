@@ -1,0 +1,56 @@
+{
+  "name": "Door_Vdoor1a_Mat",
+  "target": "/Game/Converted/Unreal1/Vortex2/Door_Vdoor1a_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Converted/Unreal1/Vortex2/Door_Vdoor1a.Door_Vdoor1a"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Door_Vdoor1a_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_11",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Door_Vdoor1a_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Converted/Unreal1/Vortex2/Door_Vdoor1a_Mat.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "58986DC8-42320D37-4CF47EBB-FD9EE063"
+    }
+  }
+}

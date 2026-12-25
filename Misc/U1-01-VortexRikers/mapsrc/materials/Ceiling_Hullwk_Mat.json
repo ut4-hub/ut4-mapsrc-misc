@@ -1,0 +1,118 @@
+{
+  "name": "Ceiling_Hullwk_Mat",
+  "target": "/Game/Converted/Unreal1/PlayrShp/Ceiling_Hullwk_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Converted/Unreal1/PlayrShp/Ceiling_Hullwk.Ceiling_Hullwk",
+    "/Game/Converted/Unreal1/PlayrShp/Ceiling_Hullwk_png_n.Ceiling_Hullwk_png_n",
+    "/Game/Converted/Unreal1/PlayrShp/Ceiling_Hullwk_png_o.Ceiling_Hullwk_png_o",
+    "/Game/Converted/Unreal1/PlayrShp/Ceiling_Hullwk_png_s.Ceiling_Hullwk_png_s"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Ceiling_Hullwk_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_7",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 128,
+      "EditorY": -16,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Ceiling_Hullwk_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Converted/Unreal1/PlayrShp/Ceiling_Hullwk_Mat.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Ceiling_Hullwk_Mat:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/Converted/Unreal1/PlayrShp/Ceiling_Hullwk_Mat.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Ceiling_Hullwk_Mat:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/Converted/Unreal1/PlayrShp/Ceiling_Hullwk_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Ceiling_Hullwk_Mat:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Converted/Unreal1/PlayrShp/Ceiling_Hullwk_Mat.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "378F0EA4-41469ED2-B1506B98-6787FA69"
+    }
+  }
+}

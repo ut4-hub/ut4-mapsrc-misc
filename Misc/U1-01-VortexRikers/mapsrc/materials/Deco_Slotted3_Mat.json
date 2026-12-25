@@ -1,0 +1,42 @@
+{
+  "name": "Deco_Slotted3_Mat",
+  "target": "/Game/Converted/Unreal1/Vortex2/Deco_Slotted3_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Converted/Unreal1/Vortex2/Deco_Slotted3.Deco_Slotted3"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Deco_Slotted3_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Deco_Slotted3_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Converted/Unreal1/Vortex2/Deco_Slotted3_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "0182A8E3-44C1E192-FF8FEFB4-13681A9A"
+    }
+  }
+}

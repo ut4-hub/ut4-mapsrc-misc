@@ -1,0 +1,13 @@
+{
+ "file": "U1-01-VortexRikers.mapsrc-bundle.tar.gz",
+ "files": 535,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:96d0ad9517fd6f4819ba9d86c9ddf14da3316401873729083104dd9c888985b1",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:u1-01-vortexrikers-v1"
+ },
+ "sha256": "872acde46eeb4a192b9b48506df2f1b487bfd45c38dc852f23194d9d306738da",
+ "size": 10245345
+}

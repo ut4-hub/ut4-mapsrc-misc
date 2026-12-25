@@ -1,0 +1,42 @@
+{
+  "name": "Deco_Boltpnl_Mat",
+  "target": "/Game/Converted/Unreal1/Vortex2/Deco_Boltpnl_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Converted/Unreal1/Vortex2/Deco_Boltpnl.Deco_Boltpnl"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Deco_Boltpnl_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Deco_Boltpnl_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Converted/Unreal1/Vortex2/Deco_Boltpnl_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "0463C2A8-4509D995-A790D28E-CAD6C41C"
+    }
+  }
+}

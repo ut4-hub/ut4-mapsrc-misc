@@ -1,0 +1,61 @@
+{
+  "name": "Glass_Glassh_Mat",
+  "target": "/Game/Converted/Unreal1/GenIn/Glass_Glassh_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Converted/Unreal1/GenIn/Glass_Glassh.Glass_Glassh"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Glass_Glassh_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 64,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Glass_Glassh_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Converted/Unreal1/GenIn/Glass_Glassh_Mat.1"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "B1A78C5D-4EA9F0F5-F3D21D8C-F6A5487C"
+    }
+  }
+}

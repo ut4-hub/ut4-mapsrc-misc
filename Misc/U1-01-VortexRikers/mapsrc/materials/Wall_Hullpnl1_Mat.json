@@ -1,0 +1,43 @@
+{
+  "name": "Wall_Hullpnl1_Mat",
+  "target": "/Game/Converted/Unreal1/PlayrShp/Wall_Hullpnl1_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Converted/Unreal1/PlayrShp/Wall_Hullpnl1.Wall_Hullpnl1"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Wall_Hullpnl1_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Wall_Hullpnl1_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Converted/Unreal1/PlayrShp/Wall_Hullpnl1_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "56A8879A-4B676C3E-12B008A4-C089F1E4"
+    }
+  }
+}
