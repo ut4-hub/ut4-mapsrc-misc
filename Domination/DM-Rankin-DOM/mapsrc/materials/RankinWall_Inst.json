@@ -1,0 +1,67 @@
+{
+  "name": "RankinWall_Inst",
+  "target": "/Game/Rankin/Materials/RankinWall_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "RankinWall_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'RankinWall'",
+        "ObjectPath": "UnrealTournament/Content/Rankin/Materials/RankinWall.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "AOPower",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "EDBB0DEB-45508908-3DE5E38A-003D0BF0"
+        },
+        {
+          "ParameterName": "HeightMapStrength",
+          "ParameterValue": 0.002,
+          "ExpressionGUID": "A47CEC5E-49CD1207-8F117C98-479105BD"
+        },
+        {
+          "ParameterName": "MetallicPower",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "743967D9-4C2CECAA-A41F3A8D-60C1AC26"
+        },
+        {
+          "ParameterName": "NormalPower",
+          "ParameterValue": 1.2,
+          "ExpressionGUID": "FF5708C9-4F0E3EDB-19A599BA-FF117098"
+        },
+        {
+          "ParameterName": "RoughnessPower",
+          "ParameterValue": 6.0,
+          "ExpressionGUID": "FCD1B458-4C37771E-8E4DA6B8-DFD02B18"
+        },
+        {
+          "ParameterName": "UVScale",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "940890F0-4DCD1141-EA69A99A-C81C2C7B"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "DiffuseTint",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.853572,
+            "B": 0.66,
+            "A": 1.0,
+            "Hex": "FFEED5"
+          },
+          "ExpressionGUID": "DB6AF26A-46068BD4-1F8018BE-9B8A1A25"
+        }
+      ]
+    }
+  }
+}

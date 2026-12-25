@@ -1,0 +1,75 @@
+{
+  "name": "DM-Rankin_hourelattnaa_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/DM-Rankin-UT2004/DM-Rankin_hourelattnaa_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/DM-Rankin-UT2004/DM-Rankin_hourelattnaa.DM-Rankin_hourelattnaa"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "DM-Rankin_hourelattnaa_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_26",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DM-Rankin_hourelattnaa_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-Rankin-UT2004/DM-Rankin_hourelattnaa_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'DM-Rankin_hourelattnaa_Mat:MaterialExpressionVectorParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-Rankin-UT2004/DM-Rankin_hourelattnaa_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DM-Rankin_hourelattnaa_Mat:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-Rankin-UT2004/DM-Rankin_hourelattnaa_Mat.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "99DE841F-4768C136-F7BA36B8-D5646443"
+    }
+  }
+}

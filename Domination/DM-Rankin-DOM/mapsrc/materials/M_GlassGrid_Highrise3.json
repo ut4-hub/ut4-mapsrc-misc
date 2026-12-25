@@ -1,0 +1,29 @@
+{
+  "name": "M_GlassGrid_Highrise3",
+  "target": "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Buildings/Material/M_GlassGrid_Highrise3",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_GlassGrid_Highrise3",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_GlassGrid_Highrise2'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Buildings/Material/M_GlassGrid_Highrise2.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Tile X",
+          "ParameterValue": 88.0,
+          "ExpressionGUID": "F4E73755-4925EE26-E3EEB4B3-E1FAEEA8"
+        },
+        {
+          "ParameterName": "Tile Y",
+          "ParameterValue": 30.0,
+          "ExpressionGUID": "A09E26EA-4B6AD55A-39446D89-26BC5317"
+        }
+      ]
+    }
+  }
+}

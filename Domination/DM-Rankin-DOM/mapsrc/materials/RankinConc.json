@@ -1,0 +1,277 @@
+{
+  "name": "RankinConc",
+  "target": "/Game/Rankin/Materials/RankinConc",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Rankin/Materials/Concrete_wall_01_1K_AO.Concrete_wall_01_1K_AO",
+    "/Game/Rankin/Materials/Concrete_wall_01_1K_Height.Concrete_wall_01_1K_Height",
+    "/Game/Rankin/Materials/Concrete_wall_01_1K_Normal.Concrete_wall_01_1K_Normal",
+    "/Game/Rankin/Materials/Concrete_wall_01_1K_Roughness.Concrete_wall_01_1K_Roughness",
+    "/Game/Rankin/Materials/Concrete_wall_01_2K_Base_Color.Concrete_wall_01_2K_Base_Color"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "RankinConc",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDesaturation_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitch_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitch_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "PixelDepthOffset": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 736,
+      "EditorY": -192,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'RankinConc:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/Rankin/Materials/RankinConc.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'RankinConc:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Rankin/Materials/RankinConc.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'RankinConc:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Rankin/Materials/RankinConc.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'RankinConc:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/Rankin/Materials/RankinConc.21"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'RankinConc:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Rankin/Materials/RankinConc.7"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'RankinConc:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Rankin/Materials/RankinConc.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'RankinConc:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Rankin/Materials/RankinConc.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'RankinConc:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Rankin/Materials/RankinConc.24"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'RankinConc:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/Rankin/Materials/RankinConc.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'RankinConc:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/Rankin/Materials/RankinConc.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'RankinConc:MaterialExpressionStaticBoolParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Rankin/Materials/RankinConc.14"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'RankinConc:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/Rankin/Materials/RankinConc.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'RankinConc:MaterialExpressionStaticBoolParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/Rankin/Materials/RankinConc.15"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'RankinConc:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Rankin/Materials/RankinConc.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'RankinConc:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Rankin/Materials/RankinConc.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'RankinConc:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Rankin/Materials/RankinConc.10"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'RankinConc:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Rankin/Materials/RankinConc.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'RankinConc:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/Rankin/Materials/RankinConc.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'RankinConc:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Rankin/Materials/RankinConc.23"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'RankinConc:MaterialExpressionStaticBoolParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/Rankin/Materials/RankinConc.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'RankinConc:MaterialExpressionTextureObjectParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Rankin/Materials/RankinConc.18"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'RankinConc:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/Rankin/Materials/RankinConc.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'RankinConc:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Rankin/Materials/RankinConc.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'RankinConc:MaterialExpressionStaticBoolParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Rankin/Materials/RankinConc.17"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "7674DFB3-40363421-12BECDA1-749B2A76",
+          "Function": {
+            "ObjectName": "MaterialFunction'ParallaxOcclusionMapping'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ParallaxOcclusionMapping"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "50EBF8C6-4FF5F3EF-E9520A92-C416A78F",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDirectionVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/CameraDirectionVector"
+          }
+        },
+        {
+          "StateId": "057104BE-419EB8A2-40A62A8C-3874BCD2",
+          "Function": {
+            "ObjectName": "MaterialFunction'InverseTransformMatrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/InverseTransformMatrix"
+          }
+        },
+        {
+          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
+          "Function": {
+            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
+          }
+        },
+        {
+          "StateId": "4A0C0323-41EFBE0F-65260B88-B780A3F3",
+          "Function": {
+            "ObjectName": "MaterialFunction'TransformToZVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/TransformToZVector"
+          }
+        },
+        {
+          "StateId": "51F97F8C-4F1C3907-BFB8A198-E3AD05A3",
+          "Function": {
+            "ObjectName": "MaterialFunction'DitherTemporalAA'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/DitherTemporalAA"
+          }
+        },
+        {
+          "StateId": "2B56DB80-4F48246A-212DB9A2-2383A57A",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScreenAlignedPixelToPixelUVs'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/ScreenAlignedPixelToPixelUVs"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "EDB414E3-4077608C-D84D0389-A39E6A64"
+    }
+  }
+}

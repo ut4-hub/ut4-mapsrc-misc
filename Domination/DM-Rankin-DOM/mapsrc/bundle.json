@@ -1,0 +1,13 @@
+{
+ "file": "DM-Rankin-DOM.mapsrc-bundle.tar.gz",
+ "files": 258,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:f15d4fc8d5a755b42c7380bd5e47a6d131c8997070442bb70b9b51a30b9bb551",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:dm-rankin-dom-v1"
+ },
+ "sha256": "63e2902173c5c0ac6ffddf9d2fd29d123b58ada99fbf45e02b9998511e414cb2",
+ "size": 176103604
+}

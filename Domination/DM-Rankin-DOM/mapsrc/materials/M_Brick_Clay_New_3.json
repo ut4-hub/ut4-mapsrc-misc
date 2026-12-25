@@ -1,0 +1,165 @@
+{
+  "name": "M_Brick_Clay_New_3",
+  "target": "/Game/StarterContent/Materials/M_Brick_Clay_New_3",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Industrial/ConcreteSlabs/T_Concrete_Cracked_N.T_Concrete_Cracked_N",
+    "/Game/StarterContent/Textures/T_Brick_Clay_New_D.T_Brick_Clay_New_D",
+    "/Game/StarterContent/Textures/T_Brick_Clay_New_M.T_Brick_Clay_New_M",
+    "/Game/StarterContent/Textures/T_Brick_Clay_New_N.T_Brick_Clay_New_N",
+    "/Game/StarterContent/Textures/T_Detail_Rocky_N.T_Detail_Rocky_N",
+    "/Game/StarterContent/Textures/T_MacroVariation.T_MacroVariation"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Brick_Clay_New_3",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_42",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_24",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 1648,
+      "EditorY": 432,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Brick_Clay_New_3:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Brick_Clay_New_3.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Brick_Clay_New_3:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Brick_Clay_New_3.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Brick_Clay_New_3:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Brick_Clay_New_3.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Brick_Clay_New_3:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Brick_Clay_New_3.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Brick_Clay_New_3:MaterialExpressionTextureSample_27'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Brick_Clay_New_3.3"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Brick_Clay_New_3:MaterialExpressionTextureSample_28'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Brick_Clay_New_3.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Brick_Clay_New_3:MaterialExpressionTextureSample_29'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Brick_Clay_New_3.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Brick_Clay_New_3:MaterialExpressionTextureSample_32'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Brick_Clay_New_3.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Brick_Clay_New_3:MaterialExpressionVectorParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Brick_Clay_New_3.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Brick_Clay_New_3:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Brick_Clay_New_3.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Brick_Clay_New_3:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Brick_Clay_New_3.1"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "68023A75-4EED2910-65DD2F98-F568CF4E"
+    }
+  }
+}

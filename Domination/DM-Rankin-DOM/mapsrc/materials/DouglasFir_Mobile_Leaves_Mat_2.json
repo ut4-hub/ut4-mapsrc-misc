@@ -1,0 +1,87 @@
+{
+  "name": "DouglasFir_Mobile_Leaves_Mat_2",
+  "target": "/Game/RestrictedAssets/Environments/Tuba/Meshes/SpeedTree/Fir/Opt/DouglasFir_Mobile_Leaves_Mat_2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Tuba/Meshes/SpeedTree/Fir/Opt/DouglasFir_Mobile_Atlas_Normal_Tex.DouglasFir_Mobile_Atlas_Normal_Tex",
+    "/Game/RestrictedAssets/Environments/Tuba/Meshes/SpeedTree/Fir/Opt/DouglasFir_Mobile_Atlas_Tex.DouglasFir_Mobile_Atlas_Tex"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "DouglasFir_Mobile_Leaves_Mat_2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionFeatureLevelSwitch_13"
+      },
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "EditorX": 1680,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionFeatureLevelSwitch'DouglasFir_Mobile_Leaves_Mat_2:MaterialExpressionFeatureLevelSwitch_13'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Meshes/SpeedTree/Fir/Opt/DouglasFir_Mobile_Leaves_Mat_2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'DouglasFir_Mobile_Leaves_Mat_2:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Meshes/SpeedTree/Fir/Opt/DouglasFir_Mobile_Leaves_Mat_2.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DouglasFir_Mobile_Leaves_Mat_2:MaterialExpressionTextureSample_26'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Meshes/SpeedTree/Fir/Opt/DouglasFir_Mobile_Leaves_Mat_2.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DouglasFir_Mobile_Leaves_Mat_2:MaterialExpressionTextureSample_27'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Meshes/SpeedTree/Fir/Opt/DouglasFir_Mobile_Leaves_Mat_2.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionQualitySwitch'DouglasFir_Mobile_Leaves_Mat_2:MaterialExpressionQualitySwitch_17'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Meshes/SpeedTree/Fir/Opt/DouglasFir_Mobile_Leaves_Mat_2.3"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "4D53BF2C-4611FCC2-E70915B0-C9DF17B9",
+          "Function": {
+            "ObjectName": "MaterialFunction'SpeedTreeColorVariation'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/SpeedTree/SpeedTreeColorVariation"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "08D0DE03-4B59C8C8-87456483-AEF90E56",
+      "LightmassSettings": {
+        "bCastShadowAsMasked": true
+      }
+    }
+  }
+}

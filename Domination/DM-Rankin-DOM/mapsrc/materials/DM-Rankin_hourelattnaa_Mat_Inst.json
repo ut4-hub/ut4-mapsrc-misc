@@ -1,0 +1,37 @@
+{
+  "name": "DM-Rankin_hourelattnaa_Mat_Inst",
+  "target": "/Game/RestrictedAssets/Maps/WIP/DM-Rankin-UT2004/DM-Rankin_hourelattnaa_Mat_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "DM-Rankin_hourelattnaa_Mat_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'DM-Rankin_hourelattnaa_Mat'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-Rankin-UT2004/DM-Rankin_hourelattnaa_Mat.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Emissive Color",
+          "ParameterValue": {
+            "R": 184.0,
+            "G": 215.0,
+            "B": 255.0,
+            "A": 255.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "75F37014-4770DF8E-07121CB8-A99A9974"
+        }
+      ]
+    }
+  }
+}

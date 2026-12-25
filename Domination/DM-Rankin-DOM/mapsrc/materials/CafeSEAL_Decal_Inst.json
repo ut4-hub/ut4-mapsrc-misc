@@ -1,0 +1,57 @@
+{
+  "name": "CafeSEAL_Decal_Inst",
+  "target": "/Game/cafe/CafeSEAL_Decal_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/cafe/Untitled-2.Untitled-2"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "CafeSEAL_Decal_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_LogoDecal'",
+        "ObjectPath": "UnrealTournament/Content/cafe/M_LogoDecal.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Untitled-2'",
+            "ObjectPath": "UnrealTournament/Content/cafe/Untitled-2.0"
+          },
+          "ExpressionGUID": "DB5AC695-4B519061-15074CA0-1B2ADBF8"
+        },
+        {
+          "ParameterName": "Texture2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Untitled-2'",
+            "ObjectPath": "UnrealTournament/Content/cafe/Untitled-2.0"
+          },
+          "ExpressionGUID": "7498AC37-4E4C7221-779ED381-B3C4A280"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.565,
+            "G": 0.565,
+            "B": 0.565,
+            "A": 1.0,
+            "Hex": "C6C6C6"
+          },
+          "ExpressionGUID": "3DA2864E-4538CEEE-F951E2A3-8F39EAFC"
+        }
+      ]
+    }
+  }
+}

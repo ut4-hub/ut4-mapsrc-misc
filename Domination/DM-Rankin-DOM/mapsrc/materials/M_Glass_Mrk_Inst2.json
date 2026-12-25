@@ -1,0 +1,63 @@
+{
+  "name": "M_Glass_Mrk_Inst2",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/RK/M_Glass_Mrk_Inst2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Glass_Mrk_Inst2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Glass_Mrk'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/RK/M_Glass_Mrk.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "OpacityGlass",
+          "ParameterValue": 0.7,
+          "ExpressionGUID": "68EFA206-45C6ECDE-D7386099-A9A3FBD9"
+        },
+        {
+          "ParameterName": "RoughnessGlass",
+          "ParameterValue": 0.7,
+          "ExpressionGUID": "D6BDFCFD-47FBC069-DB524EA6-7B196C25"
+        },
+        {
+          "ParameterName": "ScandScale",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "C47CCC88-4FFC2668-939522A3-F9A37DF1"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "GlassColor",
+          "ParameterValue": {
+            "R": 0.585,
+            "G": 0.50936,
+            "B": 0.184275,
+            "A": 1.0,
+            "Hex": "C9BD77"
+          },
+          "ExpressionGUID": "4B3B4BF7-43C3F57F-DCB5F282-483F09C5"
+        },
+        {
+          "ParameterName": "SandColorColor",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "F60421D7-4DFB69C8-FA34C296-4C6C8EF5"
+        }
+      ]
+    }
+  }
+}

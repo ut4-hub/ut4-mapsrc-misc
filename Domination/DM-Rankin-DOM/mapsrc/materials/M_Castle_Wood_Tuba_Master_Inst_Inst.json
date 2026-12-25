@@ -1,0 +1,34 @@
+{
+  "name": "M_Castle_Wood_Tuba_Master_Inst_Inst",
+  "target": "/Game/RestrictedAssets/Environments/Tuba/Materials/M_Castle_Wood_Tuba_Master_Inst_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Castle_Wood_Tuba_Master_Inst_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_Castle_Wood_Tuba_Master_Inst'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Materials/M_Castle_Wood_Tuba_Master_Inst.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Albedo1 Tiling",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "B20DD153-40246B8D-271644B8-40B355FF"
+        },
+        {
+          "ParameterName": "Albedo2 Tiling",
+          "ParameterValue": 0.875,
+          "ExpressionGUID": "C4F631FF-4697EA53-1254C9B0-4EE792CE"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

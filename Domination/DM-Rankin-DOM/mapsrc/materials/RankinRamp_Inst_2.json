@@ -1,0 +1,79 @@
+{
+  "name": "RankinRamp_Inst_2",
+  "target": "/Game/Rankin/Materials/RankinRamp_Inst_2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "RankinRamp_Inst_2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'RankinWall'",
+        "ObjectPath": "UnrealTournament/Content/Rankin/Materials/RankinWall.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "AOPower",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "EDBB0DEB-45508908-3DE5E38A-003D0BF0"
+        },
+        {
+          "ParameterName": "MetallicPower",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "743967D9-4C2CECAA-A41F3A8D-60C1AC26"
+        },
+        {
+          "ParameterName": "NormalPower",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "FF5708C9-4F0E3EDB-19A599BA-FF117098"
+        },
+        {
+          "ParameterName": "RoughnessPower",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "FCD1B458-4C37771E-8E4DA6B8-DFD02B18"
+        },
+        {
+          "ParameterName": "Rotation",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "CCC126A3-44B3DA9A-9B71EDA6-A7BCB394"
+        },
+        {
+          "ParameterName": "UVScale",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "940890F0-4DCD1141-EA69A99A-C81C2C7B"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "DiffuseTint",
+          "ParameterValue": {
+            "R": 0.53,
+            "G": 0.53,
+            "B": 0.53,
+            "A": 1.0,
+            "Hex": "C1C1C1"
+          },
+          "ExpressionGUID": "DB6AF26A-46068BD4-1F8018BE-9B8A1A25"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "ApplyAOMap?",
+        "value": true,
+        "overridden": true,
+        "guid": "850191FB480A5EF1926B5B978A10DFBC"
+      }
+    ],
+    "componentMasks": []
+  }
+}

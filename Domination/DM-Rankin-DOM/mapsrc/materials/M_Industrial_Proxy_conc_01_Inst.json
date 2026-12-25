@@ -1,0 +1,29 @@
+{
+  "name": "M_Industrial_Proxy_conc_01_Inst",
+  "target": "/Game/RestrictedAssets/Environments/Industrial/Materials/ProxyMeshes/M_Industrial_Proxy_conc_01_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Industrial_Proxy_conc_01_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_Industrial_Proxy_conc_01'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/ProxyMeshes/M_Industrial_Proxy_conc_01.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "WorldUnitScale",
+          "ParameterValue": 800.0,
+          "ExpressionGUID": "CBF2BC0F-4B5847AC-DC0062B6-F60C98E4"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

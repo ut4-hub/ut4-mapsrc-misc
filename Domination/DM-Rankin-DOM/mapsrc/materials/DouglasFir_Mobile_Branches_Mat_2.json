@@ -1,0 +1,68 @@
+{
+  "name": "DouglasFir_Mobile_Branches_Mat_2",
+  "target": "/Game/RestrictedAssets/Environments/Tuba/Meshes/SpeedTree/Fir/Opt/DouglasFir_Mobile_Branches_Mat_2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Tuba/Meshes/SpeedTree/Fir/Opt/DouglasFirBark_Normal_Tex.DouglasFirBark_Normal_Tex",
+    "/Game/RestrictedAssets/Environments/Tuba/Meshes/SpeedTree/Fir/Opt/DouglasFirBark_Tex.DouglasFirBark_Tex"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "DouglasFir_Mobile_Branches_Mat_2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionFeatureLevelSwitch_7"
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "EditorX": 864,
+      "EditorY": 256,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionFeatureLevelSwitch'DouglasFir_Mobile_Branches_Mat_2:MaterialExpressionFeatureLevelSwitch_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Meshes/SpeedTree/Fir/Opt/DouglasFir_Mobile_Branches_Mat_2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DouglasFir_Mobile_Branches_Mat_2:MaterialExpressionTextureSample_24'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Meshes/SpeedTree/Fir/Opt/DouglasFir_Mobile_Branches_Mat_2.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DouglasFir_Mobile_Branches_Mat_2:MaterialExpressionTextureSample_25'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Meshes/SpeedTree/Fir/Opt/DouglasFir_Mobile_Branches_Mat_2.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionQualitySwitch'DouglasFir_Mobile_Branches_Mat_2:MaterialExpressionQualitySwitch_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Meshes/SpeedTree/Fir/Opt/DouglasFir_Mobile_Branches_Mat_2.2"
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "B0EE99A2-4AB7C16E-C6BE5D83-1C20454B"
+    }
+  }
+}

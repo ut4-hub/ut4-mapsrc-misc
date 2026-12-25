@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "KozAnd",
+ "counts": {
+  "actors": 1166,
+  "bundle_files": 258,
+  "exports": 4494,
+  "external_packages": 41,
+  "materials": 54
+ },
+ "exported_utc": "2026-12-25T07:38:57Z",
+ "map": "DM-Rankin-DOM",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "a4a5fd9579254c7b39d587d787f1c618",
+  "name": "DM-Rankin-DOM-WindowsNoEditor.pak",
+  "sha256": "5026bbc33e093f518fabc5adb1c3dd386f9402e4532820cf146d776c122afa04"
+ },
+ "source_url": "https://utcustomcontent.com/version/5506/file",
+ "title": "DM-Rankin-DOM",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

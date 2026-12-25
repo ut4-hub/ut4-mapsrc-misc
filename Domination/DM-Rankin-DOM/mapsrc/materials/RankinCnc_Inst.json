@@ -1,0 +1,39 @@
+{
+  "name": "RankinCnc_Inst",
+  "target": "/Game/Rankin/Materials/RankinCnc_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "RankinCnc_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'RankinCnc'",
+        "ObjectPath": "UnrealTournament/Content/Rankin/Materials/RankinCnc.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "HeightMapStrength",
+          "ParameterValue": 0.0015,
+          "ExpressionGUID": "A47CEC5E-49CD1207-8F117C98-479105BD"
+        },
+        {
+          "ParameterName": "NormalPower",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "FF5708C9-4F0E3EDB-19A599BA-FF117098"
+        },
+        {
+          "ParameterName": "RoughnessPower",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "FCD1B458-4C37771E-8E4DA6B8-DFD02B18"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}
