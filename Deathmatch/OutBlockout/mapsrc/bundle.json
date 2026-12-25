@@ -1,0 +1,13 @@
+{
+ "file": "OutBlockout.mapsrc-bundle.tar.gz",
+ "files": 204,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:437efb2b1f35f3f7b22cd51d569ec5c6b37f4564645bdc4e3341a295c627e5aa",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:outblockout-v1"
+ },
+ "sha256": "069784774d2560da6fd4a1551316d92d5983c95d5298797c989ed9eefa962658",
+ "size": 12800417
+}

@@ -1,0 +1,13 @@
+{
+ "file": "ULQ8554.mapsrc-bundle.tar.gz",
+ "files": 56,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:833775b4fe1129e06111e5329daa63d04b87dda8e3142602191b077d2e263000",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ulq8554-v1"
+ },
+ "sha256": "9b7f33d590b32ffa6c40a3f626590b30cf3d61d3896937f0562a9af063941757",
+ "size": 55006420
+}

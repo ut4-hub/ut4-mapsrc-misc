@@ -1,0 +1,46 @@
+{
+  "name": "70c9b4d46e9e318028799951acb2df09_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/DOM-Condemned-UT99/70c9b4d46e9e318028799951acb2df09_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/DOM-Condemned-UT99/70c9b4d46e9e318028799951acb2df09.70c9b4d46e9e318028799951acb2df09"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "70c9b4d46e9e318028799951acb2df09_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'70c9b4d46e9e318028799951acb2df09_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DOM-Condemned-UT99/70c9b4d46e9e318028799951acb2df09_Mat.1"
+        },
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "727980CE-4BC40F24-2948B1BE-84F86C8A"
+    }
+  }
+}

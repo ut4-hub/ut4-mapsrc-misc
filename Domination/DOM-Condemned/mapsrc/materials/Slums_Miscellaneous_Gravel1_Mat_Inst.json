@@ -1,0 +1,29 @@
+{
+  "name": "Slums_Miscellaneous_Gravel1_Mat_Inst",
+  "target": "/Game/RestrictedAssets/Maps/WIP/DOM-Condemned-UT99/Slums_Miscellaneous_Gravel1_Mat_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Slums_Miscellaneous_Gravel1_Mat_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Slums_Miscellaneous_Gravel1_Mat'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DOM-Condemned-UT99/Slums_Miscellaneous_Gravel1_Mat.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "TextureScale",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "50475963-4C24CA1A-D9717DBD-44644A61"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

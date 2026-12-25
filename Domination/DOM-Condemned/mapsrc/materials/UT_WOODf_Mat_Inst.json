@@ -1,0 +1,29 @@
+{
+  "name": "UT_WOODf_Mat_Inst",
+  "target": "/Game/RestrictedAssets/Maps/WIP/DOM-Condemned-UT99/UT_WOODf_Mat_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "UT_WOODf_Mat_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'UT_WOODf_Mat'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DOM-Condemned-UT99/UT_WOODf_Mat.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "None",
+          "ParameterValue": 0.977729,
+          "ExpressionGUID": "8B237799-4F321A34-47B2959E-B863571B"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

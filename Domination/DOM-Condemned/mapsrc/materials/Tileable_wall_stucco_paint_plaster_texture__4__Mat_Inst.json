@@ -1,0 +1,29 @@
+{
+  "name": "Tileable_wall_stucco_paint_plaster_texture__4__Mat_Inst",
+  "target": "/Game/RestrictedAssets/Maps/WIP/DOM-Condemned-UT99/CrazyBumpTexNormals/Tileable_wall_stucco_paint_plaster_texture__4__Mat_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Tileable_wall_stucco_paint_plaster_texture__4__Mat_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Tileable_wall_stucco_paint_plaster_texture__4__Mat'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DOM-Condemned-UT99/CrazyBumpTexNormals/Tileable_wall_stucco_paint_plaster_texture__4__Mat.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "None",
+          "ParameterValue": 3.781032,
+          "ExpressionGUID": "B8004FA2-4266F155-D1C3E98E-079CC951"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

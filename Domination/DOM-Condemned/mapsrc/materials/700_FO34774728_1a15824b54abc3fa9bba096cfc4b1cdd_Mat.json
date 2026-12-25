@@ -1,0 +1,46 @@
+{
+  "name": "700_FO34774728_1a15824b54abc3fa9bba096cfc4b1cdd_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/DOM-Condemned-UT99/CrazyBumpTexNormals/700_FO34774728_1a15824b54abc3fa9bba096cfc4b1cdd_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/DOM-Condemned-UT99/CrazyBumpTexNormals/700_FO34774728_1a15824b54abc3fa9bba096cfc4b1cdd.700_FO34774728_1a15824b54abc3fa9bba096cfc4b1cdd"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "700_FO34774728_1a15824b54abc3fa9bba096cfc4b1cdd_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'700_FO34774728_1a15824b54abc3fa9bba096cfc4b1cdd_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DOM-Condemned-UT99/CrazyBumpTexNormals/700_FO34774728_1a15824b54abc3fa9bba096cfc4b1cdd_Mat.1"
+        },
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "0EB9FE7D-45F34D53-0F076094-A03EB0A1"
+    }
+  }
+}

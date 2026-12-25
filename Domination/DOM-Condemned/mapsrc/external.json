@@ -1,0 +1,31 @@
+{
+ "packages": [
+  {"class":"StaticMesh","path":"/Engine/BasicShapes/Cube"},
+  {"class":"Material","path":"/Engine/EngineMaterials/WorldGridMaterial"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/Domination/UTDOMGameMode"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Environments/Liandri/Materials/Decals/M_Decal_Circle2"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Environments/Liandri/Materials/RK/M_Emissive_Blue_Inst"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Environments/ShellResources/Materials/Misc/M_Shell_Glass_E"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Environments/ShellResources/Materials/Vortex/G_BlueGlow_Med"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Environments/ShellResources/Meshes/Generic/SM_Sheet_500"},
+  {"class":"SoundCue","path":"/Game/RestrictedAssets/Maps/WIP/DOM-Condemned-UT99/Sounds/AmbCity_Looping_Ambr01a_Cue"},
+  {"class":"SoundCue","path":"/Game/RestrictedAssets/Maps/WIP/DOM-Condemned-UT99/Sounds/AmbModern_Looping_hum1_Cue"},
+  {"class":"SoundCue","path":"/Game/RestrictedAssets/Maps/WIP/DOM-Condemned-UT99/Sounds/AmbModern_Looping_machine7_Cue"},
+  {"class":"SoundCue","path":"/Game/RestrictedAssets/Maps/WIP/DOM-Condemned-UT99/Sounds/Amb_City2"},
+  {"class":"SoundCue","path":"/Game/RestrictedAssets/Maps/WIP/DOM-Condemned-UT99/Sounds/Water_Pipe"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Pickups/Armor/Armor_ShieldBelt"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Pickups/Powerups/BP_JumpBoots"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Weapons/BioRifle/BP_BioRifle"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Weapons/Flak/BP_FlakCannon"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Weapons/LinkGun/BP_LinkGun"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Weapons/Minigun/BP_Minigun"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Weapons/RocketLauncher/BP_RocketLauncher"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Weapons/ShockRifle/ShockRifle"},
+  {"class":"ParticleSystem","path":"/Game/RestrictedAssets/Weapons/Weapon_Base_Effects/Particles/P_Weapon_timer_01b"},
+  {"class":"SoundCue","path":"/Game/StarterContent/Audio/Fire01_Cue"},
+  {"class":"SoundCue","path":"/Game/StarterContent/Audio/Fire_Sparks01_Cue"},
+  {"class":"ParticleSystem","path":"/Game/StarterContent/Particles/P_Fire"},
+  {"class":"Class","path":"/Script/CoreUObject"},
+  {"class":"Class","path":"/Script/Engine"}
+ ]
+}

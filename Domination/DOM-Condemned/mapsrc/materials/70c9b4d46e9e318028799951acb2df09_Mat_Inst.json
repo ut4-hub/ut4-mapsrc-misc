@@ -1,0 +1,29 @@
+{
+  "name": "70c9b4d46e9e318028799951acb2df09_Mat_Inst",
+  "target": "/Game/RestrictedAssets/Maps/WIP/DOM-Condemned-UT99/70c9b4d46e9e318028799951acb2df09_Mat_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "70c9b4d46e9e318028799951acb2df09_Mat_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'70c9b4d46e9e318028799951acb2df09_Mat'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DOM-Condemned-UT99/70c9b4d46e9e318028799951acb2df09_Mat.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "None",
+          "ParameterValue": 0.676467,
+          "ExpressionGUID": "E56025D2-4913A7D4-A27AA080-34B60512"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

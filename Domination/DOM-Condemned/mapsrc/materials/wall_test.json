@@ -1,0 +1,46 @@
+{
+  "name": "wall_test",
+  "target": "/Game/RestrictedAssets/Maps/WIP/DOM-Condemned-UT99/wall_test",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/DOM-Condemned-UT99/70c9b4d46e9e318028799951acb2df09.70c9b4d46e9e318028799951acb2df09"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "wall_test",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'wall_test:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DOM-Condemned-UT99/wall_test.1"
+        },
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D6E30F78-4BB403BB-117B24AB-D12FD3D4"
+    }
+  }
+}

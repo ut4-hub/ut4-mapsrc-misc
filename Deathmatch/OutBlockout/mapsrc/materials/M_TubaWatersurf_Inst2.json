@@ -1,0 +1,145 @@
+{
+  "name": "M_TubaWatersurf_Inst2",
+  "target": "/Game/RestrictedAssets/Maps/OutBlockout/OceanEdge/M_TubaWatersurf_Inst2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_TubaWatersurf_Inst2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_TubaWatersurf'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Tuba/Materials/M_TubaWatersurf"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Final Opacity Bias",
+          "ParameterValue": -50.6201,
+          "ExpressionGUID": "BFB5E0BD-454491E8-DCA6B393-FB7087AD"
+        },
+        {
+          "ParameterName": "Full Depth",
+          "ParameterValue": 500.0,
+          "ExpressionGUID": "7C1852AE-41F77F0A-A0BBA78E-413B336B"
+        },
+        {
+          "ParameterName": "Refraction Max",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "08E8F6BA-4928C005-875C6585-A2192575"
+        },
+        {
+          "ParameterName": "Refraction Min",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "01783E55-41AFC925-18D4B7AE-4E33C03A"
+        },
+        {
+          "ParameterName": "Large Waves Scale",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "79E869B6-4894D943-BE62F38A-697F2E26"
+        },
+        {
+          "ParameterName": "Speed",
+          "ParameterValue": 0.45,
+          "ExpressionGUID": "056D2C46-4861A98C-2B81A897-BACE0A58"
+        },
+        {
+          "ParameterName": "Wave Speed",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "3C4D44AF-478C1E43-D1FEDCBB-51DBBFFA"
+        },
+        {
+          "ParameterName": "Depth Bias",
+          "ParameterValue": 698.3184,
+          "ExpressionGUID": "A9EC054E-4DBB6D05-31BC6198-C85DF6E5"
+        },
+        {
+          "ParameterName": "Depth Divisor",
+          "ParameterValue": 500.0,
+          "ExpressionGUID": "CBE8D40C-47DC10DF-2C95FCBB-05DE877B"
+        },
+        {
+          "ParameterName": "DepthColor",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "67D32950-4C924076-D998C0B7-98735B8C"
+        },
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "9855C87E-47D746EE-5FBF9EA2-3F29BB67"
+        },
+        {
+          "ParameterName": "DustOpacity",
+          "ParameterValue": 0.7,
+          "ExpressionGUID": "B8438168-42A4C27A-B4CB82AA-0E0EA8AC"
+        },
+        {
+          "ParameterName": "DustSharpness",
+          "ParameterValue": 0.001,
+          "ExpressionGUID": "0B5E7623-47925CFF-D16C28AB-E819E114"
+        },
+        {
+          "ParameterName": "DustStrength",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "C90CE3F7-45B5F7CB-427AE683-D972D7BB"
+        },
+        {
+          "ParameterName": "Scale",
+          "ParameterValue": 1571.0193,
+          "ExpressionGUID": "CD9D2AF2-4259E653-B3FF729B-2EEA9D97"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Water Color B",
+          "ParameterValue": {
+            "R": 0.024847,
+            "G": 0.065,
+            "B": 0.061114,
+            "A": 1.0,
+            "Hex": "2B4846"
+          },
+          "ExpressionGUID": "8E4E74AA-44AAD27C-38D504BE-5A4C5D4F"
+        },
+        {
+          "ParameterName": "DustColor",
+          "ParameterValue": {
+            "R": 0.003503,
+            "G": 0.004705,
+            "B": 0.01,
+            "A": 0.0,
+            "Hex": "0B0E19"
+          },
+          "ExpressionGUID": "61986565-44231720-817D949C-DD9C0ED5"
+        },
+        {
+          "ParameterName": "Light",
+          "ParameterValue": {
+            "R": 0.905673,
+            "G": 0.990032,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "F5FEFF"
+          },
+          "ExpressionGUID": "C5BE249E-4BA1BB83-C7C1C5BF-D6071F42"
+        },
+        {
+          "ParameterName": "ReflectionDistortion",
+          "ParameterValue": {
+            "R": 0.038461,
+            "G": 0.036576,
+            "B": 0.48,
+            "A": 1.0,
+            "Hex": "3735B8"
+          },
+          "ExpressionGUID": "AB5A8BA1-4FF3957B-532BE9B0-8D7268D2"
+        }
+      ]
+    }
+  }
+}

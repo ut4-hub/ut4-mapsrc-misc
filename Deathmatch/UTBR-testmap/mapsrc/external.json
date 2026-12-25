@@ -1,0 +1,14 @@
+{
+ "packages": [
+  {"class":"Material","path":"/Engine/BasicShapes/BasicShapeMaterial"},
+  {"class":"StaticMesh","path":"/Engine/BasicShapes/Cube"},
+  {"class":"Material","path":"/Engine/EngineSky/M_Sky_Panning_Clouds2"},
+  {"class":"StaticMesh","path":"/Engine/MapTemplates/SM_Template_Map_Floor"},
+  {"class":"SoundWave","path":"/Game/RestrictedAssets/Audio/Stingers/ActionMusicG"},
+  {"class":"CurveFloat","path":"/Game/RestrictedAssets/Blueprints/JumpPad/BaseJumpPad"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Blueprints/JumpPad/JumpPadMat"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Blueprints/JumpPad/M_JumpPad_Cone"},
+  {"class":"Class","path":"/Script/Engine"},
+  {"class":"Class","path":"/Script/UnrealTournament"}
+ ]
+}

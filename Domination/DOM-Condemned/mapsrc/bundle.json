@@ -1,0 +1,13 @@
+{
+ "file": "DOM-Condemned.mapsrc-bundle.tar.gz",
+ "files": 254,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:571fe3f336c30cbcdefe07c68fa5e3016fb8b54372152b4f6f31ad975c8950d1",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:dom-condemned-v1"
+ },
+ "sha256": "871e19f2a32b2053963d182176fc5d41a8db6a53ea0098154efce1732797e5f3",
+ "size": 125705799
+}

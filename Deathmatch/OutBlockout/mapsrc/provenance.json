@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "denver",
+ "counts": {
+  "actors": 567,
+  "bundle_files": 204,
+  "exports": 22700,
+  "external_packages": 49,
+  "materials": 9
+ },
+ "exported_utc": "2026-12-25T05:07:29Z",
+ "map": "OutBlockout",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "a775029f7aa2f643cb6b93a5466050c0",
+  "name": "OutBlockout-WindowsNoEditor.pak",
+  "sha256": "701030991ab549986c11928b92b7ddf30aca7abacdcfce1d8823f0f643fbc07d"
+ },
+ "source_url": "https://utcustomcontent.com/version/6908/file",
+ "title": "OutBlackout",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

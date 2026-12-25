@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "AOClan",
+ "counts": {
+  "actors": 118,
+  "bundle_files": 56,
+  "exports": 537,
+  "external_packages": 25,
+  "materials": 11
+ },
+ "exported_utc": "2026-12-25T05:07:38Z",
+ "map": "ULQ8554",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "89ad100086d4fb5b3119e460e86abcd4",
+  "name": "ULQ8554-WindowsNoEditor.pak",
+  "sha256": "fb1b1b8d9eccef47630191be86bc3ebf929aebade7af561204432ae57651edae"
+ },
+ "source_url": "https://utcustomcontent.com/version/5953/file",
+ "title": null,
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

@@ -1,0 +1,42 @@
+{
+  "name": "T_Metal_03_D_2_Mat",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_03_D_2_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_03_D_2.T_Metal_03_D_2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "T_Metal_03_D_2_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'T_Metal_03_D_2_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_03_D_2_Mat.1"
+        }
+      ],
+      "StateId": "8573B332-42D3B6D3-A71FC4B5-D304C468"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Jwells",
+ "counts": {
+  "actors": 189,
+  "bundle_files": 45,
+  "exports": 1721,
+  "external_packages": 10,
+  "materials": 1
+ },
+ "exported_utc": "2026-12-24T06:39:53Z",
+ "map": "UTBR-testmap",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "70bc35fb66b905889cab54f8b9295d9a",
+  "name": "UTBR-testmap-WindowsNoEditor.pak",
+  "sha256": "9f747f7d55de87c129a1c75671654497f1927fa6605ed157a4d71a511323195f"
+ },
+ "source_url": "https://utcustomcontent.com/version/4746/file",
+ "title": "Testmap",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "745ee38",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

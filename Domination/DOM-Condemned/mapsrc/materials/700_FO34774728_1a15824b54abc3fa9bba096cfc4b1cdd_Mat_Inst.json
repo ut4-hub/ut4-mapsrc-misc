@@ -1,0 +1,29 @@
+{
+  "name": "700_FO34774728_1a15824b54abc3fa9bba096cfc4b1cdd_Mat_Inst",
+  "target": "/Game/RestrictedAssets/Maps/WIP/DOM-Condemned-UT99/CrazyBumpTexNormals/700_FO34774728_1a15824b54abc3fa9bba096cfc4b1cdd_Mat_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "700_FO34774728_1a15824b54abc3fa9bba096cfc4b1cdd_Mat_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'700_FO34774728_1a15824b54abc3fa9bba096cfc4b1cdd_Mat'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DOM-Condemned-UT99/CrazyBumpTexNormals/700_FO34774728_1a15824b54abc3fa9bba096cfc4b1cdd_Mat.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "None",
+          "ParameterValue": 0.987527,
+          "ExpressionGUID": "6E1BD3E0-492D59BE-F56963B9-8271C312"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

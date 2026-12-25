@@ -1,0 +1,42 @@
+{
+  "name": "MI_base_cliff_Inst",
+  "target": "/Game/RestrictedAssets/Maps/OutBlockout/BlockMeshes/Materials/MI_base_cliff_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_base_cliff_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_base_cliff'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/OutBlockout/BlockMeshes/Materials/Shaders/M_base_cliff.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "6F26EC80-48DBFCF6-4CFE9595-0B91F1C5"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.03372,
+            "G": 0.035,
+            "B": 0.033141,
+            "A": 0.0,
+            "Hex": "333433"
+          },
+          "ExpressionGUID": "87B6FE2E-4D1D497F-8422F483-117BAC5E"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Mr.Rubinshtein",
+ "counts": {
+  "actors": 329,
+  "bundle_files": 254,
+  "exports": 2970,
+  "external_packages": 27,
+  "materials": 100
+ },
+ "exported_utc": "2026-12-24T03:00:30Z",
+ "map": "DOM-Condemned",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "4203d5821b7e91462fc6ea6b5c1ec0eb",
+  "name": "DOM-Condemned-WindowsNoEditor.pak",
+  "sha256": "481c82889ed4b0d62c594b6aeeefb7f31157fa281f9dd4f5c94514325f9d6af1"
+ },
+ "source_url": "https://utcustomcontent.com/version/2308/file",
+ "title": "DOM-Condemned",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "aad7043",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

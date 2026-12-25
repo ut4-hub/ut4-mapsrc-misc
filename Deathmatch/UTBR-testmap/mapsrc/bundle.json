@@ -1,0 +1,13 @@
+{
+ "file": "UTBR-testmap.mapsrc-bundle.tar.gz",
+ "files": 45,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:755ceeb7aca4a883df3110a03c881c73d8d483f0edbd03d0c10d0b41a617200f",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:utbr-testmap-v1"
+ },
+ "sha256": "dd62f88d4ad2ae828e9a7f0eabb65263cbc50bc7f16d29a899a03c56ca611acd",
+ "size": 8451172
+}

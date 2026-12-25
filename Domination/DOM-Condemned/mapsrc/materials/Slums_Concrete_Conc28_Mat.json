@@ -1,0 +1,68 @@
+{
+  "name": "Slums_Concrete_Conc28_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/DOM-Condemned-UT99/UT99TexturesNormals/Slums_Concrete_Conc28_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/DOM-Condemned-UT99/UT99TexturesNormals/Rooftop_beton.Rooftop_beton",
+    "/Game/RestrictedAssets/Maps/WIP/DOM-Condemned-UT99/UT99TexturesNormals/Slums_Concrete_Conc28.Slums_Concrete_Conc28"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Slums_Concrete_Conc28_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_8",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Slums_Concrete_Conc28_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DOM-Condemned-UT99/UT99TexturesNormals/Slums_Concrete_Conc28_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Slums_Concrete_Conc28_Mat:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DOM-Condemned-UT99/UT99TexturesNormals/Slums_Concrete_Conc28_Mat.2"
+        },
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "EA909C57-48CF18EC-BFCBE388-46EF76BA"
+    }
+  }
+}
