@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Flikswich",
+ "counts": {
+  "actors": 3812,
+  "bundle_files": 243,
+  "exports": 12786,
+  "external_packages": 326,
+  "materials": 0
+ },
+ "exported_utc": "2026-12-24T02:13:45Z",
+ "map": "DM-Underland-DOM",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "a39e91301e542743c49060aa7938d5b0",
+  "name": "DM-Underland-DOM-WindowsNoEditor.pak",
+  "sha256": "90bb13454668768fa2950640c8e579da66310251d8a9265d842fa38993736269"
+ },
+ "source_url": "https://utcustomcontent.com/version/5403/file",
+ "title": "Underland",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "aad7043",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

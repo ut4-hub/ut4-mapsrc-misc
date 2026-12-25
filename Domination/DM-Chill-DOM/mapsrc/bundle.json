@@ -1,0 +1,13 @@
+{
+ "file": "DM-Chill-DOM.mapsrc-bundle.tar.gz",
+ "files": 138,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:147b5c38e70b3043bd6ce1a6746294e9cae7245d4c7c680d517293cb58d9631e",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:dm-chill-dom-v1"
+ },
+ "sha256": "73ea8e21fdcad6ac21bfb458b481f06fd5a527049c1a80c43f8ae550b97fc76b",
+ "size": 5811610
+}

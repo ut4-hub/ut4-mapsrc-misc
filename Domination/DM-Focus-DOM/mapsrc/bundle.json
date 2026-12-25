@@ -1,0 +1,13 @@
+{
+ "file": "DM-Focus-DOM.mapsrc-bundle.tar.gz",
+ "files": 33,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:1bd1160702acdd84fc76afb0ac6f41332601aea2bf80df5023565497d81bb7b3",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:dm-focus-dom-v1"
+ },
+ "sha256": "ec3bfccf5bbdcafe426e4e258b461e24911ca2c53b5327f07660efa4aade1314",
+ "size": 5428208
+}

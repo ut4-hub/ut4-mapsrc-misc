@@ -1,0 +1,13 @@
+{
+ "file": "DM-Underland-DOM.mapsrc-bundle.tar.gz",
+ "files": 243,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:7b1c2136df036cb3de4e6d9cdf60f8ee5192a01cb259de1f5fdf298bfc164c38",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:dm-underland-dom-v1"
+ },
+ "sha256": "3d4ec80bc14a9eaf1fe07bd3deb6bcc1f2cd1fe11caf48e0dc83c28c5de468b1",
+ "size": 77187771
+}

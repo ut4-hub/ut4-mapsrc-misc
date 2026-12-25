@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Flikswich",
+ "counts": {
+  "actors": 585,
+  "bundle_files": 33,
+  "exports": 3346,
+  "external_packages": 30,
+  "materials": 0
+ },
+ "exported_utc": "2026-12-24T06:20:38Z",
+ "map": "DM-Focus-DOM",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "c196d4542ed78d604c05f9b7a1768d47",
+  "name": "DM-Focus-DOM-WindowsNoEditor.pak",
+  "sha256": "88964b9867ea422de4523c883312616e2bbbc298213342ebd2f54f6b328e3195"
+ },
+ "source_url": "https://utcustomcontent.com/version/5471/file",
+ "title": null,
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "745ee38",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "file": "DM-Cannon-DOM.mapsrc-bundle.tar.gz",
+ "files": 205,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:b9a2823abd86425c61a4f2ec3b61728f5d8d954fa7a30c074f2ead32f45602f6",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:dm-cannon-dom-v1"
+ },
+ "sha256": "7894b5cfd2d4e6446254cfa46273f57e56eabeefef8331b8a6c4e8da63f0dd20",
+ "size": 12037524
+}

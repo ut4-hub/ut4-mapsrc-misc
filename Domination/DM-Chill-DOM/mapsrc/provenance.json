@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Flikswich",
+ "counts": {
+  "actors": 187,
+  "bundle_files": 138,
+  "exports": 2921,
+  "external_packages": 41,
+  "materials": 4
+ },
+ "exported_utc": "2026-12-24T06:11:54Z",
+ "map": "DM-Chill-DOM",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "bd1775dbc6f8fbafba73e4a6821f0819",
+  "name": "DM-Chill-DOM-WindowsNoEditor.pak",
+  "sha256": "880b74aa04774d5f9fc74fbe4a3eb6c397d41c59bec2a2b141d2c795c802ef17"
+ },
+ "source_url": "https://utcustomcontent.com/version/5517/file",
+ "title": null,
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "745ee38",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}
