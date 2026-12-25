@@ -1,0 +1,173 @@
+{
+  "name": "M_Canister",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/RK/M_Canister",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Pipes2_D.T_Pipes2_D",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Pipes2_N.T_Pipes2_N",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Cream_Paint_D.T_Cream_Paint_D",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_03_D.T_Metal_03_D",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_Gray_N.T_Metal_Gray_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Canister",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_7",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Canister:MaterialExpressionTextureSampleParameter2D_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/RK/M_Canister.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Canister:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/RK/M_Canister.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Canister:MaterialExpressionScalarParameter_38'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/RK/M_Canister.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Canister:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/RK/M_Canister.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Canister:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/RK/M_Canister.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Canister:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/RK/M_Canister.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Canister:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/RK/M_Canister.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Canister:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/RK/M_Canister.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Canister:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/RK/M_Canister.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Canister:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/RK/M_Canister.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Canister:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/RK/M_Canister.10"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "E249CAF5-49DEAF49-F0C6D38A-FB40AD74"
+    }
+  }
+}

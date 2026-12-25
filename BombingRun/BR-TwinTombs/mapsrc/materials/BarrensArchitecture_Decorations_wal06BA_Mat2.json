@@ -1,0 +1,78 @@
+{
+  "name": "BarrensArchitecture_Decorations_wal06BA_Mat2",
+  "target": "/Game/BRMap/TwinTombsorigins/Material/BarrensArchitecture_Decorations_wal06BA_Mat2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BRMap/Anubis/Texture/BarrensArchitecture_Decorations_wal06BA.BarrensArchitecture_Decorations_wal06BA",
+    "/Game/BuddhistMonastery/Textures/cracks/t_cracks_003_Normal.t_cracks_003_Normal"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "BarrensArchitecture_Decorations_wal06BA_Mat2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BarrensArchitecture_Decorations_wal06BA_Mat2:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/BarrensArchitecture_Decorations_wal06BA_Mat2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BarrensArchitecture_Decorations_wal06BA_Mat2:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/BarrensArchitecture_Decorations_wal06BA_Mat2.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "17C04A1B-46CDD567-C7915F94-8BD9188E"
+    }
+  }
+}

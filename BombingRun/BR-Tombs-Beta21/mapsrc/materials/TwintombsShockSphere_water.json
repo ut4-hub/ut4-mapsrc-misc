@@ -1,0 +1,121 @@
+{
+  "name": "TwintombsShockSphere_water",
+  "target": "/Game/RestrictedAssets/Weapons/ShockRifle/Materials/TwintombsShockSphere_water",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Weapons/ShockRifle/VFX/Textures/T_PlasmaNoise_A_02.T_PlasmaNoise_A_02"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "TwintombsShockSphere_water",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ShadingModel": "MSM_Unlit",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_19",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithMeshParticles": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'TwintombsShockSphere_water:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/ShockRifle/Materials/TwintombsShockSphere_water.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'TwintombsShockSphere_water:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/ShockRifle/Materials/TwintombsShockSphere_water.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'TwintombsShockSphere_water:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/ShockRifle/Materials/TwintombsShockSphere_water.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'TwintombsShockSphere_water:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/ShockRifle/Materials/TwintombsShockSphere_water.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'TwintombsShockSphere_water:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/ShockRifle/Materials/TwintombsShockSphere_water.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "B13187FB-428FA36D-120EA38E-5CFBC903",
+          "Function": {
+            "ObjectName": "MaterialFunction'RemapLDRtoHDR'",
+            "ObjectPath": "/Game/RestrictedAssets/Functions/RemapLDRtoHDR"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "3BF2BAD3-4D274B09-08C85485-9A488051"
+    }
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "name": "M_Rocket_Launcher_Counter",
+  "target": "/Game/RestrictedAssets/Weapons/RocketLauncher/Materials/M_Rocket_Launcher_Counter",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_FlakCannon/Textures/T_WP_FlakCannon_Counter_D.T_WP_FlakCannon_Counter_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Rocket_Launcher_Counter",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_41",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionIf_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ShadingModel": "MSM_Unlit",
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_1"
+      },
+      "bUsedWithSkeletalMesh": true,
+      "EditorX": 976,
+      "EditorY": 272,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Rocket_Launcher_Counter:MaterialExpressionTextureSample_26'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/RocketLauncher/Materials/M_Rocket_Launcher_Counter.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Rocket_Launcher_Counter:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/RocketLauncher/Materials/M_Rocket_Launcher_Counter.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Rocket_Launcher_Counter:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/RocketLauncher/Materials/M_Rocket_Launcher_Counter.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Rocket_Launcher_Counter:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/RocketLauncher/Materials/M_Rocket_Launcher_Counter.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Rocket_Launcher_Counter:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/RocketLauncher/Materials/M_Rocket_Launcher_Counter.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Rocket_Launcher_Counter:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/RocketLauncher/Materials/M_Rocket_Launcher_Counter.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Rocket_Launcher_Counter:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/RocketLauncher/Materials/M_Rocket_Launcher_Counter.2"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components"
+          }
+        },
+        {
+          "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components"
+          }
+        },
+        {
+          "StateId": "4D301B9D-40E6EE5F-F49454A5-F0FB8B79",
+          "Function": {
+            "ObjectName": "MaterialFunction'Round'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/Round"
+          }
+        },
+        {
+          "StateId": "0F279F5A-47570CEF-9E7F26B6-D053B1FC",
+          "Function": {
+            "ObjectName": "MaterialFunction'Sign'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/Sign"
+          }
+        },
+        {
+          "StateId": "7ECE8888-4368F83F-2096EE90-686FBE87",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_1stPersonVertexShader'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/Global/Material/MF/MF_1stPersonVertexShader"
+          }
+        },
+        {
+          "StateId": "74B25DB5-4D51993C-AF2ECAA3-AF230371",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_PaniniProjection'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/Global/Material/MF/MF_PaniniProjection"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "10B5E830-4B29AE3E-6712ECAF-9E927C0B",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_ShrinkWeapon'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/Global/Material/MF/MF_ShrinkWeapon"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "7F652E88-44C5CD33-AC4CF2B6-28E636CF"
+    }
+  }
+}

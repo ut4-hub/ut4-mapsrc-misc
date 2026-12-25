@@ -1,0 +1,61 @@
+{
+  "name": "M_SecurityDoor_HazardTrim",
+  "target": "/Game/RestrictedAssets/Proto/Overlord/M_SecurityDoor_HazardTrim",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Proto/Overlord/securitydoor_hazardtrim.securitydoor_hazardtrim"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_SecurityDoor_HazardTrim",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_SecurityDoor_HazardTrim:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Proto/Overlord/M_SecurityDoor_HazardTrim.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_SecurityDoor_HazardTrim:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Proto/Overlord/M_SecurityDoor_HazardTrim.2"
+        }
+      ],
+      "StateId": "692ECC5E-4F4FDA87-E8016786-4B1C2513"
+    }
+  }
+}

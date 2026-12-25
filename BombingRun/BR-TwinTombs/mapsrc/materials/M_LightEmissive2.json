@@ -1,0 +1,68 @@
+{
+  "name": "M_LightEmissive2",
+  "target": "/Game/BRMap/TwinTombsorigins/Material/M_LightEmissive2",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_LightEmissive2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_LightEmissive2:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/M_LightEmissive2.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LightEmissive2:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/M_LightEmissive2.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "26C70F40-4A1A73F5-3234AA8E-8652B68B"
+    }
+  }
+}

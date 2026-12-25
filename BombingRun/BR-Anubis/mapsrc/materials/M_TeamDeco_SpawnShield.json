@@ -1,0 +1,107 @@
+{
+  "name": "M_TeamDeco_SpawnShield",
+  "target": "/Game/UT4BombingRun/Goal/M_TeamDeco_SpawnShield",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Tutorials/Textures/tut_hologrid.tut_hologrid"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_TeamDeco_SpawnShield",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 912,
+      "EditorY": 96,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_TeamDeco_SpawnShield:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/UT4BombingRun/Goal/M_TeamDeco_SpawnShield.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_TeamDeco_SpawnShield:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/UT4BombingRun/Goal/M_TeamDeco_SpawnShield.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TeamDeco_SpawnShield:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/UT4BombingRun/Goal/M_TeamDeco_SpawnShield.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TeamDeco_SpawnShield:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/UT4BombingRun/Goal/M_TeamDeco_SpawnShield.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TeamDeco_SpawnShield:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/UT4BombingRun/Goal/M_TeamDeco_SpawnShield.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TeamDeco_SpawnShield:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/UT4BombingRun/Goal/M_TeamDeco_SpawnShield.4"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "E6CA915E-459CA0FF-50DAEA99-E8553C60"
+    }
+  }
+}

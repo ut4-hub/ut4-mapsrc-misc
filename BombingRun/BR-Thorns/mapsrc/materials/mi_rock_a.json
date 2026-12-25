@@ -1,0 +1,354 @@
+{
+  "name": "mi_rock_a",
+  "target": "/Game/BRMap/Thorns/Materials/mi_rock_a",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/BuddhistMonastery/Textures/moss_b/t_moss_b_Base_Color.t_moss_b_Base_Color",
+    "/Game/BuddhistMonastery/Textures/moss_b/t_moss_b_Normal.t_moss_b_Normal",
+    "/Game/BuddhistMonastery/Textures/rock/t_rock_003_Base_Color.t_rock_003_Base_Color",
+    "/Game/BuddhistMonastery/Textures/rock/t_rock_003_Normal.t_rock_003_Normal",
+    "/Game/BuddhistMonastery/Textures/rock/t_rock_004_Base_Color.t_rock_004_Base_Color",
+    "/Game/BuddhistMonastery/Textures/rock/t_rock_004_Normal.t_rock_004_Normal",
+    "/Game/BuddhistMonastery/Textures/rock/t_rock_005_Base_Color.t_rock_005_Base_Color",
+    "/Game/BuddhistMonastery/Textures/rock/t_rock_006_Base_Color.t_rock_006_Base_Color",
+    "/Game/BuddhistMonastery/Textures/rock_a/t_rock_a_Mask_a.t_rock_a_Mask_a",
+    "/Game/BuddhistMonastery/Textures/rock_a/t_rock_a_Normal.t_rock_a_Normal"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "mi_rock_a",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'm_rock_generic_a'",
+        "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "A Bottom Offset",
+          "ParameterValue": 0.07,
+          "ExpressionGUID": "CA2EA5AF-4A5DA8F4-039C5E99-18F08A54"
+        },
+        {
+          "ParameterName": "A Density",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "8DCE7E6A-46383C0F-D29DFB96-8045E955"
+        },
+        {
+          "ParameterName": "A Far Normal Intensity",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "8935710E-4C89CB24-A3B6FC9E-553601F3"
+        },
+        {
+          "ParameterName": "A Layer Contrast",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "9880778F-4535CD6A-6E5085A1-9B10BD33"
+        },
+        {
+          "ParameterName": "A Modulation Max",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "35788A10-4D68029B-6D17FEA0-68C62B3A"
+        },
+        {
+          "ParameterName": "A Modulation Min",
+          "ParameterValue": -2.0,
+          "ExpressionGUID": "93226751-49A18442-96D3B599-2ED3191B"
+        },
+        {
+          "ParameterName": "A Near Normal Intensity",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "05256E30-4921BD81-9C54F58C-259FD756"
+        },
+        {
+          "ParameterName": "A Tile Far",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "F8B6451E-48387B6B-3EBDF0BA-09D83C5C"
+        },
+        {
+          "ParameterName": "A Tile Near",
+          "ParameterValue": 0.01,
+          "ExpressionGUID": "9CDFBBC2-48071DB0-B18E6DA9-6AE13C2C"
+        },
+        {
+          "ParameterName": "A_Roughness",
+          "ParameterValue": 0.7,
+          "ExpressionGUID": "ACF7017B-4C6AAD1E-F23ACB85-57912E50"
+        },
+        {
+          "ParameterName": "Rock_01 Far Normal Intensity",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "C4C3D566-418AD341-EA944880-2403471C"
+        },
+        {
+          "ParameterName": "Rock_01 Modulation Near",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "FAFE025F-41D0C4AC-BE7BC5BD-05708241"
+        },
+        {
+          "ParameterName": "Rock_01 Near Normal Intensity",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "DBC4837F-4E131203-88761F83-E67E1445"
+        },
+        {
+          "ParameterName": "Rock_01 Tile Far",
+          "ParameterValue": 20.0,
+          "ExpressionGUID": "FD95D23A-425E35A7-C7EFEABB-0C8B3E8E"
+        },
+        {
+          "ParameterName": "Rock_01 Tile Near",
+          "ParameterValue": 2.5,
+          "ExpressionGUID": "61F3A0AA-4DE84BA5-1DB5D2AA-473279CE"
+        },
+        {
+          "ParameterName": "Rock_01_Roughness",
+          "ParameterValue": 0.7,
+          "ExpressionGUID": "F1F15DA1-439BA863-D34AADBB-8B443F07"
+        },
+        {
+          "ParameterName": "Rock_02 Far Normal Intensity",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "52508C94-4A4CEEB7-5A8EA192-9210B79C"
+        },
+        {
+          "ParameterName": "Rock_02 Modulation Near",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "CFCD861B-41A973C5-1B61579B-3E4488A8"
+        },
+        {
+          "ParameterName": "Rock_02 Near Normal Intensity",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "3B878326-4FD4F3ED-26EA48A0-26BE80C8"
+        },
+        {
+          "ParameterName": "Rock_02 Tile Far",
+          "ParameterValue": 20.0,
+          "ExpressionGUID": "2E842F28-41175FF0-1B8E1092-C6AD5211"
+        },
+        {
+          "ParameterName": "Rock_02 Tile Near",
+          "ParameterValue": 2.5,
+          "ExpressionGUID": "D23CBCDA-4624A110-36EFCA8F-E7ECDE06"
+        },
+        {
+          "ParameterName": "Rock_02_Roughness",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "551646F6-4446A897-DA41FD9D-B68E7092"
+        },
+        {
+          "ParameterName": "Far Blend Distance",
+          "ParameterValue": 3500.0,
+          "ExpressionGUID": "73CA0386-40B89E62-4C073881-4FBBD811"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "A_01_D",
+          "ParameterValue": {
+            "ObjectName": "Texture2D't_moss_b_Base_Color'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Textures/moss_b/t_moss_b_Base_Color.0"
+          },
+          "ExpressionGUID": "BB733EB0-4928195F-36BA7EB5-0E7CA91C"
+        },
+        {
+          "ParameterName": "A_01_Disp",
+          "ParameterValue": {
+            "ObjectName": "Texture2D't_rock_006_Base_Color'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Textures/rock/t_rock_006_Base_Color.0"
+          },
+          "ExpressionGUID": "75441C3B-4DC322A6-C865E395-05A9DE0E"
+        },
+        {
+          "ParameterName": "A_01_N",
+          "ParameterValue": {
+            "ObjectName": "Texture2D't_moss_b_Normal'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Textures/moss_b/t_moss_b_Normal.0"
+          },
+          "ExpressionGUID": "5CA7B765-43392E74-C2B67591-75D69553"
+        },
+        {
+          "ParameterName": "Rock_01_D",
+          "ParameterValue": {
+            "ObjectName": "Texture2D't_rock_003_Base_Color'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Textures/rock/t_rock_003_Base_Color.0"
+          },
+          "ExpressionGUID": "2909C35D-428021EB-CD149EAE-C2151D82"
+        },
+        {
+          "ParameterName": "Rock_01_Disp",
+          "ParameterValue": null,
+          "ExpressionGUID": "097F65D1-49E56F9E-36AC9B9E-B3C324A3"
+        },
+        {
+          "ParameterName": "Rock_01_N",
+          "ParameterValue": {
+            "ObjectName": "Texture2D't_rock_003_Normal'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Textures/rock/t_rock_003_Normal.0"
+          },
+          "ExpressionGUID": "B89ED104-40ACA76A-A280F1B7-FE729754"
+        },
+        {
+          "ParameterName": "Rock_02_D",
+          "ParameterValue": {
+            "ObjectName": "Texture2D't_rock_004_Base_Color'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Textures/rock/t_rock_004_Base_Color.0"
+          },
+          "ExpressionGUID": "DC2B91C9-46EC904A-5049ABAD-72339E30"
+        },
+        {
+          "ParameterName": "Rock_02_Disp",
+          "ParameterValue": {
+            "ObjectName": "Texture2D't_rock_005_Base_Color'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Textures/rock/t_rock_005_Base_Color.0"
+          },
+          "ExpressionGUID": "5A9EEAF6-45D2D969-FF0C6D8A-9DDC04E4"
+        },
+        {
+          "ParameterName": "Rock_02_N",
+          "ParameterValue": {
+            "ObjectName": "Texture2D't_rock_004_Normal'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Textures/rock/t_rock_004_Normal.0"
+          },
+          "ExpressionGUID": "18E50F11-4DF108B7-8A96328C-D27CEFC7"
+        },
+        {
+          "ParameterName": "Additional Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D't_rock_a_Normal'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Textures/rock_a/t_rock_a_Normal.0"
+          },
+          "ExpressionGUID": "ACA05A40-4232F511-175E5DB0-972988C4"
+        },
+        {
+          "ParameterName": "Rock1to2_Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D't_rock_a_Mask_a'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Textures/rock_a/t_rock_a_Mask_a.0"
+          },
+          "ExpressionGUID": "127D668C-48BB704A-9EBAF89A-B53D4F1C"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "A Color",
+          "ParameterValue": {
+            "R": 0.144128,
+            "G": 0.205079,
+            "B": 0.099899,
+            "A": 0.384314,
+            "Hex": "626A7D59"
+          },
+          "ExpressionGUID": "1C802ACB-4B832A85-D69F02A0-053638F5"
+        },
+        {
+          "ParameterName": "A Vectorius",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 1.0,
+            "A": 0.0,
+            "Hex": "0000FF"
+          },
+          "ExpressionGUID": "C409934D-41EE2DFD-DBA54596-C55BB352"
+        },
+        {
+          "ParameterName": "Rock_01 Color",
+          "ParameterValue": {
+            "R": 0.401978,
+            "G": 0.401978,
+            "B": 0.401978,
+            "A": 1.0,
+            "Hex": "AAAAAA"
+          },
+          "ExpressionGUID": "3F3E874F-40343ED2-743FE694-384970A1"
+        },
+        {
+          "ParameterName": "Stripe001Size,Min,Max",
+          "ParameterValue": {
+            "R": 3500.0,
+            "G": 8.0,
+            "B": 0.0,
+            "A": 12.0,
+            "Hex": "FFFF00"
+          },
+          "ExpressionGUID": "9B74E2A7-40020438-9BF60EA1-D590AC88"
+        },
+        {
+          "ParameterName": "Stripe002Size,Min,Max",
+          "ParameterValue": {
+            "R": 2500.0,
+            "G": 5.0,
+            "B": 0.0,
+            "A": 12.0,
+            "Hex": "FFFF00"
+          },
+          "ExpressionGUID": "D2806D73-4D5C169E-C623D18C-25D74452"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "A Use Bottom Modulation",
+        "value": true,
+        "overridden": true,
+        "guid": "2612AF0944A8BFC8BDA1ECA9DF2C7C43"
+      },
+      {
+        "name": "A Use World Normal Mask",
+        "value": true,
+        "overridden": true,
+        "guid": "C9E1E88846AAF4C0D21EE08F261D548F"
+      },
+      {
+        "name": "A_01 Diffuse Alpha as Mod",
+        "value": true,
+        "overridden": true,
+        "guid": "4A8A74F04564CBC642CC0B91156AD4F4"
+      },
+      {
+        "name": "Rock_01 Diffuse Alpha as Mod",
+        "value": true,
+        "overridden": true,
+        "guid": "2CD7780C41AC0ED92F0BE3AF188BCE1B"
+      },
+      {
+        "name": "Rock_01 World Aligned",
+        "value": true,
+        "overridden": true,
+        "guid": "97D9BDBF4099A12BE5A8A0827696BC07"
+      },
+      {
+        "name": "Rock_02 Diffuse Alpha as Mod",
+        "value": false,
+        "overridden": true,
+        "guid": "0CFA33974F8087661ADAFA85A044D1F2"
+      },
+      {
+        "name": "Rock_02 World Aligned",
+        "value": true,
+        "overridden": true,
+        "guid": "B0905C694A91BB7758980E8B6707B828"
+      },
+      {
+        "name": "Use 2nd Rock?",
+        "value": true,
+        "overridden": true,
+        "guid": "2A6C28DC4CEC305C09E17E8A5D06963C"
+      },
+      {
+        "name": "Use Additional Normal?",
+        "value": true,
+        "overridden": true,
+        "guid": "E2A5748C48D46ECF5A06B081DC53C299"
+      }
+    ],
+    "componentMasks": []
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "LF_Clouds_Inst",
+  "target": "/Game/RestrictedAssets/Environments/Chill/ProtoType/LightFunction/LF_Clouds_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "LF_Clouds_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'LF_Clouds'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/LightFunction/LF_Clouds.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Min",
+          "ParameterValue": 0.05,
+          "ExpressionGUID": "C4C78342-4D8AD5B1-4A152098-DD5F2917"
+        },
+        {
+          "ParameterName": "PanSpeedGlobal",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "A83ED295-422623ED-2E3D70B3-31A5EC06"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

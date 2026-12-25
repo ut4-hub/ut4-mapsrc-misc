@@ -1,0 +1,112 @@
+{
+  "name": "FloorBroken",
+  "target": "/Game/BRMap/TwinTombsorigins/Material/FloorBroken",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BRMap/TwinTombsorigins/Texture/BarrensArchitecture-epic_Base_bas-lp-floortiles.BarrensArchitecture-epic_Base_bas-lp-floortiles",
+    "/Game/BuddhistMonastery/Textures/roof_ornament/t_roof_ornament_Normal.t_roof_ornament_Normal",
+    "/Game/BuddhistMonastery/Textures/stone_floor/t_stone_floor_dirt_Height.t_stone_floor_dirt_Height"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "FloorBroken",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_21",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_21",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 208,
+      "EditorY": 32,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'FloorBroken:MaterialExpressionMaterialFunctionCall_21'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/FloorBroken.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'FloorBroken:MaterialExpressionTextureObject_30'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/FloorBroken.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'FloorBroken:MaterialExpressionTextureObject_31'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/FloorBroken.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'FloorBroken:MaterialExpressionMaterialFunctionCall_22'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/FloorBroken.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'FloorBroken:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/FloorBroken.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'FloorBroken:MaterialExpressionTextureObject_32'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/FloorBroken.5"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "4EB8CF0E-4472F327-1772C48B-FA7F6FF7",
+          "Function": {
+            "ObjectName": "MaterialFunction'DetailTexturing'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Texturing/DetailTexturing.0"
+          }
+        },
+        {
+          "StateId": "8CF99DF7-42B6D850-8E3EF2BC-3B75D8BD",
+          "Function": {
+            "ObjectName": "MaterialFunction'UnSharpMaskTexture'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/ImageAdjustment/UnSharpMaskTexture.1"
+          }
+        },
+        {
+          "StateId": "822C1417-4DF0ECB0-C9E307B7-2DE557C9",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlurSampleOffsets'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/BlurSampleOffsets"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "58F929B2-4B86ED5F-32A43EB3-2B74FFBE"
+    }
+  }
+}

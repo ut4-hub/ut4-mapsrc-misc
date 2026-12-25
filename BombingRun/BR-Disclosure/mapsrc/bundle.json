@@ -1,0 +1,13 @@
+{
+ "file": "BR-Disclosure.mapsrc-bundle.tar.gz",
+ "files": 492,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:c783cc230d0b2e35db450b1466f2430796050491ad29c36ce06669777d2189a0",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:br-disclosure-v1"
+ },
+ "sha256": "95f8ef38eb1cbc81b014265c80652047e3e7487abc30743c18b10f8f53c1b2f0",
+ "size": 163508246
+}

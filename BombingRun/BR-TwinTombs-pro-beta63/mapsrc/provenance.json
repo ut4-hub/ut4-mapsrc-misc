@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "DarkHell",
+ "counts": {
+  "actors": 4158,
+  "bundle_files": 560,
+  "exports": 20219,
+  "external_packages": 141,
+  "materials": 124
+ },
+ "exported_utc": "2026-12-25T04:52:39Z",
+ "map": "BR-TwinTombs-pro-beta63",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "0fbb9b6fd8ac751ba958b6c57070abdb",
+  "name": "BR-TwinTombs-pro-beta63-WindowsNoEditor.pak",
+  "sha256": "8d682f0433218631c8c0cf6b73b4aaab3a693b2327918ade50b30f41a169f887"
+ },
+ "source_url": "https://utcustomcontent.com/version/4027/file",
+ "title": "TwinTombs ] Pro [ Beta 63",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

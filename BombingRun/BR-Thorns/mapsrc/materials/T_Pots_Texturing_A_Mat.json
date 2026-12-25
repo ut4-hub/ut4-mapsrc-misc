@@ -1,0 +1,89 @@
+{
+  "name": "T_Pots_Texturing_A_Mat",
+  "target": "/Game/BRMap/Thorns/Materials/T_Pots_Texturing_A_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MedivalContent/Textures/T_Pots_Texturing_A.T_Pots_Texturing_A",
+    "/Game/MedivalContent/Textures/T_Pots_Texturing_N.T_Pots_Texturing_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "T_Pots_Texturing_A_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Glass'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Glass"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_52",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'T_Pots_Texturing_A_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/T_Pots_Texturing_A_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'T_Pots_Texturing_A_Mat:MaterialExpressionTextureSample_52'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/T_Pots_Texturing_A_Mat.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'T_Pots_Texturing_A_Mat:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/T_Pots_Texturing_A_Mat.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "858BFA0C-47392177-1657AEB2-F36BC253"
+    }
+  }
+}

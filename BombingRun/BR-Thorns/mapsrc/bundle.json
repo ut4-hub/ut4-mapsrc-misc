@@ -1,0 +1,13 @@
+{
+ "file": "BR-Thorns.mapsrc-bundle.tar.gz",
+ "files": 739,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:cab29dd0e0c8cba91e9eed2e9c6978393a95fd54d3a83c250a5f7512a6c6051b",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:br-thorns-v1"
+ },
+ "sha256": "05e0147f07dc20583bc8580d58da30da6ae103fd94e33c7b129ca0905f68697a",
+ "size": 526213427
+}

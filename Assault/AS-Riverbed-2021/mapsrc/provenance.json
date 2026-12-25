@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BloodK1nG",
+ "counts": {
+  "actors": 3945,
+  "bundle_files": 912,
+  "exports": 20504,
+  "external_packages": 197,
+  "materials": 60
+ },
+ "exported_utc": "2026-12-25T04:56:58Z",
+ "map": "AS-Riverbed-2021",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "cdc3ad84580f1026ed7aba114fbe61b2",
+  "name": "AS-Riverbed-2021-WindowsNoEditor.pak",
+  "sha256": "e75b92aa40b3b74a8ffea257aa7a0f96e0bf9fc20983f811c4223a3f4c63309e"
+ },
+ "source_url": "https://utcustomcontent.com/version/5415/file",
+ "title": "Riverbed",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

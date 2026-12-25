@@ -1,0 +1,13 @@
+{
+ "file": "BR-UnrealSprint-beta12.mapsrc-bundle.tar.gz",
+ "files": 189,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:ea8d765cfeaa981f49930b3694894fcf4ba29f0d85e88841d026fb4b1705c4f4",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:br-unrealsprint-beta12-v1"
+ },
+ "sha256": "e7e14738d0be27db21a278fd3af51c42e4c99f20c60fdbbdb7281ae5b39a34b6",
+ "size": 214752507
+}

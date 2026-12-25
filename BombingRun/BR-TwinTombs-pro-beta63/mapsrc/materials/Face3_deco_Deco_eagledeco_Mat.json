@@ -1,0 +1,37 @@
+{
+  "name": "Face3_deco_Deco_eagledeco_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Arid-v5-UT2004/Face3_deco_Deco_eagledeco_Mat",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "Face3_deco_Deco_eagledeco_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Expressions": [
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "0239D72A-433836FF-4D1C6A99-5A34A273"
+    }
+  }
+}

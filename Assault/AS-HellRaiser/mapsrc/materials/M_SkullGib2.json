@@ -1,0 +1,97 @@
+{
+  "name": "M_SkullGib2",
+  "target": "/Game/Assault/Assets/AS-Hellraiser/Materials/M_SkullGib2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Character/Gibs/Materials/T_CH_Gibs_Gore01_D.T_CH_Gibs_Gore01_D",
+    "/Game/RestrictedAssets/Character/Gibs/Materials/T_CH_Gibs_Gore01_N.T_CH_Gibs_Gore01_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_SkullGib2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithMeshParticles": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_SkullGib2:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Hellraiser/Materials/M_SkullGib2.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_SkullGib2:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Hellraiser/Materials/M_SkullGib2.2"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "04AFA727-441CB366-B6239DAC-4E71D44B"
+    }
+  }
+}

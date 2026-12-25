@@ -1,0 +1,112 @@
+{
+  "name": "Goal2",
+  "target": "/Game/BRMap/TwinTombsorigins/Material/Goal2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BRMap/TwinTombsorigins/Texture/BarrensArchitecture_Base_base01BO.BarrensArchitecture_Base_base01BO",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleFloor/T_Castle_Stone_Floor05_N.T_Castle_Stone_Floor05_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/T_Moss_Decal01.T_Moss_Decal01",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_Tundra_Moss_02_D.T_Tundra_Moss_02_D",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_Tundra_Moss_02_N.T_Tundra_Moss_02_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Goal2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_10",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "PixelDepthOffset": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 144,
+      "EditorY": 64,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Goal2:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/Goal2.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Goal2:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/Goal2.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Goal2:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/Goal2.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Goal2:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/Goal2.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Goal2:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/Goal2.2"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "7176E3D1-43888206-93777CAB-9469F05E"
+    }
+  }
+}

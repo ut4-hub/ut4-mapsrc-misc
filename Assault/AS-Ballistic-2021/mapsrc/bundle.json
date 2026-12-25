@@ -1,0 +1,13 @@
+{
+ "file": "AS-Ballistic-2021.mapsrc-bundle.tar.gz",
+ "files": 709,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:747e29048171a402d3d83234bbf36f7112623432c6798acaa5cdb3fc79b63ac1",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:as-ballistic-2021-v1"
+ },
+ "sha256": "dca6c4e30fc0589d90d4d6d66b424f98d16ad8aac7bda3690da22cf40bfd4e88",
+ "size": 151169237
+}

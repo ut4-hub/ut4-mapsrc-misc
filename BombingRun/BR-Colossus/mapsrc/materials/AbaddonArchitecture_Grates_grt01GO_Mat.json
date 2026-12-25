@@ -1,0 +1,100 @@
+{
+  "name": "AbaddonArchitecture_Grates_grt01GO_Mat",
+  "target": "/Game/ColossusAssets/Materials/AbaddonArchitecture_Grates_grt01GO_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Colossus-UT2004/AbaddonArchitecture_Grates_grt01GO.AbaddonArchitecture_Grates_grt01GO"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "AbaddonArchitecture_Grates_grt01GO_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_37",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 144,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AbaddonArchitecture_Grates_grt01GO_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/AbaddonArchitecture_Grates_grt01GO_Mat.1"
+        },
+        null,
+        null,
+        null
+      ],
+      "StateId": "E04F1F85-4D0D1914-E370A9AC-6164122A"
+    }
+  }
+}

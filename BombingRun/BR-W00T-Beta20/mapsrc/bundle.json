@@ -1,0 +1,13 @@
+{
+ "file": "BR-W00T-Beta20.mapsrc-bundle.tar.gz",
+ "files": 170,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:1e6b1b4dd7c531db93f7bc14245e845c90da1041d6cf0566dcb087653d3471ca",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:br-w00t-beta20-v1"
+ },
+ "sha256": "9682cd5a8e54e8cf76e1e81f77674d7418a1bb6ef50c9ee4e312ff64a00a0bf5",
+ "size": 189294840
+}

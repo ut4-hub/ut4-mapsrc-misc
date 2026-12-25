@@ -1,0 +1,49 @@
+{
+  "name": "bk-frigate-water",
+  "target": "/Game/Assault/Assets/AS-Frigate/Materials/bk-frigate-water",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "bk-frigate-water",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_Shell_Water_Fall_DamMid_BG'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Misc/M_Shell_Water_Fall_DamMid_BG"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Deep Water Opacity Multiply",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "F2A802C6-44AE1CFD-6026FBAE-2AAA8595"
+        },
+        {
+          "ParameterName": "Depth Opacity",
+          "ParameterValue": 1.8,
+          "ExpressionGUID": "74B15F24-414EED02-64CC7CAC-A5F6E8E1"
+        },
+        {
+          "ParameterName": "EdgeDistance",
+          "ParameterValue": 50.0,
+          "ExpressionGUID": "F21CE252-47DCB1BD-9074B58B-559330FC"
+        },
+        {
+          "ParameterName": "PanSpeed",
+          "ParameterValue": -0.025,
+          "ExpressionGUID": "F3876788-46218D2A-5A40848E-8E6DC500"
+        },
+        {
+          "ParameterName": "Scale",
+          "ParameterValue": 8.0,
+          "ExpressionGUID": "BB1EEC07-46D13E9E-A026699A-6D9A9EB7"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

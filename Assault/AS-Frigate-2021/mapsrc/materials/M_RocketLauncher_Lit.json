@@ -1,0 +1,61 @@
+{
+  "name": "M_RocketLauncher_Lit",
+  "target": "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_RocketLauncher/Materials/M_RocketLauncher_Lit",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_RocketLauncher/Textures/T_WP_RocketLauncher_D.T_WP_RocketLauncher_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_RocketLauncher_Lit",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_24",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithMeshParticles": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_RocketLauncher_Lit:MaterialExpressionTextureSample_24'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Proto/UT3_Weapons/WP_RocketLauncher/Materials/M_RocketLauncher_Lit.1"
+        }
+      ],
+      "StateId": "A6A9CE4A-4E48E786-08AB93A4-05AC7C28"
+    }
+  }
+}

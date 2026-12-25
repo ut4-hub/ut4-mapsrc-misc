@@ -1,0 +1,67 @@
+{
+  "name": "Rope",
+  "target": "/Game/Assault/Assets/AS-Huron/Meshes/Rope",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assault/Assets/AS-Huron/Meshes/RopeD.RopeD",
+    "/Game/Assault/Assets/AS-Huron/Meshes/RopeN.RopeN"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Rope",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_8",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_7",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 208,
+      "EditorY": -32,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Rope:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Huron/Meshes/Rope.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Rope:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Huron/Meshes/Rope.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "4F92E40B-4A48CD3A-4BD0D28C-2D7C620E"
+    }
+  }
+}

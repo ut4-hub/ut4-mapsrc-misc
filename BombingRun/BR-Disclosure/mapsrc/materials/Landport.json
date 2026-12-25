@@ -1,0 +1,65 @@
+{
+  "name": "Landport",
+  "target": "/Game/BRMap/Disclosure/Materials/Landport",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BRMap/Disclosure/Materials2/pk02_floor_cyl01_N.pk02_floor_cyl01_N",
+    "/Game/BRMap/Disclosure/Materials2/pk02_floor_cyl02_C.pk02_floor_cyl02_C"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Landport",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_73",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_72",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Landport:MaterialExpressionTextureSample_73'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Landport.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Landport:MaterialExpressionTextureSample_72'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Landport.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "99D70734-4A51AA40-4C3CE782-533244CB"
+    }
+  }
+}

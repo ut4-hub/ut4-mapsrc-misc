@@ -1,0 +1,156 @@
+{
+  "name": "M_Cave_Chain_",
+  "target": "/Game/EffectsDemo/Environment/Materials/Misc/M_Cave_Chain_",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/EffectsDemo/Environment/Textures/T_Cave_Chain_D.T_Cave_Chain_D",
+    "/Game/EffectsDemo/Environment/Textures/T_Cave_Chain_N.T_Cave_Chain_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Cave_Chain_",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_8",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Cave_Chain_:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/EffectsDemo/Environment/Materials/Misc/M_Cave_Chain_.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Cave_Chain_:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/EffectsDemo/Environment/Materials/Misc/M_Cave_Chain_.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cave_Chain_:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/EffectsDemo/Environment/Materials/Misc/M_Cave_Chain_.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cave_Chain_:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/EffectsDemo/Environment/Materials/Misc/M_Cave_Chain_.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cave_Chain_:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/EffectsDemo/Environment/Materials/Misc/M_Cave_Chain_.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cave_Chain_:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/EffectsDemo/Environment/Materials/Misc/M_Cave_Chain_.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cave_Chain_:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/EffectsDemo/Environment/Materials/Misc/M_Cave_Chain_.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cave_Chain_:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/EffectsDemo/Environment/Materials/Misc/M_Cave_Chain_.6"
+        }
+      ],
+      "StateId": "78D4BD1A-4EABFB55-BA2D23BB-6911D634"
+    }
+  }
+}

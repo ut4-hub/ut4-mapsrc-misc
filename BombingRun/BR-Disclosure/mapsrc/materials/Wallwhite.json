@@ -1,0 +1,261 @@
+{
+  "name": "Wallwhite",
+  "target": "/Game/BRMap/Disclosure/Materials/Wallwhite",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BRMap/Disclosure/Materials2/pk02_wall_big02a_S.pk02_wall_big02a_S",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Cream_Paint_D.T_Cream_Paint_D",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Walls/T_Liandri_WallA_M.T_Liandri_WallA_M",
+    "/Game/RestrictedAssets/Environments/Textures/Metal/T_Infil1_Metal_Scratches_01_D.T_Infil1_Metal_Scratches_01_D",
+    "/Game/RestrictedAssets/Weapons/Global/Weapon_Skins/Tile_Textures/Wear/T_Scratches.T_Scratches",
+    "/Game/RestrictedAssets/Weapons/Global/Weapon_Skins/Tile_Textures/Wear/T_Scratches_N.T_Scratches_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Wallwhite",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_21",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_22",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_12",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "PixelDepthOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 176,
+      "EditorY": 32,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Wallwhite:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Wallwhite.15"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Wallwhite:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Wallwhite.18"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Wallwhite:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Wallwhite.17"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Wallwhite:MaterialExpressionScalarParameter_37'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Wallwhite.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Wallwhite:MaterialExpressionScalarParameter_38'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Wallwhite.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Wallwhite:MaterialExpressionScalarParameter_39'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Wallwhite.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Wallwhite:MaterialExpressionScalarParameter_40'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Wallwhite.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Wallwhite:MaterialExpressionScalarParameter_41'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Wallwhite.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Wallwhite:MaterialExpressionScalarParameter_42'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Wallwhite.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Wallwhite:MaterialExpressionScalarParameter_43'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Wallwhite.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Wallwhite:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Wallwhite.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Wallwhite:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Wallwhite.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Wallwhite:MaterialExpressionScalarParameter_44'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Wallwhite.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Wallwhite:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Wallwhite.14"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Wallwhite:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Wallwhite.16"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Wallwhite:MaterialExpressionTextureSample_15'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Wallwhite.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Wallwhite:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Wallwhite.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Wallwhite:MaterialExpressionTextureSample_18'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Wallwhite.13"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "AF82504E-49827BDC-36C6AEA2-44D96180",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_RotateVector_90'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Vectors/MF_RotateVector_90.0"
+          }
+        },
+        {
+          "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'CustomRotator'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "2D8ACDB7-4B2843BA-23C1C494-992453D1"
+    }
+  }
+}

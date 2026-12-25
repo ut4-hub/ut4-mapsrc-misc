@@ -1,0 +1,41 @@
+{
+  "name": "bk-ballistic-M_Grass_Master_Inst2",
+  "target": "/Game/Assault/Assets/AS-Ballistic/Landscape/bk-ballistic-M_Grass_Master_Inst2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "bk-ballistic-M_Grass_Master_Inst2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Foliage'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Foliage"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Grass_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/Foliage/Grass/M_Grass_Master"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "SubsurfaceColorTint",
+          "ParameterValue": {
+            "R": 0.445,
+            "G": 0.169172,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "B27200"
+          },
+          "ExpressionGUID": "B1820CD4-456496FE-3E9F06A5-6CFBAE72"
+        }
+      ]
+    }
+  }
+}

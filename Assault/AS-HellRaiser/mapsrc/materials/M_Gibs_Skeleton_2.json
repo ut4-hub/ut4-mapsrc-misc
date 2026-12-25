@@ -1,0 +1,99 @@
+{
+  "name": "M_Gibs_Skeleton_2",
+  "target": "/Game/Assault/Assets/AS-Hellraiser/Materials/M_Gibs_Skeleton_2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Character/Gibs/Materials/T_CH_Skeleton_Human_D.T_CH_Skeleton_Human_D",
+    "/Game/RestrictedAssets/Character/Gibs/Materials/T_CH_Skeleton_Human_N.T_CH_Skeleton_Human_N",
+    "/Game/RestrictedAssets/Character/Gibs/Materials/T_CH_Skeleton_Human_SP.T_CH_Skeleton_Human_SP"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Gibs_Skeleton_2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithMeshParticles": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Gibs_Skeleton_2:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Hellraiser/Materials/M_Gibs_Skeleton_2.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Gibs_Skeleton_2:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Hellraiser/Materials/M_Gibs_Skeleton_2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Gibs_Skeleton_2:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Hellraiser/Materials/M_Gibs_Skeleton_2.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "DBAA66C0-45FBDBA8-82F01EBA-79D98AC5"
+    }
+  }
+}

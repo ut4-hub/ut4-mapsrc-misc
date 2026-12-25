@@ -1,0 +1,13 @@
+{
+ "file": "AS-Bakara-2021.mapsrc-bundle.tar.gz",
+ "files": 868,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:b5eb277cbeb2d6062cede4e3a0297be0f32db9628114c44af7d9daef265c88d8",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:as-bakara-2021-v1"
+ },
+ "sha256": "5d182ec655e9bb47ba8d749f229692bc3e7b548c0d3af0eb51e4bdbed9ca1e88",
+ "size": 79401913
+}

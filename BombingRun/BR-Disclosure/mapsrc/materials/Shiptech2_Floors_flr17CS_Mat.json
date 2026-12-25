@@ -1,0 +1,43 @@
+{
+  "name": "Shiptech2_Floors_flr17CS_Mat",
+  "target": "/Game/BRMap/Disclosure/Texture/Shiptech2_Floors_flr17CS_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BRMap/Disclosure/Texture/Shiptech2_Floors_flr17CS.Shiptech2_Floors_flr17CS"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Shiptech2_Floors_flr17CS_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Shiptech2_Floors_flr17CS_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Texture/Shiptech2_Floors_flr17CS_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "FE78E40F-47492666-17A5118D-D39CCC89"
+    }
+  }
+}

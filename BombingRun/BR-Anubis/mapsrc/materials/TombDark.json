@@ -1,0 +1,150 @@
+{
+  "name": "TombDark",
+  "target": "/Game/BRMap/Anubis/Materials/TombDark",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BRMap/Anubis/Texture/BarrensArchitecture_Base_bas08BA.BarrensArchitecture_Base_bas08BA",
+    "/Game/Effects/Textures/T_blowing_sand.T_blowing_sand",
+    "/Game/RestrictedAssets/Environments/Textures/Ground/Sand/T_Sand_01Dirt_D.T_Sand_01Dirt_D",
+    "/Game/RestrictedAssets/Environments/Textures/Ground/Sand/T_Sand_01Tile_N.T_Sand_01Tile_N",
+    "/Game/StarterContent/Textures/T_Brick_Clay_Old_N.T_Brick_Clay_Old_N",
+    "/Game/StarterContent/Textures/T_Ground_Moss_N.T_Ground_Moss_N",
+    "/Game/StarterContent/Textures/T_Rock_Smooth_Granite_D.T_Rock_Smooth_Granite_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "TombDark",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_17",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_15",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_19",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 256,
+      "EditorY": 48,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'TombDark:MaterialExpressionMaterialFunctionCall_23'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/TombDark.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'TombDark:MaterialExpressionTextureObject_21'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/TombDark.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'TombDark:MaterialExpressionTextureObject_22'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/TombDark.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'TombDark:MaterialExpressionMaterialFunctionCall_24'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/TombDark.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'TombDark:MaterialExpressionTextureSample_22'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/TombDark.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'TombDark:MaterialExpressionTextureObject_25'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/TombDark.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'TombDark:MaterialExpressionTextureObject_27'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/TombDark.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'TombDark:MaterialExpressionTextureSample_19'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/TombDark.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'TombDark:MaterialExpressionTextureSample_20'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/TombDark.8"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'TombDark:MaterialExpressionTextureSample_23'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/TombDark.10"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "4EB8CF0E-4472F327-1772C48B-FA7F6FF7",
+          "Function": {
+            "ObjectName": "MaterialFunction'DetailTexturing'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Texturing/DetailTexturing.0"
+          }
+        },
+        {
+          "StateId": "8CF99DF7-42B6D850-8E3EF2BC-3B75D8BD",
+          "Function": {
+            "ObjectName": "MaterialFunction'UnSharpMaskTexture'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/ImageAdjustment/UnSharpMaskTexture.1"
+          }
+        },
+        {
+          "StateId": "822C1417-4DF0ECB0-C9E307B7-2DE557C9",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlurSampleOffsets'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/BlurSampleOffsets"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "BD086916-46802156-B0FA308C-19EB7A7E"
+    }
+  }
+}

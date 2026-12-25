@@ -1,0 +1,58 @@
+{
+  "name": "bunker-metal",
+  "target": "/Game/Assault/Assets/AS-Frigate/BunkerPark/bunker-metal",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Assault/Assets/AS-Frigate/BunkerPark/Textures/metalElements_C.metalElements_C",
+    "/Game/Assault/Assets/AS-Frigate/BunkerPark/Textures/metalElements_N.metalElements_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "bunker-metal",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Castle_Bridge_Tim_MASTER'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/CastleTrim/M_Castle_Bridge_Tim_MASTER"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'metalElements_C'",
+            "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Frigate/BunkerPark/Textures/metalElements_C.0"
+          },
+          "ExpressionGUID": "31DFB087-42192724-C329A4BE-63ED7186"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'metalElements_N'",
+            "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Frigate/BunkerPark/Textures/metalElements_N.0"
+          },
+          "ExpressionGUID": "017078F9-4BEF4C56-922BABAE-62CBEEFC"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.675,
+            "G": 0.478023,
+            "B": 0.27675,
+            "A": 1.0,
+            "Hex": "D7B890"
+          },
+          "ExpressionGUID": "C3C7C987-4369EADC-906D86B2-37AD7765"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BloodK1nG",
+ "counts": {
+  "actors": 1845,
+  "bundle_files": 429,
+  "exports": 58039,
+  "external_packages": 131,
+  "materials": 35
+ },
+ "exported_utc": "2026-12-25T04:55:13Z",
+ "map": "AS-Desolate-2021",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "838856b2f7fd465feb1584e29fa82a70",
+  "name": "AS-Desolate-2021-WindowsNoEditor.pak",
+  "sha256": "5b21e7c023fb541eafd6542f9cdb688e4a0af96f2d4855f8c48bd085bdff608a"
+ },
+ "source_url": "https://utcustomcontent.com/version/5422/file",
+ "title": "MeltDown",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

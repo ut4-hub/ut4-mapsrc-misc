@@ -1,0 +1,84 @@
+{
+  "name": "MovingDarkSand_Inst",
+  "target": "/Game/BRMap/Anubis/Materials/MovingDarkSand_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MovingDarkSand_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'MovingDarkSand2'",
+        "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/MovingDarkSand2.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "DustDistortionSize",
+          "ParameterValue": 1000.0,
+          "ExpressionGUID": "2AC8DE38-437D71BE-D1FEA29C-0BB12F7A"
+        },
+        {
+          "ParameterName": "DustDistortionSpeed",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "911FCED1-478BE24A-286ABD8E-2BB97C60"
+        },
+        {
+          "ParameterName": "DustDistortionStrength",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "0E04D7E4-476E610E-4B3F6980-B45132C5"
+        },
+        {
+          "ParameterName": "DustFadeDistance",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "F518565B-48D9B9D4-F43B1A80-6F4DBBEC"
+        },
+        {
+          "ParameterName": "DustFadeOffset",
+          "ParameterValue": 20.0,
+          "ExpressionGUID": "A3DA6E62-47FF4AEA-6E1C31AD-EEA8A648"
+        },
+        {
+          "ParameterName": "DustScale",
+          "ParameterValue": 30.0,
+          "ExpressionGUID": "82F65489-4174D894-9A2B8497-ED4601A7"
+        },
+        {
+          "ParameterName": "DustSpeed",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "D5B12A5F-40885724-13D6B3B5-73641949"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "DustColor",
+          "ParameterValue": {
+            "R": 0.09,
+            "G": 0.054918,
+            "B": 0.029466,
+            "A": 1.0,
+            "Hex": "544230"
+          },
+          "ExpressionGUID": "96A8C6BF-429AEF88-185AC982-AEEDC044"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use animated dust",
+        "value": true,
+        "overridden": true,
+        "guid": "59CFFAC04B2314CF2E46849F405B1B22"
+      }
+    ],
+    "componentMasks": []
+  }
+}

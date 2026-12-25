@@ -1,0 +1,52 @@
+{
+  "name": "MI_Castle_Flag_Blue_2",
+  "target": "/Game/RestrictedAssets/Environments/Outside/Materials/Flags/MI_Castle_Flag_Blue_2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Castle_Flag_Blue_2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Flag_MASTER'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/Flags/M_Flag_Master"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "TeamColor",
+          "ParameterValue": {
+            "R": 0.109276,
+            "G": 0.232157,
+            "B": 0.585,
+            "A": 1.0,
+            "Hex": "5D84C9"
+          },
+          "ExpressionGUID": "031E3BA1-43360C3D-A0804DA6-4E37EDE9"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [],
+    "componentMasks": [
+      {
+        "name": "MaskChoose",
+        "r": false,
+        "g": false,
+        "b": true,
+        "a": false,
+        "overridden": true,
+        "guid": "BF540899424EA51AEB607C936FF6D12A"
+      }
+    ]
+  }
+}

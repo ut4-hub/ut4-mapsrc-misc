@@ -1,0 +1,190 @@
+{
+  "name": "Rock4",
+  "target": "/Game/BRMap/TwinTombsorigins/Material/Rock4",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/T_Moss_Decal01.T_Moss_Decal01",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_Tundra_Moss_02_D.T_Tundra_Moss_02_D",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_Tundra_Moss_02_N.T_Tundra_Moss_02_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_CliffRock_03_D.T_CliffRock_03_D",
+    "/Game/RestrictedAssets/Environments/Rocks/RK_Rock_Simple/RK_Rok_Simple_1_normals.RK_Rok_Simple_1_normals",
+    "/Game/RestrictedAssets/Environments/Textures/Rock_Tiling/RK_Rock_Tile_Zero_HM.RK_Rock_Tile_Zero_HM",
+    "/Game/RestrictedAssets/Environments/Textures/Rock_Tiling/RK_Rock_Tile_Zero_N.RK_Rock_Tile_Zero_N",
+    "/Game/RestrictedAssets/Environments/Textures/Rock_Tiling/Rock_Tiling_RK_1_D.Rock_Tiling_RK_1_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Rock4",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_9",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_9",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_6",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "EditorX": 112,
+      "EditorY": -64,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Rock4:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/Rock4.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Rock4:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/Rock4.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Rock4:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/Rock4.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Rock4:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/Rock4.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Rock4:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/Rock4.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Rock4:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/Rock4.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Rock4:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/Rock4.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Rock4:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/Rock4.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Rock4:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/Rock4.9"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "B935DC3B-457CA11E-5222F8BA-49369DB8"
+    }
+  }
+}

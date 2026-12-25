@@ -1,0 +1,43 @@
+{
+  "name": "Egypt_tech_Epic_Deco_sundom-base_Mat",
+  "target": "/Game/BRMap/Anubis/Texture/Egypt_tech_Epic_Deco_sundom-base_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BRMap/Anubis/Texture/Egypt_tech_Epic_Deco_sundom-base.Egypt_tech_Epic_Deco_sundom-base"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Egypt_tech_Epic_Deco_sundom-base_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Egypt_tech_Epic_Deco_sundom-base_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Texture/Egypt_tech_Epic_Deco_sundom-base_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "DE05104B-4BA73A03-34A72BB4-51CE90D4"
+    }
+  }
+}

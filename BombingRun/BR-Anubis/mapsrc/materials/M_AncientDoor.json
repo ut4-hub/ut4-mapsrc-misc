@@ -1,0 +1,199 @@
+{
+  "name": "M_AncientDoor",
+  "target": "/Game/Assets/Materials/M_AncientDoor",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assets/Texture/T_AncientHouseDoors_M.T_AncientHouseDoors_M",
+    "/Game/Assets/Texture/T_AncientHouseDoors_N.T_AncientHouseDoors_N",
+    "/Game/Assets/Texture/T_WoodRough_D.T_WoodRough_D",
+    "/Game/Assets/Texture/T_WoodRough_N.T_WoodRough_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_AncientDoor",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_11",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_10",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_8",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_AncientDoor:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_AncientDoor.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_AncientDoor:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_AncientDoor.15"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_AncientDoor:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_AncientDoor.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_AncientDoor:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_AncientDoor.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AncientDoor:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_AncientDoor.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AncientDoor:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_AncientDoor.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AncientDoor:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_AncientDoor.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AncientDoor:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_AncientDoor.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AncientDoor:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_AncientDoor.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_AncientDoor:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_AncientDoor.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AncientDoor:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_AncientDoor.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AncientDoor:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_AncientDoor.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AncientDoor:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_AncientDoor.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_AncientDoor:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_AncientDoor.16"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_AncientDoor:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_AncientDoor.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AncientDoor:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_AncientDoor.9"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_AncientDoor:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_AncientDoor.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_AncientDoor:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_AncientDoor.14"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        }
+      ],
+      "StateId": "7C67DEDC-49CAEFC8-89DBA09E-156E7996"
+    }
+  }
+}

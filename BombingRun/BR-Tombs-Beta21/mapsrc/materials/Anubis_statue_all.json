@@ -1,0 +1,160 @@
+{
+  "name": "Anubis_statue_all",
+  "target": "/Game/Maps/DarkHell/TWINTOMBS/3DModdels/Anubis1/Anubis_statue_all",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Statues/T_Statue_Male_M.T_Statue_Male_M",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Statues/T_Statue_Male_N.T_Statue_Male_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Anubis_statue_all",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Rock_New'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/Rocks/M_Rock_New"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "AO_Roughness2",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "E3197316-4FADB2EE-7DA0B381-62CD4864"
+        },
+        {
+          "ParameterName": "DirtPower",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "AB5C1F99-4BDFECBE-BDD6AB8B-C2FBB7FB"
+        },
+        {
+          "ParameterName": "DirtValue",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "FD5CF94E-45EDCC85-6BC71385-490A5726"
+        },
+        {
+          "ParameterName": "ScaleLeak",
+          "ParameterValue": 16.42974,
+          "ExpressionGUID": "1132BF3B-4132193B-EF65B9B2-200CE3A2"
+        },
+        {
+          "ParameterName": "AO Mask Strength",
+          "ParameterValue": -0.1,
+          "ExpressionGUID": "9CB18DAB-4258CE19-99ABE6B1-83581E22"
+        },
+        {
+          "ParameterName": "Moss Z Offset",
+          "ParameterValue": 0.53,
+          "ExpressionGUID": "68CD6898-481A6EC1-F95BAE96-00D8753C"
+        },
+        {
+          "ParameterName": "Moss Z Scale",
+          "ParameterValue": 0.56,
+          "ExpressionGUID": "019FFB8C-42691CC9-E66BC6A7-02BD17E5"
+        },
+        {
+          "ParameterName": "mossheight",
+          "ParameterValue": 0.653675,
+          "ExpressionGUID": "687FAE91-4DE9AA8E-9B9D01BB-B45C7BE8"
+        },
+        {
+          "ParameterName": "Base RoughnessMax",
+          "ParameterValue": -2.0,
+          "ExpressionGUID": "64073C7F-4A330E7F-CB4D9A89-6009D783"
+        },
+        {
+          "ParameterName": "Base RoughnessMin",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "F772ABFF-46933046-D5BD078D-91BBFB0D"
+        },
+        {
+          "ParameterName": "BaseScale",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "E26E789B-4EE114C8-68175699-CEA22C7D"
+        },
+        {
+          "ParameterName": "BaseSpec",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "58342FE7-454AF722-C89EC7A4-7B682590"
+        },
+        {
+          "ParameterName": "DetailScale",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "D8783210-4E806E42-1D519D88-10C5F095"
+        },
+        {
+          "ParameterName": "Precomputed AO Moss Influence",
+          "ParameterValue": 2.50016,
+          "ExpressionGUID": "2EDCA9F3-48E2B6EE-BBB90DAE-2D158380"
+        },
+        {
+          "ParameterName": "Rust RoughnessMax",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "B12E080D-49F91813-0E20D09D-28165FD0"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Statue_Male_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Statues/T_Statue_Male_M"
+          },
+          "ExpressionGUID": "62015CE0-4FA2BA85-594B49AA-F5C345F0"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Statue_Male_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Statues/T_Statue_Male_N"
+          },
+          "ExpressionGUID": "66D7663B-4637D149-25ADEE87-954F8A2A"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "DirtTint",
+          "ParameterValue": {
+            "R": 0.32382,
+            "G": 0.49,
+            "B": 0.35847,
+            "A": 0.0,
+            "Hex": "9ABAA2"
+          },
+          "ExpressionGUID": "EB5189F6-470DAD9F-DC6A2783-5E0FAB07"
+        },
+        {
+          "ParameterName": "AlbedoTint",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.730527,
+            "B": 0.615,
+            "A": 0.0,
+            "Hex": "FFDECE"
+          },
+          "ExpressionGUID": "3A2C7A2E-439B2B25-FF6D0FBC-4AF3AC47"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Moss",
+        "value": true,
+        "overridden": true,
+        "guid": "93FF52584E493E43E8D03E8DD31232D2"
+      }
+    ],
+    "componentMasks": []
+  }
+}

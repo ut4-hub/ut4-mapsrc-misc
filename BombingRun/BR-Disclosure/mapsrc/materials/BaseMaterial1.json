@@ -1,0 +1,65 @@
+{
+  "name": "BaseMaterial1",
+  "target": "/Game/BRMap/Disclosure/Materials/BaseMaterial1",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BRMap/Disclosure/Materials2/pk02_wall06b_N.pk02_wall06b_N",
+    "/Game/BRMap/Disclosure/Texture/Shiptech_Bases_bas11CS.Shiptech_Bases_bas11CS"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "BaseMaterial1",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_15",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_18",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BaseMaterial1:MaterialExpressionTextureSample_15'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/BaseMaterial1.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BaseMaterial1:MaterialExpressionTextureSample_18'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/BaseMaterial1.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "1D50C726-48CB583D-57419C9C-AD4E5115"
+    }
+  }
+}

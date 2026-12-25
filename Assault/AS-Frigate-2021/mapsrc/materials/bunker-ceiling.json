@@ -1,0 +1,45 @@
+{
+  "name": "bunker-ceiling",
+  "target": "/Game/Assault/Assets/AS-Frigate/BunkerPark/bunker-ceiling",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Assault/Assets/AS-Frigate/BunkerPark/Textures/ceiling_concrete_A_C.ceiling_concrete_A_C",
+    "/Game/Assault/Assets/AS-Frigate/BunkerPark/Textures/ceiling_concrete_A_N.ceiling_concrete_A_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "bunker-ceiling",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Castle_Bridge_Tim_MASTER'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/CastleTrim/M_Castle_Bridge_Tim_MASTER"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'ceiling_concrete_A_C'",
+            "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Frigate/BunkerPark/Textures/ceiling_concrete_A_C.0"
+          },
+          "ExpressionGUID": "31DFB087-42192724-C329A4BE-63ED7186"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'ceiling_concrete_A_N'",
+            "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Frigate/BunkerPark/Textures/ceiling_concrete_A_N.0"
+          },
+          "ExpressionGUID": "017078F9-4BEF4C56-922BABAE-62CBEEFC"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "name": "M_Tiling_Wood2_Inst",
+  "target": "/Game/BRMap/Anubis/Materials/M_Tiling_Wood2_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Tiling_Wood2_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Tiling_Wood2'",
+        "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/M_Tiling_Wood2.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "SandBlendBrightness",
+          "ParameterValue": 100.0,
+          "ExpressionGUID": "4A9C6339-4227EC52-A4598FBE-10BC3A75"
+        },
+        {
+          "ParameterName": "SandBlendPower",
+          "ParameterValue": 100.0,
+          "ExpressionGUID": "B3811168-40DB4EF4-2E278293-3B5A870A"
+        },
+        {
+          "ParameterName": "ScaleWood",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "E6FD2B4B-4E427726-A6019A99-4F238446"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "ColorSand",
+          "ParameterValue": {
+            "R": 0.18,
+            "G": 0.13,
+            "B": 0.07,
+            "A": 1.0,
+            "Hex": "76654B"
+          },
+          "ExpressionGUID": "625C62F1-4AF39E02-6DCEF3A8-2040606D"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "EnableSand",
+        "value": true,
+        "overridden": true,
+        "guid": "D1804D524DFD21BDAE9E41BE602C2C18"
+      },
+      {
+        "name": "Rotate wood 90 degrees",
+        "value": true,
+        "overridden": true,
+        "guid": "5DBCED51443B800B2D4B1D98FD3B8989"
+      }
+    ],
+    "componentMasks": []
+  }
+}

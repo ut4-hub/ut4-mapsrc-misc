@@ -1,0 +1,43 @@
+{
+  "name": "HourIndusX_UT2004_Bases_basemetalwarningcol_Mat",
+  "target": "/Game/Assault/Assets/AS-Overgrown/Texture/HourIndusX_UT2004_Bases_basemetalwarningcol_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assault/Assets/AS-Overgrown/Texture/HourIndusX_UT2004_Bases_basemetalwarningcol.HourIndusX_UT2004_Bases_basemetalwarningcol"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "HourIndusX_UT2004_Bases_basemetalwarningcol_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HourIndusX_UT2004_Bases_basemetalwarningcol_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Overgrown/Texture/HourIndusX_UT2004_Bases_basemetalwarningcol_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "BC067850-4B10F89D-ADEE9C9B-D4D056D3"
+    }
+  }
+}

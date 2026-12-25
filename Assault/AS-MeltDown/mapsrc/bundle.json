@@ -1,0 +1,13 @@
+{
+ "file": "AS-MeltDown.mapsrc-bundle.tar.gz",
+ "files": 351,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:66e98d65c79a73d31cb18a5e81e2b5a87a607a6e2afd4305d0d5537fed2838d7",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:as-meltdown-v1"
+ },
+ "sha256": "27abbfb0285b8ebe20df95f8bcb93b13bdbaad8d8b4e4167e4e0f96ce2a28859",
+ "size": 75147373
+}

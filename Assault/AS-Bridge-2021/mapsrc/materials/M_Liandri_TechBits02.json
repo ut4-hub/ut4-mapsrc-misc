@@ -1,0 +1,62 @@
+{
+  "name": "M_Liandri_TechBits02",
+  "target": "/Game/Assault/Assets/AS-Bridge/Materials/M_Liandri_TechBits02",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Floors/T_Liandri_TechBits1_M.T_Liandri_TechBits1_M",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/WallDecos/T_Liandri_TechBits1_N.T_Liandri_TechBits1_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Liandri_TechBits02",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Liandri_MASTER_MATERIAL'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_Liandri_MASTER_MATERIAL"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Main Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_TechBits1_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/WallDecos/T_Liandri_TechBits1_N"
+          },
+          "ExpressionGUID": "ECC481DA-49DF0D61-05BA3D85-E289E893"
+        },
+        {
+          "ParameterName": "Paint/Metal Edge Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_TechBits1_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Floors/T_Liandri_TechBits1_M"
+          },
+          "ExpressionGUID": "F221E29D-4D500853-6F9805B8-FF0F5AF8"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.082283,
+            "G": 0.05448,
+            "B": 0.024158,
+            "A": 1.0,
+            "Hex": "51422B"
+          },
+          "ExpressionGUID": "B5154A5D-47A11888-BC279893-AB922ADE"
+        }
+      ]
+    }
+  }
+}

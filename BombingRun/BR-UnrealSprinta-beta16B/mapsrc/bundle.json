@@ -1,0 +1,13 @@
+{
+ "file": "BR-UnrealSprinta-beta16B.mapsrc-bundle.tar.gz",
+ "files": 156,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:2602d3fbf9e800cc4b71f3fd21d1b6901e824dd70cfc5292967c41c4a9a2d820",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:br-unrealsprinta-beta16b-v1"
+ },
+ "sha256": "b9200e937146c5f9678a0fac445b4f2a87ff2649837f93abb581b84f76a0ee8f",
+ "size": 183558492
+}

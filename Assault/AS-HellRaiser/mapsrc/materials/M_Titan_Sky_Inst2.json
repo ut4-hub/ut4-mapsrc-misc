@@ -1,0 +1,72 @@
+{
+  "name": "M_Titan_Sky_Inst2",
+  "target": "/Game/Assault/Assets/AS-Hellraiser/Materials/M_Titan_Sky_Inst2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Sky/DS360_018_Skylight.DS360_018_Skylight"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Titan_Sky_Inst2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Titan_Sky'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Sky/M_Titan_Sky"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "HDR",
+          "ParameterValue": {
+            "ObjectName": "TextureCube'DS360_018_Skylight'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Sky/DS360_018_Skylight"
+          },
+          "ExpressionGUID": "65BF57AF-46B1B4D2-8A0C6289-F194BF6D"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "ScaleSkyZ",
+          "ParameterValue": {
+            "R": 0.60198,
+            "G": 0.687414,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "CCD8FF"
+          },
+          "ExpressionGUID": "7B42FB07-4EFC9D20-5BBFA391-FECBA37C"
+        },
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.79,
+            "G": 0.16195,
+            "B": 0.186168,
+            "A": 0.0,
+            "Hex": "E67077"
+          },
+          "ExpressionGUID": "7BA107AC-4F472220-42EEB6AA-11F2AEFF"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use HDR",
+        "value": true,
+        "overridden": true,
+        "guid": "BF589AF146ED492A6CCFE0B84161B524"
+      }
+    ],
+    "componentMasks": []
+  }
+}

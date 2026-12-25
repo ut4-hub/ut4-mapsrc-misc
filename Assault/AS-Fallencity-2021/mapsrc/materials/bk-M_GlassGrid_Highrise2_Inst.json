@@ -1,0 +1,39 @@
+{
+  "name": "bk-M_GlassGrid_Highrise2_Inst",
+  "target": "/Game/Assault/Assets/AS-FallenCity/bk-M_GlassGrid_Highrise2_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "bk-M_GlassGrid_Highrise2_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_GlassGrid_Highrise2'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Buildings/Material/M_GlassGrid_Highrise2.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Clean Roughness",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "FCE238E8-451913C0-BBD0DEB6-706E2500"
+        },
+        {
+          "ParameterName": "Dirty Roughness",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "7501BA7C-4F35FD43-D51B7188-C27C6999"
+        },
+        {
+          "ParameterName": "Normal Intensity",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "9EE1CF4C-4E3BCE75-7E71A0BD-3E3482AC"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

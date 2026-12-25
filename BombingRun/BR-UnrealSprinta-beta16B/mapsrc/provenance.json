@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "DarkHell",
+ "counts": {
+  "actors": 356,
+  "bundle_files": 156,
+  "exports": 3680,
+  "external_packages": 26,
+  "materials": 36
+ },
+ "exported_utc": "2026-12-25T04:53:12Z",
+ "map": "BR-UnrealSprinta-beta16B",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "c6fb21d90e584ce694d28e0a429b0b90",
+  "name": "BR-UnrealSprinta-beta16B-WindowsNoEditor.pak",
+  "sha256": "d391181f5b7ca8e00a9d7ebf29d06c6ae8c4caf22ffbc8d26391841ba2ef459b"
+ },
+ "source_url": "https://utcustomcontent.com/version/3836/file",
+ "title": "UnrealSprinta-Beta 16B",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

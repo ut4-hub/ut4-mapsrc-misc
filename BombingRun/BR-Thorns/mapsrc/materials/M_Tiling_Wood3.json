@@ -1,0 +1,181 @@
+{
+  "name": "M_Tiling_Wood3",
+  "target": "/Game/BRMap/Thorns/Materials/M_Tiling_Wood3",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assets/Texture/T_WoodRough_D.T_WoodRough_D",
+    "/Game/Assets/Texture/T_WoodRough_N.T_WoodRough_N",
+    "/Game/Effects/Textures/T_SandDust.T_SandDust",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Sand_D.T_Sand_D",
+    "/Game/RestrictedAssets/Environments/Outside/MaterialFunctions/Moss/T_LandscapeMoss_D.T_LandscapeMoss_D",
+    "/Game/RestrictedAssets/Environments/Textures/Ground/Sand/T_WhiteDesert_Sand_1_N.T_WhiteDesert_Sand_1_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Tiling_Wood3",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_5",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "bFullyRough": true,
+      "EditorX": 1088,
+      "EditorY": -32,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Tiling_Wood3:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_Tiling_Wood3.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Tiling_Wood3:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_Tiling_Wood3.14"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Tiling_Wood3:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_Tiling_Wood3.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Tiling_Wood3:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_Tiling_Wood3.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Tiling_Wood3:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_Tiling_Wood3.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Tiling_Wood3:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_Tiling_Wood3.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Tiling_Wood3:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_Tiling_Wood3.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Tiling_Wood3:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_Tiling_Wood3.18"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Tiling_Wood3:MaterialExpressionScalarParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_Tiling_Wood3.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Tiling_Wood3:MaterialExpressionScalarParameter_30'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_Tiling_Wood3.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Tiling_Wood3:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_Tiling_Wood3.16"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Tiling_Wood3:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_Tiling_Wood3.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Tiling_Wood3:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_Tiling_Wood3.8"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Tiling_Wood3:MaterialExpressionStaticSwitchParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_Tiling_Wood3.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Tiling_Wood3:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_Tiling_Wood3.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Tiling_Wood3:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_Tiling_Wood3.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Tiling_Wood3:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_Tiling_Wood3.12"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Tiling_Wood3:MaterialExpressionTextureSample_15'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_Tiling_Wood3.13"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "275769B8-40B399EC-CCD24B85-446EF0B6"
+    }
+  }
+}

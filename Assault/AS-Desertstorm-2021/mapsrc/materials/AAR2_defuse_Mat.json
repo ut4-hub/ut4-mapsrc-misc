@@ -1,0 +1,65 @@
+{
+  "name": "AAR2_defuse_Mat",
+  "target": "/Game/Assault/Assets/AS-Desertstorm/AAR/AAR2_defuse_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assault/Assets/AS-Desertstorm/AAR/AAR2_defuse.AAR2_defuse",
+    "/Game/Assault/Assets/AS-Desertstorm/AAR/AAR2_normal.AAR2_normal"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "AAR2_defuse_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AAR2_defuse_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Desertstorm/AAR/AAR2_defuse_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AAR2_defuse_Mat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Desertstorm/AAR/AAR2_defuse_Mat.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "BE2180A6-424B632A-405297B8-04FA4E27"
+    }
+  }
+}

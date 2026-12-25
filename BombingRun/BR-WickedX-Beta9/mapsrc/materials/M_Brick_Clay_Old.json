@@ -1,0 +1,141 @@
+{
+  "name": "M_Brick_Clay_Old",
+  "target": "/Game/StarterContent/Materials/M_Brick_Clay_Old",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/StarterContent/Textures/T_Brick_Clay_Old_D.T_Brick_Clay_Old_D",
+    "/Game/StarterContent/Textures/T_Brick_Clay_Old_N.T_Brick_Clay_Old_N",
+    "/Game/StarterContent/Textures/T_MacroVariation.T_MacroVariation",
+    "/Game/StarterContent/Textures/T_Perlin_Noise_M.T_Perlin_Noise_M"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Brick_Clay_Old",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_80",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_41",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_42",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Brick_Clay_Old:MaterialExpressionTextureSample_60'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Brick_Clay_Old.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Brick_Clay_Old:MaterialExpressionTextureSample_61'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Brick_Clay_Old.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Brick_Clay_Old:MaterialExpressionTextureSample_62'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Brick_Clay_Old.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Brick_Clay_Old:MaterialExpressionTextureSample_63'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Brick_Clay_Old.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Brick_Clay_Old:MaterialExpressionTextureSample_64'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Brick_Clay_Old.5"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Brick_Clay_Old:MaterialExpressionTextureSample_65'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Brick_Clay_Old.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "StateId": "39F91369-4E3628D6-BE8BF7AB-8ECD8CF3"
+    }
+  }
+}

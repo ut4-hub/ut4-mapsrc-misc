@@ -1,0 +1,31 @@
+{
+ "components": [
+  {
+   "bx": 0,
+   "by": 0,
+   "file": "heightmaps/comp_0000_0_0.png",
+   "sha256": "c41977924e30727889734e32e8598dfcd9e81c1433b5f0de982f6ad7de7d7819",
+   "size": 510,
+   "tex": "Texture2D_65"
+  },
+  {
+   "bx": 0,
+   "by": 0,
+   "file": "heightmaps/comp_0001_0_0.png",
+   "sha256": "e5df9405dd53fb819a359c962be43163b6975e2db7f9a6f41e44e3ad3d444a82",
+   "size": 510,
+   "tex": "Texture2D_66"
+  }
+ ],
+ "encoding": "16-bit grayscale PNG; worldZ = (H - 32768) / 128 * rootScale.Z + rootLoc.Z",
+ "rootLoc": [
+  -9849.0,
+  -27469.0,
+  210.0
+ ],
+ "rootScale": [
+  23.0,
+  23.0,
+  100.0
+ ]
+}

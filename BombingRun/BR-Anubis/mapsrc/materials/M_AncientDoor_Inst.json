@@ -1,0 +1,118 @@
+{
+  "name": "M_AncientDoor_Inst",
+  "target": "/Game/Assets/Materials/M_AncientDoor_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_AncientDoor_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_AncientDoor'",
+        "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_AncientDoor.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RoughnessMetalHigh",
+          "ParameterValue": 0.765552,
+          "ExpressionGUID": "8BDEC070-4B040C2B-DD7633BE-0A21E887"
+        },
+        {
+          "ParameterName": "RoughnessMetalLow",
+          "ParameterValue": 0.195381,
+          "ExpressionGUID": "CD7D75EE-400CA13D-D4583888-5D7AB7E8"
+        },
+        {
+          "ParameterName": "RoughnessSand",
+          "ParameterValue": 0.942345,
+          "ExpressionGUID": "01304B9C-4B311F2D-65B81181-0C06C6BD"
+        },
+        {
+          "ParameterName": "MaskWoodBrightness",
+          "ParameterValue": 68.47318,
+          "ExpressionGUID": "300CDE9F-47394A76-BD7FE1B8-B7C3B148"
+        },
+        {
+          "ParameterName": "MaskWoodContrast",
+          "ParameterValue": 4.803144,
+          "ExpressionGUID": "713E1E02-4A4243A8-8CB3E592-FBC2231A"
+        },
+        {
+          "ParameterName": "NormalIntensityWood",
+          "ParameterValue": 0.778761,
+          "ExpressionGUID": "6FF09231-42DBAE4D-DE0DEDA3-9E1E4A68"
+        },
+        {
+          "ParameterName": "RoughnessWoodHigh",
+          "ParameterValue": 1.172855,
+          "ExpressionGUID": "C6F2B584-4AB617C6-46E2C0A1-6FE8FF6C"
+        },
+        {
+          "ParameterName": "RoughnessWoodLOW",
+          "ParameterValue": 0.853232,
+          "ExpressionGUID": "130AA990-432F1AA3-E778F6AE-1782CA1B"
+        },
+        {
+          "ParameterName": "ScaleWood",
+          "ParameterValue": 3.944277,
+          "ExpressionGUID": "E6FD2B4B-4E427726-A6019A99-4F238446"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "ColorMetal",
+          "ParameterValue": {
+            "R": 0.112069,
+            "G": 0.106752,
+            "B": 0.093826,
+            "A": 1.0,
+            "Hex": "5E5C56"
+          },
+          "ExpressionGUID": "382F7E0F-46E64C89-942D73BF-F5EA652A"
+        },
+        {
+          "ParameterName": "ColorSand",
+          "ParameterValue": {
+            "R": 0.267241,
+            "G": 0.133688,
+            "B": 0.049023,
+            "A": 1.0,
+            "Hex": "8D663E"
+          },
+          "ExpressionGUID": "625C62F1-4AF39E02-6DCEF3A8-2040606D"
+        },
+        {
+          "ParameterName": "ColorWood",
+          "ParameterValue": {
+            "R": 0.02,
+            "G": 0.015196,
+            "B": 0.011906,
+            "A": 1.0,
+            "Hex": "26211C"
+          },
+          "ExpressionGUID": "322616D9-4D7FF097-EBF68385-17C7CC0D"
+        },
+        {
+          "ParameterName": "ColorWood2",
+          "ParameterValue": {
+            "R": 0.034483,
+            "G": 0.022297,
+            "B": 0.009726,
+            "A": 1.0,
+            "Hex": "342919"
+          },
+          "ExpressionGUID": "50974B7A-4A34804B-72A9F085-8AB2035A"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "name": "M_Shell_Plank_Scale1_Inst",
+  "target": "/Game/Assault/Assets/AS-Farwest/M_Shell_Plank_Scale1_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Shell_Plank_Scale1_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_Shell_Plank_Scale1'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Castle/M_Shell_Plank_Scale1"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "ColorA",
+          "ParameterValue": {
+            "R": 0.09,
+            "G": 0.079833,
+            "B": 0.0684,
+            "A": 1.0,
+            "Hex": "54504A"
+          },
+          "ExpressionGUID": "65F8749A-48D913C1-D822B790-0A3CF5DF"
+        },
+        {
+          "ParameterName": "ColorB",
+          "ParameterValue": {
+            "R": 0.51,
+            "G": 0.444143,
+            "B": 0.37485,
+            "A": 1.0,
+            "Hex": "BDB2A5"
+          },
+          "ExpressionGUID": "C966DF58-4AF47716-2E92F6B5-D4DF3136"
+        }
+      ]
+    }
+  }
+}

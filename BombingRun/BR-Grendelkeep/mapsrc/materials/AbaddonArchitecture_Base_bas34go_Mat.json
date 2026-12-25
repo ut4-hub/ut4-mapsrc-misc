@@ -1,0 +1,69 @@
+{
+  "name": "AbaddonArchitecture_Base_bas34go_Mat",
+  "target": "/Game/BRMap/Grendelkeep/Texture/AbaddonArchitecture_Base_bas34go_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BRMap/Grendelkeep/Texture/AbaddonArchitecture_Base_bas34go.AbaddonArchitecture_Base_bas34go",
+    "/Game/RestrictedAssets/MaterialLayers/Metal/T_Rust01_N.T_Rust01_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "AbaddonArchitecture_Base_bas34go_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AbaddonArchitecture_Base_bas34go_Mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Texture/AbaddonArchitecture_Base_bas34go_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AbaddonArchitecture_Base_bas34go_Mat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Texture/AbaddonArchitecture_Base_bas34go_Mat.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "CCE5F8A4-4173751B-87E188A0-ABB941B3"
+    }
+  }
+}

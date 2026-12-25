@@ -1,0 +1,43 @@
+{
+  "name": "XGameTextures_AmmoChargerTex_Mat",
+  "target": "/Game/Assault/Assets/AS-Convoy/Materials/XGameTextures_AmmoChargerTex_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assault/Assets/AS-Convoy/Textures/XGameTextures_AmmoChargerTex.XGameTextures_AmmoChargerTex"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "XGameTextures_AmmoChargerTex_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'XGameTextures_AmmoChargerTex_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Convoy/Materials/XGameTextures_AmmoChargerTex_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "279F1B19-4760BA54-896F3385-518803E9"
+    }
+  }
+}

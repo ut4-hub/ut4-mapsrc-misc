@@ -1,0 +1,13 @@
+{
+ "file": "AS-Huron-2021.mapsrc-bundle.tar.gz",
+ "files": 713,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:cc09afb2c2b6b84b2078175dbe921c657fef64d69659e8253d01c2e8ef724bb6",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:as-huron-2021-v1"
+ },
+ "sha256": "fcf51b13c3289f63127a84a13633c49e62bbddc9b7a16e813fd8dc52c14e093a",
+ "size": 150526435
+}

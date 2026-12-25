@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BloodK1nG",
+ "counts": {
+  "actors": 5485,
+  "bundle_files": 1047,
+  "exports": 14071,
+  "external_packages": 233,
+  "materials": 43
+ },
+ "exported_utc": "2026-12-25T04:57:37Z",
+ "map": "AS-SubRosa-2021",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "7da47dca846fa347b013c2fa04e04a85",
+  "name": "AS-SubRosa-2021-WindowsNoEditor.pak",
+  "sha256": "f83154ad6cfe8611dd1fa42c42a50a22ae7c9b0ffda136e9b12093765d6c7e7e"
+ },
+ "source_url": "https://utcustomcontent.com/version/5554/file",
+ "title": "SubRosa",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

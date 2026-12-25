@@ -1,0 +1,89 @@
+{
+  "name": "mi_window_a_top",
+  "target": "/Game/BuddhistMonastery/Materials/Instances/mi_window_a_top",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/BuddhistMonastery/Textures/window_a/t_window_a_low_top_BaseColor.t_window_a_low_top_BaseColor",
+    "/Game/BuddhistMonastery/Textures/window_a/t_window_a_low_top_Normal.t_window_a_low_top_Normal",
+    "/Game/BuddhistMonastery/Textures/window_a/t_window_a_low_top_PackedARM.t_window_a_low_top_PackedARM"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "mi_window_a_top",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'm_master_generic'",
+        "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "BaseColorMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D't_window_a_low_top_BaseColor'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Textures/window_a/t_window_a_low_top_BaseColor.0"
+          },
+          "ExpressionGUID": "55C124FD-430EA493-221D88B8-526D86F6"
+        },
+        {
+          "ParameterName": "HeightMap",
+          "ParameterValue": null,
+          "ExpressionGUID": "832D604E-41B58961-B2EB9CBF-BB332577"
+        },
+        {
+          "ParameterName": "NormalMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D't_window_a_low_top_Normal'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Textures/window_a/t_window_a_low_top_Normal.0"
+          },
+          "ExpressionGUID": "9F7DB73C-4EC44ACC-ECD8D39A-7FC9FA45"
+        },
+        {
+          "ParameterName": "PackedMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D't_window_a_low_top_PackedARM'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Textures/window_a/t_window_a_low_top_PackedARM.0"
+          },
+          "ExpressionGUID": "C86D5CBE-4AD35554-A39152BB-697B0DAB"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UseBaseColorMap?",
+        "value": true,
+        "overridden": true,
+        "guid": "86F3EC5748D4EC5A3C11E4851247A6E7"
+      },
+      {
+        "name": "UseMetallicMap?",
+        "value": true,
+        "overridden": true,
+        "guid": "CDE728AB49D59DB72E86F1B092A2F28C"
+      },
+      {
+        "name": "UsePackedMap?",
+        "value": true,
+        "overridden": true,
+        "guid": "7E9E42CB4139B6FAB945B4A8C817B918"
+      },
+      {
+        "name": "UseRoughnessMap?",
+        "value": true,
+        "overridden": true,
+        "guid": "02675A134B348037645DB6A1673E55D4"
+      }
+    ],
+    "componentMasks": []
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "name": "M_FlagCapture_Glow_FX2",
+  "target": "/Game/Assault/Materials/M_FlagCapture_Glow_FX2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_Translocator/Textures/T_Caustics_2.T_Caustics_2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_FlagCapture_Glow_FX2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "TwoSided": true,
+      "bUsedWithParticleSprites": true,
+      "bUsedWithMeshParticles": true,
+      "EditorX": 736,
+      "EditorY": 144,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_FlagCapture_Glow_FX2:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Materials/M_FlagCapture_Glow_FX2.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_FlagCapture_Glow_FX2:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Materials/M_FlagCapture_Glow_FX2.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "4BC836CF-441FE739-92C1A986-62117E01"
+    }
+  }
+}

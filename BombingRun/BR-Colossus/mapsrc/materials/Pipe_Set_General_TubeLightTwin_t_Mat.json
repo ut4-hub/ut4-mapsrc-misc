@@ -1,0 +1,44 @@
+{
+  "name": "Pipe_Set_General_TubeLightTwin_t_Mat",
+  "target": "/Game/ColossusAssets/Materials/Pipe_Set_General_TubeLightTwin_t_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ColossusAssets/Textures/Pipe_Set_General_TubeLightTwin_t.Pipe_Set_General_TubeLightTwin_t"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Pipe_Set_General_TubeLightTwin_t_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Pipe_Set_General_TubeLightTwin_t_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/Pipe_Set_General_TubeLightTwin_t_Mat.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "54C710C8-41044650-8204D9AD-B010B0D8"
+    }
+  }
+}

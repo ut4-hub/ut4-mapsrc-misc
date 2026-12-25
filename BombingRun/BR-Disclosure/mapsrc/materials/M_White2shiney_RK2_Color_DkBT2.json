@@ -1,0 +1,47 @@
+{
+  "name": "M_White2shiney_RK2_Color_DkBT2",
+  "target": "/Game/RestrictedAssets/Environments/BioTower/Materials/Liandri/M_White2shiney_RK2_Color_DkBT2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_White2shiney_RK2_Color_DkBT2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_White2shiney_RK2'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/RK/M_White2shiney_RK2"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Main Roughness Strength",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "C2A4B3D1-4BC21708-61349B85-BC6FA9EF"
+        },
+        {
+          "ParameterName": "Metal",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "7F69BE42-49F16740-FF7C1999-3245B533"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.05,
+            "G": 0.05,
+            "B": 0.05,
+            "A": 1.0,
+            "Hex": "3F3F3F"
+          },
+          "ExpressionGUID": "91B6BA7A-452FDE5D-56BA118F-AB8FC4D7"
+        }
+      ]
+    }
+  }
+}

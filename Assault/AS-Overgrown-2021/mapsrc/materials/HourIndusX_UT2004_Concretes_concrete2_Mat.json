@@ -1,0 +1,72 @@
+{
+  "name": "HourIndusX_UT2004_Concretes_concrete2_Mat",
+  "target": "/Game/Assault/Assets/AS-Industrial/textures/HourIndusX_UT2004_Concretes_concrete2_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assault/Assets/AS-Industrial/textures/HourIndusX_UT2004_Concretes_concrete2.HourIndusX_UT2004_Concretes_concrete2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "HourIndusX_UT2004_Concretes_concrete2_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant2Vector_12",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant2Vector_12",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 272,
+      "EditorY": -16,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HourIndusX_UT2004_Concretes_concrete2_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Industrial/textures/HourIndusX_UT2004_Concretes_concrete2_Mat.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "7DA986A6-4C52A68A-BC38D184-7E386E47"
+    }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "name": "hell-metal-wall-smaller-scale",
+  "target": "/Game/Assault/Assets/AS-Hellraiser/Materials/hell-metal-wall-smaller-scale",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Patina_Metal_D.T_Patina_Metal_D",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/TilingTextures/T_Metal_Rust_D.T_Metal_Rust_D",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/TilingTextures/T_Metal_Rust_N.T_Metal_Rust_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "hell-metal-wall-smaller-scale",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_8",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_9",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'hell-metal-wall-smaller-scale:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Hellraiser/Materials/hell-metal-wall-smaller-scale.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'hell-metal-wall-smaller-scale:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Hellraiser/Materials/hell-metal-wall-smaller-scale.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'hell-metal-wall-smaller-scale:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Hellraiser/Materials/hell-metal-wall-smaller-scale.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'hell-metal-wall-smaller-scale:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Hellraiser/Materials/hell-metal-wall-smaller-scale.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'hell-metal-wall-smaller-scale:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Hellraiser/Materials/hell-metal-wall-smaller-scale.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'hell-metal-wall-smaller-scale:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Hellraiser/Materials/hell-metal-wall-smaller-scale.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'hell-metal-wall-smaller-scale:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Hellraiser/Materials/hell-metal-wall-smaller-scale.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'hell-metal-wall-smaller-scale:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Hellraiser/Materials/hell-metal-wall-smaller-scale.7"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "8979FA28-446057A0-BA2C7FAE-2AEC2540"
+    }
+  }
+}

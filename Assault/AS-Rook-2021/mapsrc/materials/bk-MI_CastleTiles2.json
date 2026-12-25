@@ -1,0 +1,199 @@
+{
+  "name": "bk-MI_CastleTiles2",
+  "target": "/Game/Assault/Assets/AS-Rook/Materials/bk-MI_CastleTiles2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_CliffRock_03_D.T_CliffRock_03_D",
+    "/Game/StarterContent/Textures/T_Rock_Slate_H.T_Rock_Slate_H"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "bk-MI_CastleTiles2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_CastleFloor_MASTER'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/CastleWall/M_CastleFloor_MASTER"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "AO_Roughness1",
+          "ParameterValue": -1.0,
+          "ExpressionGUID": "F00CDE09-4F93E2CD-2CBB9597-94E5791A"
+        },
+        {
+          "ParameterName": "AO_Roughness2",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "E3197316-4FADB2EE-7DA0B381-62CD4864"
+        },
+        {
+          "ParameterName": "DirtPower",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "AB5C1F99-4BDFECBE-BDD6AB8B-C2FBB7FB"
+        },
+        {
+          "ParameterName": "DirtValue",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "FD5CF94E-45EDCC85-6BC71385-490A5726"
+        },
+        {
+          "ParameterName": "TexMaskValue",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "372074BD-4C638FFC-B95648B4-4C077F73"
+        },
+        {
+          "ParameterName": "ContactPower",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "D21735EE-4FBBE71B-C45E10B5-A67B362E"
+        },
+        {
+          "ParameterName": "Base_R_1",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "07C5F88F-48C256BC-1C1DA5A1-797F1C77"
+        },
+        {
+          "ParameterName": "Base_R_2",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "8EBB2F2F-4A3663EC-033ED584-F017E920"
+        },
+        {
+          "ParameterName": "BaseSpec",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "FA0F54F0-4B9267FF-9DF0A482-E790CA5F"
+        },
+        {
+          "ParameterName": "ScaleLeak",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "1132BF3B-4132193B-EF65B9B2-200CE3A2"
+        },
+        {
+          "ParameterName": "BaseScale",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "E26E789B-4EE114C8-68175699-CEA22C7D"
+        },
+        {
+          "ParameterName": "BrightnessBake",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "12061EF2-4CAD8F39-E0F7F0BB-A2C2A5EF"
+        },
+        {
+          "ParameterName": "DistanceScale",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "4525032E-4D0416B8-64317D89-3622ADDA"
+        },
+        {
+          "ParameterName": "Grass Contrast",
+          "ParameterValue": -0.1,
+          "ExpressionGUID": "D4C44FF0-4EEC64FC-40C41B8D-5EBA7574"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Base_D",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CliffRock_03_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_CliffRock_03_D"
+          },
+          "ExpressionGUID": "8A388B78-42524826-B3525298-79FA7AE3"
+        },
+        {
+          "ParameterName": "Base_M",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Rock_Slate_H'",
+            "ObjectPath": "/Game/StarterContent/Textures/T_Rock_Slate_H"
+          },
+          "ExpressionGUID": "432EC15E-4ED394B4-4C751B8C-15F51038"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "DirtTint",
+          "ParameterValue": {
+            "R": 0.14,
+            "G": 0.095939,
+            "B": 0.042,
+            "A": 0.0,
+            "Hex": "68573A"
+          },
+          "ExpressionGUID": "EB5189F6-470DAD9F-DC6A2783-5E0FAB07"
+        },
+        {
+          "ParameterName": "ContactTint",
+          "ParameterValue": {
+            "R": 0.42,
+            "G": 0.208793,
+            "B": 0.044335,
+            "A": 0.0,
+            "Hex": "AE7E3B"
+          },
+          "ExpressionGUID": "CF794F1D-4A37FA88-52B66D8D-E6E27CAB"
+        },
+        {
+          "ParameterName": "MossTint",
+          "ParameterValue": {
+            "R": 0.36,
+            "G": 0.304305,
+            "B": 0.086558,
+            "A": 0.0,
+            "Hex": "A29653"
+          },
+          "ExpressionGUID": "D2D8B0AB-4C7D88CA-710A2EA2-F898586D"
+        },
+        {
+          "ParameterName": "Mud",
+          "ParameterValue": {
+            "R": 0.74,
+            "G": 0.521577,
+            "B": 0.3515,
+            "A": 0.0,
+            "Hex": "E0BFA0"
+          },
+          "ExpressionGUID": "4F47F619-42BC8F58-B0DD0DB8-6D867275"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Contact Dirt",
+        "value": false,
+        "overridden": true,
+        "guid": "4926195E4F4ABE2DCC64AC946C261C8B"
+      },
+      {
+        "name": "Use Dirt",
+        "value": true,
+        "overridden": true,
+        "guid": "F4D262044ACDBD80FC1686A9618F899D"
+      },
+      {
+        "name": "Use UV VS XYZ World",
+        "value": true,
+        "overridden": true,
+        "guid": "4EE9D00241DAC985664D569AFF81A4E6"
+      }
+    ],
+    "componentMasks": [
+      {
+        "name": "Select Mask",
+        "r": true,
+        "g": false,
+        "b": false,
+        "a": false,
+        "overridden": true,
+        "guid": "960C4719436EDF49829569B63BC94CE0"
+      }
+    ]
+  }
+}

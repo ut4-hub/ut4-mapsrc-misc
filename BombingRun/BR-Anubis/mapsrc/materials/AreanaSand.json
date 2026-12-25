@@ -1,0 +1,148 @@
+{
+  "name": "AreanaSand",
+  "target": "/Game/BRMap/Anubis/Materials/AreanaSand",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assets/Texture/T_Sand_D.T_Sand_D",
+    "/Game/BuddhistMonastery/Textures/cracks/t_cracks_005_Normal.t_cracks_005_Normal",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleFloor/T_Castle_Stone_Floor01_A.T_Castle_Stone_Floor01_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleFloor/T_Castle_Stone_Floor01_H.T_Castle_Stone_Floor01_H",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleFloor/T_Castle_Stone_Floor01_N.T_Castle_Stone_Floor01_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "AreanaSand",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'AreanaSand:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/AreanaSand.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'AreanaSand:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/AreanaSand.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'AreanaSand:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/AreanaSand.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'AreanaSand:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/AreanaSand.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'AreanaSand:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/AreanaSand.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'AreanaSand:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/AreanaSand.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'AreanaSand:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/AreanaSand.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'AreanaSand:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/AreanaSand.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'AreanaSand:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/AreanaSand.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'AreanaSand:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/AreanaSand.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'AreanaSand:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/AreanaSand.12"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'AreanaSand:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/AreanaSand.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'AreanaSand:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/AreanaSand.13"
+        },
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "2CF0B391-4FF4F311-56054D89-7EEE9BA6"
+    }
+  }
+}

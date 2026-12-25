@@ -1,0 +1,43 @@
+{
+  "name": "AS-Industrial-v1c_Border_bluetrim_Mat",
+  "target": "/Game/Assault/Assets/AS-Industrial/textures/AS-Industrial-v1c_Border_bluetrim_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assault/Assets/AS-Industrial/textures/AS-Industrial-v1c_Border_bluetrim.AS-Industrial-v1c_Border_bluetrim"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "AS-Industrial-v1c_Border_bluetrim_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AS-Industrial-v1c_Border_bluetrim_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Industrial/textures/AS-Industrial-v1c_Border_bluetrim_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "EE76C326-42BBB413-46EF7F99-F79777AE"
+    }
+  }
+}

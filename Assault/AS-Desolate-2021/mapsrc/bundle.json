@@ -1,0 +1,13 @@
+{
+ "file": "AS-Desolate-2021.mapsrc-bundle.tar.gz",
+ "files": 429,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:2b11d457076afe934dc6017198a755b1ef9030137f73f383305606d7edffcc29",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:as-desolate-2021-v1"
+ },
+ "sha256": "a7b9fd44c9567ecf64224580043abd536ec4083088f6598a1db95e05a70781fe",
+ "size": 89709471
+}

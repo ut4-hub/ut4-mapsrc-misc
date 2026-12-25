@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BloodK1nG",
+ "counts": {
+  "actors": 7630,
+  "bundle_files": 1289,
+  "exports": 17453,
+  "external_packages": 75,
+  "materials": 35
+ },
+ "exported_utc": "2026-12-25T04:55:32Z",
+ "map": "AS-FewMoreDollars-2021",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "73417b648db87b72b5c5e632dce18da4",
+  "name": "AS-FewMoreDollars-2021-WindowsNoEditor.pak",
+  "sha256": "83440fb2d109d26494c51abac4ff66a75ae594ef4919f6f0b6fdcc308c36264e"
+ },
+ "source_url": "https://utcustomcontent.com/version/5567/file",
+ "title": "FewMoreDollars",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

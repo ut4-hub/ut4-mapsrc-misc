@@ -1,0 +1,118 @@
+{
+  "name": "M_AshFall",
+  "target": "/Game/RestrictedAssets/Environments/ShellResources/Effects/TwinMoons/M_AshFall",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Space/Textures/PlanetShadow.PlanetShadow"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_AshFall",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_12",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_11",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "bUsedWithParticleSprites": true,
+      "EditorX": 848,
+      "EditorY": 16,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_AshFall:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ShellResources/Effects/TwinMoons/M_AshFall.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_AshFall:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ShellResources/Effects/TwinMoons/M_AshFall.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_AshFall:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ShellResources/Effects/TwinMoons/M_AshFall.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_AshFall:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ShellResources/Effects/TwinMoons/M_AshFall.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "CF87EDA6-497FAFB1-34C617B1-E7893226",
+          "Function": {
+            "ObjectName": "MaterialFunction'ConstantScalebyDistance'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/WorldPositionOffset/ConstantScalebyDistance.0"
+          }
+        },
+        {
+          "StateId": "5C4673D5-4036E37E-059D9FAD-11C241D2",
+          "Function": {
+            "ObjectName": "MaterialFunction'FadeBasedOnViewAngle'",
+            "ObjectPath": "/Game/RestrictedAssets/Effects/Libraries/MaterialFunctions/Fade/FadeBasedOnViewAngle"
+          }
+        },
+        {
+          "StateId": "C7A294D1-432F90F6-2DD7208D-1C034151",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_DistanceFade'",
+            "ObjectPath": "/Game/RestrictedAssets/Effects/Libraries/MaterialFunctions/MF_DistanceFade"
+          }
+        }
+      ],
+      "StateId": "1762CA72-47C6C56F-72C6A08E-3766A669"
+    }
+  }
+}

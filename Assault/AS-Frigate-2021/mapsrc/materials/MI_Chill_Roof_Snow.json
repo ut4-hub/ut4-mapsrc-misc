@@ -1,0 +1,28 @@
+{
+  "name": "MI_Chill_Roof_Snow",
+  "target": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/Roof/MI_Chill_Roof_Snow",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Chill_Roof_Snow",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Wood'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Wood"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Chill_Roof_MASTER'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/Roof/M_Chill_Roof_MASTER"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

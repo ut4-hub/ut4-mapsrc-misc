@@ -1,0 +1,109 @@
+{
+ "blitz": {
+  "delivery_points": [
+   "UTBlitzDeliveryPoint_102"
+  ],
+  "door_links": [],
+  "flag_spawners": [
+   "UTRedFlagBase2"
+  ],
+  "rally_points": [
+   "BP_RallyPoint2",
+   "BP_RallyPoint3",
+   "BP_RallyPoint4",
+   "BP_RallyPoint5",
+   "BP_RallyPoint_204"
+  ],
+  "team_doors": [
+   "BP_TeamDoor3",
+   "BP_TeamDoor4",
+   "BP_TeamDoor5",
+   "BP_TeamDoor6",
+   "BP_TeamDoor7"
+  ]
+ },
+ "cameras": [
+  "LineUpZone2_14",
+  "LineUpZone3_30"
+ ],
+ "class_counts": {
+  "AtmosphericFog": 1,
+  "BP_RallyPoint_C": 5,
+  "BP_Sky_Sphere_C": 1,
+  "BP_SupplyChest_C": 6,
+  "BP_TeamDoor_C": 5,
+  "BaseJumpPad_C": 5,
+  "DirectionalLight": 2,
+  "Health_Medium_C": 2,
+  "Health_Small_C": 4,
+  "InstancedFoliageActor": 1,
+  "LineUpZone_C": 2,
+  "PainCausingVolume": 1,
+  "PointLight": 9,
+  "PowerupBase_C": 1,
+  "StaticMeshActor": 1,
+  "UTBlitzDeliveryPoint_C": 1,
+  "UTBlitzFlagSpawner_C": 1,
+  "UTTeamPlayerStart": 10,
+  "UTWorldSettings": 1,
+  "WeaponBase_C": 1
+ },
+ "fog_sky": [
+  "AtmosphericFog_1",
+  "SkySphere"
+ ],
+ "jump_pads_lifts": [
+  "BaseJumpPad2",
+  "BaseJumpPad3",
+  "BaseJumpPad4",
+  "BaseJumpPad5",
+  "BaseJumpPad_512"
+ ],
+ "lights": [
+  "LightSource",
+  "LightSource2",
+  "PointLight2",
+  "PointLight3",
+  "PointLight4",
+  "PointLight5",
+  "PointLight6",
+  "PointLight7",
+  "PointLight8",
+  "PointLight9",
+  "PointLight_2"
+ ],
+ "pickups": [
+  "BP_SupplyChest10",
+  "BP_SupplyChest11",
+  "BP_SupplyChest4",
+  "BP_SupplyChest5",
+  "BP_SupplyChest6",
+  "BP_SupplyChest7",
+  "Health_Medium11",
+  "Health_Medium12",
+  "Health_Small17",
+  "Health_Small18",
+  "Health_Small19",
+  "Health_Small20",
+  "ArmorBase4",
+  "WeaponBase8_307"
+ ],
+ "player_starts": [
+  "UTTeamPlayerStart10",
+  "UTTeamPlayerStart11",
+  "UTTeamPlayerStart16",
+  "UTTeamPlayerStart17",
+  "UTTeamPlayerStart18",
+  "UTTeamPlayerStart19",
+  "UTTeamPlayerStart20",
+  "UTTeamPlayerStart7",
+  "UTTeamPlayerStart8",
+  "UTTeamPlayerStart9"
+ ],
+ "post_process": [],
+ "reflection_captures": [],
+ "static_mesh_actors": 1,
+ "volumes": [
+  "PainCausingVolume_1"
+ ]
+}

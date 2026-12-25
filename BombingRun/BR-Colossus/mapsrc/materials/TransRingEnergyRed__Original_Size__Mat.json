@@ -1,0 +1,70 @@
+{
+  "name": "TransRingEnergyRed__Original_Size__Mat",
+  "target": "/Game/TransRingEnergyRed__Original_Size__Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/TransRingEnergyRed__Original_Size_.TransRingEnergyRed__Original_Size_"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "TransRingEnergyRed__Original_Size__Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "BlendMode": "BLEND_Additive",
+      "TwoSided": true,
+      "bUsedWithMeshParticles": true,
+      "EditorX": 128,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'TransRingEnergyRed__Original_Size__Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/TransRingEnergyRed__Original_Size__Mat.1"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "2CFF6402-401B5A33-B3B1CCA3-C1847B77"
+    }
+  }
+}

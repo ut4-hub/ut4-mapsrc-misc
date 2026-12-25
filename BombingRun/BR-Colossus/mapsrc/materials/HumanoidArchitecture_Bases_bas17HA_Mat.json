@@ -1,0 +1,80 @@
+{
+  "name": "HumanoidArchitecture_Bases_bas17HA_Mat",
+  "target": "/Game/ColossusAssets/Materials/HumanoidArchitecture_Bases_bas17HA_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ColossusAssets/Textures/HumanoidArchitecture_Bases_bas17HA.HumanoidArchitecture_Bases_bas17HA",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-FestiveWorlds-UT2004/UCGeneric_DetailTextures_detail68.UCGeneric_DetailTextures_detail68"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "HumanoidArchitecture_Bases_bas17HA_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_8",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_113",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HumanoidArchitecture_Bases_bas17HA_Mat:MaterialExpressionTextureSample_60'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/HumanoidArchitecture_Bases_bas17HA_Mat.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HumanoidArchitecture_Bases_bas17HA_Mat:MaterialExpressionTextureSample_61'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/HumanoidArchitecture_Bases_bas17HA_Mat.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'HumanoidArchitecture_Bases_bas17HA_Mat:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/HumanoidArchitecture_Bases_bas17HA_Mat.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "35E88C53-48F6DD68-467522B0-19810887"
+    }
+  }
+}

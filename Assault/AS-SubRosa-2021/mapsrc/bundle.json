@@ -1,0 +1,13 @@
+{
+ "file": "AS-SubRosa-2021.mapsrc-bundle.tar.gz",
+ "files": 1047,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:ff6d875f7e6306bdbf68d46af1685b08bb41dceee1dd498df4279ef1db8286de",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:as-subrosa-2021-v1"
+ },
+ "sha256": "6067db16b3ed009cb34dd6f103957f79d08eb4d4f03b61f0d7ce873fb2f56a7b",
+ "size": 219325489
+}

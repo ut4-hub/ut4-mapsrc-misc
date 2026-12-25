@@ -1,0 +1,31 @@
+{
+  "name": "MI_Cliff01",
+  "target": "/Game/KiteDemo/Environments/Cliffs/Cliff01/MI_Cliff01",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Cliff01",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_IrregularStones03_Darker'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/Stone/MI_IrregularStones03_Darker"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": null,
+          "ExpressionGUID": "6023D0B0-458D56F1-763B0CA1-39E45157"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "name": "AnWall5",
+  "target": "/Game/BRMap/Anubis/Materials/AnWall5",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BRMap/Anubis/Texture/AW-Alleria_Base_GeoPipe01.AW-Alleria_Base_GeoPipe01",
+    "/Game/BRMap/Anubis/Texture/wall4.wall4",
+    "/Game/BuddhistMonastery/Textures/cracks/t_cracks_004_Normal.t_cracks_004_Normal",
+    "/Game/Effects/Textures/T_blowing_sand.T_blowing_sand",
+    "/Game/RestrictedAssets/Environments/Textures/Ground/Sand/T_WhiteDesert_Sand_1_A.T_WhiteDesert_Sand_1_A",
+    "/Game/RestrictedAssets/Environments/Textures/Ground/Sand/T_WhiteDesert_Sand_1_N.T_WhiteDesert_Sand_1_N",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Concrete/Textures/T_Infil1_Concrete_Floor01_N.T_Infil1_Concrete_Floor01_N",
+    "/Game/StarterContent/Textures/T_Rock_Smooth_Granite_D.T_Rock_Smooth_Granite_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "AnWall5",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_46",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_41",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_47",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 1680,
+      "EditorY": 112,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'AnWall5:MaterialExpressionMaterialFunctionCall_58'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/AnWall5.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'AnWall5:MaterialExpressionTextureObject_86'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/AnWall5.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'AnWall5:MaterialExpressionTextureObject_87'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/AnWall5.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'AnWall5:MaterialExpressionMaterialFunctionCall_59'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/AnWall5.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AnWall5:MaterialExpressionTextureSample_68'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/AnWall5.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'AnWall5:MaterialExpressionTextureObject_88'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/AnWall5.5"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AnWall5:MaterialExpressionTextureSample_91'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/AnWall5.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AnWall5:MaterialExpressionTextureSample_92'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/AnWall5.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AnWall5:MaterialExpressionTextureSample_93'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/AnWall5.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AnWall5:MaterialExpressionTextureSample_94'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/AnWall5.10"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "4EB8CF0E-4472F327-1772C48B-FA7F6FF7",
+          "Function": {
+            "ObjectName": "MaterialFunction'DetailTexturing'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Texturing/DetailTexturing.0"
+          }
+        },
+        {
+          "StateId": "8CF99DF7-42B6D850-8E3EF2BC-3B75D8BD",
+          "Function": {
+            "ObjectName": "MaterialFunction'UnSharpMaskTexture'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/ImageAdjustment/UnSharpMaskTexture.1"
+          }
+        },
+        {
+          "StateId": "822C1417-4DF0ECB0-C9E307B7-2DE557C9",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlurSampleOffsets'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/BlurSampleOffsets"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "9BD219B6-439DAC4E-5BE569A0-B71FDEC6"
+    }
+  }
+}

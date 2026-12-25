@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BloodK1nG",
+ "counts": {
+  "actors": 3298,
+  "bundle_files": 796,
+  "exports": 100083,
+  "external_packages": 127,
+  "materials": 45
+ },
+ "exported_utc": "2026-12-25T04:57:16Z",
+ "map": "AS-SavingChristmas-2021",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "52453b2f7048acecf94e15c5b4b60256",
+  "name": "AS-SavingChristmas-2021-WindowsNoEditor.pak",
+  "sha256": "60b39351e286a947275665ad7202cc947903216c7cf1b0c4e6fa4fb20ded76c8"
+ },
+ "source_url": "https://utcustomcontent.com/version/5994/file",
+ "title": "SavingChristmas",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

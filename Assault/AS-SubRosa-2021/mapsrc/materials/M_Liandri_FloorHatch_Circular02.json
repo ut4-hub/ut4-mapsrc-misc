@@ -1,0 +1,73 @@
+{
+  "name": "M_Liandri_FloorHatch_Circular02",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/FloorHatch/M_Liandri_FloorHatch_Circular02",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/FloorHatch/T_Liandri_Floor_Hatch_Circular_M.T_Liandri_Floor_Hatch_Circular_M",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/FloorHatch/T_Liandri_Floor_Hatch_Circular_N.T_Liandri_Floor_Hatch_Circular_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Liandri_FloorHatch_Circular02",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Liandri_MASTER_MATERIAL'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_Liandri_MASTER_MATERIAL"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Main Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_Floor_Hatch_Circular_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/FloorHatch/T_Liandri_Floor_Hatch_Circular_N"
+          },
+          "ExpressionGUID": "ECC481DA-49DF0D61-05BA3D85-E289E893"
+        },
+        {
+          "ParameterName": "Paint/Metal Edge Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_Floor_Hatch_Circular_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/FloorHatch/T_Liandri_Floor_Hatch_Circular_M"
+          },
+          "ExpressionGUID": "F221E29D-4D500853-6F9805B8-FF0F5AF8"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.405,
+            "G": 0.405,
+            "B": 0.405,
+            "A": 1.0,
+            "Hex": "ABABAB"
+          },
+          "ExpressionGUID": "B5154A5D-47A11888-BC279893-AB922ADE"
+        },
+        {
+          "ParameterName": "Grime01 Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.32,
+            "G": 0.264757,
+            "B": 0.2016,
+            "A": 1.0,
+            "Hex": "998D7C"
+          },
+          "ExpressionGUID": "23418C20-49AAB121-98181EBC-A79D4B3B"
+        }
+      ]
+    }
+  }
+}

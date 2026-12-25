@@ -1,0 +1,38 @@
+{
+  "name": "cp_wasteland_Rock_cp_scorchedbrick1_Mat",
+  "target": "/Game/BRMap/Grendelkeep/StaticMesh/cp_wasteland_Rock_cp_scorchedbrick1_Mat",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "cp_wasteland_Rock_cp_scorchedbrick1_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "67474125-494D24D4-A56340B1-E99E9B41"
+    }
+  }
+}

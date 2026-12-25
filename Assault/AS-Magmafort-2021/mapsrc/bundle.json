@@ -1,0 +1,13 @@
+{
+ "file": "AS-Magmafort-2021.mapsrc-bundle.tar.gz",
+ "files": 432,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:17475ee6c6b2c17ebc6e1ac7f2a05207b97f1511727d95f489f6b0413b761959",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:as-magmafort-2021-v1"
+ },
+ "sha256": "655eba7964e2242661a4c3a58459878dd0d27e0908f36a2fb3e1eabf7e185a39",
+ "size": 84405117
+}

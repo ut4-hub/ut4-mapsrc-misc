@@ -1,0 +1,71 @@
+{
+  "name": "BRBall_Mat",
+  "target": "/Game/UT4BombingRun/Ball/BRBall_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/UT4BombingRun/Ball/BRBall.BRBall"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "BRBall_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 192,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BRBall_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/UT4BombingRun/Ball/BRBall_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'BRBall_Mat:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/UT4BombingRun/Ball/BRBall_Mat.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "E621788A-4D5161A8-20AFB9B2-FA947774",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_SoftLight'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_SoftLight"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "A65C6FBE-4911D702-4913B8AD-912AD5DF"
+    }
+  }
+}

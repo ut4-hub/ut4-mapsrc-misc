@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BloodK1nG",
+ "counts": {
+  "actors": 2071,
+  "bundle_files": 432,
+  "exports": 45469,
+  "external_packages": 197,
+  "materials": 40
+ },
+ "exported_utc": "2026-12-25T04:56:23Z",
+ "map": "AS-Magmafort-2021",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "739894641d5e2ff115ef94fe4a35ac1a",
+  "name": "AS-Magmafort-2021-WindowsNoEditor.pak",
+  "sha256": "d385ca139567dc95cfd0e91387c7de87b1a32f563ebdedcb42b5a9170d242427"
+ },
+ "source_url": "https://utcustomcontent.com/version/5454/file",
+ "title": "Magmafort",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

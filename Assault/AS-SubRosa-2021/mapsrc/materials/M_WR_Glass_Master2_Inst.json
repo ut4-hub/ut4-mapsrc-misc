@@ -1,0 +1,33 @@
+{
+  "name": "M_WR_Glass_Master2_Inst",
+  "target": "/Game/Assault/Assets/AS-SubRosa/M_WR_Glass_Master2_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_WR_Glass_Master2_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_WR_Glass_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Materials/WallRun/M_WR_Glass_Master"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_TwoSided": true,
+        "TwoSided": true
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [],
+    "componentMasks": []
+  }
+}

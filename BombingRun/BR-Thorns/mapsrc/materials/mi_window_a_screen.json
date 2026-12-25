@@ -1,0 +1,119 @@
+{
+  "name": "mi_window_a_screen",
+  "target": "/Game/BuddhistMonastery/Materials/Instances/mi_window_a_screen",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/BuddhistMonastery/Textures/window_a/t_window_a_low_screen_BaseColor.t_window_a_low_screen_BaseColor",
+    "/Game/BuddhistMonastery/Textures/window_a/t_window_a_low_screen_Height.t_window_a_low_screen_Height",
+    "/Game/BuddhistMonastery/Textures/window_a/t_window_a_low_screen_Normal.t_window_a_low_screen_Normal",
+    "/Game/BuddhistMonastery/Textures/window_a/t_window_a_low_screen_PackedARM.t_window_a_low_screen_PackedARM"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "mi_window_a_screen",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'm_master_masked_generic'",
+        "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_masked_generic.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Height",
+          "ParameterValue": 0.01,
+          "ExpressionGUID": "187381A7-42B39CD2-D5BF6396-D6B3BE7D"
+        },
+        {
+          "ParameterName": "Max Steps",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "EE7C687F-4A39C75E-4D4BA8AA-A2D350E7"
+        },
+        {
+          "ParameterName": "Min Steps",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "7DE49F4C-49A438E8-9458B689-FCED8047"
+        },
+        {
+          "ParameterName": "Temporal AA Step Multiplier",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "B11A31AE-46B4CDA9-3C703494-1188C801"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "BaseColorMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D't_window_a_low_screen_BaseColor'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Textures/window_a/t_window_a_low_screen_BaseColor.0"
+          },
+          "ExpressionGUID": "55C124FD-430EA493-221D88B8-526D86F6"
+        },
+        {
+          "ParameterName": "HeightMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D't_window_a_low_screen_Height'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Textures/window_a/t_window_a_low_screen_Height.0"
+          },
+          "ExpressionGUID": "832D604E-41B58961-B2EB9CBF-BB332577"
+        },
+        {
+          "ParameterName": "NormalMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D't_window_a_low_screen_Normal'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Textures/window_a/t_window_a_low_screen_Normal.0"
+          },
+          "ExpressionGUID": "9F7DB73C-4EC44ACC-ECD8D39A-7FC9FA45"
+        },
+        {
+          "ParameterName": "PackedMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D't_window_a_low_screen_PackedARM'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Textures/window_a/t_window_a_low_screen_PackedARM.0"
+          },
+          "ExpressionGUID": "C86D5CBE-4AD35554-A39152BB-697B0DAB"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UseBaseColorMap?",
+        "value": true,
+        "overridden": true,
+        "guid": "86F3EC5748D4EC5A3C11E4851247A6E7"
+      },
+      {
+        "name": "UsePackedMap?",
+        "value": true,
+        "overridden": true,
+        "guid": "7E9E42CB4139B6FAB945B4A8C817B918"
+      },
+      {
+        "name": "UsePDO?",
+        "value": true,
+        "overridden": true,
+        "guid": "DBBA141648749C918E9BC4992CED134E"
+      },
+      {
+        "name": "UsePOM?",
+        "value": true,
+        "overridden": true,
+        "guid": "8CB57250498F044B50BF1A8C3EB3B7DC"
+      },
+      {
+        "name": "UseRoughnessMap?",
+        "value": true,
+        "overridden": true,
+        "guid": "02675A134B348037645DB6A1673E55D4"
+      }
+    ],
+    "componentMasks": []
+  }
+}

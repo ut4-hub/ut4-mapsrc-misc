@@ -1,0 +1,67 @@
+{
+  "name": "radio_serverMat",
+  "target": "/Game/Assault/Assets/AS-Riverbed/Meshes/radio_serverMat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assault/Assets/AS-Riverbed/Meshes/429_radio_server_D.429_radio_server_D",
+    "/Game/Assault/Assets/AS-Riverbed/Meshes/429_radio_server_N.429_radio_server_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "radio_serverMat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_20",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_21",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 112,
+      "EditorY": -16,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'radio_serverMat:MaterialExpressionTextureSample_20'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Riverbed/Meshes/radio_serverMat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'radio_serverMat:MaterialExpressionTextureSample_21'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Riverbed/Meshes/radio_serverMat.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "0FD382AE-46C8097F-4BAA69B1-050C828C"
+    }
+  }
+}

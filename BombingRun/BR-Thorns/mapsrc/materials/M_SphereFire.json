@@ -1,0 +1,338 @@
+{
+  "name": "M_SphereFire",
+  "target": "/Game/BRMap/Thorns/Materials/M_SphereFire",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/BioRifle/Textures/T_BioNoise.T_BioNoise",
+    "/Game/RestrictedAssets/Effects/BioRifle/Textures/T_BioNoise_N.T_BioNoise_N",
+    "/Game/RestrictedAssets/Environments/Outside/FX/Fire/Effects/Textures/Noise/T_TilingNoise03.T_TilingNoise03"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_SphereFire",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_4",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_11",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "TessellationMultiplier": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "TwoSided": true,
+      "bUsedWithMeshParticles": true,
+      "bUsedWithStaticLighting": true,
+      "D3D11TessellationMode": "MTM_PNTriangles",
+      "EditorX": 1216,
+      "EditorY": -96,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_SphereFire:MaterialExpressionStaticSwitchParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_SphereFire.26"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SphereFire:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_SphereFire.12"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SphereFire:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_SphereFire.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SphereFire:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_SphereFire.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SphereFire:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_SphereFire.9"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_SphereFire:MaterialExpressionMaterialFunctionCall_19'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_SphereFire.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_SphereFire:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_SphereFire.33"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SphereFire:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_SphereFire.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_SphereFire:MaterialExpressionMaterialFunctionCall_10'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_SphereFire.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_SphereFire:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_SphereFire.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_SphereFire:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_SphereFire.8"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_SphereFire:MaterialExpressionMaterialFunctionCall_11'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_SphereFire.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SphereFire:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_SphereFire.14"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SphereFire:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_SphereFire.15"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_SphereFire:MaterialExpressionMaterialFunctionCall_12'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_SphereFire.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_SphereFire:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_SphereFire.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_SphereFire:MaterialExpressionStaticSwitchParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_SphereFire.25"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SphereFire:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_SphereFire.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SphereFire:MaterialExpressionScalarParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_SphereFire.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_SphereFire:MaterialExpressionMaterialFunctionCall_22'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_SphereFire.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_SphereFire:MaterialExpressionMaterialFunctionCall_23'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_SphereFire.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SphereFire:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_SphereFire.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SphereFire:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_SphereFire.19"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SphereFire:MaterialExpressionScalarParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_SphereFire.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SphereFire:MaterialExpressionScalarParameter_31'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_SphereFire.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SphereFire:MaterialExpressionScalarParameter_32'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_SphereFire.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_SphereFire:MaterialExpressionStaticSwitchParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_SphereFire.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SphereFire:MaterialExpressionScalarParameter_33'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_SphereFire.23"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_SphereFire:MaterialExpressionStaticSwitchParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_SphereFire.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_SphereFire:MaterialExpressionStaticSwitchParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_SphereFire.29"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_SphereFire:MaterialExpressionTextureObjectParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_SphereFire.30"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_SphereFire:MaterialExpressionTextureObjectParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_SphereFire.31"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_SphereFire:MaterialExpressionTextureObjectParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_SphereFire.32"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "5841C8D3-4A81917A-5856D885-26E72DF5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Motion_4WayChaos'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos"
+          }
+        },
+        {
+          "StateId": "24D3C66D-46EE1EEA-D5A86A9F-94856040",
+          "Function": {
+            "ObjectName": "MaterialFunction'Motion_4WayChaos_Normal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos_Normal"
+          }
+        },
+        {
+          "StateId": "4536007C-4208E456-984BD2BE-4F6FAFDC",
+          "Function": {
+            "ObjectName": "MaterialFunction'CustomReflectionVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/CustomReflectionVector"
+          }
+        },
+        {
+          "StateId": "5841C8D3-4A81917A-5856D885-26E72DF5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Motion_4WayChaos'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos"
+          }
+        },
+        {
+          "StateId": "24D3C66D-46EE1EEA-D5A86A9F-94856040",
+          "Function": {
+            "ObjectName": "MaterialFunction'Motion_4WayChaos_Normal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos_Normal"
+          }
+        },
+        {
+          "StateId": "3B1300D3-4B5D563F-7F502B85-53801988",
+          "Function": {
+            "ObjectName": "MaterialFunction'ObjectScale'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/ObjectScale"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "5841C8D3-4A81917A-5856D885-26E72DF5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Motion_4WayChaos'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos"
+          }
+        },
+        {
+          "StateId": "5841C8D3-4A81917A-5856D885-26E72DF5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Motion_4WayChaos'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "7537FD52-48C23D56-2775069F-5D5B4FEC"
+    }
+  }
+}

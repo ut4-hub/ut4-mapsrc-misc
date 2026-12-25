@@ -1,0 +1,45 @@
+{
+  "name": "Teleporter-BK_Inst",
+  "target": "/Game/Assault/Assets/AS-Lavafort/Teleport/Teleporter-BK_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Assault/Assets/AS-Lavafort/Teleport/Lavafort-T1.Lavafort-T1",
+    "/Game/RestrictedAssets/Weapons/Sniper/Assets/T_EV_FogSheet_Falloff_03.T_EV_FogSheet_Falloff_03"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Teleporter-BK_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Teleporter-BK'",
+        "ObjectPath": "UnrealTournament/Content/Assault/Assets/BK-Teleporter/Teleporter-BK.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "FORM",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_EV_FogSheet_Falloff_03'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/Sniper/Assets/T_EV_FogSheet_Falloff_03"
+          },
+          "ExpressionGUID": "FB19DDC7-4907EFD2-93DE2287-C731F5D4"
+        },
+        {
+          "ParameterName": "TEXTURE!",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Lavafort-T1'",
+            "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Lavafort/Teleport/Lavafort-T1.0"
+          },
+          "ExpressionGUID": "057BB908-44817203-8AEB2E8B-CC145424"
+        }
+      ]
+    }
+  }
+}

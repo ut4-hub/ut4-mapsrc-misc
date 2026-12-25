@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BloodK1nG",
+ "counts": {
+  "actors": 4557,
+  "bundle_files": 587,
+  "exports": 18518,
+  "external_packages": 280,
+  "materials": 29
+ },
+ "exported_utc": "2026-12-25T04:57:04Z",
+ "map": "AS-Rook-2021",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "116032144086170bf8aa70a2ba89f694",
+  "name": "AS-Rook-2021-WindowsNoEditor.pak",
+  "sha256": "df5724adf4eb2e4b3a398cedb3aa9952ac29a9aac4b5abf99cf1ef0554797c34"
+ },
+ "source_url": "https://utcustomcontent.com/version/5441/file",
+ "title": "Rook",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

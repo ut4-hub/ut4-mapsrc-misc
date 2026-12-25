@@ -1,0 +1,48 @@
+{
+  "name": "M_Linkgun_hologram_name_03_Inst",
+  "target": "/Game/RestrictedAssets/Weapons/Weapon_Base_Effects/Materials/M_Linkgun_hologram_name_03_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Linkgun_hologram_name_03_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Linkgun_hologram_name_03'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Base_Effects/Materials/M_Linkgun_hologram_name_03.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color1",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.519167,
+            "B": 0.89,
+            "A": 1.0,
+            "Hex": "00BFF3"
+          },
+          "ExpressionGUID": "F24CBC4F-418F5B1D-5F7A3BA0-F63E14C7"
+        },
+        {
+          "ParameterName": "Color2",
+          "ParameterValue": {
+            "R": 0.5,
+            "G": 0.079675,
+            "B": 0.0055,
+            "A": 1.0,
+            "Hex": "BC5010"
+          },
+          "ExpressionGUID": "0A3D7E2D-4E977D32-7752A6A7-C736F963"
+        }
+      ]
+    }
+  }
+}

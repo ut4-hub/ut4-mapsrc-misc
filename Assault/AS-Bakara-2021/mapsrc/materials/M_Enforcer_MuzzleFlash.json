@@ -1,0 +1,63 @@
+{
+  "name": "M_Enforcer_MuzzleFlash",
+  "target": "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_Enforcers/Materials/M_Enforcer_MuzzleFlash",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_Enforcers/Textures/T_EFX_Star_Flair.T_EFX_Star_Flair"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Enforcer_MuzzleFlash",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_43",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_44",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithMeshParticles": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Enforcer_MuzzleFlash:MaterialExpressionTextureSample_22'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Proto/UT3_Weapons/WP_Enforcers/Materials/M_Enforcer_MuzzleFlash.1"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "StateId": "6EA5FEC0-408F2248-FDC73185-43541D0D"
+    }
+  }
+}

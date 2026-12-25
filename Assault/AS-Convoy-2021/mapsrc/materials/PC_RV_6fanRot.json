@@ -1,0 +1,85 @@
+{
+  "name": "PC_RV_6fanRot",
+  "target": "/Game/Assault/Assets/AS-Convoy/Materials/PC_RV_6fanRot",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assault/Assets/AS-Convoy/Textures/PC_RV_6fan.PC_RV_6fan"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "PC_RV_6fanRot",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_12",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant2Vector_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant2Vector_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 256,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'PC_RV_6fanRot:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Convoy/Materials/PC_RV_6fanRot.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'PC_RV_6fanRot:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Convoy/Materials/PC_RV_6fanRot.1"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "800F5B79-41851500-8012F295-9EEE6F40",
+          "Function": {
+            "ObjectName": "MaterialFunction'3DSandMayaUVCoordinates'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Texturing/3DSandMayaUVCoordinates.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "A329F7A7-44004347-6D80D6AF-525288BF"
+    }
+  }
+}

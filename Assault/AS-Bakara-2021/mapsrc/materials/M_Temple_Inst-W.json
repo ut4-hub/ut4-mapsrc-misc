@@ -1,0 +1,67 @@
+{
+  "name": "M_Temple_Inst-W",
+  "target": "/Game/Assault/Assets/AS-Bakara/M_Temple_Inst-W",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Temple_Inst-W",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Temple'",
+        "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Temple.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "CleanBrickScale",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "1B2FD55E-454FB1A9-E1AEB691-4CE7CD9F"
+        },
+        {
+          "ParameterName": "DetailNormalInt2CleanBricks",
+          "ParameterValue": 0.295598,
+          "ExpressionGUID": "723068D3-42D8D1D8-1781C98A-2F650B01"
+        },
+        {
+          "ParameterName": "DetailNormalIntCleanBricks",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "3F84EDDE-47E8A67D-75CC7583-119A4C44"
+        },
+        {
+          "ParameterName": "DetailNormalScale2CleanBricks",
+          "ParameterValue": 0.369425,
+          "ExpressionGUID": "67EC63C0-40F71DE6-590D00A0-251085A4"
+        },
+        {
+          "ParameterName": "DetailNormalScaleCleanBricks",
+          "ParameterValue": 2.09409,
+          "ExpressionGUID": "A87CDB06-4909BBCA-1B8AA186-E5F8720D"
+        },
+        {
+          "ParameterName": "RandomDarkening",
+          "ParameterValue": 0.945345,
+          "ExpressionGUID": "A96EA6F3-4B5B989A-60AE98B2-373AD25B"
+        },
+        {
+          "ParameterName": "RoughnessCleanBrickHigh",
+          "ParameterValue": 1.995307,
+          "ExpressionGUID": "77E2BC4E-403EBD82-DB03E392-C76E4B9B"
+        },
+        {
+          "ParameterName": "RoughnessCleanBrickLow",
+          "ParameterValue": -5.302187,
+          "ExpressionGUID": "92CF5268-4341EE23-5DF3078A-52C040F0"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    }
+  }
+}

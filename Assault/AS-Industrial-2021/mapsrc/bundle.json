@@ -1,0 +1,13 @@
+{
+ "file": "AS-Industrial-2021.mapsrc-bundle.tar.gz",
+ "files": 363,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:bc96791e718f4a7557f5ba226c270d11aaefde184ad3ac55c1cfbc3bef0d1ace",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:as-industrial-2021-v1"
+ },
+ "sha256": "77f685a8d3eb1bcc82ae56b50be0ee60c192a5784128fd8cc6bff9643617590d",
+ "size": 59476875
+}

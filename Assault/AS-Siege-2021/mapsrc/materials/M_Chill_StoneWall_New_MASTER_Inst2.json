@@ -1,0 +1,29 @@
+{
+  "name": "M_Chill_StoneWall_New_MASTER_Inst2",
+  "target": "/Game/Assault/Assets/AS-Siege/M_Chill_StoneWall_New_MASTER_Inst2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Chill_StoneWall_New_MASTER_Inst2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Chill_StoneWall_New_MASTER'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/Wall/M_Chill_StoneWall_New_MASTER"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "WallScale",
+          "ParameterValue": 25.0,
+          "ExpressionGUID": "B7F8C328-4C941E7B-FAAF3F8D-B13F2AED"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

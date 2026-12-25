@@ -1,0 +1,126 @@
+{
+  "name": "BK-Lava-2coulee2",
+  "target": "/Game/Assault/Assets/AS-Lavafort/Materials/BK-Lava-2coulee2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/StarterContent/Textures/T_Fire_Tiled_D.T_Fire_Tiled_D",
+    "/Game/StarterContent/Textures/T_Rock_Basalt_N.T_Rock_Basalt_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "BK-Lava-2coulee2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BK-Lava-2coulee2:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Lavafort/Materials/BK-Lava-2coulee2.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BK-Lava-2coulee2:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Lavafort/Materials/BK-Lava-2coulee2.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BK-Lava-2coulee2:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Lavafort/Materials/BK-Lava-2coulee2.8"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BK-Lava-2coulee2:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Lavafort/Materials/BK-Lava-2coulee2.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BK-Lava-2coulee2:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Lavafort/Materials/BK-Lava-2coulee2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BK-Lava-2coulee2:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Lavafort/Materials/BK-Lava-2coulee2.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BK-Lava-2coulee2:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Lavafort/Materials/BK-Lava-2coulee2.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BK-Lava-2coulee2:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Lavafort/Materials/BK-Lava-2coulee2.4"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "6E32C348-454A9B76-F204DD98-AB152FE7"
+    }
+  }
+}

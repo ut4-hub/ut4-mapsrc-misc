@@ -1,0 +1,65 @@
+{
+  "name": "Wire",
+  "target": "/Game/BRMap/Disclosure/Materials/Wire",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BRMap/Disclosure/Materials2/pk02_pipes01_C.pk02_pipes01_C",
+    "/Game/BRMap/Disclosure/Materials2/pk02_pipes01_N.pk02_pipes01_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Wire",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_54",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_55",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Wire:MaterialExpressionTextureSample_54'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Wire.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Wire:MaterialExpressionTextureSample_55'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Wire.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "932A447E-48D77348-5B4BE5A2-E886F3EC"
+    }
+  }
+}

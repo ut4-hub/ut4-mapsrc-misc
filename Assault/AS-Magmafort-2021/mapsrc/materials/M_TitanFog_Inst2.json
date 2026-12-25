@@ -1,0 +1,79 @@
+{
+  "name": "M_TitanFog_Inst2",
+  "target": "/Game/Assault/Assets/AS-Lavafort/M_TitanFog_Inst2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Sky/DS360_018_Blr.DS360_018_Blr",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Sky/DS360_018_Clean.DS360_018_Clean"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_TitanFog_Inst2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_TitanFog'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Sky/M_TitanFog"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Distance",
+          "ParameterValue": 80000.0,
+          "ExpressionGUID": "37758127-41FC2306-671F78A9-588A52C9"
+        },
+        {
+          "ParameterName": "FogPower",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "99B7E1BD-4C079389-550C71AD-4EA2E0B6"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "HighRes_LDR",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'DS360_018_Clean'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Sky/DS360_018_Clean"
+          },
+          "ExpressionGUID": "CDDC6336-4558863F-A021FD97-ACC35EA7"
+        },
+        {
+          "ParameterName": "LowRes LDR",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'DS360_018_Blr'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Sky/DS360_018_Blr"
+          },
+          "ExpressionGUID": "8EFFEFDA-4001E994-1F1A6298-1D7069DC"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "ScaleSkyZ",
+          "ParameterValue": {
+            "R": 0.491394,
+            "G": 0.53371,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "BAC1FF"
+          },
+          "ExpressionGUID": "7B42FB07-4EFC9D20-5BBFA391-FECBA37C"
+        },
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.493868,
+            "B": 0.333008,
+            "A": 0.0,
+            "Hex": "FFBB9C"
+          },
+          "ExpressionGUID": "7BA107AC-4F472220-42EEB6AA-11F2AEFF"
+        }
+      ]
+    }
+  }
+}

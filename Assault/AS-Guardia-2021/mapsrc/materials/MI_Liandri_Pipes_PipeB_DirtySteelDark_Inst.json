@@ -1,0 +1,49 @@
+{
+  "name": "MI_Liandri_Pipes_PipeB_DirtySteelDark_Inst",
+  "target": "/Game/Assault/Assets/AS-Guardia/MI_Liandri_Pipes_PipeB_DirtySteelDark_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Liandri_Pipes_PipeB_DirtySteelDark_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_Liandri_Pipes_PipeB_DirtySteelDark'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/Pipes/MI_Liandri_Pipes_PipeB_DirtySteelDark"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.194618,
+            "G": 0.110565,
+            "B": 0.088551,
+            "A": 1.0,
+            "Hex": "7A5D54"
+          },
+          "ExpressionGUID": "B5154A5D-47A11888-BC279893-AB922ADE"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Shinyfloor",
+        "value": false,
+        "overridden": true,
+        "guid": "F4AFC38F4612E2448D0080AB4184784B"
+      }
+    ],
+    "componentMasks": []
+  }
+}

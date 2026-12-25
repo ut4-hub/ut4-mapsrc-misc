@@ -1,0 +1,13 @@
+{
+ "file": "AS-Frigate-2021.mapsrc-bundle.tar.gz",
+ "files": 1087,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:45930cc4a7c5f049d3834328fe32a1b11ab9d16b8632bbff2677eb7f3c0afbd4",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:as-frigate-2021-v1"
+ },
+ "sha256": "a418e6c2e277af896767b94b671f2725aa599e3039614e25dd9f691dedffdf93",
+ "size": 242473191
+}

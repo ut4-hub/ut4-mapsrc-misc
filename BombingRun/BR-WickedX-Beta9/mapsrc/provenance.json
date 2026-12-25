@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "DarkHell",
+ "counts": {
+  "actors": 780,
+  "bundle_files": 106,
+  "exports": 3417,
+  "external_packages": 56,
+  "materials": 19
+ },
+ "exported_utc": "2026-12-25T04:53:22Z",
+ "map": "BR-WickedX-Beta9",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "13caf7bacca694e1f5017fe591bc937c",
+  "name": "BR-WickedX-Beta9-WindowsNoEditor.pak",
+  "sha256": "11aeec41e0b0b417147e24902be1144d3eed7a9553922ba7c1e3b67193174564"
+ },
+ "source_url": "https://utcustomcontent.com/version/889/file",
+ "title": "BR-WickedX-Beta9",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

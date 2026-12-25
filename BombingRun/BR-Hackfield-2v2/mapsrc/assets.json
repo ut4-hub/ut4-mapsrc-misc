@@ -1,0 +1,23 @@
+{
+ "mapsrc_version": 1,
+ "assets": [
+  {"file":"level/bsp.json.gz","in":"bundle","kind":"level","sha256":"3fafba3f2cfe8aa8ad88148dc20b5c0e648385438dcaabe5e8969979d7b9e711","size":83110},
+  {"file":"level/nav.json.gz","in":"bundle","kind":"level","sha256":"977b585a5d6a79e304fc6a1e44b8cba5f91e3c00eb0ecb8356def2b4af7324c5","size":136645},
+  {"file":"level/order.json.gz","in":"bundle","kind":"level","sha256":"af8bba958e1cba0d53df7873848b8ae9ef678d41239a1c0ea702fb993d473b4e","size":5123},
+  {"file":"mapsrc/materials/G_Whitebox_Red.json","in":"git","kind":"material","name":"G_Whitebox_Red","path":"/Game/RestrictedAssets/Environments/ShellResources/Materials/Vortex/G_Whitebox_Red","sha256":"bf545abf2fffb83197da11fc0f82f745c732a72c36bf0b4bf882e8db22d362a5","size":2246},
+  {"file":"mapsrc/materials/M_EnforcerProto_Blue.json","in":"git","kind":"material","name":"M_EnforcerProto_Blue","path":"/Game/RestrictedAssets/Proto/UT3_Weapons/WP_Enforcers/Materials/M_EnforcerProto_Blue","sha256":"5f1272ccb0725725c1441292c713d17ff75539a4ec604f84345172a6ca941e3d","size":1943},
+  {"file":"mapsrc/materials/M_Shell_Anc_Base_E.json","in":"git","kind":"material","name":"M_Shell_Anc_Base_E","path":"/Game/RestrictedAssets/Environments/ShellResources/Materials/Ancient/M_Shell_Anc_Base_E","sha256":"064bd5e521eeb4952ed1bea6932396911f6aaa0d158a6598df7b770cbc7c3ac3","size":3538},
+  {"file":"other/Game_UT4BombingRun_BRDummys_BallSpawnDummy.json","in":"bundle","kind":"other","sha256":"30524ccfc1e934c5f7399a5000ef13e0602324742d090fbd56d39584fba25c45","size":22372},
+  {"file":"other/Game_UT4BombingRun_BRDummys_BlueGoalDummy.json","in":"bundle","kind":"other","sha256":"7634ccc87f3e6920e8721c8fcd9b0af594271e23d73451500df0a4a101c860d9","size":11208},
+  {"file":"other/Game_UT4BombingRun_BRDummys_RedGoalDummy.json","in":"bundle","kind":"other","sha256":"77b66c2165fa248380d6830dc167cf107d3cbd62707f9f4aa680cc7e487e4d44","size":11153},
+  {"file":"other/Game_UT4BombingRun_Mutator_DoubleJump_DodgeCharacter.json","in":"bundle","kind":"other","sha256":"92e51e97ace9f9054f83851b60818e46cd8b0527fa729edf1a0ae9ec3a8bc36e","size":4222},
+  {"file":"other/Game_UT4BombingRun_UT4BRGameMode.json","in":"bundle","kind":"other","sha256":"ccd493d8def2c84bcce34542b80c5b1780417f98dff1ba36b1da9afa065aac80","size":29471},
+  {"file":"other/Game_UT4BombingRun_UTBRGameState.json","in":"bundle","kind":"other","sha256":"b70f7866a6999850c02d2f20ffd52d1236bd827cee07e4943de736d91e7acdd1","size":10210},
+  {"file":"other/Game_UT4BombingRun_UTBRPlayerState.json","in":"bundle","kind":"other","sha256":"95527fb00cc6955c5fb223281f7ebfba90edb1de4e04e6dd2c18186934477e47","size":5139},
+  {"file":"other/Game_UT4BombingRun_UTHUD_BR.json","in":"bundle","kind":"other","sha256":"7f9e2297d7257b2bae1ae5dbf81489d0c1048aea0c2886bb0832d7fd847a70f4","size":11322},
+  {"file":"textures/HQ_Lightmap0_1.png","in":"bundle","kind":"texture","meta":{"compression":"TC_Default","height":1024,"name":"HQ_Lightmap0_1","srgb":false,"target":"/Game/the_hack/BR-Hackfield-2v2_BuiltData","width":1024},"name":"HQ_Lightmap0_1","path":"/Game/the_hack/BR-Hackfield-2v2_BuiltData","sha256":"8930ac05b52a89c26c8586acaeeba4fde73b5f3bf89dd4458e5ff97852ead6d4","size":640382},
+  {"file":"textures/HQ_Lightmap0_2.png","in":"bundle","kind":"texture","meta":{"compression":"TC_Default","height":1024,"name":"HQ_Lightmap0_2","srgb":false,"target":"/Game/the_hack/BR-Hackfield-2v2_BuiltData","width":1024},"name":"HQ_Lightmap0_2","path":"/Game/the_hack/BR-Hackfield-2v2_BuiltData","sha256":"caf415fd87cd1ab9cd84f533c2310f9b77df9c3527d77f5c9a990f30df28e6bc","size":759280},
+  {"file":"textures/LQ_Lightmap_0_1.png","in":"bundle","kind":"texture","meta":{"compression":"TC_Default","height":1024,"name":"LQ_Lightmap_0_1","srgb":false,"target":"/Game/the_hack/BR-Hackfield-2v2_BuiltData","width":1024},"name":"LQ_Lightmap_0_1","path":"/Game/the_hack/BR-Hackfield-2v2_BuiltData","sha256":"7115defda25af1d4f4fb1138d0c99cab13e856af3b0a308639c413f532a96089","size":311060},
+  {"file":"textures/LQ_Lightmap_0_2.png","in":"bundle","kind":"texture","meta":{"compression":"TC_Default","height":1024,"name":"LQ_Lightmap_0_2","srgb":false,"target":"/Game/the_hack/BR-Hackfield-2v2_BuiltData","width":1024},"name":"LQ_Lightmap_0_2","path":"/Game/the_hack/BR-Hackfield-2v2_BuiltData","sha256":"494b66292240a70770cbe946ab8c024a8dcd42ce35df66965ef1580e4d52defa","size":338106}
+ ]
+}

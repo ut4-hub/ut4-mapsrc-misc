@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BloodK1nG",
+ "counts": {
+  "actors": 2496,
+  "bundle_files": 1087,
+  "exports": 12638,
+  "external_packages": 115,
+  "materials": 55
+ },
+ "exported_utc": "2026-12-25T04:55:41Z",
+ "map": "AS-Frigate-2021",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "48ad3bc32b5a9d80b890b1f0c60dd46f",
+  "name": "AS-Frigate-2021-WindowsNoEditor.pak",
+  "sha256": "f69fd83b90d83e32916f3301fabcd613197a6edba6c901713e16c77f057d2164"
+ },
+ "source_url": "https://utcustomcontent.com/version/5542/file",
+ "title": "Frigate",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

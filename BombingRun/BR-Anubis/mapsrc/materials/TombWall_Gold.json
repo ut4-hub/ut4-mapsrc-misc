@@ -1,0 +1,29 @@
+{
+  "name": "TombWall_Gold",
+  "target": "/Game/BRMap/Anubis/Materials/TombWall_Gold",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "TombWall_Gold",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'TombWall'",
+        "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/TombWall.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Gold",
+          "ParameterValue": 0.9,
+          "ExpressionGUID": "0D3063AF-456E28F8-373881A3-751E108B"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

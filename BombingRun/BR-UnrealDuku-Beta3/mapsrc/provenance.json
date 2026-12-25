@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "DarkHell",
+ "counts": {
+  "actors": 383,
+  "bundle_files": 189,
+  "exports": 4494,
+  "external_packages": 17,
+  "materials": 44
+ },
+ "exported_utc": "2026-12-25T04:53:05Z",
+ "map": "BR-UnrealDuku-Beta3",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "2e45e857c4c900e3d5436690103cadbf",
+  "name": "BR-UnrealDuku-Beta3-WindowsNoEditor.pak",
+  "sha256": "d1c987a7cf017f935441d5050728dfd94221b6702d23237dd653295ff7d18962"
+ },
+ "source_url": "https://utcustomcontent.com/version/7254/file",
+ "title": "UnrealDUKU Beta 3",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

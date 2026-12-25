@@ -1,0 +1,97 @@
+{
+  "name": "mi_prayerflag_d_rope",
+  "target": "/Game/BuddhistMonastery/Materials/Instances/mi_prayerflag_d_rope",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/BuddhistMonastery/Textures/prayerflag_d/t_prayerflag_d_low_rope_BaseColor.t_prayerflag_d_low_rope_BaseColor",
+    "/Game/BuddhistMonastery/Textures/prayerflag_d/t_prayerflag_d_low_rope_Normal.t_prayerflag_d_low_rope_Normal",
+    "/Game/BuddhistMonastery/Textures/prayerflag_d/t_prayerflag_d_low_rope_PackedARM.t_prayerflag_d_low_rope_PackedARM"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "mi_prayerflag_d_rope",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'm_master_wind'",
+        "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_wind.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RoughnessValue",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "7024ADD3-46599C3C-2A996987-087CFFAE"
+        },
+        {
+          "ParameterName": "Wave Size Large",
+          "ParameterValue": 2000.0,
+          "ExpressionGUID": "27F73A97-46CE1C61-AC15E5A7-9F21D776"
+        },
+        {
+          "ParameterName": "Wave Size Small",
+          "ParameterValue": 1000.0,
+          "ExpressionGUID": "B04EE302-451E1609-211B7CAB-9AC5C421"
+        },
+        {
+          "ParameterName": "Wind Intensity",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "890FBC60-4D407602-EEC0CFB2-A3723E28"
+        },
+        {
+          "ParameterName": "Wind Weight",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "E58E2041-44FC8F3A-2E2DD2A4-3AD659DF"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "BaseColorMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D't_prayerflag_d_low_rope_BaseColor'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Textures/prayerflag_d/t_prayerflag_d_low_rope_BaseColor.0"
+          },
+          "ExpressionGUID": "55C124FD-430EA493-221D88B8-526D86F6"
+        },
+        {
+          "ParameterName": "NormalMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D't_prayerflag_d_low_rope_Normal'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Textures/prayerflag_d/t_prayerflag_d_low_rope_Normal.0"
+          },
+          "ExpressionGUID": "9F7DB73C-4EC44ACC-ECD8D39A-7FC9FA45"
+        },
+        {
+          "ParameterName": "PackedMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D't_prayerflag_d_low_rope_PackedARM'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Textures/prayerflag_d/t_prayerflag_d_low_rope_PackedARM.0"
+          },
+          "ExpressionGUID": "C86D5CBE-4AD35554-A39152BB-697B0DAB"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UseBaseColorMap?",
+        "value": true,
+        "overridden": true,
+        "guid": "86F3EC5748D4EC5A3C11E4851247A6E7"
+      },
+      {
+        "name": "UsePackedMap?",
+        "value": true,
+        "overridden": true,
+        "guid": "7E9E42CB4139B6FAB945B4A8C817B918"
+      }
+    ],
+    "componentMasks": []
+  }
+}

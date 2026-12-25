@@ -1,0 +1,144 @@
+{
+  "name": "BallDecal",
+  "target": "/Game/BRMap/TwinTombsorigins/BPs/BallDecal",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BRMap/TwinTombsorigins/Texture/BarrensArchitecture_Ceilings_cel01BA.BarrensArchitecture_Ceilings_cel01BA",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/T_DecalMask_Noise05.T_DecalMask_Noise05",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_ThickMoss_01_N.T_ThickMoss_01_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "BallDecal",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_11",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_15",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'BallDecal:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/BPs/BallDecal.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BallDecal:MaterialExpressionScalarParameter_108'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/BPs/BallDecal.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BallDecal:MaterialExpressionScalarParameter_109'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/BPs/BallDecal.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'BallDecal:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/BPs/BallDecal.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BallDecal:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/BPs/BallDecal.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BallDecal:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/BPs/BallDecal.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BallDecal:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/BPs/BallDecal.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'BallDecal:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/BPs/BallDecal.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'BallDecal:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/BPs/BallDecal.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'BallDecal:MaterialExpressionVectorParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/BPs/BallDecal.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'BallDecal:MaterialExpressionVectorParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/BPs/BallDecal.9"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "8A719B73-437B940E-D3D21DB8-B0AADF26"
+    }
+  }
+}

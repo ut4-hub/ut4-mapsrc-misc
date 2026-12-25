@@ -1,0 +1,68 @@
+{
+  "name": "M_Stars_Inst",
+  "target": "/Game/ColossusAssets/Materials/M_Stars_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Stars_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Stars'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Space/Materials/M_Stars"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Brightness",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "787ADFC0-46C29149-B7C9ACBC-A230DA49"
+        },
+        {
+          "ParameterName": "Desat",
+          "ParameterValue": 0.39823,
+          "ExpressionGUID": "38927572-46C72345-D2877CB0-40B46696"
+        },
+        {
+          "ParameterName": "Scale",
+          "ParameterValue": 6.409335,
+          "ExpressionGUID": "D5BCEB9B-4EDCE744-9BEC04A5-B9E794DA"
+        },
+        {
+          "ParameterName": "ScaleMask",
+          "ParameterValue": 1.314237,
+          "ExpressionGUID": "D183BF01-48614439-F7D8BA80-DC6785FB"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.051,
+            "G": 0.08984,
+            "B": 0.255,
+            "A": 1.0,
+            "Hex": "40548A"
+          },
+          "ExpressionGUID": "4E80C598-4E07D508-2FB52CAC-B79B39A5"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_BlendMode": true,
+        "OpacityMaskClipValue": 0.3333,
+        "BlendMode": "BLEND_Additive",
+        "ShadingModel": "MSM_Unlit"
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [],
+    "componentMasks": []
+  }
+}

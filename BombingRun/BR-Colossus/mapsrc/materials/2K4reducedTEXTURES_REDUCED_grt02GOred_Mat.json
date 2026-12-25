@@ -1,0 +1,58 @@
+{
+  "name": "2K4reducedTEXTURES_REDUCED_grt02GOred_Mat",
+  "target": "/Game/ColossusAssets/Materials/2K4reducedTEXTURES_REDUCED_grt02GOred_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ColossusAssets/Textures/2K4reducedTEXTURES_REDUCED_grt02GOred.2K4reducedTEXTURES_REDUCED_grt02GOred"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "2K4reducedTEXTURES_REDUCED_grt02GOred_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'2K4reducedTEXTURES_REDUCED_grt02GOred_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/2K4reducedTEXTURES_REDUCED_grt02GOred_Mat.1"
+        },
+        null
+      ],
+      "StateId": "C382A412-4F8FFE8E-D2FC5AA5-4E71B0CD"
+    }
+  }
+}

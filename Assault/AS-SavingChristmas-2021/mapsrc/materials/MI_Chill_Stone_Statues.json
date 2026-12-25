@@ -1,0 +1,49 @@
+{
+  "name": "MI_Chill_Stone_Statues",
+  "target": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/StoneArch/MI_Chill_Stone_Statues",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Wall/T_Chill_StoneWall03_Tiling_N.T_Chill_StoneWall03_Tiling_N",
+    "/Game/RestrictedAssets/Weapons/ShockRifle/Textures/Blank_Normal.Blank_Normal"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Chill_Stone_Statues",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Chill_Stone_Arch_MASTER'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/StoneArch/M_Chill_Stone_Arch_MASTER"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "DetailNormal2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Chill_StoneWall03_Tiling_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Wall/T_Chill_StoneWall03_Tiling_N"
+          },
+          "ExpressionGUID": "B78FEB75-4661D488-EE326AB0-A89FD77D"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Blank_Normal'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/ShockRifle/Textures/Blank_Normal"
+          },
+          "ExpressionGUID": "66D7663B-4637D149-25ADEE87-954F8A2A"
+        }
+      ]
+    }
+  }
+}

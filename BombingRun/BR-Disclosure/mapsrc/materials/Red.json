@@ -1,0 +1,65 @@
+{
+  "name": "Red",
+  "target": "/Game/BRMap/Disclosure/Materials/Red",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BRMap/Disclosure/Texture/wm_textures_Walls_wm_bas20CS_Red.wm_textures_Walls_wm_bas20CS_Red",
+    "/Game/RestrictedAssets/Weapons/Global/Weapon_Skins/Tile_Textures/Wear/T_Scratches_N.T_Scratches_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Red",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Red:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Red.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Red:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Red.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "323EABB7-4E19C663-65279A88-8F7150DB"
+    }
+  }
+}

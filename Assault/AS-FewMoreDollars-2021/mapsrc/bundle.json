@@ -1,0 +1,13 @@
+{
+ "file": "AS-FewMoreDollars-2021.mapsrc-bundle.tar.gz",
+ "files": 1289,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:79a5dee729864fba9c15705b17bb3afdb35d47be107ea4dfeb20538f3e1faa0c",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:as-fewmoredollars-2021-v1"
+ },
+ "sha256": "1d86598594fcf93206a48a5c4d23731afe9404b3b08ca4c63e6be3b165592d53",
+ "size": 122000254
+}

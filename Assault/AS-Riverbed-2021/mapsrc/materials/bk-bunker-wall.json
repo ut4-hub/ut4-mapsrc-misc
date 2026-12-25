@@ -1,0 +1,45 @@
+{
+  "name": "bk-bunker-wall",
+  "target": "/Game/Assault/Assets/AS-Riverbed/Materials/bk-bunker-wall",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Assault/Assets/AS-Riverbed/Materials/bk-riverbed-wall-diffuse.bk-riverbed-wall-diffuse",
+    "/Game/Assault/Assets/AS-Riverbed/Materials/bk-riverbed-wall-normal.bk-riverbed-wall-normal"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "bk-bunker-wall",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Castle_Bridge_Tim_MASTER'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/CastleTrim/M_Castle_Bridge_Tim_MASTER"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'bk-riverbed-wall-diffuse'",
+            "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Riverbed/Materials/bk-riverbed-wall-diffuse.0"
+          },
+          "ExpressionGUID": "31DFB087-42192724-C329A4BE-63ED7186"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'bk-riverbed-wall-normal'",
+            "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Riverbed/Materials/bk-riverbed-wall-normal.0"
+          },
+          "ExpressionGUID": "017078F9-4BEF4C56-922BABAE-62CBEEFC"
+        }
+      ]
+    }
+  }
+}

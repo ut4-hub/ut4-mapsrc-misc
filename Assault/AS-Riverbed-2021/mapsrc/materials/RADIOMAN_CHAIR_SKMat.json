@@ -1,0 +1,66 @@
+{
+  "name": "RADIOMAN_CHAIR_SKMat",
+  "target": "/Game/Assault/Assets/AS-Riverbed/Meshes/RADIOMAN_CHAIR_SKMat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assault/Assets/AS-Riverbed/Meshes/CH_RADIOMAN_CHAIR_D.CH_RADIOMAN_CHAIR_D",
+    "/Game/Assault/Assets/AS-Riverbed/Meshes/CH_RADIOMAN_CHAIR_N.CH_RADIOMAN_CHAIR_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "RADIOMAN_CHAIR_SKMat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_18",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_19",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 64,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'RADIOMAN_CHAIR_SKMat:MaterialExpressionTextureSample_18'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Riverbed/Meshes/RADIOMAN_CHAIR_SKMat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'RADIOMAN_CHAIR_SKMat:MaterialExpressionTextureSample_19'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Riverbed/Meshes/RADIOMAN_CHAIR_SKMat.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "56567F39-4B9748A9-DB296A82-7FFA3172"
+    }
+  }
+}

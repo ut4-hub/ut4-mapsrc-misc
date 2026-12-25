@@ -1,0 +1,43 @@
+{
+  "name": "AbaddonArchitecture_Walls_wal23go_Mat",
+  "target": "/Game/BRMap/Grendelkeep/Texture/AbaddonArchitecture_Walls_wal23go_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BRMap/Grendelkeep/Texture/AbaddonArchitecture_Walls_wal23go.AbaddonArchitecture_Walls_wal23go"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "AbaddonArchitecture_Walls_wal23go_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AbaddonArchitecture_Walls_wal23go_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Texture/AbaddonArchitecture_Walls_wal23go_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "FA842D86-4A9A0C33-A5C1ED93-130A2DC9"
+    }
+  }
+}

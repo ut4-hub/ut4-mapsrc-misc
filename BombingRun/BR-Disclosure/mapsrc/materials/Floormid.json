@@ -1,0 +1,193 @@
+{
+  "name": "Floormid",
+  "target": "/Game/BRMap/Disclosure/Materials/Floormid",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/shell_sci_floor_mask.shell_sci_floor_mask",
+    "/Game/RestrictedAssets/Environments/Textures/Metal/T_Infil1_Metal_Painted_04_D.T_Infil1_Metal_Painted_04_D",
+    "/Game/RestrictedAssets/Environments/Textures/Metal/T_Infil1_Metal_Scratches_03_N.T_Infil1_Metal_Scratches_03_N",
+    "/Game/RestrictedAssets/Environments/Textures/Metal/T_Steel_Braided_R.T_Steel_Braided_R",
+    "/Game/RestrictedAssets/Environments/Textures/Metal/T_Steel_Dirty_N.T_Steel_Dirty_N",
+    "/Game/RestrictedAssets/Environments/Textures/Metal/T_Steel_Dirty_R.T_Steel_Dirty_R",
+    "/Game/RestrictedAssets/Environments/Textures/Metal/T_Tin_N.T_Tin_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Floormid",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_14",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_5",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_6",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_15",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_22",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": -288,
+      "EditorY": -912,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Floormid:MaterialExpressionTextureSample_22'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Floormid.10"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Floormid:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Floormid.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Floormid:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Floormid.15"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Floormid:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Floormid.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Floormid:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Floormid.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Floormid:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Floormid.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Floormid:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Floormid.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Floormid:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Floormid.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Floormid:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Floormid.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Floormid:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Floormid.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Floormid:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Floormid.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Floormid:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Floormid.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Floormid:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Floormid.9"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Floormid:MaterialExpressionTextureSample_25'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Floormid.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Floormid:MaterialExpressionTextureSample_26'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Floormid.12"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "9149A843-4F61A864-E7DE8683-CB3A648A"
+    }
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "name": "BallMaterial",
+  "target": "/Game/UT4BombingRun/Ball/BallMaterial",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Weapons/Global/Weapon_Skins/Tile_Textures/Wear/T_Scratches.T_Scratches",
+    "/Game/RestrictedAssets/Weapons/Global/Weapon_Skins/Tile_Textures/Wear/T_Scratches_N.T_Scratches_N",
+    "/Game/UT4BombingRun/Ball/pk02_floor12a_C.pk02_floor12a_C",
+    "/Game/UT4BombingRun/Ball/pk02_wall_big02a_C.pk02_wall_big02a_C",
+    "/Game/UT4BombingRun/Ball/pk02_wall_big02a_N.pk02_wall_big02a_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "BallMaterial",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BallMaterial:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/UT4BombingRun/Ball/BallMaterial.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BallMaterial:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/UT4BombingRun/Ball/BallMaterial.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BallMaterial:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/UT4BombingRun/Ball/BallMaterial.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BallMaterial:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/UT4BombingRun/Ball/BallMaterial.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BallMaterial:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/UT4BombingRun/Ball/BallMaterial.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BallMaterial:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/UT4BombingRun/Ball/BallMaterial.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BallMaterial:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/UT4BombingRun/Ball/BallMaterial.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BallMaterial:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/UT4BombingRun/Ball/BallMaterial.8"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "3CB3B10C-4922F646-E7C001A1-8AFD98F1"
+    }
+  }
+}

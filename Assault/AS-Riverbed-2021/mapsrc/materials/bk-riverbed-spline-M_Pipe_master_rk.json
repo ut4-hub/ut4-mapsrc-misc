@@ -1,0 +1,24 @@
+{
+  "name": "bk-riverbed-spline-M_Pipe_master_rk",
+  "target": "/Game/Assault/Assets/AS-Riverbed/Materials/bk-riverbed-spline-M_Pipe_master_rk",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "bk-riverbed-spline-M_Pipe_master_rk",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'bk-M_Pipe_master_rk2-spline-edit'",
+        "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Riverbed/Materials/bk-M_Pipe_master_rk2-spline-edit.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

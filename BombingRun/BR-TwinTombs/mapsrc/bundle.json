@@ -1,0 +1,13 @@
+{
+ "file": "BR-TwinTombs.mapsrc-bundle.tar.gz",
+ "files": 741,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:4022ca9b9dfdbbdd9dda30df35a5b646ac96d6b6b26f0c76af5aabf67c4261cd",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:br-twintombs-v1"
+ },
+ "sha256": "9b4f6b4684ff64c71ed912f87e0287befdfa73f9effc3dd74987cf54969e4547",
+ "size": 314369594
+}

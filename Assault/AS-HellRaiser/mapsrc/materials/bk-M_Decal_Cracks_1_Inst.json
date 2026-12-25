@@ -1,0 +1,37 @@
+{
+  "name": "bk-M_Decal_Cracks_1_Inst",
+  "target": "/Game/Assault/Assets/AS-Hellraiser/Hell-Decals/bk-M_Decal_Cracks_1_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "bk-M_Decal_Cracks_1_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_Decal_Cracks_1'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/Decals/M_Decal_Cracks_1"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.0,
+            "B": 0.021865,
+            "A": 1.0,
+            "Hex": "FF0028"
+          },
+          "ExpressionGUID": "2F079B4E-44E01CC0-8690ED8B-42B5CFCD"
+        }
+      ]
+    }
+  }
+}

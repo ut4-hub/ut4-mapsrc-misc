@@ -1,0 +1,119 @@
+{
+  "name": "MI_Chill_StainedGlass_JM_Halloween",
+  "target": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/StainedGlass/MI_Chill_StainedGlass_JM_Halloween",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Chill_StainedGlass_JM_Halloween",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Glass'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Glass"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Chill_StainedGlass_JM_MASTER'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/StainedGlass/M_Chill_StainedGlass_JM_MASTER"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "BChannelPower",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "8375FB8D-4681C0B3-2FBB7C84-D5258162"
+        },
+        {
+          "ParameterName": "Detail Normal Tile",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "D5754534-4642CD0C-C4CCE6B3-2E4E7C4E"
+        },
+        {
+          "ParameterName": "Emissive Power",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "E3DA6381-4509DB37-567EDEB8-C69CA33F"
+        },
+        {
+          "ParameterName": "Opacity High",
+          "ParameterValue": 0.426606,
+          "ExpressionGUID": "5EA67BD2-40C95BCD-8914F789-2D48A3D4"
+        },
+        {
+          "ParameterName": "Opacity Low",
+          "ParameterValue": 0.9,
+          "ExpressionGUID": "F9526FDB-493F33CA-075D7AA9-3E347538"
+        },
+        {
+          "ParameterName": "Refraction High",
+          "ParameterValue": 0.93386,
+          "ExpressionGUID": "D023FF66-48780D3C-FA574893-0986AB34"
+        },
+        {
+          "ParameterName": "Refraction Low",
+          "ParameterValue": -0.45909,
+          "ExpressionGUID": "4DEDBC33-492A3564-718A4FB8-B9F73AA9"
+        },
+        {
+          "ParameterName": "RoughnessMax",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "A5304C43-475BB082-193FD391-EEE450F1"
+        },
+        {
+          "ParameterName": "RoughnessMin",
+          "ParameterValue": -0.636207,
+          "ExpressionGUID": "5BF3844E-48B2304B-886D3CB1-4B3851D0"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "B_Color",
+          "ParameterValue": {
+            "R": 0.42,
+            "G": 0.024504,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "AE2B00"
+          },
+          "ExpressionGUID": "886A083F-40AF19AA-BF5280B9-9406E73C"
+        },
+        {
+          "ParameterName": "G_Color",
+          "ParameterValue": {
+            "R": 0.31,
+            "G": 0.018087,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "972400"
+          },
+          "ExpressionGUID": "17AF8C54-4032CCDC-E697E1B7-0A33E5BE"
+        },
+        {
+          "ParameterName": "R_Color",
+          "ParameterValue": {
+            "R": 0.423268,
+            "G": 0.024158,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "AE2B00"
+          },
+          "ExpressionGUID": "DDEBEE60-4A00703D-DAD6F8B4-0D6CD110"
+        },
+        {
+          "ParameterName": "tint",
+          "ParameterValue": {
+            "R": 0.037,
+            "G": 0.037,
+            "B": 0.037,
+            "A": 1.0,
+            "Hex": "363636"
+          },
+          "ExpressionGUID": "5FB4DF6E-4F4DE1B5-022947B1-CC112660"
+        }
+      ]
+    }
+  }
+}

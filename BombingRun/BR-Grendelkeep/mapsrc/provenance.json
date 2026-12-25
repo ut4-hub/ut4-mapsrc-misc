@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "n0niz",
+ "counts": {
+  "actors": 2250,
+  "bundle_files": 865,
+  "exports": 10803,
+  "external_packages": 89,
+  "materials": 58
+ },
+ "exported_utc": "2026-12-25T04:51:35Z",
+ "map": "BR-Grendelkeep",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "ac3f32c188964e20f5367cd8ad4dabfb",
+  "name": "BR-Grendelkeep-WindowsNoEditor.pak",
+  "sha256": "6d939e55e22f41de6d78f799c76e5152b6c80ca33f7d815f6d07175913cd7b4c"
+ },
+ "source_url": "https://utcustomcontent.com/version/1779/file",
+ "title": "Grendelkeep",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

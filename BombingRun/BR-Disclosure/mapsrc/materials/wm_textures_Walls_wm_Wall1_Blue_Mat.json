@@ -1,0 +1,38 @@
+{
+  "name": "wm_textures_Walls_wm_Wall1_Blue_Mat",
+  "target": "/Game/BRMap/Disclosure/StaticMesh/wm_textures_Walls_wm_Wall1_Blue_Mat",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "wm_textures_Walls_wm_Wall1_Blue_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "BBC49678-4C815E47-B3E5F3B7-34911820"
+    }
+  }
+}

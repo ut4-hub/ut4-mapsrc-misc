@@ -1,0 +1,43 @@
+{
+  "name": "HumanoidArchitecture2_Borders_bdr02bHA_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Meteora-UT2004/HumanoidArchitecture2_Borders_bdr02bHA_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Meteora-UT2004/HumanoidArchitecture2_Borders_bdr02bHA.HumanoidArchitecture2_Borders_bdr02bHA"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "HumanoidArchitecture2_Borders_bdr02bHA_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HumanoidArchitecture2_Borders_bdr02bHA_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Meteora-UT2004/HumanoidArchitecture2_Borders_bdr02bHA_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "AAAA11FD-49FD65AB-95A502A3-E2AC984E"
+    }
+  }
+}

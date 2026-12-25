@@ -1,0 +1,232 @@
+{
+  "name": "colossus1875innerterrain",
+  "target": "/Game/ColossusAssets/Materials/colossus1875innerterrain",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ColossusAssets/Textures/BR-Colossus_Package1_BaseTurf.BR-Colossus_Package1_BaseTurf",
+    "/Game/ColossusAssets/Textures/BR-Colossus_Package2_BrownRock.BR-Colossus_Package2_BrownRock",
+    "/Game/ColossusAssets/Textures/BR-Colossus_Package3_GreyRock.BR-Colossus_Package3_GreyRock",
+    "/Game/detail71__Original_Size_.detail71__Original_Size_",
+    "/Game/RestrictedAssets/Maps/WIP/BR-Colossus-UT2004/ArboreaTerrain_ground_flr02ar.ArboreaTerrain_ground_flr02ar",
+    "/Game/RestrictedAssets/Maps/WIP/BR-Colossus-UT2004/ArboreaTerrain_ground_flr10ar.ArboreaTerrain_ground_flr10ar",
+    "/Game/RestrictedAssets/Maps/WIP/BR-Colossus-UT2004/ArboreaTerrain_ground_flr17ar.ArboreaTerrain_ground_flr17ar"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "colossus1875innerterrain",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_34",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_29",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_29",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeVisibilityMask_3",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 3216,
+      "EditorY": 192,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'colossus1875innerterrain:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/colossus1875innerterrain.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeVisibilityMask'colossus1875innerterrain:MaterialExpressionLandscapeVisibilityMask_3'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/colossus1875innerterrain.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'colossus1875innerterrain:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/colossus1875innerterrain.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'colossus1875innerterrain:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/colossus1875innerterrain.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'colossus1875innerterrain:MaterialExpressionTextureSample_15'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/colossus1875innerterrain.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'colossus1875innerterrain:MaterialExpressionTextureSample_16'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/colossus1875innerterrain.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'colossus1875innerterrain:MaterialExpressionTextureSample_17'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/colossus1875innerterrain.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'colossus1875innerterrain:MaterialExpressionTextureSample_18'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/colossus1875innerterrain.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'colossus1875innerterrain:MaterialExpressionTextureSample_19'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/colossus1875innerterrain.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'colossus1875innerterrain:MaterialExpressionTextureSample_20'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/colossus1875innerterrain.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'colossus1875innerterrain:MaterialExpressionTextureSample_21'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/colossus1875innerterrain.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'colossus1875innerterrain:MaterialExpressionTextureSample_22'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/colossus1875innerterrain.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'colossus1875innerterrain:MaterialExpressionTextureSample_23'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/colossus1875innerterrain.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'colossus1875innerterrain:MaterialExpressionTextureSample_24'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/colossus1875innerterrain.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'colossus1875innerterrain:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/colossus1875innerterrain.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'colossus1875innerterrain:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/colossus1875innerterrain.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'colossus1875innerterrain:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/colossus1875innerterrain.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'colossus1875innerterrain:MaterialExpressionMaterialFunctionCall_59'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/colossus1875innerterrain.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'colossus1875innerterrain:MaterialExpressionMaterialFunctionCall_60'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/colossus1875innerterrain.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'colossus1875innerterrain:MaterialExpressionTextureSample_51'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/colossus1875innerterrain.21"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'colossus1875innerterrain:MaterialExpressionTextureSample_49'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/colossus1875innerterrain.20"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        },
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        },
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        },
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        },
+        {
+          "StateId": "0E779B4B-4BCBA4CF-0E3B97A3-9F748701",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Game/RestrictedAssets/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "0E779B4B-4BCBA4CF-0E3B97A3-9F748701",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Game/RestrictedAssets/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        }
+      ],
+      "StateId": "028A411D-4D4765B4-87B7C486-31DF852E"
+    }
+  }
+}

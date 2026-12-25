@@ -1,0 +1,103 @@
+{
+  "name": "BRBall_Mat",
+  "target": "/Game/UT4BombingRun/Ball/BRBall_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Metals/Texture/T_Infil1_Metal_Painted_05_D.T_Infil1_Metal_Painted_05_D",
+    "/Game/RestrictedAssets/Weapons/Global/Weapon_Skins/Tile_Textures/Patterns/T_IronStamp.T_IronStamp",
+    "/Game/RestrictedAssets/Weapons/Global/Weapon_Skins/Tile_Textures/Wear/T_Scratches.T_Scratches",
+    "/Game/RestrictedAssets/Weapons/Global/Weapon_Skins/Tile_Textures/Wear/T_Scratches_N.T_Scratches_N",
+    "/Game/UT4BombingRun/Ball/BRBall.BRBall"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "BRBall_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_5",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 192,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BRBall_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/UT4BombingRun/Ball/BRBall_Mat.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BRBall_Mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/UT4BombingRun/Ball/BRBall_Mat.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BRBall_Mat:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/UT4BombingRun/Ball/BRBall_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BRBall_Mat:MaterialExpressionTextureSample_15'",
+          "ObjectPath": "UnrealTournament/Content/UT4BombingRun/Ball/BRBall_Mat.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BRBall_Mat:MaterialExpressionTextureSample_16'",
+          "ObjectPath": "UnrealTournament/Content/UT4BombingRun/Ball/BRBall_Mat.5"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "B534C1A6-44190D82-38E8BDA2-11C7626F"
+    }
+  }
+}

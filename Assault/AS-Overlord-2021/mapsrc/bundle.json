@@ -1,0 +1,13 @@
+{
+ "file": "AS-Overlord-2021.mapsrc-bundle.tar.gz",
+ "files": 533,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:1b071ca89e818fda052a818ad1fdc4ee5f016bbae98429f5cc344008f807fa95",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:as-overlord-2021-v1"
+ },
+ "sha256": "8995627ed42bb8eab978df925182bf8658d0f1418517357c5ddea4327a6ef150",
+ "size": 125917183
+}

@@ -1,0 +1,115 @@
+{
+  "name": "darkpat",
+  "target": "/Game/BRMap/Anubis/Materials/darkpat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BRMap/Anubis/Texture/wall3.wall3",
+    "/Game/BuddhistMonastery/Textures/cracks/t_cracks_004_Normal.t_cracks_004_Normal",
+    "/Game/Effects/Textures/T_blowing_sand.T_blowing_sand",
+    "/Game/RestrictedAssets/Environments/Textures/Ground/Sand/T_WhiteDesert_Sand_1_A.T_WhiteDesert_Sand_1_A",
+    "/Game/RestrictedAssets/Environments/Textures/Ground/Sand/T_WhiteDesert_Sand_1_N.T_WhiteDesert_Sand_1_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "darkpat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_48",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_18",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_49",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'darkpat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/darkpat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'darkpat:MaterialExpressionTextureSample_126'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/darkpat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'darkpat:MaterialExpressionTextureSample_127'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/darkpat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'darkpat:MaterialExpressionTextureSample_128'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/darkpat.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'darkpat:MaterialExpressionTextureSample_129'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/darkpat.5"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "BD80F4C4-4EDF63F4-98B1C0BA-ECD31770"
+    }
+  }
+}

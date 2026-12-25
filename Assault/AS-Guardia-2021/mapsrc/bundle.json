@@ -1,0 +1,13 @@
+{
+ "file": "AS-Guardia-2021.mapsrc-bundle.tar.gz",
+ "files": 421,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:b428047f13bdf5692b47afb11e7362f3d0fae2abb619898b32de6fa0bce2e9e1",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:as-guardia-2021-v1"
+ },
+ "sha256": "1a28ac42ce722454f691e6a418665fe15fcec1f3d9effdeb5a8e6608669ddc02",
+ "size": 85143956
+}

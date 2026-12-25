@@ -1,0 +1,66 @@
+{
+  "name": "pk02_computer01c_C_Mat",
+  "target": "/Game/BRMap/Disclosure/Materials2/pk02_computer01c_C_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BRMap/Disclosure/Materials2/pk02_computer01b_N.pk02_computer01b_N",
+    "/Game/BRMap/Disclosure/Materials2/pk02_computer01c_C.pk02_computer01c_C"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "pk02_computer01c_C_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_19",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'pk02_computer01c_C_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials2/pk02_computer01c_C_Mat.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'pk02_computer01c_C_Mat:MaterialExpressionTextureSample_19'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials2/pk02_computer01c_C_Mat.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "4873D34E-486585FD-495AA2AA-5D46156C"
+    }
+  }
+}

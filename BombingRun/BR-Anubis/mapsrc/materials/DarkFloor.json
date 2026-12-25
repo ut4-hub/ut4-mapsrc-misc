@@ -1,0 +1,120 @@
+{
+  "name": "DarkFloor",
+  "target": "/Game/BRMap/Anubis/Materials/DarkFloor",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BRMap/Anubis/Texture/BarrensArchitecture_Base_bas08BA.BarrensArchitecture_Base_bas08BA",
+    "/Game/BuddhistMonastery/Textures/stone_floor/t_stone_floor_dirt_Height.t_stone_floor_dirt_Height",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleFloor/T_Castle_Stone_Floor05_N.T_Castle_Stone_Floor05_N",
+    "/Game/StarterContent/Textures/T_Brick_Cut_Stone_N.T_Brick_Cut_Stone_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "DarkFloor",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'DarkFloor:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/DarkFloor.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DarkFloor:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/DarkFloor.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'DarkFloor:MaterialExpressionTextureObject_6'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/DarkFloor.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'DarkFloor:MaterialExpressionTextureObject_7'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/DarkFloor.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'DarkFloor:MaterialExpressionTextureObject_8'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/DarkFloor.5"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'DarkFloor:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/DarkFloor.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DarkFloor:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/DarkFloor.7"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "4EB8CF0E-4472F327-1772C48B-FA7F6FF7",
+          "Function": {
+            "ObjectName": "MaterialFunction'DetailTexturing'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Texturing/DetailTexturing.0"
+          }
+        },
+        {
+          "StateId": "8CF99DF7-42B6D850-8E3EF2BC-3B75D8BD",
+          "Function": {
+            "ObjectName": "MaterialFunction'UnSharpMaskTexture'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/ImageAdjustment/UnSharpMaskTexture.1"
+          }
+        },
+        {
+          "StateId": "822C1417-4DF0ECB0-C9E307B7-2DE557C9",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlurSampleOffsets'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/BlurSampleOffsets"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "47A039BB-4BB5607B-C56BFD96-F6EEC05B"
+    }
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "name": "mi_water_a",
+  "target": "/Game/BuddhistMonastery/Materials/Instances/mi_water_a",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/BuddhistMonastery/Textures/water/t_ripple_a_linear_normal.t_ripple_a_linear_normal"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "mi_water_a",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'm_water_a'",
+        "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_water_a.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Variantion Roughness",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "8F0AA0F7-4F2A7345-27616490-DE01ED4A"
+        },
+        {
+          "ParameterName": "Variation Amount",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "618D1E0C-47B8505E-AC1D77AE-99C3B993"
+        },
+        {
+          "ParameterName": "Variation Blend Mult",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "F180EA62-4FC9785A-55797EBE-F3B4ED58"
+        },
+        {
+          "ParameterName": "Variation Blend Power",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "733DA26A-44A3F46B-F9E68E90-FABFEE98"
+        },
+        {
+          "ParameterName": "Variation Scale",
+          "ParameterValue": 128.0,
+          "ExpressionGUID": "411D0C60-48FF7A90-79D1F5B1-756DB5EF"
+        },
+        {
+          "ParameterName": "Variation Speed",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "D90F6CB3-48A24098-395862A2-4A6FC7D1"
+        },
+        {
+          "ParameterName": "Depth Power",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "C337AD24-4E8E89EC-0E6F9D8E-871A3BBD"
+        },
+        {
+          "ParameterName": "Large Wave Speed Normal",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "1B4B5E4C-40210C4D-C48853A3-BE80D5F9"
+        },
+        {
+          "ParameterName": "Ripple_A_PanX",
+          "ParameterValue": -10.124301,
+          "ExpressionGUID": "3AFF081E-42A1E050-49FE299B-EC802B23"
+        },
+        {
+          "ParameterName": "Ripple_A_Rotate",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "2410CF75-48BF2019-E48FEE99-0B56C8F6"
+        },
+        {
+          "ParameterName": "Ripple_A_SpeedX",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "55B514AA-4E652EAC-E59F77B1-EDA3301D"
+        },
+        {
+          "ParameterName": "Ripple_A_SpeedY",
+          "ParameterValue": -0.07,
+          "ExpressionGUID": "1A28CCA5-4E5E1AEF-BE3DA084-5A6E1408"
+        },
+        {
+          "ParameterName": "Ripple_A_Tiling",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "95C6DECC-4B97B3D5-8137E88C-CFDB1EA8"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "F17CCEC9-4C08E793-7984919F-CB53530F"
+        },
+        {
+          "ParameterName": "Shore Depth",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "891F48DE-4B44D4FE-2D336294-9067EA7C"
+        },
+        {
+          "ParameterName": "Small Wave Speed Normal",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "EFB05FFD-4F0F4244-174DE4AB-A8C8B30A"
+        },
+        {
+          "ParameterName": "Water Depth",
+          "ParameterValue": 40.0,
+          "ExpressionGUID": "96CD125E-4CC7D5D0-1E72D2A4-3632E17E"
+        },
+        {
+          "ParameterName": "Water Height",
+          "ParameterValue": 165.0,
+          "ExpressionGUID": "AE252D5F-469907FD-E501A59A-6C06447A"
+        },
+        {
+          "ParameterName": "Water Scale",
+          "ParameterValue": 512.0,
+          "ExpressionGUID": "026CC9A5-462A7022-E774BD91-F7A2B6FA"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Ripple_a_normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D't_ripple_a_linear_normal'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Textures/water/t_ripple_a_linear_normal.0"
+          },
+          "ExpressionGUID": "0EED59B7-46117F03-1A3DECBC-02052CEA"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "DeepWater",
+          "ParameterValue": {
+            "R": 0.4,
+            "G": 0.4,
+            "B": 0.4,
+            "A": 0.0,
+            "Hex": "AAAAAA"
+          },
+          "ExpressionGUID": "9A43E591-47F112AA-434765A3-81DFE0B0"
+        },
+        {
+          "ParameterName": "ShallowWater",
+          "ParameterValue": {
+            "R": 0.783538,
+            "G": 0.806952,
+            "B": 0.904661,
+            "A": 0.0,
+            "Hex": "E5E8F4"
+          },
+          "ExpressionGUID": "449C3775-4DDCEF27-4B71EAA2-6B119ECE"
+        },
+        {
+          "ParameterName": "WaterColor A",
+          "ParameterValue": {
+            "R": 0.187821,
+            "G": 0.23074,
+            "B": 0.165132,
+            "A": 0.0,
+            "Hex": "788471"
+          },
+          "ExpressionGUID": "B2F66146-4EAA3DED-F1AA2DB9-0B61785B"
+        },
+        {
+          "ParameterName": "WaterColor B",
+          "ParameterValue": {
+            "R": 0.039546,
+            "G": 0.049707,
+            "B": 0.048172,
+            "A": 0.0,
+            "Hex": "383F3E"
+          },
+          "ExpressionGUID": "BB448ED9-41F73EC9-FB61E189-A32DD6C7"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_TwoSided": true,
+        "TwoSided": true
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [],
+    "componentMasks": []
+  }
+}

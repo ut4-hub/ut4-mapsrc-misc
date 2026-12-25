@@ -1,0 +1,181 @@
+{
+  "name": "M_Tiling_Wood2",
+  "target": "/Game/BRMap/Anubis/Materials/M_Tiling_Wood2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assets/Texture/T_WoodRough_D.T_WoodRough_D",
+    "/Game/Assets/Texture/T_WoodRough_N.T_WoodRough_N",
+    "/Game/Effects/Textures/T_SandDust.T_SandDust",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Sand_D.T_Sand_D",
+    "/Game/RestrictedAssets/Environments/Outside/MaterialFunctions/Moss/T_LandscapeMoss_D.T_LandscapeMoss_D",
+    "/Game/RestrictedAssets/Environments/Textures/Ground/Sand/T_WhiteDesert_Sand_1_N.T_WhiteDesert_Sand_1_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Tiling_Wood2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_5",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "bFullyRough": true,
+      "EditorX": 1088,
+      "EditorY": -32,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Tiling_Wood2:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/M_Tiling_Wood2.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Tiling_Wood2:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/M_Tiling_Wood2.14"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Tiling_Wood2:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/M_Tiling_Wood2.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Tiling_Wood2:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/M_Tiling_Wood2.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Tiling_Wood2:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/M_Tiling_Wood2.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Tiling_Wood2:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/M_Tiling_Wood2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Tiling_Wood2:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/M_Tiling_Wood2.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Tiling_Wood2:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/M_Tiling_Wood2.18"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Tiling_Wood2:MaterialExpressionScalarParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/M_Tiling_Wood2.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Tiling_Wood2:MaterialExpressionScalarParameter_30'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/M_Tiling_Wood2.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Tiling_Wood2:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/M_Tiling_Wood2.16"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Tiling_Wood2:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/M_Tiling_Wood2.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Tiling_Wood2:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/M_Tiling_Wood2.8"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Tiling_Wood2:MaterialExpressionStaticSwitchParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/M_Tiling_Wood2.9"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Tiling_Wood2:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/M_Tiling_Wood2.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Tiling_Wood2:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/M_Tiling_Wood2.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Tiling_Wood2:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/M_Tiling_Wood2.12"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Tiling_Wood2:MaterialExpressionTextureSample_15'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/M_Tiling_Wood2.13"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "CDB8B04D-4155C7F1-19980598-8ED3BA9D"
+    }
+  }
+}

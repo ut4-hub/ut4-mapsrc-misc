@@ -1,0 +1,71 @@
+{
+ "components": [
+  {
+   "bx": 0,
+   "by": 0,
+   "file": "heightmaps/comp_0000_0_0.png",
+   "sha256": "4fb711ceda2da6875a7714f145e249a7afcd7e1d5ded0ca7cd7cedbd262ce46e",
+   "size": 63,
+   "tex": "Texture2D_10"
+  },
+  {
+   "bx": 63,
+   "by": 0,
+   "file": "heightmaps/comp_0001_63_0.png",
+   "sha256": "1024d561642634b85078c1ad1dc7ebc39008132e42f3e3f4adede5c7273e8178",
+   "size": 63,
+   "tex": "Texture2D_10"
+  },
+  {
+   "bx": 0,
+   "by": 63,
+   "file": "heightmaps/comp_0002_0_63.png",
+   "sha256": "a840fbb4e352fd58d015f2a3c764c22102c71ac312d64277f7346d4150ed3d56",
+   "size": 63,
+   "tex": "Texture2D_10"
+  },
+  {
+   "bx": 63,
+   "by": 63,
+   "file": "heightmaps/comp_0003_63_63.png",
+   "sha256": "680adf78d7048c7e8d2a5d95f58f0ec5e05335549c9cf28d4f97eeb4479dc763",
+   "size": 63,
+   "tex": "Texture2D_10"
+  },
+  {
+   "bx": 0,
+   "by": 126,
+   "file": "heightmaps/comp_0004_0_126.png",
+   "sha256": "0d0aaf4e862c9eca834f07ac71cd895884917bcd2b4aa1e93d3d4d5a15efb2fe",
+   "size": 63,
+   "tex": "Texture2D_10"
+  },
+  {
+   "bx": 63,
+   "by": 126,
+   "file": "heightmaps/comp_0005_63_126.png",
+   "sha256": "de5ed81cf5b20021b77d604f85216c02609c50f49a343e83733e36fb480fe4f4",
+   "size": 63,
+   "tex": "Texture2D_10"
+  },
+  {
+   "bx": -63,
+   "by": 126,
+   "file": "heightmaps/comp_0006_-63_126.png",
+   "sha256": "7bd89191c1f94c33a159e8c360f5bd73d969ad9acda20766f6bb45836f34cef5",
+   "size": 63,
+   "tex": "Texture2D_12"
+  }
+ ],
+ "encoding": "16-bit grayscale PNG; worldZ = (H - 32768) / 128 * rootScale.Z + rootLoc.Z",
+ "rootLoc": [
+  -6726.80859375,
+  -9449.9853515625,
+  -2269.549072265625
+ ],
+ "rootScale": [
+  100.0,
+  100.0,
+  100.0
+ ]
+}

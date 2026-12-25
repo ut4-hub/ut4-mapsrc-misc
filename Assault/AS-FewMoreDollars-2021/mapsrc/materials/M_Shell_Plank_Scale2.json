@@ -1,0 +1,57 @@
+{
+  "name": "M_Shell_Plank_Scale2",
+  "target": "/Game/Assault/Assets/AS-Farwest/M_Shell_Plank_Scale2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Shell_Plank_Scale2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Armor'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Armor"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Shell_Plank'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Castle/M_Shell_Plank"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Scale",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "BB1EEC07-46D13E9E-A026699A-6D9A9EB7"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "ColorA",
+          "ParameterValue": {
+            "R": 0.38,
+            "G": 0.354065,
+            "B": 0.3249,
+            "A": 1.0,
+            "Hex": "A6A19A"
+          },
+          "ExpressionGUID": "65F8749A-48D913C1-D822B790-0A3CF5DF"
+        },
+        {
+          "ParameterName": "ColorB",
+          "ParameterValue": {
+            "R": 0.135,
+            "G": 0.039825,
+            "B": 0.045043,
+            "A": 1.0,
+            "Hex": "67383C"
+          },
+          "ExpressionGUID": "C966DF58-4AF47716-2E92F6B5-D4DF3136"
+        }
+      ]
+    }
+  }
+}

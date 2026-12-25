@@ -1,0 +1,17 @@
+{
+  "name": "M_Alpha_Pin_Gold",
+  "target": "/Game/Assault/Assets/AS-Xmas/Meshes/Alpha_Pin/Materials/M_Alpha_Pin_Gold",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Alpha_Pin_Gold",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Alpha_Pin_MASTER'",
+        "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Xmas/Meshes/Alpha_Pin/Materials/M_Alpha_Pin_MASTER.0"
+      }
+    }
+  }
+}

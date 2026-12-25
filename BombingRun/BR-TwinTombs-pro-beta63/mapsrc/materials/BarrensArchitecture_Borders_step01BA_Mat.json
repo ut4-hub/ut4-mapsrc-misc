@@ -1,0 +1,37 @@
+{
+  "name": "BarrensArchitecture_Borders_step01BA_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/BR-TwinTombs-UT2004/BarrensArchitecture_Borders_step01BA_Mat",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "BarrensArchitecture_Borders_step01BA_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Expressions": [
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F0A588DC-424557A1-64DD8489-A1DFEAA2"
+    }
+  }
+}

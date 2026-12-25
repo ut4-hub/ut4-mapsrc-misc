@@ -1,0 +1,381 @@
+{
+  "name": "m_water_a",
+  "target": "/Game/BuddhistMonastery/Materials/Masters/m_water_a",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BuddhistMonastery/Textures/water/t_ripple_a_linear_normal.t_ripple_a_linear_normal",
+    "/Game/BuddhistMonastery/Textures/water/t_ripple_b_normal.t_ripple_b_normal",
+    "/Game/BuddhistMonastery/Textures/water/t_ripple_c_normal.t_ripple_c_normal",
+    "/Game/BuddhistMonastery/Textures/water/t_variation_a.t_variation_a"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "m_water_a",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_14",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_33",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_7",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "TessellationMultiplier": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bScreenSpaceReflections": true,
+      "TranslucencyLightingMode": "TLM_Surface",
+      "bUsedWithStaticLighting": true,
+      "bEnableCrackFreeDisplacement": true,
+      "EditorX": 4368,
+      "EditorY": 1552,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_water_a:MaterialExpressionScalarParameter_33'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_water_a.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'm_water_a:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_water_a.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_water_a:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_water_a.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_water_a:MaterialExpressionScalarParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_water_a.20"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_water_a:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_water_a.16"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_water_a:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_water_a.15"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_water_a:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_water_a.14"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_water_a:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_water_a.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_water_a:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_water_a.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'm_water_a:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_water_a.39"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'm_water_a:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_water_a.38"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_water_a:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_water_a.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_water_a:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_water_a.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_water_a:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_water_a.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_water_a:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_water_a.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_water_a:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_water_a.31"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_water_a:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_water_a.30"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_water_a:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_water_a.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_water_a:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_water_a.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'm_water_a:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_water_a.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_water_a:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_water_a.27"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_water_a:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_water_a.23"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_water_a:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_water_a.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'm_water_a:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_water_a.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'm_water_a:MaterialExpressionTextureObjectParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_water_a.34"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_water_a:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_water_a.18"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'm_water_a:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_water_a.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'm_water_a:MaterialExpressionTextureObjectParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_water_a.33"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'm_water_a:MaterialExpressionTextureObjectParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_water_a.32"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_water_a:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_water_a.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'm_water_a:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_water_a.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'm_water_a:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_water_a.37"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'm_water_a:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_water_a.36"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'm_water_a:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_water_a.35"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_water_a:MaterialExpressionScalarParameter_45'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_water_a.26"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_water_a:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_water_a.17"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_water_a:MaterialExpressionScalarParameter_43'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_water_a.25"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_water_a:MaterialExpressionScalarParameter_42'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_water_a.24"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_water_a:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_water_a.19"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "24D3C66D-46EE1EEA-D5A86A9F-94856040",
+          "Function": {
+            "ObjectName": "MaterialFunction'Motion_4WayChaos_Normal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos_Normal"
+          }
+        },
+        {
+          "StateId": "5841C8D3-4A81917A-5856D885-26E72DF5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Motion_4WayChaos'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos"
+          }
+        },
+        {
+          "StateId": "24D3C66D-46EE1EEA-D5A86A9F-94856040",
+          "Function": {
+            "ObjectName": "MaterialFunction'Motion_4WayChaos_Normal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos_Normal"
+          }
+        },
+        {
+          "StateId": "24D3C66D-46EE1EEA-D5A86A9F-94856040",
+          "Function": {
+            "ObjectName": "MaterialFunction'Motion_4WayChaos_Normal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos_Normal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "B4D15168-4839977D-8DB588A3-1CA62052"
+    }
+  }
+}

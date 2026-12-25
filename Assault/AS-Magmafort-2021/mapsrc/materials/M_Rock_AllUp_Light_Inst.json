@@ -1,0 +1,48 @@
+{
+  "name": "M_Rock_AllUp_Light_Inst",
+  "target": "/Game/Assault/Assets/AS-Lavafort/Materials/M_Rock_AllUp_Light_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Rock_AllUp_Light_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_Rock_AllUp_Light'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/Rocks/M_Rock_AllUp_Light"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.01,
+            "G": 0.004645,
+            "B": 0.00031,
+            "A": 1.0,
+            "Hex": "190E01"
+          },
+          "ExpressionGUID": "D8FBDBF4-4ABCFDF5-E5288F8F-7EBBC112"
+        },
+        {
+          "ParameterName": "Tint2",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.545712,
+            "B": 0.184767,
+            "A": 1.0,
+            "Hex": "FFC377"
+          },
+          "ExpressionGUID": "1448FB33-4D15B68A-CDC1D28D-5B6AED63"
+        }
+      ]
+    }
+  }
+}

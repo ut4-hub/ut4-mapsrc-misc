@@ -1,0 +1,42 @@
+{
+  "name": "M_Emissive_ShockRifle_Inst2_Inst2",
+  "target": "/Game/Assault/Assets/AS-SubRosa/M_Emissive_ShockRifle_Inst2_Inst2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Emissive_ShockRifle_Inst2_Inst2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_Emissive_Red'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/RK/M_Emissive_Red"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Emissive Brightness",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "94EE3E17-4385371A-63FA048F-79F467B2"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Emissive Color",
+          "ParameterValue": {
+            "R": 0.565751,
+            "G": 0.295732,
+            "B": 0.965,
+            "A": 1.0,
+            "Hex": "C694FC"
+          },
+          "ExpressionGUID": "0294BC2C-481E5D83-856463BD-AB1FF08B"
+        }
+      ]
+    }
+  }
+}

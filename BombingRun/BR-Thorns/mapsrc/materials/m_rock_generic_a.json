@@ -1,0 +1,508 @@
+{
+  "name": "m_rock_generic_a",
+  "target": "/Game/BuddhistMonastery/Materials/Masters/m_rock_generic_a",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BuddhistMonastery/Textures/default_mask.default_mask",
+    "/Game/BuddhistMonastery/Textures/default_normal.default_normal",
+    "/Game/BuddhistMonastery/Textures/rock/t_rock_005_Base_Color.t_rock_005_Base_Color",
+    "/Game/BuddhistMonastery/Textures/rock/t_rock_006_Base_Color.t_rock_006_Base_Color"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "m_rock_generic_a",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_9",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_15",
+        "UseConstant": false,
+        "Constant": 0.4238
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_9",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 3616,
+      "EditorY": 16,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'm_rock_generic_a:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'm_rock_generic_a:MaterialExpressionMaterialFunctionCall_15'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'm_rock_generic_a:MaterialExpressionVectorParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.59"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'm_rock_generic_a:MaterialExpressionStaticBoolParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.40"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_rock_generic_a:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_rock_generic_a:MaterialExpressionScalarParameter_74'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_rock_generic_a:MaterialExpressionScalarParameter_75'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'm_rock_generic_a:MaterialExpressionTextureObjectParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.51"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'm_rock_generic_a:MaterialExpressionTextureObjectParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.52"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'm_rock_generic_a:MaterialExpressionTextureObjectParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.53"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_rock_generic_a:MaterialExpressionScalarParameter_57'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerWeight'm_rock_generic_a:MaterialExpressionLandscapeLayerWeight_4'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'm_rock_generic_a:MaterialExpressionMaterialFunctionCall_10'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'm_rock_generic_a:MaterialExpressionVectorParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.64"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'm_rock_generic_a:MaterialExpressionStaticBoolParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.39"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_rock_generic_a:MaterialExpressionScalarParameter_64'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_rock_generic_a:MaterialExpressionScalarParameter_63'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_rock_generic_a:MaterialExpressionScalarParameter_62'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'm_rock_generic_a:MaterialExpressionTextureObjectParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.50"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'm_rock_generic_a:MaterialExpressionTextureObjectParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.49"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'm_rock_generic_a:MaterialExpressionTextureObjectParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.48"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_rock_generic_a:MaterialExpressionScalarParameter_76'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_rock_generic_a:MaterialExpressionScalarParameter_77'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_rock_generic_a:MaterialExpressionScalarParameter_61'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_rock_generic_a:MaterialExpressionScalarParameter_60'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'm_rock_generic_a:MaterialExpressionStaticBoolParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.38"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'm_rock_generic_a:MaterialExpressionStaticBoolParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.42"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_rock_generic_a:MaterialExpressionScalarParameter_78'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'm_rock_generic_a:MaterialExpressionStaticBoolParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.37"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_rock_generic_a:MaterialExpressionScalarParameter_55'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_rock_generic_a:MaterialExpressionScalarParameter_54'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_rock_generic_a:MaterialExpressionScalarParameter_53'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_rock_generic_a:MaterialExpressionScalarParameter_51'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_rock_generic_a:MaterialExpressionScalarParameter_59'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'm_rock_generic_a:MaterialExpressionVectorParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.63"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'm_rock_generic_a:MaterialExpressionVectorParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.60"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'm_rock_generic_a:MaterialExpressionVectorParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.62"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_rock_generic_a:MaterialExpressionScalarParameter_84'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.32"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'm_rock_generic_a:MaterialExpressionStaticBoolParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.36"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_rock_generic_a:MaterialExpressionScalarParameter_83'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.31"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_rock_generic_a:MaterialExpressionScalarParameter_82'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.30"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'm_rock_generic_a:MaterialExpressionTextureObjectParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.56"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'm_rock_generic_a:MaterialExpressionTextureObjectParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.55"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'm_rock_generic_a:MaterialExpressionTextureObjectParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.54"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_rock_generic_a:MaterialExpressionScalarParameter_81'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_rock_generic_a:MaterialExpressionScalarParameter_80'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_rock_generic_a:MaterialExpressionScalarParameter_79'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'm_rock_generic_a:MaterialExpressionStaticBoolParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.43"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'm_rock_generic_a:MaterialExpressionVectorParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.61"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'm_rock_generic_a:MaterialExpressionMaterialFunctionCall_17'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_rock_generic_a:MaterialExpressionScalarParameter_101'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_rock_generic_a:MaterialExpressionScalarParameter_98'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.35"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'm_rock_generic_a:MaterialExpressionMaterialFunctionCall_27'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'm_rock_generic_a:MaterialExpressionTextureSampleParameter2D_10'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.57"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'm_rock_generic_a:MaterialExpressionTextureSampleParameter2D_9'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.58"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'm_rock_generic_a:MaterialExpressionMaterialFunctionCall_26'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_rock_generic_a:MaterialExpressionScalarParameter_97'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.34"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_rock_generic_a:MaterialExpressionScalarParameter_89'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.33"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'm_rock_generic_a:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.44"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'm_rock_generic_a:MaterialExpressionStaticSwitchParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.46"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'm_rock_generic_a:MaterialExpressionStaticSwitchParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.45"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'm_rock_generic_a:MaterialExpressionStaticSwitchParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.47"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_rock_generic_a:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'm_rock_generic_a:MaterialExpressionStaticBoolParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_rock_generic_a.41"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "00E42F90-4C9446A8-C95DECBB-C61540EE",
+          "Function": {
+            "ObjectName": "MaterialFunction'mf_vector_layer'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/MaterialFunctions/mf_vector_layer.8"
+          }
+        },
+        {
+          "StateId": "4544BE9A-4414FBFA-51C6B9B0-F533ED3D",
+          "Function": {
+            "ObjectName": "MaterialFunction'mf_rock_layer'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/MaterialFunctions/mf_rock_layer.9"
+          }
+        },
+        {
+          "StateId": "473575E7-4672E183-0AA7248A-FAF8BBDA",
+          "Function": {
+            "ObjectName": "MaterialFunction'mf_cheap_contrast'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/MaterialFunctions/mf_cheap_contrast.0"
+          }
+        },
+        {
+          "StateId": "F376DD8B-4F966AE7-D33C7A97-111A65F8",
+          "Function": {
+            "ObjectName": "MaterialFunction'mf_world_aligned_texture_normal'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/MaterialFunctions/mf_world_aligned_texture_normal.3"
+          }
+        },
+        {
+          "StateId": "FF28B741-42952EEA-B8365AAC-A2232093",
+          "Function": {
+            "ObjectName": "MaterialFunction'mf_near_far_blend'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/MaterialFunctions/mf_near_far_blend.1"
+          }
+        },
+        {
+          "StateId": "127A25CC-4BE0E6F9-0A2D99BF-43C74E15",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat4Components'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat4Components.0"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "4544BE9A-4414FBFA-51C6B9B0-F533ED3D",
+          "Function": {
+            "ObjectName": "MaterialFunction'mf_rock_layer'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/MaterialFunctions/mf_rock_layer.9"
+          }
+        },
+        {
+          "StateId": "473575E7-4672E183-0AA7248A-FAF8BBDA",
+          "Function": {
+            "ObjectName": "MaterialFunction'mf_cheap_contrast'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/MaterialFunctions/mf_cheap_contrast.0"
+          }
+        },
+        {
+          "StateId": "F376DD8B-4F966AE7-D33C7A97-111A65F8",
+          "Function": {
+            "ObjectName": "MaterialFunction'mf_world_aligned_texture_normal'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/MaterialFunctions/mf_world_aligned_texture_normal.3"
+          }
+        },
+        {
+          "StateId": "FF28B741-42952EEA-B8365AAC-A2232093",
+          "Function": {
+            "ObjectName": "MaterialFunction'mf_near_far_blend'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/MaterialFunctions/mf_near_far_blend.1"
+          }
+        },
+        {
+          "StateId": "127A25CC-4BE0E6F9-0A2D99BF-43C74E15",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat4Components'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat4Components.0"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "4544BE9A-4414FBFA-51C6B9B0-F533ED3D",
+          "Function": {
+            "ObjectName": "MaterialFunction'mf_rock_layer'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/MaterialFunctions/mf_rock_layer.9"
+          }
+        },
+        {
+          "StateId": "473575E7-4672E183-0AA7248A-FAF8BBDA",
+          "Function": {
+            "ObjectName": "MaterialFunction'mf_cheap_contrast'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/MaterialFunctions/mf_cheap_contrast.0"
+          }
+        },
+        {
+          "StateId": "F376DD8B-4F966AE7-D33C7A97-111A65F8",
+          "Function": {
+            "ObjectName": "MaterialFunction'mf_world_aligned_texture_normal'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/MaterialFunctions/mf_world_aligned_texture_normal.3"
+          }
+        },
+        {
+          "StateId": "FF28B741-42952EEA-B8365AAC-A2232093",
+          "Function": {
+            "ObjectName": "MaterialFunction'mf_near_far_blend'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/MaterialFunctions/mf_near_far_blend.1"
+          }
+        },
+        {
+          "StateId": "127A25CC-4BE0E6F9-0A2D99BF-43C74E15",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat4Components'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat4Components.0"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "1FEE6B2B-4E2B3B94-60674985-44945813",
+          "Function": {
+            "ObjectName": "MaterialFunction'3PointLevels'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/3PointLevels"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D167CBA6-45DD72D5-BA10F6BF-CA6A2729"
+    }
+  }
+}

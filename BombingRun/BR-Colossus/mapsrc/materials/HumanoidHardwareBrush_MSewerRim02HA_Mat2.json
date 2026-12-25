@@ -1,0 +1,92 @@
+{
+  "name": "HumanoidHardwareBrush_MSewerRim02HA_Mat2",
+  "target": "/Game/ColossusAssets/Materials/HumanoidHardwareBrush_MSewerRim02HA_Mat2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/BR-Colossus-UT2004/HumanoidHardwareBrush_MSewerRim02HA.HumanoidHardwareBrush_MSewerRim02HA",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-FestiveWorlds-UT2004/UCGeneric_DetailTextures_detail68.UCGeneric_DetailTextures_detail68"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "HumanoidHardwareBrush_MSewerRim02HA_Mat2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'HumanoidHardwareBrush_MSewerRim02HA_Mat2:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/HumanoidHardwareBrush_MSewerRim02HA_Mat2.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HumanoidHardwareBrush_MSewerRim02HA_Mat2:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/HumanoidHardwareBrush_MSewerRim02HA_Mat2.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HumanoidHardwareBrush_MSewerRim02HA_Mat2:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/HumanoidHardwareBrush_MSewerRim02HA_Mat2.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "8C30C5AB-44368910-60E650B8-05D1B3A5"
+    }
+  }
+}

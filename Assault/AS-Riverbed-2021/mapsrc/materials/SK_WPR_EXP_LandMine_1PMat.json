@@ -1,0 +1,66 @@
+{
+  "name": "SK_WPR_EXP_LandMine_1PMat",
+  "target": "/Game/Assault/Assets/AS-Riverbed/Meshes/SK_WPR_EXP_LandMine_1PMat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assault/Assets/AS-Riverbed/Meshes/TX_WPR_EXP_Landmine_1p_C.TX_WPR_EXP_Landmine_1p_C",
+    "/Game/Assault/Assets/AS-Riverbed/Meshes/TX_WPR_EXP_Landmine_1p_N.TX_WPR_EXP_Landmine_1p_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "SK_WPR_EXP_LandMine_1PMat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_22",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_23",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 64,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'SK_WPR_EXP_LandMine_1PMat:MaterialExpressionTextureSample_22'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Riverbed/Meshes/SK_WPR_EXP_LandMine_1PMat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'SK_WPR_EXP_LandMine_1PMat:MaterialExpressionTextureSample_23'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Riverbed/Meshes/SK_WPR_EXP_LandMine_1PMat.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "893630A9-4901FCF2-4577E3B4-CA981578"
+    }
+  }
+}

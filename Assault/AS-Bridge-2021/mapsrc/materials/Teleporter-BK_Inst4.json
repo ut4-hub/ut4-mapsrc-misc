@@ -1,0 +1,36 @@
+{
+  "name": "Teleporter-BK_Inst4",
+  "target": "/Game/Assault/Assets/AS-Bridge/Teleport/Teleporter-BK_Inst4",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Assault/Assets/AS-Bridge/Teleport/Bridge-T4.Bridge-T4"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Teleporter-BK_Inst4",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Teleporter-BK'",
+        "ObjectPath": "UnrealTournament/Content/Assault/Assets/BK-Teleporter/Teleporter-BK.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "TEXTURE!",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Bridge-T4'",
+            "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Bridge/Teleport/Bridge-T4.0"
+          },
+          "ExpressionGUID": "057BB908-44817203-8AEB2E8B-CC145424"
+        }
+      ]
+    }
+  }
+}

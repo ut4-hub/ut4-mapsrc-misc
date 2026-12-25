@@ -1,0 +1,82 @@
+{
+  "name": "AbaddonArchitecture_Grates_grt01GO_Mat",
+  "target": "/Game/BRMap/Grendelkeep/Texture/AbaddonArchitecture_Grates_grt01GO_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BRMap/Grendelkeep/Texture/AbaddonArchitecture_Grates_grt01GO.AbaddonArchitecture_Grates_grt01GO",
+    "/Game/RestrictedAssets/Environments/Textures/Metal/T_Infil1_Metal_Scratches_02_N.T_Infil1_Metal_Scratches_02_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "AbaddonArchitecture_Grates_grt01GO_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 80,
+      "EditorY": 32,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AbaddonArchitecture_Grates_grt01GO_Mat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Texture/AbaddonArchitecture_Grates_grt01GO_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AbaddonArchitecture_Grates_grt01GO_Mat:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Texture/AbaddonArchitecture_Grates_grt01GO_Mat.2"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "82D44D4B-4A198FBA-B385B989-938695A5"
+    }
+  }
+}

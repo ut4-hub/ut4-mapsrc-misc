@@ -1,0 +1,311 @@
+{
+  "name": "M_Linkgun_hologram_name_03",
+  "target": "/Game/RestrictedAssets/Weapons/Weapon_Base_Effects/Materials/M_Linkgun_hologram_name_03",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Weapons/Weapon_Base_Effects/Textures/T_hologram_02.T_hologram_02",
+    "/Game/RestrictedAssets/Weapons/Weapon_Base_Effects/Textures/T_hologram_distortion_01b.T_hologram_distortion_01b",
+    "/Game/RestrictedAssets/Weapons/Weapon_Base_Effects/Textures/T_hologram_name_background_01.T_hologram_name_background_01",
+    "/Game/RestrictedAssets/Weapons/Weapon_Base_Effects/Textures/T_linkgun_hologram_name_01.T_linkgun_hologram_name_01",
+    "/Game/RestrictedAssets/Weapons/Weapon_Effects/Textures/T_Smoke2_Tile.T_Smoke2_Tile",
+    "/Game/RestrictedAssets/Weapons/Weapon_Effects/Textures/T_tilling_plasma_01.T_tilling_plasma_01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Linkgun_hologram_name_03",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_62",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_14",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithParticleSprites": true,
+      "EditorX": 5104,
+      "EditorY": 912,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Linkgun_hologram_name_03:MaterialExpressionMaterialFunctionCall_54'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Base_Effects/Materials/M_Linkgun_hologram_name_03.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_Linkgun_hologram_name_03:MaterialExpressionTextureObject_16'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Base_Effects/Materials/M_Linkgun_hologram_name_03.9"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Linkgun_hologram_name_03:MaterialExpressionMaterialFunctionCall_55'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Base_Effects/Materials/M_Linkgun_hologram_name_03.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Linkgun_hologram_name_03:MaterialExpressionMaterialFunctionCall_56'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Base_Effects/Materials/M_Linkgun_hologram_name_03.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_Linkgun_hologram_name_03:MaterialExpressionTextureObject_17'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Base_Effects/Materials/M_Linkgun_hologram_name_03.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Linkgun_hologram_name_03:MaterialExpressionMaterialFunctionCall_57'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Base_Effects/Materials/M_Linkgun_hologram_name_03.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Linkgun_hologram_name_03:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Base_Effects/Materials/M_Linkgun_hologram_name_03.12"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Linkgun_hologram_name_03:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Base_Effects/Materials/M_Linkgun_hologram_name_03.13"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Linkgun_hologram_name_03:MaterialExpressionMaterialFunctionCall_13'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Base_Effects/Materials/M_Linkgun_hologram_name_03.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Linkgun_hologram_name_03:MaterialExpressionMaterialFunctionCall_14'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Base_Effects/Materials/M_Linkgun_hologram_name_03.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Linkgun_hologram_name_03:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Base_Effects/Materials/M_Linkgun_hologram_name_03.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Linkgun_hologram_name_03:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Base_Effects/Materials/M_Linkgun_hologram_name_03.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Linkgun_hologram_name_03:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Base_Effects/Materials/M_Linkgun_hologram_name_03.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Linkgun_hologram_name_03:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Base_Effects/Materials/M_Linkgun_hologram_name_03.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Linkgun_hologram_name_03:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Base_Effects/Materials/M_Linkgun_hologram_name_03.17"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Linkgun_hologram_name_03:MaterialExpressionTextureSample_41'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Base_Effects/Materials/M_Linkgun_hologram_name_03.11"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_Linkgun_hologram_name_03:MaterialExpressionDynamicParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Base_Effects/Materials/M_Linkgun_hologram_name_03.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "7C506B1D-45AAC210-E43E889B-24F3D531",
+          "Function": {
+            "ObjectName": "MaterialFunction'TimeWithSpeedVariable'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/TimeWithSpeedVariable"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "7C506B1D-45AAC210-E43E889B-24F3D531",
+          "Function": {
+            "ObjectName": "MaterialFunction'TimeWithSpeedVariable'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/TimeWithSpeedVariable"
+          }
+        },
+        {
+          "StateId": "2B56DB80-4F48246A-212DB9A2-2383A57A",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScreenAlignedPixelToPixelUVs'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/ScreenAlignedPixelToPixelUVs"
+          }
+        },
+        {
+          "StateId": "2B56DB80-4F48246A-212DB9A2-2383A57A",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScreenAlignedPixelToPixelUVs'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/ScreenAlignedPixelToPixelUVs"
+          }
+        },
+        {
+          "StateId": "B2F4A5A7-4EDE33D8-E70A4A83-A28D1503",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScaleUVsByCenter'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ScaleUVsByCenter"
+          }
+        },
+        {
+          "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "5568E77D-4F8A3190-25F3FD9F-74FCBD8C"
+    }
+  }
+}

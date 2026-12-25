@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "n0niz",
+ "counts": {
+  "actors": 622,
+  "bundle_files": 739,
+  "exports": 3532,
+  "external_packages": 57,
+  "materials": 94
+ },
+ "exported_utc": "2026-12-25T04:51:51Z",
+ "map": "BR-Thorns",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "64c59880f0cc38478b175c79398c8d42",
+  "name": "BR-Thorns-WindowsNoEditor.pak",
+  "sha256": "832114a375c05c5be315c494a4fd79b9d79a5f23e03da0b766554ebf92fe1c89"
+ },
+ "source_url": "https://utcustomcontent.com/version/3673/file",
+ "title": "Thorns",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

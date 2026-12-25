@@ -1,0 +1,197 @@
+{
+  "name": "LowFloor",
+  "target": "/Game/BRMap/TwinTombsorigins/Material/LowFloor",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BRMap/TwinTombsorigins/Texture/BarrensArchitecture_Floors_flr02BA.BarrensArchitecture_Floors_flr02BA",
+    "/Game/BuddhistMonastery/Textures/stone_floor/t_stone_floor_dirt_Height.t_stone_floor_dirt_Height",
+    "/Game/BuddhistMonastery/Textures/stone_wall/t_stone_a_Normal.t_stone_a_Normal",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_MossMesh_Ground_A.T_MossMesh_Ground_A",
+    "/Game/StarterContent/Textures/T_Rock_Smooth_Granite_D.T_Rock_Smooth_Granite_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "LowFloor",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'LowFloor:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/LowFloor.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'LowFloor:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/LowFloor.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'LowFloor:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/LowFloor.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'LowFloor:MaterialExpressionTextureObject_6'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/LowFloor.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'LowFloor:MaterialExpressionTextureObject_7'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/LowFloor.6"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'LowFloor:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/LowFloor.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'LowFloor:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/LowFloor.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'LowFloor:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/LowFloor.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'LowFloor:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/LowFloor.9"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "4EB8CF0E-4472F327-1772C48B-FA7F6FF7",
+          "Function": {
+            "ObjectName": "MaterialFunction'DetailTexturing'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Texturing/DetailTexturing.0"
+          }
+        },
+        {
+          "StateId": "1B2940E0-49FEF1C6-722902AE-1CBE6063",
+          "Function": {
+            "ObjectName": "MaterialFunction'GrassColorMask'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/Ground/GrassColorMask"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "EA349EF8-4204E4B2-A29CD1B9-25CE2E19",
+          "Function": {
+            "ObjectName": "MaterialFunction'HeightLerp'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerp"
+          }
+        },
+        {
+          "StateId": "A9E4F021-46161CC9-A22A4F96-722D7232",
+          "Function": {
+            "ObjectName": "MaterialFunction'SplitComponents'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/SplitComponents"
+          }
+        },
+        {
+          "StateId": "8CF99DF7-42B6D850-8E3EF2BC-3B75D8BD",
+          "Function": {
+            "ObjectName": "MaterialFunction'UnSharpMaskTexture'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/ImageAdjustment/UnSharpMaskTexture.1"
+          }
+        },
+        {
+          "StateId": "822C1417-4DF0ECB0-C9E307B7-2DE557C9",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlurSampleOffsets'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/BlurSampleOffsets"
+          }
+        }
+      ],
+      "MaterialParameterCollectionInfos": [
+        {
+          "StateId": "E25C0CC3-493F7016-51FFA4B0-EFB74097",
+          "ParameterCollection": {
+            "ObjectName": "MaterialParameterCollection'MPC_Outside'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/Ground/MPC_Outside"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "80C0B8E5-43AF8CCA-85AD9CAA-E7322080"
+    }
+  }
+}

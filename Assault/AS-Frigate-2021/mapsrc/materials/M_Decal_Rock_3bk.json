@@ -1,0 +1,108 @@
+{
+  "name": "M_Decal_Rock_3bk",
+  "target": "/Game/Assault/Assets/AS-Frigate/BunkerPark/M_Decal_Rock_3bk",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/Rock_Decal_rk_3_Color.Rock_Decal_rk_3_Color",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/Rock_Decal_rk_3_N.Rock_Decal_rk_3_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Decal_Rock_3bk",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticComponentMaskParameter_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 304,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_Rock_3bk:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Frigate/BunkerPark/M_Decal_Rock_3bk.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Decal_Rock_3bk:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Frigate/BunkerPark/M_Decal_Rock_3bk.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'M_Decal_Rock_3bk:MaterialExpressionStaticComponentMaskParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Frigate/BunkerPark/M_Decal_Rock_3bk.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Decal_Rock_3bk:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Frigate/BunkerPark/M_Decal_Rock_3bk.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Decal_Rock_3bk:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Frigate/BunkerPark/M_Decal_Rock_3bk.5"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "34AC711D-40C46CD6-F857E58F-12CB4928"
+    }
+  }
+}

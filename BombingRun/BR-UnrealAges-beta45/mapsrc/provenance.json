@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "DarkHell",
+ "counts": {
+  "actors": 3293,
+  "bundle_files": 393,
+  "exports": 11926,
+  "external_packages": 56,
+  "materials": 56
+ },
+ "exported_utc": "2026-12-25T04:52:56Z",
+ "map": "BR-UnrealAges-beta45",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "b82414aeb58e3f362510a04e59865f8c",
+  "name": "BR-UnrealAges-beta45-WindowsNoEditor.pak",
+  "sha256": "b2f57ffa909d89c6d9857b8760a85cfcd65d0bf8dc16259bc3f14dcf1d8275fe"
+ },
+ "source_url": "https://utcustomcontent.com/version/3676/file",
+ "title": "UnrealAges Beta45",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

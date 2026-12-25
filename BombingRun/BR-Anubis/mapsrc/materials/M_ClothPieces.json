@@ -1,0 +1,345 @@
+{
+  "name": "M_ClothPieces",
+  "target": "/Game/Assets/Materials/M_ClothPieces",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assets/Texture/T_Clothpieces_M.T_Clothpieces_M",
+    "/Game/Assets/Texture/T_Flag_M.T_Flag_M",
+    "/Game/Assets/Texture/T_Flag_N.T_Flag_N",
+    "/Game/Assets/Texture/T_Flag_N2.T_Flag_N2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_ClothPieces",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_7",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_10",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_12",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_24",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "ShadingModel": "MSM_Subsurface",
+      "OpacityMaskClipValue": 0.8,
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_28",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_27",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ClothPieces:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_ClothPieces.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_ClothPieces:MaterialExpressionMaterialFunctionCall_12'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_ClothPieces.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ClothPieces:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_ClothPieces.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_ClothPieces:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_ClothPieces.25"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ClothPieces:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_ClothPieces.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_ClothPieces:MaterialExpressionVectorParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_ClothPieces.31"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_ClothPieces:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_ClothPieces.28"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ClothPieces:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_ClothPieces.17"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_ClothPieces:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_ClothPieces.26"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ClothPieces:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_ClothPieces.10"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ClothPieces:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_ClothPieces.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ClothPieces:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_ClothPieces.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ClothPieces:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_ClothPieces.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ClothPieces:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_ClothPieces.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_ClothPieces:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_ClothPieces.30"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_ClothPieces:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_ClothPieces.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ClothPieces:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_ClothPieces.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_ClothPieces:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_ClothPieces.23"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ClothPieces:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_ClothPieces.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ClothPieces:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_ClothPieces.18"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ClothPieces:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_ClothPieces.20"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ClothPieces:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_ClothPieces.16"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ClothPieces:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_ClothPieces.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_ClothPieces:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_ClothPieces.29"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_ClothPieces:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_ClothPieces.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ClothPieces:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_ClothPieces.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_ClothPieces:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_ClothPieces.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_ClothPieces:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_ClothPieces.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ClothPieces:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_ClothPieces.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ClothPieces:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_ClothPieces.19"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ClothPieces:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_ClothPieces.15"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        }
+      ],
+      "StateId": "75435C61-4CD40122-1845BFA7-0329A155"
+    }
+  }
+}

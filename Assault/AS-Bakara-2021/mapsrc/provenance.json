@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BloodK1nG",
+ "counts": {
+  "actors": 2260,
+  "bundle_files": 868,
+  "exports": 8958,
+  "external_packages": 61,
+  "materials": 43
+ },
+ "exported_utc": "2026-12-25T04:54:40Z",
+ "map": "AS-Bakara-2021",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "29bc8a23b081b9aaf48fa34c6d0ff5cb",
+  "name": "AS-Bakara-2021-WindowsNoEditor.pak",
+  "sha256": "f872342cb57314c0390bb9e7da7833099f7a85dd47b1e3a02324ff7cc32de907"
+ },
+ "source_url": "https://utcustomcontent.com/version/5598/file",
+ "title": "Bakara",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

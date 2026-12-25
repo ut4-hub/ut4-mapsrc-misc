@@ -1,0 +1,38 @@
+{
+  "name": "cp_staticmeshskin1_Walls_sg_lp_Mechwall6_Unlit_Mat",
+  "target": "/Game/Assault/Assets/AS-Convoy/Materials/cp_staticmeshskin1_Walls_sg_lp_Mechwall6_Unlit_Mat",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "cp_staticmeshskin1_Walls_sg_lp_Mechwall6_Unlit_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "0E1149CC-4A670E05-77E774B4-463E5203"
+    }
+  }
+}

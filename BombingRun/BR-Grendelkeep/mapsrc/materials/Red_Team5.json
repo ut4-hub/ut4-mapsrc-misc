@@ -1,0 +1,141 @@
+{
+  "name": "Red_Team5",
+  "target": "/Game/BRMap/Grendelkeep/Blueprints/Goals/Red_Team5",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/FogSheet/Materials/TilingNoise03.TilingNoise03",
+    "/Game/RestrictedAssets/Pickups/Flags/Textures/UT_LogoRed.UT_LogoRed"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Red_Team5",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_Emissive",
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Red_Team5:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Blueprints/Goals/Red_Team5.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Red_Team5:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Blueprints/Goals/Red_Team5.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Red_Team5:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Blueprints/Goals/Red_Team5.13"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Red_Team5:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Blueprints/Goals/Red_Team5.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Red_Team5:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Blueprints/Goals/Red_Team5.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Red_Team5:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Blueprints/Goals/Red_Team5.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Red_Team5:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Blueprints/Goals/Red_Team5.12"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Red_Team5:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Blueprints/Goals/Red_Team5.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Red_Team5:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Blueprints/Goals/Red_Team5.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Red_Team5:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Blueprints/Goals/Red_Team5.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Red_Team5:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Blueprints/Goals/Red_Team5.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'Red_Team5:MaterialExpressionStaticComponentMaskParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Blueprints/Goals/Red_Team5.10"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Red_Team5:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Blueprints/Goals/Red_Team5.1"
+        }
+      ],
+      "StateId": "5F7C12AE-4BB7FEC9-12EDE7A1-04AE1B5A"
+    }
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "name": "GrendelBallDecal2",
+  "target": "/Game/BRMap/Grendelkeep/Materials/GrendelBallDecal2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BRMap/Grendelkeep/Texture/AbaddonArchitecture_Base_bas09go.AbaddonArchitecture_Base_bas09go",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/T_DecalMask_Noise05.T_DecalMask_Noise05",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_ThickMoss_01_N.T_ThickMoss_01_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "GrendelBallDecal2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_11",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_15",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'GrendelBallDecal2:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Materials/GrendelBallDecal2.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'GrendelBallDecal2:MaterialExpressionScalarParameter_108'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Materials/GrendelBallDecal2.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'GrendelBallDecal2:MaterialExpressionScalarParameter_109'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Materials/GrendelBallDecal2.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'GrendelBallDecal2:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Materials/GrendelBallDecal2.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'GrendelBallDecal2:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Materials/GrendelBallDecal2.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'GrendelBallDecal2:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Materials/GrendelBallDecal2.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'GrendelBallDecal2:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Materials/GrendelBallDecal2.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'GrendelBallDecal2:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Materials/GrendelBallDecal2.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'GrendelBallDecal2:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Materials/GrendelBallDecal2.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'GrendelBallDecal2:MaterialExpressionVectorParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Materials/GrendelBallDecal2.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'GrendelBallDecal2:MaterialExpressionVectorParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Materials/GrendelBallDecal2.9"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "385B69CD-4DC79B1D-A98E95B9-38EDA972"
+    }
+  }
+}

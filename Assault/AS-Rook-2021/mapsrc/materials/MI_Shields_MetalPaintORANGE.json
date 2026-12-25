@@ -1,0 +1,41 @@
+{
+  "name": "MI_Shields_MetalPaintORANGE",
+  "target": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/Shields/MI_Shields_MetalPaintORANGE",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Shields_MetalPaintORANGE",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Wood'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Wood"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Shields_MASTER'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/Shields/M_Shields_MASTER"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "MetalColorTint",
+          "ParameterValue": {
+            "R": 3.0,
+            "G": 1.178237,
+            "B": 0.029849,
+            "A": 0.0,
+            "Hex": "FFFF30"
+          },
+          "ExpressionGUID": "5AA26471-40A46530-A8B15794-1DE91BA1"
+        }
+      ]
+    }
+  }
+}

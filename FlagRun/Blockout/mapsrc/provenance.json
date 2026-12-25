@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BUAS Y2 D&P",
+ "counts": {
+  "actors": 60,
+  "bundle_files": 54,
+  "exports": 669,
+  "external_packages": 19,
+  "materials": 0
+ },
+ "exported_utc": "2026-12-24T05:50:40Z",
+ "map": "Blockout",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "1879b279119064abb6df75a3a71859fd",
+  "name": "Blockout-WindowsNoEditor.pak",
+  "sha256": "5ab71c6dd6b6e8dd56ceb2711d30633145743191642f2568f6f7757d2e46a7b0"
+ },
+ "source_url": "https://utcustomcontent.com/version/4923/file",
+ "title": "FR-Split",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "745ee38",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

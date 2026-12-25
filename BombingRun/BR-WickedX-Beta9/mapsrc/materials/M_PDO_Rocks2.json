@@ -1,0 +1,261 @@
+{
+  "name": "M_PDO_Rocks2",
+  "target": "/Game/Maps/DarkHell/FLOORMATS/M_PDO_Rocks2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Cave_Mud_H.T_Cave_Mud_H",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Cave_Mud_M.T_Cave_Mud_M",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Cave_Mud_N.T_Cave_Mud_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_PDO_Rocks2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_7",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_7",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "PixelDepthOffset": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_8",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "EditorX": 1232,
+      "EditorY": 48,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PDO_Rocks2:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/FLOORMATS/M_PDO_Rocks2.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PDO_Rocks2:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/FLOORMATS/M_PDO_Rocks2.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_PDO_Rocks2:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/FLOORMATS/M_PDO_Rocks2.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PDO_Rocks2:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/FLOORMATS/M_PDO_Rocks2.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PDO_Rocks2:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/FLOORMATS/M_PDO_Rocks2.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PDO_Rocks2:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/FLOORMATS/M_PDO_Rocks2.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_PDO_Rocks2:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/FLOORMATS/M_PDO_Rocks2.20"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PDO_Rocks2:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/FLOORMATS/M_PDO_Rocks2.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PDO_Rocks2:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/FLOORMATS/M_PDO_Rocks2.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PDO_Rocks2:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/FLOORMATS/M_PDO_Rocks2.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_PDO_Rocks2:MaterialExpressionTextureObject_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/FLOORMATS/M_PDO_Rocks2.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PDO_Rocks2:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/FLOORMATS/M_PDO_Rocks2.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PDO_Rocks2:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/FLOORMATS/M_PDO_Rocks2.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_PDO_Rocks2:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/FLOORMATS/M_PDO_Rocks2.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PDO_Rocks2:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/FLOORMATS/M_PDO_Rocks2.15"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PDO_Rocks2:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/FLOORMATS/M_PDO_Rocks2.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_PDO_Rocks2:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/FLOORMATS/M_PDO_Rocks2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PDO_Rocks2:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/FLOORMATS/M_PDO_Rocks2.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_PDO_Rocks2:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/FLOORMATS/M_PDO_Rocks2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PDO_Rocks2:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/FLOORMATS/M_PDO_Rocks2.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_PDO_Rocks2:MaterialExpressionVectorParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/FLOORMATS/M_PDO_Rocks2.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_PDO_Rocks2:MaterialExpressionVectorParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/FLOORMATS/M_PDO_Rocks2.22"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "7674DFB3-40363421-12BECDA1-749B2A76",
+          "Function": {
+            "ObjectName": "MaterialFunction'ParallaxOcclusionMapping'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ParallaxOcclusionMapping"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "50EBF8C6-4FF5F3EF-E9520A92-C416A78F",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDirectionVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/CameraDirectionVector"
+          }
+        },
+        {
+          "StateId": "057104BE-419EB8A2-40A62A8C-3874BCD2",
+          "Function": {
+            "ObjectName": "MaterialFunction'InverseTransformMatrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/InverseTransformMatrix"
+          }
+        },
+        {
+          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
+          "Function": {
+            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
+          }
+        },
+        {
+          "StateId": "4A0C0323-41EFBE0F-65260B88-B780A3F3",
+          "Function": {
+            "ObjectName": "MaterialFunction'TransformToZVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/TransformToZVector"
+          }
+        },
+        {
+          "StateId": "F2C6DB25-4E240C04-3ED877B0-D9C7E679",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_WHInput'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Tuba/Materials/MF/MF_WHInput"
+          }
+        },
+        {
+          "StateId": "F2C6DB25-4E240C04-3ED877B0-D9C7E679",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_WHInput'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Tuba/Materials/MF/MF_WHInput"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "3A928499-40D304E6-06250981-50FA72F4"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Pipe_Set_General_TubeBolts_t_Mat",
+  "target": "/Game/BRMap/TwinTombsorigins/Texture/Pipe_Set_General_TubeBolts_t_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BRMap/TwinTombsorigins/Texture/Pipe_Set_General_TubeBolts_t.Pipe_Set_General_TubeBolts_t"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Pipe_Set_General_TubeBolts_t_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Pipe_Set_General_TubeBolts_t_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Texture/Pipe_Set_General_TubeBolts_t_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "E53B8970-489E8BF4-1117BA94-BC68103A"
+    }
+  }
+}

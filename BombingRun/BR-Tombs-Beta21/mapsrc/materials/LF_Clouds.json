@@ -1,0 +1,85 @@
+{
+  "name": "LF_Clouds",
+  "target": "/Game/RestrictedAssets/Environments/Chill/ProtoType/LightFunction/LF_Clouds",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Effects/Textures/Noise/T_TilingNoise03.T_TilingNoise03"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "LF_Clouds",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "MaterialDomain": "MD_LightFunction",
+      "EditorX": 1488,
+      "EditorY": 176,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'LF_Clouds:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/LightFunction/LF_Clouds.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'LF_Clouds:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/LightFunction/LF_Clouds.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'LF_Clouds:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/LightFunction/LF_Clouds.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'LF_Clouds:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/LightFunction/LF_Clouds.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'LF_Clouds:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/LightFunction/LF_Clouds.8"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'LF_Clouds:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/LightFunction/LF_Clouds.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'LF_Clouds:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/LightFunction/LF_Clouds.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'LF_Clouds:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/LightFunction/LF_Clouds.5"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "67BCEC1B-4B8CAC61-1104F0A1-7D073129"
+    }
+  }
+}

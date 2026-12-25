@@ -1,0 +1,84 @@
+{
+  "name": "bk-woodfloor2",
+  "target": "/Game/Assault/Assets/AS-Huron/Materials/bk-woodfloor2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Wood/T_Castle_Tiling_Boards_A2.T_Castle_Tiling_Boards_A2",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Wood/T_Castle_Tiling_Boards_N2.T_Castle_Tiling_Boards_N2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "bk-woodfloor2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Wood'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Wood"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bk-woodfloor2:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Huron/Materials/bk-woodfloor2.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bk-woodfloor2:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Huron/Materials/bk-woodfloor2.2"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "72701E4E-4CAB2D5C-A4C268B0-1DC06193"
+    }
+  }
+}

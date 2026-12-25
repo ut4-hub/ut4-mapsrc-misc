@@ -1,0 +1,121 @@
+{
+  "name": "M_Liandri_Planet_Blue",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/Planets/M_Liandri_Planet_Blue",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Liandri_Planet_Blue",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Liandri_Planet_MASTER'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/Planets/M_Liandri_Planet_MASTER.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Breadth_Inner",
+          "ParameterValue": 50.0,
+          "ExpressionGUID": "7E28F32E-4FE871EA-FAD60896-EAED06F8"
+        },
+        {
+          "ParameterName": "Breadth_Outer",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "353EC06B-40A15C5E-FA20299A-49F47E5A"
+        },
+        {
+          "ParameterName": "Eclipse_Faloff",
+          "ParameterValue": 20.0,
+          "ExpressionGUID": "66D3358A-4D3AE459-2071FD96-817BAAA1"
+        },
+        {
+          "ParameterName": "Eclipse_Size",
+          "ParameterValue": 400.0,
+          "ExpressionGUID": "E690855E-482C2088-072DC5B5-82CDF6AA"
+        },
+        {
+          "ParameterName": "Falloff_Inner",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "8F3E4574-47CE8F4A-5A3CF795-7CE0BA9A"
+        },
+        {
+          "ParameterName": "Falloff_Outer",
+          "ParameterValue": 50.0,
+          "ExpressionGUID": "21605F0E-40C8CC71-ACF53792-CC7D372D"
+        },
+        {
+          "ParameterName": "FresnelValue",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "95AB7235-49CBCED6-5D99B795-29915615"
+        },
+        {
+          "ParameterName": "Glow_Polar",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "57CC9E3E-45F98566-5C91FBA5-E4A57A69"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Atmo_Day",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 3.0,
+            "B": 4.0,
+            "A": 0.3,
+            "Hex": "4CFFFFFF"
+          },
+          "ExpressionGUID": "55493E18-42E3A4E1-948E53AA-386CD74A"
+        },
+        {
+          "ParameterName": "Atmo_Eclipse",
+          "ParameterValue": {
+            "R": 3.0,
+            "G": 1.0,
+            "B": 0.1,
+            "A": 0.3,
+            "Hex": "4CFFFF59"
+          },
+          "ExpressionGUID": "F5A63FDC-4B4B7A94-6AD9A694-EAEB01E9"
+        },
+        {
+          "ParameterName": "AtmosphereColour",
+          "ParameterValue": {
+            "R": 0.164125,
+            "G": 0.251921,
+            "B": 0.325,
+            "A": 1.0,
+            "Hex": "71899B"
+          },
+          "ExpressionGUID": "3B6A0085-40A2FCA4-AC5D57B3-A75911E4"
+        },
+        {
+          "ParameterName": "Eclipse_Position_A",
+          "ParameterValue": {
+            "R": 320.0,
+            "G": 300.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "FFFF00"
+          },
+          "ExpressionGUID": "3DD97CEC-4B562283-ED686D84-AD0B947A"
+        },
+        {
+          "ParameterName": "Planet Ambient Color",
+          "ParameterValue": {
+            "R": 0.165,
+            "G": 0.165,
+            "B": 0.165,
+            "A": 1.0,
+            "Hex": "717171"
+          },
+          "ExpressionGUID": "2CC41CDA-4976E08B-9DFD20AE-C8310507"
+        }
+      ]
+    }
+  }
+}

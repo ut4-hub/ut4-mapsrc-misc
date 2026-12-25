@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BloodK1nG",
+ "counts": {
+  "actors": 2481,
+  "bundle_files": 421,
+  "exports": 43405,
+  "external_packages": 231,
+  "materials": 33
+ },
+ "exported_utc": "2026-12-25T04:55:47Z",
+ "map": "AS-Guardia-2021",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "02b8b9cf8e27b468a6e0f3551a7711ae",
+  "name": "AS-Guardia-2021-WindowsNoEditor.pak",
+  "sha256": "d6fcf5cc95f1119f877e7abeabe3372a2d3ed18619d89e4e6e023b31f52685bb"
+ },
+ "source_url": "https://utcustomcontent.com/version/5495/file",
+ "title": "Guardia",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

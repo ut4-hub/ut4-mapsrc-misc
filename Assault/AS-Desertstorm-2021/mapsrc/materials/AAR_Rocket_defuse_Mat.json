@@ -1,0 +1,43 @@
+{
+  "name": "AAR_Rocket_defuse_Mat",
+  "target": "/Game/Assault/Assets/AS-Desertstorm/AAR/AAR_Rocket_defuse_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assault/Assets/AS-Desertstorm/AAR/AAR_Rocket_defuse.AAR_Rocket_defuse"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "AAR_Rocket_defuse_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AAR_Rocket_defuse_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Desertstorm/AAR/AAR_Rocket_defuse_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "4FA9F6F6-40627E84-D92A9292-40361498"
+    }
+  }
+}

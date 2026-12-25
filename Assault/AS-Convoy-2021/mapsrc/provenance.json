@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "—",
+ "counts": {
+  "actors": 2337,
+  "bundle_files": 1010,
+  "exports": 6000,
+  "external_packages": 90,
+  "materials": 128
+ },
+ "exported_utc": "2026-12-25T04:55:03Z",
+ "map": "AS-Convoy-2021",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "fc475592cbd8934b81ca44e7e8d7632d",
+  "name": "AS-Convoy-2021-WindowsNoEditor.pak",
+  "sha256": "192f191ce5a332b1ed8923a9aa682e15ed03026f10f8fc36df94030fe9d839a7"
+ },
+ "source_url": "https://utcustomcontent.com/version/5573/file",
+ "title": "Convoy",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

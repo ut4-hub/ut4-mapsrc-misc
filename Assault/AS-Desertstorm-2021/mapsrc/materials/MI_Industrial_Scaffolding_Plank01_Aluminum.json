@@ -1,0 +1,358 @@
+{
+  "name": "MI_Industrial_Scaffolding_Plank01_Aluminum",
+  "target": "/Game/RestrictedAssets/Environments/Industrial/Scaffolding/MI_Industrial_Scaffolding_Plank01_Aluminum",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Characters/Heroes/Hammer/Textures/T_UnpleasentGrime_D.T_UnpleasentGrime_D",
+    "/Game/RestrictedAssets/Environments/Industrial/Scaffolding/T_Scaffolding_Plank01_ao.T_Scaffolding_Plank01_ao",
+    "/Game/RestrictedAssets/Environments/Industrial/Scaffolding/T_Scaffolding_Plank01_M.T_Scaffolding_Plank01_M",
+    "/Game/RestrictedAssets/Environments/Industrial/Scaffolding/T_Scaffolding_Plank01_N.T_Scaffolding_Plank01_N",
+    "/Game/RestrictedAssets/Environments/Textures/Ground/Dirt/T_Base_Dirt_N.T_Base_Dirt_N",
+    "/Game/RestrictedAssets/Environments/Textures/Metal/T_AluminumFoil_R.T_AluminumFoil_R",
+    "/Game/RestrictedAssets/Environments/Textures/Metal/T_Infil1_ArmorMetal01_N.T_Infil1_ArmorMetal01_N",
+    "/Game/RestrictedAssets/Environments/Textures/Metal/T_Infil1_Metal_Scratches_02_D.T_Infil1_Metal_Scratches_02_D",
+    "/Game/RestrictedAssets/Environments/Textures/Metal/T_Infil1_Metal_Scratches_02_N.T_Infil1_Metal_Scratches_02_N",
+    "/Game/RestrictedAssets/Environments/Textures/Metal/T_Infil1_Metal_Scratches_03_D.T_Infil1_Metal_Scratches_03_D",
+    "/Game/RestrictedAssets/Environments/Textures/Metal/T_Steel_Braided_R.T_Steel_Braided_R",
+    "/Game/RestrictedAssets/Environments/Textures/Metal/T_Steel_Dirty_R.T_Steel_Dirty_R",
+    "/Game/RestrictedAssets/Environments/Textures/Paint/T_Paint_Thick_N.T_Paint_Thick_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Industrial_Scaffolding_Plank01_Aluminum",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Industrial_Scaffolding_MASTER'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Scaffolding/M_Industrial_Scaffolding_MASTER"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "AODirtScaleUV",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "AE0E0C20-41E34492-571B6CBC-BEB0B11D"
+        },
+        {
+          "ParameterName": "DirtPower",
+          "ParameterValue": 1.17654,
+          "ExpressionGUID": "AB5C1F99-4BDFECBE-BDD6AB8B-C2FBB7FB"
+        },
+        {
+          "ParameterName": "DirtValue",
+          "ParameterValue": 1.73619,
+          "ExpressionGUID": "FD5CF94E-45EDCC85-6BC71385-490A5726"
+        },
+        {
+          "ParameterName": "TexMaskValue",
+          "ParameterValue": 1.56623,
+          "ExpressionGUID": "372074BD-4C638FFC-B95648B4-4C077F73"
+        },
+        {
+          "ParameterName": "mat1_metallic",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "5CD15BD4-4A844C3A-22A769B5-30E2D194"
+        },
+        {
+          "ParameterName": "mat1_R_Low",
+          "ParameterValue": 0.478899,
+          "ExpressionGUID": "94BFF5F1-42D04134-142DB981-57B22256"
+        },
+        {
+          "ParameterName": "mat1_tilling",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "39384FD4-47D7710F-A83F12AB-B641E144"
+        },
+        {
+          "ParameterName": "mat2_metallic",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "8786F091-4363B1AC-28F18BA0-E82BB2D9"
+        },
+        {
+          "ParameterName": "mat2_normal_intensity",
+          "ParameterValue": 0.25,
+          "ExpressionGUID": "A50BB837-4E7575EE-8C3A93AE-6D5632FD"
+        },
+        {
+          "ParameterName": "mat2_R_Hi",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "CAED1C38-4DEC3523-47444682-3BFD4AC2"
+        },
+        {
+          "ParameterName": "mat2_R_Low",
+          "ParameterValue": 0.45,
+          "ExpressionGUID": "D05FAC2D-4E3BEA05-720D4EA7-FB41A066"
+        },
+        {
+          "ParameterName": "mat2_tilling",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "BBA7F0F6-4498A1D2-80119AB6-E798C1A6"
+        },
+        {
+          "ParameterName": "mat3_R_Hi",
+          "ParameterValue": 0.9,
+          "ExpressionGUID": "31EB47F8-40F30B15-6A3A2188-63620D11"
+        },
+        {
+          "ParameterName": "mat3_R_Low",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "29A7425F-49F21321-855EF690-88C01FC5"
+        },
+        {
+          "ParameterName": "mat3_tilling",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "CCCEBE0C-4444A9B0-DACBF381-399A0D5F"
+        },
+        {
+          "ParameterName": "mat4_metallic",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "D4F701C0-4911AF14-DF8F7880-6F39F9D9"
+        },
+        {
+          "ParameterName": "mat4_R_Hi",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "91C9539A-454A2FBD-1D0CA38A-BC36A2E4"
+        },
+        {
+          "ParameterName": "mat4_R_Low",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "02CB84EF-4F328505-0453FBBD-EEE82874"
+        },
+        {
+          "ParameterName": "mat4_tilling",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "E4679C81-4B5E4DD4-2A50DDAC-81EF67B4"
+        },
+        {
+          "ParameterName": "Dust RMax",
+          "ParameterValue": 0.9,
+          "ExpressionGUID": "D6B3793E-443A67A1-4395F794-4794D76D"
+        },
+        {
+          "ParameterName": "Dust RMin",
+          "ParameterValue": 0.7,
+          "ExpressionGUID": "FF333636-489A03EA-B9601FAD-F0892FB0"
+        },
+        {
+          "ParameterName": "DustTile",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "809E893D-4F296DC2-E88A4DA2-097E6E0C"
+        },
+        {
+          "ParameterName": "UpVector Blend Bias",
+          "ParameterValue": 0.201835,
+          "ExpressionGUID": "00FE9719-44553F88-01B7B5BB-F28AFAF3"
+        },
+        {
+          "ParameterName": "UpVector Blend Sharpness",
+          "ParameterValue": 0.448807,
+          "ExpressionGUID": "A258DE69-4BA64722-1449C8BB-0AC3836D"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "txt_mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Scaffolding_Plank01_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Scaffolding/T_Scaffolding_Plank01_M"
+          },
+          "ExpressionGUID": "4CB21647-4C4C6BAF-C6F78AB9-C8CDCBB7"
+        },
+        {
+          "ParameterName": "txt_mesh_ao",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Scaffolding_Plank01_ao'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Scaffolding/T_Scaffolding_Plank01_ao"
+          },
+          "ExpressionGUID": "25FCCC76-4D285097-1449588C-6AECE439"
+        },
+        {
+          "ParameterName": "txt_mesh_normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Scaffolding_Plank01_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Scaffolding/T_Scaffolding_Plank01_N"
+          },
+          "ExpressionGUID": "0BD53C03-4CEF9618-9BF735BD-CF76CF56"
+        },
+        {
+          "ParameterName": "txt_mat1_normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Paint_Thick_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Textures/Paint/T_Paint_Thick_N"
+          },
+          "ExpressionGUID": "A31FF8AF-4FDD4DFB-B763D5A3-DCF5A799"
+        },
+        {
+          "ParameterName": "txt_mat1_roughness",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Steel_Dirty_R'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Textures/Metal/T_Steel_Dirty_R"
+          },
+          "ExpressionGUID": "BCB53D02-424EA95E-9D7333AF-CB32D2E1"
+        },
+        {
+          "ParameterName": "txt_mat2_basecolor",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Infil1_Metal_Scratches_03_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Metal/T_Infil1_Metal_Scratches_03_D.0"
+          },
+          "ExpressionGUID": "3AB11271-473C3050-C92C9DB1-971BD465"
+        },
+        {
+          "ParameterName": "txt_mat2_normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Infil1_ArmorMetal01_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Metal/T_Infil1_ArmorMetal01_N.0"
+          },
+          "ExpressionGUID": "3793F712-4F10E7D6-772A34AE-B71BA08E"
+        },
+        {
+          "ParameterName": "txt_mat2_roughness",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Steel_Braided_R'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Textures/Metal/T_Steel_Braided_R"
+          },
+          "ExpressionGUID": "3262E5C9-4510A047-0B3A0E88-0EF15BE8"
+        },
+        {
+          "ParameterName": "txt_mat3_basecolor",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_UnpleasentGrime_D'",
+            "ObjectPath": "/Game/Characters/Heroes/Hammer/Textures/T_UnpleasentGrime_D"
+          },
+          "ExpressionGUID": "3A7E9CC7-44DD42BC-6AC7A282-3A808C9F"
+        },
+        {
+          "ParameterName": "txt_mat3_normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Base_Dirt_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Textures/Ground/Dirt/T_Base_Dirt_N"
+          },
+          "ExpressionGUID": "110AC5C8-4D017660-A0B0B5B1-5AEEAF65"
+        },
+        {
+          "ParameterName": "txt_mat3_roughness",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_AluminumFoil_R'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Textures/Metal/T_AluminumFoil_R"
+          },
+          "ExpressionGUID": "038075BE-445991D1-D7A0E5A5-ED68BC89"
+        },
+        {
+          "ParameterName": "txt_mat4_basecolor",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Infil1_Metal_Scratches_02_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Textures/Metal/T_Infil1_Metal_Scratches_02_D"
+          },
+          "ExpressionGUID": "F8548641-43FE5351-F6E26182-381F3F94"
+        },
+        {
+          "ParameterName": "txt_mat4_normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Infil1_Metal_Scratches_02_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Textures/Metal/T_Infil1_Metal_Scratches_02_N"
+          },
+          "ExpressionGUID": "B62C27C6-47B5D734-179CA09E-E86F0339"
+        },
+        {
+          "ParameterName": "txt_mat4_roughness",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Steel_Braided_R'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Textures/Metal/T_Steel_Braided_R"
+          },
+          "ExpressionGUID": "ECDFEB3B-495E4DCD-AF608AAD-5F45D817"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "DirtOverlay",
+          "ParameterValue": {
+            "R": 0.63,
+            "G": 0.63,
+            "B": 0.63,
+            "A": 0.0,
+            "Hex": "D0D0D0"
+          },
+          "ExpressionGUID": "B7A3D3E7-4DBAF8AF-E5365C88-02B3B6E8"
+        },
+        {
+          "ParameterName": "mat1_color",
+          "ParameterValue": {
+            "R": 0.645,
+            "G": 0.645,
+            "B": 0.645,
+            "A": 1.0,
+            "Hex": "D2D2D2"
+          },
+          "ExpressionGUID": "47F0A283-42D2CEF0-0A1E16AF-E10EA65B"
+        },
+        {
+          "ParameterName": "mat2_color",
+          "ParameterValue": {
+            "R": 1.5,
+            "G": 1.5,
+            "B": 1.5,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "A221F30C-4B406EC2-4D7A36AC-0240D081"
+        },
+        {
+          "ParameterName": "mat3_color",
+          "ParameterValue": {
+            "R": 0.61,
+            "G": 0.607214,
+            "B": 0.57035,
+            "A": 1.0,
+            "Hex": "CDCDC7"
+          },
+          "ExpressionGUID": "CA25A668-4BD2A126-FDCBDB80-068DEE54"
+        },
+        {
+          "ParameterName": "mat4_color",
+          "ParameterValue": {
+            "R": 0.46,
+            "G": 0.46,
+            "B": 0.46,
+            "A": 1.0,
+            "Hex": "B5B5B5"
+          },
+          "ExpressionGUID": "BE514DA8-4411AE52-426452A6-045028A9"
+        },
+        {
+          "ParameterName": "Dust Tint",
+          "ParameterValue": {
+            "R": 0.165,
+            "G": 0.122716,
+            "B": 0.090437,
+            "A": 1.0,
+            "Hex": "716255"
+          },
+          "ExpressionGUID": "D8E6BEAA-490C93A0-2A117BB9-2C8DB598"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "HasAO",
+        "value": false,
+        "overridden": true,
+        "guid": "1739E9DD43AA417FE6A279ABCF20B9E4"
+      },
+      {
+        "name": "Use Up Vector",
+        "value": false,
+        "overridden": true,
+        "guid": "0AC508BE45F55A12D38FBB8246930CAF"
+      }
+    ],
+    "componentMasks": []
+  }
+}

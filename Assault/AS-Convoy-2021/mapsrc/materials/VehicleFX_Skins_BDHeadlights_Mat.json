@@ -1,0 +1,43 @@
+{
+  "name": "VehicleFX_Skins_BDHeadlights_Mat",
+  "target": "/Game/Assault/Assets/AS-Convoy/Materials/VehicleFX_Skins_BDHeadlights_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assault/Assets/AS-Convoy/Textures/VehicleFX_Skins_BDHeadlights.VehicleFX_Skins_BDHeadlights"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "VehicleFX_Skins_BDHeadlights_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'VehicleFX_Skins_BDHeadlights_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Convoy/Materials/VehicleFX_Skins_BDHeadlights_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "684B801F-4A271FCC-64C4D1BB-C5C143B7"
+    }
+  }
+}

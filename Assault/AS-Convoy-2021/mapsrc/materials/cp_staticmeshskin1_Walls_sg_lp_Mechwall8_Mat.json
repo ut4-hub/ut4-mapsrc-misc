@@ -1,0 +1,56 @@
+{
+  "name": "cp_staticmeshskin1_Walls_sg_lp_Mechwall8_Mat",
+  "target": "/Game/Assault/Assets/AS-Convoy/Materials/cp_staticmeshskin1_Walls_sg_lp_Mechwall8_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assault/Assets/AS-Convoy/Textures/cp_staticmeshskin1_Walls_sg_lp_Mechwall8.cp_staticmeshskin1_Walls_sg_lp_Mechwall8"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "cp_staticmeshskin1_Walls_sg_lp_Mechwall8_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'cp_staticmeshskin1_Walls_sg_lp_Mechwall8_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Convoy/Materials/cp_staticmeshskin1_Walls_sg_lp_Mechwall8_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'cp_staticmeshskin1_Walls_sg_lp_Mechwall8_Mat:MaterialExpressionMaterialFunctionCall_50'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Convoy/Materials/cp_staticmeshskin1_Walls_sg_lp_Mechwall8_Mat.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "800F5B79-41851500-8012F295-9EEE6F40",
+          "Function": {
+            "ObjectName": "MaterialFunction'3DSandMayaUVCoordinates'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Texturing/3DSandMayaUVCoordinates.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "E8F56935-4EC1D799-57ACC78F-51D62799"
+    }
+  }
+}

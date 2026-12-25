@@ -1,0 +1,37 @@
+{
+  "name": "br-green-M_Pulse_Emissive_Red_Markings_Arrow_Inst",
+  "target": "/Game/Assault/Assets/AS-Xmas/br-green-M_Pulse_Emissive_Red_Markings_Arrow_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "br-green-M_Pulse_Emissive_Red_Markings_Arrow_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_Pulse_Emissive_Red_Markings_Arrow'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Decals/M_Pulse_Emissive_Red_Markings_Arrow.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.011575,
+            "G": 0.04,
+            "B": 0.015976,
+            "A": 1.0,
+            "Hex": "1C3822"
+          },
+          "ExpressionGUID": "91A373CB-4E96885B-6F85F3AC-E61638FC"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+ "file": "BR-SpaceLego-beta6.mapsrc-bundle.tar.gz",
+ "files": 103,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:2e65dd4475acf8849f45b82d20fa42bf49d04421173e29bdeeb64bb934d2b9f0",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:br-spacelego-beta6-v1"
+ },
+ "sha256": "2cf0a9b714cea1e50c611074edfa89a898ad53de03c8f81f88009fc13ac777cf",
+ "size": 75159585
+}

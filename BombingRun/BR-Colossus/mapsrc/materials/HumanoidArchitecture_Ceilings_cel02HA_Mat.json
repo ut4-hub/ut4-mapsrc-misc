@@ -1,0 +1,67 @@
+{
+  "name": "HumanoidArchitecture_Ceilings_cel02HA_Mat",
+  "target": "/Game/ColossusAssets/Materials/HumanoidArchitecture_Ceilings_cel02HA_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ColossusAssets/Textures/HumanoidArchitecture_Ceilings_cel02HA.HumanoidArchitecture_Ceilings_cel02HA",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-FestiveWorlds-UT2004/UCGeneric_DetailTextures_detail68.UCGeneric_DetailTextures_detail68"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "HumanoidArchitecture_Ceilings_cel02HA_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_45",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_127",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HumanoidArchitecture_Ceilings_cel02HA_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/HumanoidArchitecture_Ceilings_cel02HA_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HumanoidArchitecture_Ceilings_cel02HA_Mat:MaterialExpressionTextureSample_67'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/HumanoidArchitecture_Ceilings_cel02HA_Mat.2"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "80709743-43DD0FED-23D976B4-B16C4C5C"
+    }
+  }
+}

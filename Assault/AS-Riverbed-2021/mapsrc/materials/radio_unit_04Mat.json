@@ -1,0 +1,66 @@
+{
+  "name": "radio_unit_04Mat",
+  "target": "/Game/Assault/Assets/AS-Riverbed/Meshes/radio_unit_04Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assault/Assets/AS-Riverbed/Meshes/429_radio_unit_04_D.429_radio_unit_04_D",
+    "/Game/Assault/Assets/AS-Riverbed/Meshes/429_radio_unit_04_N.429_radio_unit_04_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "radio_unit_04Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_25",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_24",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 80,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'radio_unit_04Mat:MaterialExpressionTextureSample_24'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Riverbed/Meshes/radio_unit_04Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'radio_unit_04Mat:MaterialExpressionTextureSample_25'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Riverbed/Meshes/radio_unit_04Mat.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "DDC7184E-4E972BB1-835EA9A6-88D5051E"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "name": "PC_TrailerWheelRot",
+  "target": "/Game/Assault/Assets/AS-Convoy/Materials/PC_TrailerWheelRot",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assault/Assets/AS-Convoy/Textures/PC_TrailerWheelSideBlur.PC_TrailerWheelSideBlur"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "PC_TrailerWheelRot",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_9",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 256,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'PC_TrailerWheelRot:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Convoy/Materials/PC_TrailerWheelRot.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'PC_TrailerWheelRot:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Convoy/Materials/PC_TrailerWheelRot.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "800F5B79-41851500-8012F295-9EEE6F40",
+          "Function": {
+            "ObjectName": "MaterialFunction'3DSandMayaUVCoordinates'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Texturing/3DSandMayaUVCoordinates.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "2AA2FF0B-4A94214D-8A2A10B4-E8CDDDA4"
+    }
+  }
+}

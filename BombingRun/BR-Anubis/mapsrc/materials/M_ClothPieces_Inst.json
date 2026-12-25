@@ -1,0 +1,144 @@
+{
+  "name": "M_ClothPieces_Inst",
+  "target": "/Game/Assets/Materials/M_ClothPieces_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_ClothPieces_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_ClothPieces'",
+        "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_ClothPieces.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "FallOffVetexMask",
+          "ParameterValue": 1.790939,
+          "ExpressionGUID": "343D98A3-4A43F534-8B0E9898-5E67BCA9"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.776683,
+          "ExpressionGUID": "D6D5A51D-466CB5A5-6B2F5798-3F55CB1D"
+        },
+        {
+          "ParameterName": "Specular",
+          "ParameterValue": 0.18584,
+          "ExpressionGUID": "3BEF9E5C-459C791D-F227B5B3-E6D73FF3"
+        },
+        {
+          "ParameterName": "SSSBrightness",
+          "ParameterValue": 0.026549,
+          "ExpressionGUID": "DB2C2566-4DFE326D-9D53E190-8B4E6157"
+        },
+        {
+          "ParameterName": "SSSDistance",
+          "ParameterValue": 0.304034,
+          "ExpressionGUID": "41993356-4EB3D908-D59BA3A1-041C4693"
+        },
+        {
+          "ParameterName": "DirectionJiggleWave",
+          "ParameterValue": 0.080796,
+          "ExpressionGUID": "606C827E-4BCBFDE9-0FE5C99F-43E678A0"
+        },
+        {
+          "ParameterName": "DirectionWave",
+          "ParameterValue": 14.267027,
+          "ExpressionGUID": "FDF0D195-45B748F7-6BB2C289-A095BA4B"
+        },
+        {
+          "ParameterName": "HeightWave1",
+          "ParameterValue": 11.865972,
+          "ExpressionGUID": "97529DC8-42881F66-508ECE97-745584F0"
+        },
+        {
+          "ParameterName": "NormalIntesityWave1",
+          "ParameterValue": 0.18347,
+          "ExpressionGUID": "AC808669-44D58799-5937328E-7EECEFF4"
+        },
+        {
+          "ParameterName": "ScaleWave",
+          "ParameterValue": 1.024051,
+          "ExpressionGUID": "0EB1937D-44EB69C8-113760B5-A83CBED0"
+        },
+        {
+          "ParameterName": "SpeedWave",
+          "ParameterValue": 0.176991,
+          "ExpressionGUID": "4B479E33-46493D71-CDA14098-EA6E676A"
+        },
+        {
+          "ParameterName": "DirectionJiggleSpeedWave2",
+          "ParameterValue": 0.116194,
+          "ExpressionGUID": "7FA2CC72-4F27FE24-C5D3A0AB-CF8567D0"
+        },
+        {
+          "ParameterName": "DirectionJiggleWave2",
+          "ParameterValue": 0.063097,
+          "ExpressionGUID": "D8659D0C-4AE00C98-5CA96483-6BE43DED"
+        },
+        {
+          "ParameterName": "DirectionWave2",
+          "ParameterValue": 9.836146,
+          "ExpressionGUID": "1A59976D-40BF4D1A-0079E2B6-3726A684"
+        },
+        {
+          "ParameterName": "HeightWave2",
+          "ParameterValue": 4.251016,
+          "ExpressionGUID": "45A8B6BE-4FB3CE3E-515B60AE-B5AB0517"
+        },
+        {
+          "ParameterName": "NormalIntesityWave2",
+          "ParameterValue": 0.232592,
+          "ExpressionGUID": "FFE74B68-46000ECD-19414DB6-F6CBCE9B"
+        },
+        {
+          "ParameterName": "ScaleWave2",
+          "ParameterValue": 4.381902,
+          "ExpressionGUID": "12B643FD-4E741CD5-632A0FA8-9C2A0B3B"
+        },
+        {
+          "ParameterName": "SpeedWave2",
+          "ParameterValue": 0.610619,
+          "ExpressionGUID": "6AC1159F-44A1385B-9B78E286-1DC7C0DD"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "000000"
+          },
+          "ExpressionGUID": "C854C39E-471366B7-05004FA2-B680CFD7"
+        },
+        {
+          "ParameterName": "Color2",
+          "ParameterValue": {
+            "R": 0.139311,
+            "G": 0.035708,
+            "B": 0.006176,
+            "A": 1.0,
+            "Hex": "683512"
+          },
+          "ExpressionGUID": "C346A9BA-4F063DF4-A5CD6294-086C14B8"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.8,
+        "BlendMode": "BLEND_Masked",
+        "ShadingModel": "MSM_Subsurface",
+        "TwoSided": true
+      }
+    }
+  }
+}

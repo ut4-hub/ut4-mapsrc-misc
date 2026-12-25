@@ -1,0 +1,13 @@
+{
+ "file": "BR-UnrealAges-beta45.mapsrc-bundle.tar.gz",
+ "files": 393,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:78962da8724040ccd7816895a6ca4e5ab3559f153ec08fbb6795bab50a0d4ffa",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:br-unrealages-beta45-v1"
+ },
+ "sha256": "c97b10cf311e29a2d0d41cb661d0151bfd8fa6b50db76f15976efd32c97e149e",
+ "size": 499066422
+}

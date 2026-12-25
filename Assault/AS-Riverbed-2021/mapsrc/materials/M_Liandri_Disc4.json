@@ -1,0 +1,112 @@
+{
+  "name": "M_Liandri_Disc4",
+  "target": "/Game/Assault/Assets/AS-Riverbed/Materials/M_Liandri_Disc4",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/T_DirtLeakAO_M.T_DirtLeakAO_M",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Liandri_Disc_M.T_Liandri_Disc_M",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/T_Liandri_Disc_N.T_Liandri_Disc_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Liandri_Disc4",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Liandri_MASTER_MATERIAL'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_Liandri_MASTER_MATERIAL"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "LeakValue",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "9D2202C4-4EB717B8-848B36AC-0F5378CF"
+        },
+        {
+          "ParameterName": "Metal01 Diffuse Brightness",
+          "ParameterValue": 4.179266,
+          "ExpressionGUID": "4DDB3420-42754F37-A9CB08AC-391F3130"
+        },
+        {
+          "ParameterName": "Metal01 Diffuse Strength",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "F735F44C-4FCA864D-3C6D5584-9A1D0811"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Dirt_D",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_DirtLeakAO_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/T_DirtLeakAO_M"
+          },
+          "ExpressionGUID": "35D65A2B-48154040-09349AB8-01562BCA"
+        },
+        {
+          "ParameterName": "DirtLeak",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_DirtLeakAO_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/T_DirtLeakAO_M"
+          },
+          "ExpressionGUID": "F10E3109-452F8622-EEADDA9C-61D98B99"
+        },
+        {
+          "ParameterName": "Main Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_Disc_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/T_Liandri_Disc_N"
+          },
+          "ExpressionGUID": "ECC481DA-49DF0D61-05BA3D85-E289E893"
+        },
+        {
+          "ParameterName": "Paint/Metal Edge Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_Disc_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Liandri_Disc_M"
+          },
+          "ExpressionGUID": "F221E29D-4D500853-6F9805B8-FF0F5AF8"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.06,
+            "G": 0.06,
+            "B": 0.06,
+            "A": 1.0,
+            "Hex": "454545"
+          },
+          "ExpressionGUID": "B5154A5D-47A11888-BC279893-AB922ADE"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Dirt",
+        "value": true,
+        "overridden": true,
+        "guid": "F4D262044ACDBD80FC1686A9618F899D"
+      },
+      {
+        "name": "Use Metal/Paint/Grime02",
+        "value": false,
+        "overridden": true,
+        "guid": "BF24B8ED440106F058FA64B1347922C0"
+      }
+    ],
+    "componentMasks": []
+  }
+}

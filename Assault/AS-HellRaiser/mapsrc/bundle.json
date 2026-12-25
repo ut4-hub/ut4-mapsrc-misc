@@ -1,0 +1,13 @@
+{
+ "file": "AS-HellRaiser.mapsrc-bundle.tar.gz",
+ "files": 865,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:3088c2b45f84455746d726576d85ff1fd0914adf130f5d8d08b33b2d9158b490",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:as-hellraiser-v1"
+ },
+ "sha256": "7163b7fbf80b3f57cf282ebc6e3538f10494b259f1fb51a502c9324531e6d211",
+ "size": 111166192
+}

@@ -1,0 +1,13 @@
+{
+ "file": "AS-Overgrown-2021.mapsrc-bundle.tar.gz",
+ "files": 502,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:3cf54fe67ba0ea4135aea6ba5f2a3e6b22e41cf8cc2e83343431bfad5986ec1d",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:as-overgrown-2021-v1"
+ },
+ "sha256": "4ead7f352a5428206f3a17bed2de2e42b5b1bc5ff1c049a3687544d6e6ed5fc8",
+ "size": 101733322
+}

@@ -1,0 +1,48 @@
+{
+  "name": "M_InverseRing_01_Inst2",
+  "target": "/Game/RestrictedAssets/Weapons/Weapon_Effects/Materials/Redeemer/M_InverseRing_01_Inst2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_InverseRing_01_Inst2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_InverseRing_01_Inst'",
+        "ObjectPath": "/Game/RestrictedAssets/Weapons/Weapon_Effects/Materials/Redeemer/M_InverseRing_01_Inst"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Blend Power",
+          "ParameterValue": 72.89752,
+          "ExpressionGUID": "4208437A-4AC803BB-8F6489A5-0123F5C8"
+        },
+        {
+          "ParameterName": "Distortion Man",
+          "ParameterValue": 0.238079,
+          "ExpressionGUID": "C0C6AAD1-4D9509DF-F0AFC886-25830C98"
+        },
+        {
+          "ParameterName": "Distortion Min",
+          "ParameterValue": 0.193394,
+          "ExpressionGUID": "4BAC5E19-469C24ED-F2AD20BF-EDFAAC1D"
+        },
+        {
+          "ParameterName": "RingSize",
+          "ParameterValue": 0.482569,
+          "ExpressionGUID": "832605FA-49791519-97DA4E8F-64F729E1"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_BlendMode": true,
+        "BlendMode": "BLEND_Translucent"
+      }
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Decal_Deco_Master_Inst",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/Decals/Decal_Deco_Master_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Decal_Triangle.T_Decal_Triangle"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Decal_Deco_Master_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Decal_Deco_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/Decals/Decal_Deco_Master"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Decal_Triangle'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Decal_Triangle.0"
+          },
+          "ExpressionGUID": "DB5AC695-4B519061-15074CA0-1B2ADBF8"
+        },
+        {
+          "ParameterName": "Texture2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Decal_Triangle'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Decal_Triangle.0"
+          },
+          "ExpressionGUID": "0A2F092B-46359111-468073A7-DE69245E"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [],
+    "componentMasks": [
+      {
+        "name": "Mask",
+        "r": true,
+        "g": false,
+        "b": false,
+        "a": false,
+        "overridden": true,
+        "guid": "8653BC2A483EA97D29154885D1164947"
+      }
+    ]
+  }
+}

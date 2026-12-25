@@ -1,0 +1,96 @@
+{
+  "name": "Ceilingwalk",
+  "target": "/Game/BRMap/Disclosure/Materials/Ceilingwalk",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BRMap/Disclosure/Texture/Chrome_cp_Walls_cp_chrometechwall2.Chrome_cp_Walls_cp_chrometechwall2",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/T_LI_TechPanel_N.T_LI_TechPanel_N",
+    "/Game/RestrictedAssets/Environments/Textures/Metal/T_Infil1_Metal_Rusty_Pipe_D.T_Infil1_Metal_Rusty_Pipe_D",
+    "/Game/RestrictedAssets/Environments/Textures/Metal/T_Infil1_Metal_Rusty_Pipe_N.T_Infil1_Metal_Rusty_Pipe_N",
+    "/Game/RestrictedAssets/Environments/Textures/Metal/T_Steel_Dirty_R.T_Steel_Dirty_R"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Ceilingwalk",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_11",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_13",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_18",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Ceilingwalk:MaterialExpressionTextureSample_22'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Ceilingwalk.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Ceilingwalk:MaterialExpressionTextureSample_27'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Ceilingwalk.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Ceilingwalk:MaterialExpressionTextureSample_18'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Ceilingwalk.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Ceilingwalk:MaterialExpressionTextureSample_19'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Ceilingwalk.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Ceilingwalk:MaterialExpressionTextureSample_23'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Ceilingwalk.4"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "64986F61-4E3BDF3B-57D76F9C-4DB22A05"
+    }
+  }
+}

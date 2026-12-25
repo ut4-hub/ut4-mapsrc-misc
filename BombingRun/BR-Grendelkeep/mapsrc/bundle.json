@@ -1,0 +1,13 @@
+{
+ "file": "BR-Grendelkeep.mapsrc-bundle.tar.gz",
+ "files": 865,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:47c3639c5cd0e5427a9375860a766ffce229ae4b08cfc500999ecbcc4f8502d0",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:br-grendelkeep-v1"
+ },
+ "sha256": "47af108e905f5f2cebd450dae47535d10c8b7d842a79eb215275011d54124da8",
+ "size": 167788847
+}

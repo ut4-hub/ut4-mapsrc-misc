@@ -1,0 +1,65 @@
+{
+  "name": "cf001_diffuse_Mat",
+  "target": "/Game/Assault/Assets/AS-Hellraiser/Meshes/cf001_diffuse_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assault/Assets/AS-Hellraiser/Meshes/cf001-01_normal.cf001-01_normal",
+    "/Game/Assault/Assets/AS-Hellraiser/Meshes/cf001_diffuse.cf001_diffuse"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "cf001_diffuse_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'cf001_diffuse_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Hellraiser/Meshes/cf001_diffuse_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'cf001_diffuse_Mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Hellraiser/Meshes/cf001_diffuse_Mat.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "0E66AFB8-4B0FACD7-3067C891-F8DB3876"
+    }
+  }
+}

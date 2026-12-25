@@ -1,0 +1,101 @@
+{
+  "name": "M_Blood_Splat2",
+  "target": "/Game/Assault/Assets/AS-Hellraiser/Materials/M_Blood_Splat2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_BioRifle/Textures/T_EFX_Energy_Tile_01.T_EFX_Energy_Tile_01",
+    "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_BioRifle/Textures/T_FX_VehicleSpawnDist.T_FX_VehicleSpawnDist"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Blood_Splat2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_17",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionParticleColor_5",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "TwoSided": true,
+      "bUsedWithParticleSprites": true,
+      "bUsedWithBeamTrails": true,
+      "bUsedWithMeshParticles": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Blood_Splat2:MaterialExpressionTextureSample_19'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Hellraiser/Materials/M_Blood_Splat2.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Blood_Splat2:MaterialExpressionTextureSample_15'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Hellraiser/Materials/M_Blood_Splat2.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Blood_Splat2:MaterialExpressionTextureSample_17'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Hellraiser/Materials/M_Blood_Splat2.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Blood_Splat2:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Hellraiser/Materials/M_Blood_Splat2.1"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "4F4FA185-41618D36-2229F4BF-81D76FE8"
+    }
+  }
+}

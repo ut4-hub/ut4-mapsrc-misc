@@ -1,0 +1,47 @@
+{
+  "name": "M_Ruins_Inside_Inst",
+  "target": "/Game/BRMap/Anubis/Materials/M_Ruins_Inside_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Ruins_Inside_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_Ruins_Inside'",
+        "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/M_Ruins_Inside.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Paint mod max",
+          "ParameterValue": 100.0,
+          "ExpressionGUID": "668E1E85-4BD67CFD-395DAD96-B0C1C835"
+        },
+        {
+          "ParameterName": "Paint mod min",
+          "ParameterValue": -10.0,
+          "ExpressionGUID": "3247B8DE-43AD4EC5-F0663EAD-F0314429"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Stone color dark",
+          "ParameterValue": {
+            "R": 0.815,
+            "G": 0.667967,
+            "B": 0.5216,
+            "A": 0.0,
+            "Hex": "E9D6BF"
+          },
+          "ExpressionGUID": "9A941817-41F1F428-EFB29CA6-BFB444DB"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "name": "bk-riverbed-land",
+  "target": "/Game/Assault/Assets/AS-Riverbed/Landscape/bk-riverbed-land",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/StarterContent/Textures/T_Ground_Gravel_D.T_Ground_Gravel_D",
+    "/Game/StarterContent/Textures/T_Ground_Gravel_N.T_Ground_Gravel_N",
+    "/Game/StarterContent/Textures/T_MacroVariation.T_MacroVariation",
+    "/Game/StarterContent/Textures/T_Perlin_Noise_M.T_Perlin_Noise_M"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "bk-riverbed-land",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bk-riverbed-land:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Riverbed/Landscape/bk-riverbed-land.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bk-riverbed-land:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Riverbed/Landscape/bk-riverbed-land.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bk-riverbed-land:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Riverbed/Landscape/bk-riverbed-land.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bk-riverbed-land:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Riverbed/Landscape/bk-riverbed-land.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bk-riverbed-land:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Riverbed/Landscape/bk-riverbed-land.5"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bk-riverbed-land:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Riverbed/Landscape/bk-riverbed-land.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "E4846350-4A58A23A-FD0714A7-37238EBB"
+    }
+  }
+}

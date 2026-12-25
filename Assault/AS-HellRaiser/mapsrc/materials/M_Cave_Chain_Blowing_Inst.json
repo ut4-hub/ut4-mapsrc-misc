@@ -1,0 +1,49 @@
+{
+  "name": "M_Cave_Chain_Blowing_Inst",
+  "target": "/Game/EffectsDemo/Environment/Materials/Misc/M_Cave_Chain_Blowing_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Cave_Chain_Blowing_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Cave_Chain_'",
+        "ObjectPath": "UnrealTournament/Content/EffectsDemo/Environment/Materials/Misc/M_Cave_Chain_.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "LargeWaveScaleX",
+          "ParameterValue": 2048.0,
+          "ExpressionGUID": "6013B85D-4F02FF7F-D7BE4C94-02DE9EFA"
+        },
+        {
+          "ParameterName": "LargeWaveScaleY",
+          "ParameterValue": 1024.0,
+          "ExpressionGUID": "7F5B24B9-47E07F5A-79B2B083-83FD23D1"
+        },
+        {
+          "ParameterName": "SpeedX",
+          "ParameterValue": 0.37898,
+          "ExpressionGUID": "34DBF24A-4DBDC2C3-E23A0580-5F35A23B"
+        },
+        {
+          "ParameterName": "SpeedY",
+          "ParameterValue": 0.33825,
+          "ExpressionGUID": "A292EC9F-4B4726CD-3AA1D283-5A2438F7"
+        },
+        {
+          "ParameterName": "WaveAmplitudeX",
+          "ParameterValue": 25.0,
+          "ExpressionGUID": "DF9A41DA-4D079BB0-AAF6A1A8-966F1847"
+        },
+        {
+          "ParameterName": "WaveAmplitudeY",
+          "ParameterValue": 12.0,
+          "ExpressionGUID": "541275F2-4B7D8A76-550BC2B0-33195D71"
+        }
+      ]
+    }
+  }
+}

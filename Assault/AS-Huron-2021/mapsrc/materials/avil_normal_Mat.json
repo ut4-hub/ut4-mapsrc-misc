@@ -1,0 +1,99 @@
+{
+  "name": "avil_normal_Mat",
+  "target": "/Game/Assault/Assets/AS-Huron/Meshes/avil_normal_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assault/Assets/AS-Huron/Meshes/avil_normal.avil_normal",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_Gray_D.T_Metal_Gray_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "avil_normal_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_10",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_32",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_33",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'avil_normal_Mat:MaterialExpressionScalarParameter_32'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Huron/Meshes/avil_normal_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'avil_normal_Mat:MaterialExpressionScalarParameter_33'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Huron/Meshes/avil_normal_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'avil_normal_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Huron/Meshes/avil_normal_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'avil_normal_Mat:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Huron/Meshes/avil_normal_Mat.4"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "67915568-49219395-496CACBB-D33907F8"
+    }
+  }
+}

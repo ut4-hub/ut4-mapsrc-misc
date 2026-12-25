@@ -1,0 +1,106 @@
+{
+  "name": "M_Gold_Armor233",
+  "target": "/Game/Assault/Assets/AS-Bakara/M_Gold_Armor233",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Textures/Metal/T_Infil1_Metal_Painted_05_D.T_Infil1_Metal_Painted_05_D",
+    "/Game/RestrictedAssets/MaterialLayers/Painted/T_Cream_Painted_Metal_N.T_Cream_Painted_Metal_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Gold_Armor233",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Gold_Armor233:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Bakara/M_Gold_Armor233.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Gold_Armor233:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Bakara/M_Gold_Armor233.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Gold_Armor233:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Bakara/M_Gold_Armor233.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Gold_Armor233:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Bakara/M_Gold_Armor233.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Gold_Armor233:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Bakara/M_Gold_Armor233.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "211BE2E8-44190710-30841394-A64862C3"
+    }
+  }
+}

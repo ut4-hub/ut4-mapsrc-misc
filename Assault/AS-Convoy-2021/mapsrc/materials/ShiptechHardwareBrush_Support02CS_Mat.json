@@ -1,0 +1,56 @@
+{
+  "name": "ShiptechHardwareBrush_Support02CS_Mat",
+  "target": "/Game/Assault/Assets/AS-Convoy/Materials/ShiptechHardwareBrush_Support02CS_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assault/Assets/AS-Convoy/Textures/ShiptechHardwareBrush_Support02CS.ShiptechHardwareBrush_Support02CS"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "ShiptechHardwareBrush_Support02CS_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ShiptechHardwareBrush_Support02CS_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Convoy/Materials/ShiptechHardwareBrush_Support02CS_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'ShiptechHardwareBrush_Support02CS_Mat:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Convoy/Materials/ShiptechHardwareBrush_Support02CS_Mat.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "800F5B79-41851500-8012F295-9EEE6F40",
+          "Function": {
+            "ObjectName": "MaterialFunction'3DSandMayaUVCoordinates'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Texturing/3DSandMayaUVCoordinates.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "7C136987-4A7007A2-D16C179A-4244BB9F"
+    }
+  }
+}

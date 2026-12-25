@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BloodK1nG",
+ "counts": {
+  "actors": 2465,
+  "bundle_files": 1116,
+  "exports": 18462,
+  "external_packages": 100,
+  "materials": 53
+ },
+ "exported_utc": "2026-12-25T04:55:24Z",
+ "map": "AS-Fallencity-2021",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "1f415bc0fb715b7445a95130ce50b022",
+  "name": "AS-Fallencity-2021-WindowsNoEditor.pak",
+  "sha256": "b6e9e8f3c3db3eebf27781fcc85699c49ce3e2d83fdcb52ed955c405f7123c32"
+ },
+ "source_url": "https://utcustomcontent.com/version/5448/file",
+ "title": "FallenCity",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Shiptech_Borders_bdr02CS_Mat_2",
+  "target": "/Game/UT4BombingRun/Ball/Shiptech_Borders_bdr02CS_Mat_2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BRMap/Disclosure/Texture/Shiptech_Borders_bdr02CS.Shiptech_Borders_bdr02CS"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Shiptech_Borders_bdr02CS_Mat_2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Shiptech_Borders_bdr02CS_Mat_2:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/UT4BombingRun/Ball/Shiptech_Borders_bdr02CS_Mat_2.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "B2C71A1A-445F7372-3C0266A4-B62C7F81"
+    }
+  }
+}

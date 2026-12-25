@@ -1,0 +1,43 @@
+{
+  "name": "X_cp_Evil3_WallVariations_cp_15nwallg2_Mat",
+  "target": "/Game/Assault/Assets/AS-Convoy/Materials/X_cp_Evil3_WallVariations_cp_15nwallg2_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assault/Assets/AS-Convoy/Textures/X_cp_Evil3_WallVariations_cp_15nwallg2.X_cp_Evil3_WallVariations_cp_15nwallg2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "X_cp_Evil3_WallVariations_cp_15nwallg2_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'X_cp_Evil3_WallVariations_cp_15nwallg2_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Convoy/Materials/X_cp_Evil3_WallVariations_cp_15nwallg2_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "78491C85-40119E62-07B57D8B-F6C4D87F"
+    }
+  }
+}

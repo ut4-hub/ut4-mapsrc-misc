@@ -1,0 +1,163 @@
+{
+  "name": "hell-shield",
+  "target": "/Game/Assault/Assets/AS-Hellraiser/Materials/hell-shield",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "hell-shield",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'ShieldBelt'",
+        "ObjectPath": "/Game/RestrictedAssets/Character/Malcom_New/Materials/ShieldBelt"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Hit Hardness",
+          "ParameterValue": 0.75,
+          "ExpressionGUID": "737E4978-4362346A-9B7D1EAF-D5782B44"
+        },
+        {
+          "ParameterName": "HitRadius",
+          "ParameterValue": 30.0,
+          "ExpressionGUID": "DE895728-48553E31-9A376A9B-A637BAE8"
+        },
+        {
+          "ParameterName": "Ripple Width",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "57AE6D4C-4F17365D-7DADC19E-8CDE620F"
+        },
+        {
+          "ParameterName": "EmissiveFresnelExponent",
+          "ParameterValue": 2.42834,
+          "ExpressionGUID": "1D682E3D-416A272D-D5815AB2-55100008"
+        },
+        {
+          "ParameterName": "Fresnel",
+          "ParameterValue": 40.124023,
+          "ExpressionGUID": "ADF7C55F-47E99CB6-A64E8BA6-943C8CDB"
+        },
+        {
+          "ParameterName": "FresnelExponent",
+          "ParameterValue": 2.9973927,
+          "ExpressionGUID": "F3DC8DA5-49E22668-189F2F8F-74C8F8CB"
+        },
+        {
+          "ParameterName": "Hit Glow Brightness",
+          "ParameterValue": 20.0,
+          "ExpressionGUID": "1C5E6B8D-48553F24-724DCAAA-D0C0A409"
+        },
+        {
+          "ParameterName": "MetallicHigh",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "60620FB6-412BD493-A017F798-9B773F3F"
+        },
+        {
+          "ParameterName": "MetallicLow",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "B34F5B10-44B27D76-4D18DCBF-3E7628B8"
+        },
+        {
+          "ParameterName": "NormalIntensity",
+          "ParameterValue": 0.14159292,
+          "ExpressionGUID": "E230709C-427049BD-C3B490AA-D234E9CD"
+        },
+        {
+          "ParameterName": "Opacity",
+          "ParameterValue": -0.14287075,
+          "ExpressionGUID": "D998C705-41CF3AC1-68FA7B90-EF1825FC"
+        },
+        {
+          "ParameterName": "PatternHigh",
+          "ParameterValue": -0.63813734,
+          "ExpressionGUID": "5B51F72E-49162D0A-73EEB797-773ED73C"
+        },
+        {
+          "ParameterName": "PatternLow",
+          "ParameterValue": -21.964771,
+          "ExpressionGUID": "9662C95F-445B3B60-CD2ADFB2-485AD186"
+        },
+        {
+          "ParameterName": "PushDistance",
+          "ParameterValue": 0.209708,
+          "ExpressionGUID": "92FBC780-4C02BACC-2128C280-9D00CCF3"
+        },
+        {
+          "ParameterName": "PushTextureDistance",
+          "ParameterValue": 0.433365,
+          "ExpressionGUID": "FBEDD3FE-4FDA4844-78863FA0-FFCE6871"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.22123894,
+          "ExpressionGUID": "1F7E82BC-4B41BA33-80B23EB8-D56E57EA"
+        },
+        {
+          "ParameterName": "Specular",
+          "ParameterValue": 24.046768,
+          "ExpressionGUID": "A156CA70-41340781-D34091BC-EA9A7B95"
+        },
+        {
+          "ParameterName": "Speed",
+          "ParameterValue": 0.2618761,
+          "ExpressionGUID": "5ECE9AC7-417B5975-CE51B1AE-C8CC23E3"
+        },
+        {
+          "ParameterName": "Tiling",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "B737ECCF-45E37676-0D953E98-7C3DDB20"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "HitLocation",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "000000"
+          },
+          "ExpressionGUID": "2BC970E7-451F7359-0A632BB1-117F6C5A"
+        },
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.026336,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "FF2D00"
+          },
+          "ExpressionGUID": "BFA5B50E-4192402F-9D818E9C-DF00A376"
+        },
+        {
+          "ParameterName": "TeamColor",
+          "ParameterValue": {
+            "R": 0.365,
+            "G": 0.078475,
+            "B": 0.081325,
+            "A": 1.0,
+            "Hex": "A34F50"
+          },
+          "ExpressionGUID": "282251EE-4CA14B36-864D039C-DC1F2B54"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_TwoSided": true,
+        "TwoSided": true
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [],
+    "componentMasks": []
+  }
+}

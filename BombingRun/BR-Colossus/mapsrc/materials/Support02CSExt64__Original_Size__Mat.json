@@ -1,0 +1,69 @@
+{
+  "name": "Support02CSExt64__Original_Size__Mat",
+  "target": "/Game/ColossusAssets/Materials/Support02CSExt64__Original_Size__Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ColossusAssets/Textures/Support02CSExt64__Original_Size_.Support02CSExt64__Original_Size_",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-FestiveWorlds-UT2004/UCGeneric_DetailTextures_detail68.UCGeneric_DetailTextures_detail68"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Support02CSExt64__Original_Size__Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_20",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_62",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 448,
+      "EditorY": -272,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Support02CSExt64__Original_Size__Mat:MaterialExpressionTextureSample_33'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/Support02CSExt64__Original_Size__Mat.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Support02CSExt64__Original_Size__Mat:MaterialExpressionTextureSample_34'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/Support02CSExt64__Original_Size__Mat.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "94F45961-4AC4C611-570517B6-EA283535"
+    }
+  }
+}

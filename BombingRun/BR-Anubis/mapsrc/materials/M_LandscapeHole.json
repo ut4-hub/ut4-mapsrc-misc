@@ -1,0 +1,48 @@
+{
+  "name": "M_LandscapeHole",
+  "target": "/Game/RestrictedAssets/Environments/Tuba/Landscape/M_LandscapeHole",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_LandscapeHole",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeVisibilityMask_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeVisibilityMask'M_LandscapeHole:MaterialExpressionLandscapeVisibilityMask_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Landscape/M_LandscapeHole.1"
+        }
+      ],
+      "StateId": "6E8B27FB-43F81456-4CCB5C8C-0B295F80"
+    }
+  }
+}

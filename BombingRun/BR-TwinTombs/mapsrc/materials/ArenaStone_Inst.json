@@ -1,0 +1,29 @@
+{
+  "name": "ArenaStone_Inst",
+  "target": "/Game/BRMap/TwinTombsorigins/Material/ArenaStone_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "ArenaStone_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'ArenaStone'",
+        "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/ArenaStone.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "UV",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "D4CC57AC-444F603A-BEF566BD-D8DBDC51"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

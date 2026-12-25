@@ -1,0 +1,44 @@
+{
+  "name": "Egypt_tech_Epic_Deco_passage_2048_Mat",
+  "target": "/Game/ColossusAssets/Materials/Egypt_tech_Epic_Deco_passage_2048_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ColossusAssets/Textures/Egypt_tech_Epic_Deco_passage_2048.Egypt_tech_Epic_Deco_passage_2048"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Egypt_tech_Epic_Deco_passage_2048_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Egypt_tech_Epic_Deco_passage_2048_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/Egypt_tech_Epic_Deco_passage_2048_Mat.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "474D9868-4C3ECB79-8A140A98-9864C983"
+    }
+  }
+}

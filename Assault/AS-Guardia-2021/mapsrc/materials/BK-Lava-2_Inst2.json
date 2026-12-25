@@ -1,0 +1,34 @@
+{
+  "name": "BK-Lava-2_Inst2",
+  "target": "/Game/Assault/Assets/AS-Lavafort/Materials/BK-Lava-2_Inst2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "BK-Lava-2_Inst2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'BK-Lava-2'",
+        "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Lavafort/Materials/BK-Lava-2.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Speed X Lava",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "7776EBA5-4A8307A0-607E399B-41A48C54"
+        },
+        {
+          "ParameterName": "Brightness",
+          "ParameterValue": 71.12598,
+          "ExpressionGUID": "2A58CBD3-432FFEEE-CD501F8D-F55F1FC5"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

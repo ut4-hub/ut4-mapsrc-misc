@@ -1,0 +1,146 @@
+{
+  "name": "DarkSand",
+  "target": "/Game/BRMap/Anubis/Materials/DarkSand",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assets/Texture/T_Sand_N2.T_Sand_N2",
+    "/Game/Assets/Texture/T_SandDunes_D.T_SandDunes_D",
+    "/Game/Assets/Texture/T_SandDunes_N.T_SandDunes_N",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Sand_D.T_Sand_D",
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/CloudHeight.CloudHeight"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "DarkSand",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Sand'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Sand"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_7",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_6",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_9",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 384,
+      "EditorY": -32,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DarkSand:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/DarkSand.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DarkSand:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/DarkSand.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DarkSand:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/DarkSand.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DarkSand:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/DarkSand.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DarkSand:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/DarkSand.3"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "052D5776-4ED423D4-0B9AAB8A-30D43283"
+    }
+  }
+}

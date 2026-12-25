@@ -1,0 +1,131 @@
+{
+  "name": "mi_wood_planks3",
+  "target": "/Game/BRMap/TwinTombsorigins/Material/mi_wood_planks3",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/BuddhistMonastery/Textures/wood_planks/t_wood_planks_BaseColor.t_wood_planks_BaseColor",
+    "/Game/BuddhistMonastery/Textures/wood_planks/t_wood_planks_Height.t_wood_planks_Height",
+    "/Game/BuddhistMonastery/Textures/wood_planks/t_wood_planks_Normal.t_wood_planks_Normal",
+    "/Game/BuddhistMonastery/Textures/wood_planks/t_wood_planks_PackedARM.t_wood_planks_PackedARM"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "mi_wood_planks3",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'm_master_generic'",
+        "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "BaseColorMultiply",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "30BEAB19-43394149-91F1E89E-F79404E2"
+        },
+        {
+          "ParameterName": "BODepth",
+          "ParameterValue": 0.005,
+          "ExpressionGUID": "4295FE1B-44DBE88D-253EEEAB-D31CCC30"
+        },
+        {
+          "ParameterName": "MetallicValue",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "33515A73-46821BE4-7A5FBAB8-10E0E01F"
+        },
+        {
+          "ParameterName": "RoughnessMultiply",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "06DAFE73-42854204-B4A0B7B6-DEF1F8D4"
+        },
+        {
+          "ParameterName": "Tiling_Amount",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "0AAFA551-40B9F853-C1B76DA4-C5632979"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "BaseColorMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D't_wood_planks_BaseColor'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Textures/wood_planks/t_wood_planks_BaseColor.0"
+          },
+          "ExpressionGUID": "55C124FD-430EA493-221D88B8-526D86F6"
+        },
+        {
+          "ParameterName": "HeightMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D't_wood_planks_Height'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Textures/wood_planks/t_wood_planks_Height.0"
+          },
+          "ExpressionGUID": "832D604E-41B58961-B2EB9CBF-BB332577"
+        },
+        {
+          "ParameterName": "NormalMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D't_wood_planks_Normal'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Textures/wood_planks/t_wood_planks_Normal.0"
+          },
+          "ExpressionGUID": "9F7DB73C-4EC44ACC-ECD8D39A-7FC9FA45"
+        },
+        {
+          "ParameterName": "PackedMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D't_wood_planks_PackedARM'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Textures/wood_planks/t_wood_planks_PackedARM.0"
+          },
+          "ExpressionGUID": "C86D5CBE-4AD35554-A39152BB-697B0DAB"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "BaseColorTint",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.875,
+            "B": 0.875,
+            "A": 1.0,
+            "Hex": "FFF1F1"
+          },
+          "ExpressionGUID": "F15F2C7C-4AE75D8F-A302DE81-B6635CB4"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UseBaseColorMap?",
+        "value": true,
+        "overridden": true,
+        "guid": "86F3EC5748D4EC5A3C11E4851247A6E7"
+      },
+      {
+        "name": "UseBO?",
+        "value": true,
+        "overridden": true,
+        "guid": "B0A8457242934F9E1062ADB02369C7D3"
+      },
+      {
+        "name": "UsePackedMap?",
+        "value": true,
+        "overridden": true,
+        "guid": "7E9E42CB4139B6FAB945B4A8C817B918"
+      },
+      {
+        "name": "UseRoughnessMap?",
+        "value": true,
+        "overridden": true,
+        "guid": "02675A134B348037645DB6A1673E55D4"
+      }
+    ],
+    "componentMasks": []
+  }
+}

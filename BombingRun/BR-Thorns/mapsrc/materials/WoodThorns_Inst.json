@@ -1,0 +1,39 @@
+{
+  "name": "WoodThorns_Inst",
+  "target": "/Game/BRMap/Thorns/Materials/WoodThorns_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "WoodThorns_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'WoodThorns'",
+        "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/WoodThorns.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "NormalIntensityWood",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "6FF09231-42DBAE4D-DE0DEDA3-9E1E4A68"
+        },
+        {
+          "ParameterName": "ScaleWood",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "E6FD2B4B-4E427726-A6019A99-4F238446"
+        },
+        {
+          "ParameterName": "Wood Spec Brightness",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "300CDE9F-47394A76-BD7FE1B8-B7C3B148"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

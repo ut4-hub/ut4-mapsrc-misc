@@ -1,0 +1,129 @@
+{
+  "name": "Dirtbig",
+  "target": "/Game/BRMap/TwinTombsorigins/Material/Dirtbig",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BuddhistMonastery/Textures/stone_floor/t_stone_floor_dirt_BaseColor.t_stone_floor_dirt_BaseColor",
+    "/Game/BuddhistMonastery/Textures/stone_floor/t_stone_floor_dirt_Height.t_stone_floor_dirt_Height",
+    "/Game/BuddhistMonastery/Textures/stone_floor/t_stone_floor_dirt_Normal.t_stone_floor_dirt_Normal"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Dirtbig",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_23",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_50",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_23",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "EditorX": 272,
+      "EditorY": 16,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Dirtbig:MaterialExpressionMaterialFunctionCall_23'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/Dirtbig.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'Dirtbig:MaterialExpressionTextureObject_33'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/Dirtbig.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'Dirtbig:MaterialExpressionTextureObject_34'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/Dirtbig.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Dirtbig:MaterialExpressionMaterialFunctionCall_24'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/Dirtbig.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Dirtbig:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/Dirtbig.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'Dirtbig:MaterialExpressionTextureObject_35'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/Dirtbig.5"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "4EB8CF0E-4472F327-1772C48B-FA7F6FF7",
+          "Function": {
+            "ObjectName": "MaterialFunction'DetailTexturing'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Texturing/DetailTexturing.0"
+          }
+        },
+        {
+          "StateId": "8CF99DF7-42B6D850-8E3EF2BC-3B75D8BD",
+          "Function": {
+            "ObjectName": "MaterialFunction'UnSharpMaskTexture'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/ImageAdjustment/UnSharpMaskTexture.1"
+          }
+        },
+        {
+          "StateId": "822C1417-4DF0ECB0-C9E307B7-2DE557C9",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlurSampleOffsets'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/BlurSampleOffsets"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D3812FEB-467BDEEB-0BD9C49D-1965308F"
+    }
+  }
+}

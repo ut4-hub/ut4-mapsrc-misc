@@ -1,0 +1,39 @@
+{
+  "name": "M_CastleWall_MASTER_Inst",
+  "target": "/Game/Assault/Assets/AS-Rook/Materials/M_CastleWall_MASTER_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_CastleWall_MASTER_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_CastleWall_MASTER'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/CastleWall/M_CastleWall_MASTER"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "BaseScale",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "E26E789B-4EE114C8-68175699-CEA22C7D"
+        },
+        {
+          "ParameterName": "BlandToCement",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "C827FF9E-4B7D7C52-D4E67B9B-A24A2162"
+        },
+        {
+          "ParameterName": "DistanceScale",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "4525032E-4D0416B8-64317D89-3622ADDA"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

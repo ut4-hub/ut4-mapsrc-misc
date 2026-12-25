@@ -1,0 +1,96 @@
+{
+  "name": "Wireb",
+  "target": "/Game/BRMap/Disclosure/Materials/Wireb",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BRMap/Disclosure/Materials2/pk02_pipes01_N.pk02_pipes01_N",
+    "/Game/BRMap/Disclosure/Materials2/pk02_pipes01_S.pk02_pipes01_S",
+    "/Game/RestrictedAssets/Environments/Textures/Metal/T_Infil1_Metal_Grime_01_D.T_Infil1_Metal_Grime_01_D",
+    "/Game/RestrictedAssets/Environments/Textures/Metal/T_Infil1_Metal_Rusty_Pipe_D.T_Infil1_Metal_Rusty_Pipe_D",
+    "/Game/RestrictedAssets/Environments/Textures/Metal/T_Infil1_Metal_Rusty_Pipe_N.T_Infil1_Metal_Rusty_Pipe_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Wireb",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_7",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_11",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Wireb:MaterialExpressionTextureSample_60'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Wireb.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Wireb:MaterialExpressionTextureSample_61'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Wireb.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Wireb:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Wireb.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Wireb:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Wireb.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Wireb:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Wireb.5"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "5D74F2FD-43EDEFE1-5BF13388-19E20348"
+    }
+  }
+}

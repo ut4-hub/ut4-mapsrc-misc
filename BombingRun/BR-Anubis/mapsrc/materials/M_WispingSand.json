@@ -1,0 +1,291 @@
+{
+  "name": "M_WispingSand",
+  "target": "/Game/BRMap/Anubis/Blueprints/M_WispingSand",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assets/Texture/T_SandDunes_D.T_SandDunes_D",
+    "/Game/RestrictedAssets/Effects/Atmos/Dust/Textures/TankMoteNoise.TankMoteNoise",
+    "/Game/RestrictedAssets/Effects/BioRifle/Textures/T_BioNoise_N.T_BioNoise_N",
+    "/Game/RestrictedAssets/Effects/Windblown/Materials/T_FX_SmoothNoise.T_FX_SmoothNoise",
+    "/Game/RestrictedAssets/Effects/Windblown/Materials/T_SnowWispLine.T_SnowWispLine",
+    "/Game/RestrictedAssets/Environments/Outside/FX/Fire/Effects/Textures/Noise/T_TilingNoise16.T_TilingNoise16",
+    "/Game/RestrictedAssets/Weapons/Weapon_Effects/Textures/T_Smoke_Tiled_D.T_Smoke_Tiled_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_WispingSand",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_6",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "TranslucencyLightingMode": "TLM_SurfacePerPixelLighting",
+      "bUsedWithMeshParticles": true,
+      "EditorX": 1200,
+      "EditorY": -160,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WispingSand:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Blueprints/M_WispingSand.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WispingSand:MaterialExpressionTextureSample_21'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Blueprints/M_WispingSand.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_WispingSand:MaterialExpressionTextureObject_1'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Blueprints/M_WispingSand.14"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WispingSand:MaterialExpressionTextureSample_24'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Blueprints/M_WispingSand.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_WispingSand:MaterialExpressionTextureObject_2'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Blueprints/M_WispingSand.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WispingSand:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Blueprints/M_WispingSand.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WispingSand:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Blueprints/M_WispingSand.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_WispingSand:MaterialExpressionDynamicParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Blueprints/M_WispingSand.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_WispingSand:MaterialExpressionDynamicParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Blueprints/M_WispingSand.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WispingSand:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Blueprints/M_WispingSand.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WispingSand:MaterialExpressionScalarParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Blueprints/M_WispingSand.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WispingSand:MaterialExpressionScalarParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Blueprints/M_WispingSand.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WispingSand:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Blueprints/M_WispingSand.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WispingSand:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Blueprints/M_WispingSand.16"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WispingSand:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Blueprints/M_WispingSand.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WispingSand:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Blueprints/M_WispingSand.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WispingSand:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Blueprints/M_WispingSand.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WispingSand:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Blueprints/M_WispingSand.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WispingSand:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Blueprints/M_WispingSand.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WispingSand:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Blueprints/M_WispingSand.23"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WispingSand:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Blueprints/M_WispingSand.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_WispingSand:MaterialExpressionTextureObject_0'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Blueprints/M_WispingSand.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WispingSand:MaterialExpressionTextureSample_17'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Blueprints/M_WispingSand.17"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "5841C8D3-4A81917A-5856D885-26E72DF5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Motion_4WayChaos'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos"
+          }
+        },
+        {
+          "StateId": "5841C8D3-4A81917A-5856D885-26E72DF5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Motion_4WayChaos'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos"
+          }
+        },
+        {
+          "StateId": "5841C8D3-4A81917A-5856D885-26E72DF5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Motion_4WayChaos'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos"
+          }
+        },
+        {
+          "StateId": "5841C8D3-4A81917A-5856D885-26E72DF5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Motion_4WayChaos'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "CDF5E916-4AB1E729-FC59508C-59704B04"
+    }
+  }
+}

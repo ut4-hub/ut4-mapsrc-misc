@@ -1,0 +1,47 @@
+{
+  "name": "MIC_Armor_Inst_2",
+  "target": "/Game/Assault/Assets/AS-Bakara/MIC_Armor_Inst_2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MIC_Armor_Inst_2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Gold_Armor233'",
+        "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Bakara/M_Gold_Armor233.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "metal",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "CEA4567D-49674923-23825980-2C79AF75"
+        },
+        {
+          "ParameterName": "roughness",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "26760D0C-43E6DCBB-C005B9BF-648939D7"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "color",
+          "ParameterValue": {
+            "R": 0.4,
+            "G": 0.13056,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "AA6500"
+          },
+          "ExpressionGUID": "5B68A95A-42526DFE-406F87BC-A85857E7"
+        }
+      ]
+    }
+  }
+}

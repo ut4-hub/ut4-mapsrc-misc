@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BloodK1nG",
+ "counts": {
+  "actors": 4450,
+  "bundle_files": 865,
+  "exports": 82310,
+  "external_packages": 193,
+  "materials": 38
+ },
+ "exported_utc": "2026-12-25T04:55:58Z",
+ "map": "AS-HellRaiser",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "9d706a1729f94fbb5ee1374b9934f5d4",
+  "name": "AS-HellRaiser-WindowsNoEditor.pak",
+  "sha256": "c1809a9e963850bc024961d9e70f0691ec9c9b639cfcf1e4d974954a8eecae7a"
+ },
+ "source_url": "https://utcustomcontent.com/version/4054/file",
+ "title": "HellRaiser",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

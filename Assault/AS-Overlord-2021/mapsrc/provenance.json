@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BloodK1nG",
+ "counts": {
+  "actors": 2081,
+  "bundle_files": 533,
+  "exports": 15596,
+  "external_packages": 157,
+  "materials": 48
+ },
+ "exported_utc": "2026-12-25T04:56:50Z",
+ "map": "AS-Overlord-2021",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "b60c6cc0bac2fba192f6158c77ef6525",
+  "name": "AS-Overlord-2021-WindowsNoEditor.pak",
+  "sha256": "d802e3d428cbc1d6f61839be738e953ef4fb469dd68644d34e200c3b57e14d9e"
+ },
+ "source_url": "https://utcustomcontent.com/version/5443/file",
+ "title": "Overlord",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

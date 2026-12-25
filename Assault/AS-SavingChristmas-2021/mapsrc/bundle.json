@@ -1,0 +1,13 @@
+{
+ "file": "AS-SavingChristmas-2021.mapsrc-bundle.tar.gz",
+ "files": 796,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:77758ee0f956deda5afce1af86331df8238ddb240c63ff2c1a969d2e57533900",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:as-savingchristmas-2021-v1"
+ },
+ "sha256": "ce62ca2a3fc3698696ade79330981b8c5bde8049c90284998687dea6292492ea",
+ "size": 112765792
+}

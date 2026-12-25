@@ -1,0 +1,128 @@
+{
+  "name": "M_Columns_Hidable_Material",
+  "target": "/Game/EternalTemple/Materials/M_Columns_Hidable_Material",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/EternalTemple/Textures/T_Temple_Column_01_BC.T_Temple_Column_01_BC",
+    "/Game/EternalTemple/Textures/T_Temple_Column_01_M.T_Temple_Column_01_M",
+    "/Game/EternalTemple/Textures/T_Temple_Column_01_N.T_Temple_Column_01_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Columns_Hidable_Material",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_10",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_6",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Columns_Hidable_Material:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/EternalTemple/Materials/M_Columns_Hidable_Material.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Columns_Hidable_Material:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/EternalTemple/Materials/M_Columns_Hidable_Material.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Columns_Hidable_Material:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/EternalTemple/Materials/M_Columns_Hidable_Material.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Columns_Hidable_Material:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/EternalTemple/Materials/M_Columns_Hidable_Material.1"
+        },
+        null
+      ],
+      "StateId": "336317AE-45CB6168-20170381-E9A39A00"
+    }
+  }
+}

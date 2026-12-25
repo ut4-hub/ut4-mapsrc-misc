@@ -1,0 +1,49 @@
+{
+  "name": "M_WispingSand_Inst",
+  "target": "/Game/BRMap/Anubis/Blueprints/M_WispingSand_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_WispingSand_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_WispingSand'",
+        "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Blueprints/M_WispingSand.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "BlowingSpeed",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "157B2C83-4D5E0393-D88DB98F-8EF96C6E"
+        },
+        {
+          "ParameterName": "Sand Amplify",
+          "ParameterValue": 30.0,
+          "ExpressionGUID": "F14CB605-4A6BA8E5-C98E1385-8325C670"
+        },
+        {
+          "ParameterName": "Sand Speed",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "74209736-49588A53-19ABE7B1-47229BEA"
+        },
+        {
+          "ParameterName": "SandScale",
+          "ParameterValue": 20.0,
+          "ExpressionGUID": "F192A3E3-48CF7492-6856C28F-8CC0C502"
+        },
+        {
+          "ParameterName": "Warp Scale",
+          "ParameterValue": 1024.0,
+          "ExpressionGUID": "5ED3FEE2-4C51F9D8-9515CFB3-DB508FF8"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

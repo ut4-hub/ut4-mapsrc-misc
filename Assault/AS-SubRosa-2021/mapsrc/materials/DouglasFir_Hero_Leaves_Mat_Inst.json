@@ -1,0 +1,40 @@
+{
+  "name": "DouglasFir_Hero_Leaves_Mat_Inst",
+  "target": "/Game/Assault/Assets/AS-SubRosa/DouglasFir_Hero_Leaves_Mat_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "DouglasFir_Hero_Leaves_Mat_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'DouglasFir_Hero_Leaves_Mat'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Tuba/Meshes/SpeedTree/Fir/Hero/DouglasFir_Hero_Leaves_Mat"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Em",
+          "ParameterValue": {
+            "R": 0.23074,
+            "G": 0.155926,
+            "B": 0.027321,
+            "A": 1.0,
+            "Hex": "846E2E"
+          },
+          "ExpressionGUID": "FD235CB3-4DDBE204-1C067DA8-707AD985"
+        }
+      ],
+      "LightmassSettings": {
+        "bCastShadowAsMasked": true
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "DarkHell",
+ "counts": {
+  "actors": 595,
+  "bundle_files": 103,
+  "exports": 3704,
+  "external_packages": 29,
+  "materials": 50
+ },
+ "exported_utc": "2026-12-24T00:14:46Z",
+ "map": "BR-SpaceLego-beta6",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "b0379d7c0db67a5097e2c62e94362ff0",
+  "name": "BR-SpaceLego-beta6-WindowsNoEditor.pak",
+  "sha256": "f24d4f60e9d34e88ce5624f3b560d38defe264af4107f755b1a59b668e9ffc37"
+ },
+ "source_url": "https://utcustomcontent.com/version/3972/file",
+ "title": "SpaceLEgo Beta 6",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "012d277",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

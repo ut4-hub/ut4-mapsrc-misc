@@ -1,0 +1,191 @@
+{
+  "name": "Blue3",
+  "target": "/Game/BRMap/Disclosure/Materials/Blue3",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BRMap/Disclosure/Texture/wm_textures_Walls_wm_bas20CS_Blue.wm_textures_Walls_wm_bas20CS_Blue",
+    "/Game/RestrictedAssets/Effects/Gore_Effects/Textures/T_Blood_decal_01.T_Blood_decal_01",
+    "/Game/RestrictedAssets/Effects/Gore_Effects/Textures/T_Blood_decal_01_n.T_Blood_decal_01_n",
+    "/Game/RestrictedAssets/Effects/Gore_Effects/Textures/T_Blood_decal_02_n.T_Blood_decal_02_n",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Decals/Mask_Wall_Drips2_RK.Mask_Wall_Drips2_RK",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Floor/Floor_RK_Mask.Floor_RK_Mask",
+    "/Game/RestrictedAssets/Environments/Textures/Metal/T_Infil1_Metal_Scratches_03_N.T_Infil1_Metal_Scratches_03_N",
+    "/Game/RestrictedAssets/Environments/Textures/Metal/T_Tin_N.T_Tin_N",
+    "/Game/RestrictedAssets/Weapons/Global/Weapon_Skins/Tile_Textures/Wear/T_Scratches_N.T_Scratches_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Blue3",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_5",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_6",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_17",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": -288,
+      "EditorY": -912,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Blue3:MaterialExpressionTextureSample_17'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Blue3.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Blue3:MaterialExpressionTextureSample_15'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Blue3.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Blue3:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Blue3.17"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Blue3:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Blue3.19"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Blue3:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Blue3.18"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Blue3:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Blue3.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Blue3:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Blue3.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Blue3:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Blue3.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Blue3:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Blue3.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Blue3:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Blue3.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Blue3:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Blue3.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Blue3:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Blue3.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Blue3:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Blue3.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Blue3:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Blue3.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Blue3:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Blue3.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Blue3:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Blue3.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Blue3:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Blue3.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Blue3:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Blue3.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Blue3:MaterialExpressionTextureSample_16'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Blue3.14"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "DF9A5C9A-4089F54A-022A39B4-6D66D7A3"
+    }
+  }
+}

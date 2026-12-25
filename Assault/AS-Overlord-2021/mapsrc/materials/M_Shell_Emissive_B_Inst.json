@@ -1,0 +1,37 @@
+{
+  "name": "M_Shell_Emissive_B_Inst",
+  "target": "/Game/Assault/Assets/AS-Overlord/Materials/M_Shell_Emissive_B_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Shell_Emissive_B_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_Shell_Emissive_B'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Misc/M_Shell_Emissive_B"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.751903,
+            "B": 0.49086,
+            "A": 1.0,
+            "Hex": "FFE1BA"
+          },
+          "ExpressionGUID": "20FDC269-42AF1FEE-EFD94285-0325F7BF"
+        }
+      ]
+    }
+  }
+}

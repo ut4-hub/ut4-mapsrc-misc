@@ -1,0 +1,129 @@
+{
+  "name": "bk-bridge-land",
+  "target": "/Game/Assault/Assets/AS-Bridge/Landscape/bk-bridge-land",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Mud02_A.T_Mud02_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Mud02_N.T_Mud02_N",
+    "/Game/StarterContent/Textures/T_Ground_Grass_D.T_Ground_Grass_D",
+    "/Game/StarterContent/Textures/T_Ground_Grass_N.T_Ground_Grass_N",
+    "/Game/StarterContent/Textures/T_Ground_Gravel_D.T_Ground_Gravel_D",
+    "/Game/StarterContent/Textures/T_Ground_Gravel_N.T_Ground_Gravel_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "bk-bridge-land",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeLayerBlend_7",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeLayerBlend_8",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'bk-bridge-land:MaterialExpressionLandscapeLayerBlend_7'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Bridge/Landscape/bk-bridge-land.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'bk-bridge-land:MaterialExpressionLandscapeLayerBlend_8'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Bridge/Landscape/bk-bridge-land.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bk-bridge-land:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Bridge/Landscape/bk-bridge-land.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bk-bridge-land:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Bridge/Landscape/bk-bridge-land.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'bk-bridge-land:MaterialExpressionLandscapeLayerCoords_1'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Bridge/Landscape/bk-bridge-land.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bk-bridge-land:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Bridge/Landscape/bk-bridge-land.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bk-bridge-land:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Bridge/Landscape/bk-bridge-land.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'bk-bridge-land:MaterialExpressionLandscapeLayerCoords_2'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Bridge/Landscape/bk-bridge-land.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bk-bridge-land:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Bridge/Landscape/bk-bridge-land.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bk-bridge-land:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Bridge/Landscape/bk-bridge-land.8"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "27C17FA8-43F0D2BA-63280E80-44447AFD"
+    }
+  }
+}

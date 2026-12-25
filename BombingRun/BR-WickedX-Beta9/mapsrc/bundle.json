@@ -1,0 +1,13 @@
+{
+ "file": "BR-WickedX-Beta9.mapsrc-bundle.tar.gz",
+ "files": 106,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:15392ea8f203d8473ccb8a5bcf407b3032fcb2ce3f466a8749dab4ea685f8ccf",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:br-wickedx-beta9-v1"
+ },
+ "sha256": "113432102a3665e5adc381b3449f054887b1525b6a3856d62d0e5f9902395de8",
+ "size": 101944421
+}

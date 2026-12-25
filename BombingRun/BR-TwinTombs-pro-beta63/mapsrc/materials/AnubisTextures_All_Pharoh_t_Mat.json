@@ -1,0 +1,37 @@
+{
+  "name": "AnubisTextures_All_Pharoh_t_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Arid-v5-UT2004/AnubisTextures_All_Pharoh_t_Mat",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "AnubisTextures_All_Pharoh_t_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Expressions": [
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "68CA9A2F-478A0900-48EFEC81-B08A2B12"
+    }
+  }
+}

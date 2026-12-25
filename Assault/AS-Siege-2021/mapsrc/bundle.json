@@ -1,0 +1,13 @@
+{
+ "file": "AS-Siege-2021.mapsrc-bundle.tar.gz",
+ "files": 897,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:62548c11e9a7842a3a7f76c6bb85215d74d615ca9139129071165c8568ed5639",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:as-siege-2021-v1"
+ },
+ "sha256": "a3a1b6bb2dacab5b84314cf2be5040d80a3accfa4bb14cd3d72057ddf9b3243b",
+ "size": 110931466
+}

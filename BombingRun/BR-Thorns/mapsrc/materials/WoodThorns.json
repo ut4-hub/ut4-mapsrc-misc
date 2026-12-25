@@ -1,0 +1,65 @@
+{
+  "name": "WoodThorns",
+  "target": "/Game/BRMap/Thorns/Materials/WoodThorns",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "WoodThorns",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Tiling_Wood3'",
+        "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/M_Tiling_Wood3.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "NormalIntensityWood",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "6FF09231-42DBAE4D-DE0DEDA3-9E1E4A68"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "ColorSand",
+          "ParameterValue": {
+            "R": 0.1,
+            "G": 0.072222,
+            "B": 0.038889,
+            "A": 1.0,
+            "Hex": "594C37"
+          },
+          "ExpressionGUID": "625C62F1-4AF39E02-6DCEF3A8-2040606D"
+        },
+        {
+          "ParameterName": "ColorWood",
+          "ParameterValue": {
+            "R": 0.045,
+            "G": 0.03292,
+            "B": 0.018283,
+            "A": 1.0,
+            "Hex": "3C3324"
+          },
+          "ExpressionGUID": "322616D9-4D7FF097-EBF68385-17C7CC0D"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Rotate wood 90 degrees",
+        "value": true,
+        "overridden": true,
+        "guid": "5DBCED51443B800B2D4B1D98FD3B8989"
+      }
+    ],
+    "componentMasks": []
+  }
+}

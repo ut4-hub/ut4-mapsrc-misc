@@ -1,0 +1,95 @@
+{
+ "components": [
+  {
+   "bx": 0,
+   "by": 0,
+   "file": "heightmaps/comp_0000_0_0.png",
+   "sha256": "c67039173684929476f54c39276c2aad4e67941179d71851bd24653668b11840",
+   "size": 63,
+   "tex": "Texture2D_108"
+  },
+  {
+   "bx": 63,
+   "by": 0,
+   "file": "heightmaps/comp_0001_63_0.png",
+   "sha256": "031467d1648d7ed9f3a8399d92153bc6ed5f2a27dc404de5759e5863f3f8bbaf",
+   "size": 63,
+   "tex": "Texture2D_109"
+  },
+  {
+   "bx": 126,
+   "by": 0,
+   "file": "heightmaps/comp_0002_126_0.png",
+   "sha256": "b322353b56a6afc88e2221b1b65b2781292aa9eb207974b20a39337cb440d82c",
+   "size": 63,
+   "tex": "Texture2D_110"
+  },
+  {
+   "bx": 0,
+   "by": 63,
+   "file": "heightmaps/comp_0003_0_63.png",
+   "sha256": "e47e4bc36eae8c6fe4472b016d250fa4d668a62db1a11e8aabae0d88dd9c5fad",
+   "size": 63,
+   "tex": "Texture2D_111"
+  },
+  {
+   "bx": 63,
+   "by": 63,
+   "file": "heightmaps/comp_0004_63_63.png",
+   "sha256": "0f6884a31d175cba035c09442a7c53e0f93feb7242948164971875f4197e4e9a",
+   "size": 63,
+   "tex": "Texture2D_112"
+  },
+  {
+   "bx": 126,
+   "by": 63,
+   "file": "heightmaps/comp_0005_126_63.png",
+   "sha256": "8d00d6fc6734cd8316b917ff279d0146790a14f6fee4ee90bd8181921ffbfe2b",
+   "size": 63,
+   "tex": "Texture2D_113"
+  },
+  {
+   "bx": 63,
+   "by": 189,
+   "file": "heightmaps/comp_0006_63_189.png",
+   "sha256": "3420620e25d849fd22003a4547aa9b31d265edaec990080901ff509ad8f929ca",
+   "size": 63,
+   "tex": "Texture2D_3"
+  },
+  {
+   "bx": 63,
+   "by": 126,
+   "file": "heightmaps/comp_0007_63_126.png",
+   "sha256": "290b06612d53c16414a3f8925db26e11768c355a65ab65132d8a58da1262878a",
+   "size": 63,
+   "tex": "Texture2D_114"
+  },
+  {
+   "bx": 126,
+   "by": 126,
+   "file": "heightmaps/comp_0008_126_126.png",
+   "sha256": "7f2a74c7bc4ae07dea278250a1695580cf201a650c8c50a44c423c7da4165cf1",
+   "size": 63,
+   "tex": "Texture2D_115"
+  },
+  {
+   "bx": 0,
+   "by": 126,
+   "file": "heightmaps/comp_0009_0_126.png",
+   "sha256": "8534dd076ec009fc2e2122295c22f25baea2d756a2cf871e7be9331bc00c6c24",
+   "size": 63,
+   "tex": "Texture2D_4"
+  }
+ ],
+ "encoding": "16-bit grayscale PNG; worldZ = (H - 32768) / 128 * rootScale.Z + rootLoc.Z",
+ "rootLoc": [
+  -12096.177734375,
+  -14403.02734375,
+  -843.8519287109375
+ ],
+ "rootScale": [
+  100.0,
+  100.0,
+  100.0
+ ]
+}

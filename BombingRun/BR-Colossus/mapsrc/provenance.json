@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Narayana",
+ "counts": {
+  "actors": 989,
+  "bundle_files": 395,
+  "exports": 34701,
+  "external_packages": 51,
+  "materials": 73
+ },
+ "exported_utc": "2026-12-25T04:46:58Z",
+ "map": "BR-Colossus",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "b60b90a52647a28f07cc5108b7edc988",
+  "name": "BR-Colossus-WindowsNoEditor.pak",
+  "sha256": "1d34f29bc5b6040d098d0a5d91c36e4851b9efb7028b284ccd4337da43dedd58"
+ },
+ "source_url": "https://utcustomcontent.com/version/3620/file",
+ "title": "Colossus",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

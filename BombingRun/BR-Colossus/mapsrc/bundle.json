@@ -1,0 +1,13 @@
+{
+ "file": "BR-Colossus.mapsrc-bundle.tar.gz",
+ "files": 395,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:b650efe1a89ba5208bd8c6925c4441c659a80730aef62bfb9b83b44b06854c4c",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:br-colossus-v1"
+ },
+ "sha256": "af8e9f37a75c8dc28de8158dadfc51e8ec73100b4229d49a915d11ab21a9ee57",
+ "size": 83089607
+}

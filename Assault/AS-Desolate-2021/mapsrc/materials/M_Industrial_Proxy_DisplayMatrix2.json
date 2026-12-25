@@ -1,0 +1,157 @@
+{
+  "name": "M_Industrial_Proxy_DisplayMatrix2",
+  "target": "/Game/Assault/Assets/AS-Desertstorm/Materials/M_Industrial_Proxy_DisplayMatrix2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assault/Assets/AS-Desertstorm/Materials/2c51a2237bd3b24c068026dec51b8a79.2c51a2237bd3b24c068026dec51b8a79",
+    "/Game/RestrictedAssets/Environments/Industrial/Materials/ProxyMeshes/matrix_square.matrix_square",
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/TwinMoons/Scoria_Gradient.Scoria_Gradient"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Industrial_Proxy_DisplayMatrix2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_9",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_10",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "EditorX": 368,
+      "EditorY": 128,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Industrial_Proxy_DisplayMatrix2:MaterialExpressionStaticSwitchParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Desertstorm/Materials/M_Industrial_Proxy_DisplayMatrix2.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Industrial_Proxy_DisplayMatrix2:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Desertstorm/Materials/M_Industrial_Proxy_DisplayMatrix2.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Industrial_Proxy_DisplayMatrix2:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Desertstorm/Materials/M_Industrial_Proxy_DisplayMatrix2.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Industrial_Proxy_DisplayMatrix2:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Desertstorm/Materials/M_Industrial_Proxy_DisplayMatrix2.11"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Industrial_Proxy_DisplayMatrix2:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Desertstorm/Materials/M_Industrial_Proxy_DisplayMatrix2.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Industrial_Proxy_DisplayMatrix2:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Desertstorm/Materials/M_Industrial_Proxy_DisplayMatrix2.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Industrial_Proxy_DisplayMatrix2:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Desertstorm/Materials/M_Industrial_Proxy_DisplayMatrix2.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_Industrial_Proxy_DisplayMatrix2:MaterialExpressionTextureObject_4'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Desertstorm/Materials/M_Industrial_Proxy_DisplayMatrix2.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Industrial_Proxy_DisplayMatrix2:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Desertstorm/Materials/M_Industrial_Proxy_DisplayMatrix2.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'M_Industrial_Proxy_DisplayMatrix2:MaterialExpressionStaticComponentMaskParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Desertstorm/Materials/M_Industrial_Proxy_DisplayMatrix2.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Industrial_Proxy_DisplayMatrix2:MaterialExpressionStaticSwitchParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Desertstorm/Materials/M_Industrial_Proxy_DisplayMatrix2.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Industrial_Proxy_DisplayMatrix2:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Desertstorm/Materials/M_Industrial_Proxy_DisplayMatrix2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Industrial_Proxy_DisplayMatrix2:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Desertstorm/Materials/M_Industrial_Proxy_DisplayMatrix2.5"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "3CC3F872-49D0934A-31ED7FAF-52900BF4"
+    }
+  }
+}

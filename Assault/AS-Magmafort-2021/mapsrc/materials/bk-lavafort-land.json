@@ -1,0 +1,145 @@
+{
+  "name": "bk-lavafort-land",
+  "target": "/Game/Assault/Assets/AS-Lavafort/Landscape/bk-lavafort-land",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_gravelTile_01A_D_R.T_gravelTile_01A_D_R",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_gravelTile_01A_N.T_gravelTile_01A_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Ground_03_H.T_Ground_03_H",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Ground_03_N.T_Ground_03_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_RockDecal_NoTile_D.T_RockDecal_NoTile_D",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_RockDecal_NoTile_N.T_RockDecal_NoTile_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "bk-lavafort-land",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeLayerBlend_10",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_11",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_12",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeLayerBlend_11",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'bk-lavafort-land:MaterialExpressionLandscapeLayerBlend_10'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Lavafort/Landscape/bk-lavafort-land.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'bk-lavafort-land:MaterialExpressionLandscapeLayerBlend_11'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Lavafort/Landscape/bk-lavafort-land.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bk-lavafort-land:MaterialExpressionTextureSample_28'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Lavafort/Landscape/bk-lavafort-land.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bk-lavafort-land:MaterialExpressionTextureSample_29'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Lavafort/Landscape/bk-lavafort-land.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'bk-lavafort-land:MaterialExpressionLandscapeLayerCoords_17'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Lavafort/Landscape/bk-lavafort-land.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bk-lavafort-land:MaterialExpressionTextureSample_30'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Lavafort/Landscape/bk-lavafort-land.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bk-lavafort-land:MaterialExpressionTextureSample_31'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Lavafort/Landscape/bk-lavafort-land.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'bk-lavafort-land:MaterialExpressionLandscapeLayerCoords_18'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Lavafort/Landscape/bk-lavafort-land.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'bk-lavafort-land:MaterialExpressionLandscapeLayerCoords_22'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Lavafort/Landscape/bk-lavafort-land.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'bk-lavafort-land:MaterialExpressionLandscapeLayerCoords_20'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Lavafort/Landscape/bk-lavafort-land.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bk-lavafort-land:MaterialExpressionTextureSample_33'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Lavafort/Landscape/bk-lavafort-land.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bk-lavafort-land:MaterialExpressionTextureSample_34'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Lavafort/Landscape/bk-lavafort-land.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'bk-lavafort-land:MaterialExpressionLandscapeLayerCoords_25'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Lavafort/Landscape/bk-lavafort-land.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'bk-lavafort-land:MaterialExpressionLandscapeLayerCoords_26'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Lavafort/Landscape/bk-lavafort-land.8"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "76FF6203-4549F6D3-383DEB93-13AD0CDE"
+    }
+  }
+}

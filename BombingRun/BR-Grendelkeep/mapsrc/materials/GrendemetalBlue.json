@@ -1,0 +1,113 @@
+{
+  "name": "GrendemetalBlue",
+  "target": "/Game/BRMap/Grendelkeep/Blueprints/Goals/GrendemetalBlue",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BRMap/Grendelkeep/Texture/AbaddonArchitecture_Walls_wal23go.AbaddonArchitecture_Walls_wal23go",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/T_Decal_Stain_Color.T_Decal_Stain_Color",
+    "/Game/RestrictedAssets/Environments/Textures/Rust/IronRust_Tile_2_D.IronRust_Tile_2_D",
+    "/Game/RestrictedAssets/Environments/Textures/Rust/IronRust_Tile_2_N.IronRust_Tile_2_N",
+    "/Game/StarterContent/Textures/T_Metal_Steel_N.T_Metal_Steel_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "GrendemetalBlue",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_5",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GrendemetalBlue:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Blueprints/Goals/GrendemetalBlue.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GrendemetalBlue:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Blueprints/Goals/GrendemetalBlue.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GrendemetalBlue:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Blueprints/Goals/GrendemetalBlue.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GrendemetalBlue:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Blueprints/Goals/GrendemetalBlue.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GrendemetalBlue:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Blueprints/Goals/GrendemetalBlue.5"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F2D28297-46872106-E6F8E1BB-290C90E3"
+    }
+  }
+}

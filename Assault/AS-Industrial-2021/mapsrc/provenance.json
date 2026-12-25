@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BloodK1nG",
+ "counts": {
+  "actors": 1434,
+  "bundle_files": 363,
+  "exports": 4526,
+  "external_packages": 63,
+  "materials": 40
+ },
+ "exported_utc": "2026-12-25T04:56:18Z",
+ "map": "AS-Industrial-2021",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "26bd3670af6b42e393d48015a890e98a",
+  "name": "AS-Industrial-2021-WindowsNoEditor.pak",
+  "sha256": "538576caa63fa650569400775590ac577d2f398c411a4c9112f1a542eccaa18e"
+ },
+ "source_url": "https://utcustomcontent.com/version/5599/file",
+ "title": "Industrial",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

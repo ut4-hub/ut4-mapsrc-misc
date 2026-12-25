@@ -1,0 +1,108 @@
+{
+  "name": "mi_stone_floor_a",
+  "target": "/Game/BRMap/TwinTombsorigins/Material/mi_stone_floor_a",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/BuddhistMonastery/Textures/stone_floor/t_stone_floor_BaseColor.t_stone_floor_BaseColor",
+    "/Game/BuddhistMonastery/Textures/stone_floor/t_stone_floor_Height.t_stone_floor_Height",
+    "/Game/BuddhistMonastery/Textures/stone_floor/t_stone_floor_Normal.t_stone_floor_Normal",
+    "/Game/BuddhistMonastery/Textures/stone_floor/t_stone_floor_PackedARM.t_stone_floor_PackedARM"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "mi_stone_floor_a",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'm_master_generic'",
+        "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Height",
+          "ParameterValue": 0.01,
+          "ExpressionGUID": "F334C6C4-49FAFAB4-9915A382-53D03563"
+        },
+        {
+          "ParameterName": "Reference Plane",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "EE5A245E-4B1F7F61-26B64AB8-04AF743F"
+        },
+        {
+          "ParameterName": "Tiling_Amount",
+          "ParameterValue": 6.0,
+          "ExpressionGUID": "0AAFA551-40B9F853-C1B76DA4-C5632979"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "BaseColorMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D't_stone_floor_BaseColor'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Textures/stone_floor/t_stone_floor_BaseColor.0"
+          },
+          "ExpressionGUID": "55C124FD-430EA493-221D88B8-526D86F6"
+        },
+        {
+          "ParameterName": "HeightMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D't_stone_floor_Height'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Textures/stone_floor/t_stone_floor_Height.0"
+          },
+          "ExpressionGUID": "832D604E-41B58961-B2EB9CBF-BB332577"
+        },
+        {
+          "ParameterName": "NormalMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D't_stone_floor_Normal'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Textures/stone_floor/t_stone_floor_Normal.0"
+          },
+          "ExpressionGUID": "9F7DB73C-4EC44ACC-ECD8D39A-7FC9FA45"
+        },
+        {
+          "ParameterName": "PackedMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D't_stone_floor_PackedARM'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Textures/stone_floor/t_stone_floor_PackedARM.0"
+          },
+          "ExpressionGUID": "C86D5CBE-4AD35554-A39152BB-697B0DAB"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UseBaseColorMap?",
+        "value": true,
+        "overridden": true,
+        "guid": "86F3EC5748D4EC5A3C11E4851247A6E7"
+      },
+      {
+        "name": "UsePackedMap?",
+        "value": true,
+        "overridden": true,
+        "guid": "7E9E42CB4139B6FAB945B4A8C817B918"
+      },
+      {
+        "name": "UsePOM?",
+        "value": true,
+        "overridden": true,
+        "guid": "FB018CAE4DB7E0C0557DFA93CA86A60F"
+      },
+      {
+        "name": "UseRoughnessMap?",
+        "value": true,
+        "overridden": true,
+        "guid": "02675A134B348037645DB6A1673E55D4"
+      }
+    ],
+    "componentMasks": []
+  }
+}

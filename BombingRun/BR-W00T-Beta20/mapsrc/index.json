@@ -1,0 +1,101 @@
+{
+ "blitz": {
+  "delivery_points": [],
+  "door_links": [],
+  "flag_spawners": [
+   "BP_CTFFlagBase3",
+   "BP_CTFFlagBase4"
+  ],
+  "rally_points": [],
+  "team_doors": []
+ },
+ "cameras": [],
+ "class_counts": {
+  "BP_CTFFlagBase_C": 2,
+  "BR-W00T-Beta20_C": 1,
+  "BallSpawnDummy_C": 1,
+  "BaseJumpPad2_C": 10,
+  "BlockingVolume": 2,
+  "BlueGoalDummy_C": 1,
+  "BoxReflectionCapture": 1,
+  "DarkHell_WeaponBase2_C": 10,
+  "DecalActor": 22,
+  "DirectionalLight": 2,
+  "InstancedFoliageActor": 1,
+  "KillZVolume": 1,
+  "LightmassImportanceVolume": 1,
+  "NavMeshBoundsVolume": 1,
+  "PointLight": 2,
+  "PostProcessVolume": 1,
+  "PowerupBase_C": 4,
+  "RedGoalDummy_C": 1,
+  "SkyLight": 1,
+  "StaticMeshActor": 118,
+  "UTTeamPlayerStart": 12,
+  "UTWorldSettings": 1
+ },
+ "fog_sky": [],
+ "jump_pads_lifts": [
+  "BaseJumpPad10_29301",
+  "BaseJumpPad13_32191",
+  "BaseJumpPad2_602",
+  "BaseJumpPad3",
+  "BaseJumpPad4",
+  "BaseJumpPad5",
+  "BaseJumpPad6_17317",
+  "BaseJumpPad7_23619",
+  "BaseJumpPad8_25849",
+  "BaseJumpPad9_32178"
+ ],
+ "lights": [
+  "DirectionalLight2",
+  "DirectionalLight_1",
+  "PointLight2",
+  "PointLight_43",
+  "SkyLight2"
+ ],
+ "pickups": [
+  "DarkHell_WeaponBase10",
+  "DarkHell_WeaponBase11",
+  "DarkHell_WeaponBase2_230",
+  "DarkHell_WeaponBase3",
+  "DarkHell_WeaponBase4",
+  "DarkHell_WeaponBase5",
+  "DarkHell_WeaponBase6",
+  "DarkHell_WeaponBase7",
+  "DarkHell_WeaponBase8",
+  "DarkHell_WeaponBase9",
+  "PowerupBase2",
+  "PowerupBase3_1796",
+  "PowerupBase4",
+  "PowerupBase5"
+ ],
+ "player_starts": [
+  "UTTeamPlayerStart53",
+  "UTTeamPlayerStart54",
+  "UTTeamPlayerStart55",
+  "UTTeamPlayerStart56",
+  "UTTeamPlayerStart57",
+  "UTTeamPlayerStart58",
+  "UTTeamPlayerStart59",
+  "UTTeamPlayerStart60",
+  "UTTeamPlayerStart61",
+  "UTTeamPlayerStart62",
+  "UTTeamPlayerStart63",
+  "UTTeamPlayerStart64"
+ ],
+ "post_process": [
+  "PostProcessVolume_1"
+ ],
+ "reflection_captures": [
+  "BoxReflectionCapture_1"
+ ],
+ "static_mesh_actors": 118,
+ "volumes": [
+  "BlockingVolume49_39",
+  "BlockingVolume50",
+  "KillZVolume_1",
+  "LightmassImportanceVolume_1",
+  "NavMeshBoundsVolume_2"
+ ]
+}

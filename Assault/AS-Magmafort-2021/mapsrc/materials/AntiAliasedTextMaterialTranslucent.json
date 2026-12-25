@@ -1,0 +1,103 @@
+{
+  "name": "AntiAliasedTextMaterialTranslucent",
+  "target": "/Game/EngineMaterials/AntiAliasedTextMaterialTranslucent",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "AntiAliasedTextMaterialTranslucent",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVertexColor_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionFeatureLevelSwitch_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "TwoSided": true,
+      "EditorX": -18,
+      "EditorY": 158,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'AntiAliasedTextMaterialTranslucent:MaterialExpressionMaterialFunctionCall_25'",
+          "ObjectPath": "Engine/Content/EngineMaterials/AntiAliasedTextMaterialTranslucent.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionFontSampleParameter'AntiAliasedTextMaterialTranslucent:MaterialExpressionFontSampleParameter_1'",
+          "ObjectPath": "Engine/Content/EngineMaterials/AntiAliasedTextMaterialTranslucent.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionFontSampleParameter'AntiAliasedTextMaterialTranslucent:MaterialExpressionFontSampleParameter_2'",
+          "ObjectPath": "Engine/Content/EngineMaterials/AntiAliasedTextMaterialTranslucent.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionFeatureLevelSwitch'AntiAliasedTextMaterialTranslucent:MaterialExpressionFeatureLevelSwitch_0'",
+          "ObjectPath": "Engine/Content/EngineMaterials/AntiAliasedTextMaterialTranslucent.1"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "405AE9F0-40AD274F-26C7338D-7BD14C92",
+          "Function": {
+            "ObjectName": "MaterialFunction'ComputeFilterWidth'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions03/Procedurals/ComputeFilterWidth.0"
+          }
+        }
+      ],
+      "StateId": "0D658784-419B024F-25631C91-D89936E4"
+    }
+  }
+}

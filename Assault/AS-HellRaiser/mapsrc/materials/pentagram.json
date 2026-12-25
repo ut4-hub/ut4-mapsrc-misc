@@ -1,0 +1,72 @@
+{
+  "name": "pentagram",
+  "target": "/Game/Assault/Assets/AS-Hellraiser/Hell-Decals/pentagram",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Assault/Assets/AS-Hellraiser/Hell-Decals/pentagram-resized.pentagram-resized"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "pentagram",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'helpme-test'",
+        "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Hellraiser/Hell-Decals/helpme-test.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'pentagram-resized'",
+            "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Hellraiser/Hell-Decals/pentagram-resized.0"
+          },
+          "ExpressionGUID": "DB5AC695-4B519061-15074CA0-1B2ADBF8"
+        },
+        {
+          "ParameterName": "Texture2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'pentagram-resized'",
+            "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Hellraiser/Hell-Decals/pentagram-resized.0"
+          },
+          "ExpressionGUID": "0A2F092B-46359111-468073A7-DE69245E"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.92,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "F60000"
+          },
+          "ExpressionGUID": "7D4F8066-4E92EC00-618587B2-8FF92302"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [],
+    "componentMasks": [
+      {
+        "name": "Mask",
+        "r": true,
+        "g": false,
+        "b": false,
+        "a": false,
+        "overridden": true,
+        "guid": "8653BC2A483EA97D29154885D1164947"
+      }
+    ]
+  }
+}

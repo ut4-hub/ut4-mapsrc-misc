@@ -1,0 +1,66 @@
+{
+  "name": "M_WoddenBeam_Inst_Inst",
+  "target": "/Game/Assets/Materials/M_WoddenBeam_Inst_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Assets/Texture/T_AncientWoddenBeam_M.T_AncientWoddenBeam_M",
+    "/Game/Assets/Texture/T_AncientWoddenBeam_N.T_AncientWoddenBeam_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_WoddenBeam_Inst_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_AncientDoor_Inst'",
+        "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_AncientDoor_Inst.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "ScaleWood",
+          "ParameterValue": 2.335187,
+          "ExpressionGUID": "E6FD2B4B-4E427726-A6019A99-4F238446"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_AncientWoddenBeam_M'",
+            "ObjectPath": "UnrealTournament/Content/Assets/Texture/T_AncientWoddenBeam_M.0"
+          },
+          "ExpressionGUID": "1AC85FE4-470B04B2-C3220895-7C207707"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_AncientWoddenBeam_N'",
+            "ObjectPath": "UnrealTournament/Content/Assets/Texture/T_AncientWoddenBeam_N.0"
+          },
+          "ExpressionGUID": "CBF1C144-4D5CCA98-1C488884-08BB0433"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "ColorWood",
+          "ParameterValue": {
+            "R": 0.034486,
+            "G": 0.019935,
+            "B": 0.011458,
+            "A": 1.0,
+            "Hex": "34261B"
+          },
+          "ExpressionGUID": "322616D9-4D7FF097-EBF68385-17C7CC0D"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    }
+  }
+}

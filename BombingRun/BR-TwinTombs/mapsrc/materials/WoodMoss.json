@@ -1,0 +1,161 @@
+{
+  "name": "WoodMoss",
+  "target": "/Game/BRMap/TwinTombsorigins/Material/WoodMoss",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BuddhistMonastery/Textures/wood_planks/t_wood_planks_BaseColor.t_wood_planks_BaseColor",
+    "/Game/BuddhistMonastery/Textures/wood_planks/t_wood_planks_Normal.t_wood_planks_Normal",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/T_Markings.T_Markings",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_Tundra_Moss_02_D.T_Tundra_Moss_02_D",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_Tundra_Moss_02_N.T_Tundra_Moss_02_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "WoodMoss",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_5",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_6",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_20",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WoodMoss:MaterialExpressionTextureSample_20'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/WoodMoss.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WoodMoss:MaterialExpressionTextureSample_16'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/WoodMoss.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WoodMoss:MaterialExpressionTextureSample_17'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/WoodMoss.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WoodMoss:MaterialExpressionTextureSample_18'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/WoodMoss.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WoodMoss:MaterialExpressionTextureSample_19'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/WoodMoss.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'WoodMoss:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/WoodMoss.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'WoodMoss:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/WoodMoss.2"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'CustomRotator'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "A786957D-485F0281-03FFFBAB-59A7DE3E"
+    }
+  }
+}

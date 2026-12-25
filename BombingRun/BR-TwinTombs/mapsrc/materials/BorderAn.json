@@ -1,0 +1,113 @@
+{
+  "name": "BorderAn",
+  "target": "/Game/BRMap/Anubis/Materials/BorderAn",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BRMap/Anubis/Texture/AW-Alleria_Base_GeoPipe01.AW-Alleria_Base_GeoPipe01",
+    "/Game/BRMap/Anubis/Texture/BarrensArchitecture_Borders_bdr01BA.BarrensArchitecture_Borders_bdr01BA",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Concrete/Textures/T_Infil1_Concrete_Floor01_N.T_Infil1_Concrete_Floor01_N",
+    "/Game/StarterContent/Textures/T_Rock_Smooth_Granite_D.T_Rock_Smooth_Granite_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "BorderAn",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_56",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_56",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 368,
+      "EditorY": 32,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'BorderAn:MaterialExpressionMaterialFunctionCall_56'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/BorderAn.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'BorderAn:MaterialExpressionTextureObject_83'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/BorderAn.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'BorderAn:MaterialExpressionTextureObject_84'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/BorderAn.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'BorderAn:MaterialExpressionMaterialFunctionCall_57'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/BorderAn.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BorderAn:MaterialExpressionTextureSample_67'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/BorderAn.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'BorderAn:MaterialExpressionTextureObject_85'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Materials/BorderAn.5"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "4EB8CF0E-4472F327-1772C48B-FA7F6FF7",
+          "Function": {
+            "ObjectName": "MaterialFunction'DetailTexturing'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Texturing/DetailTexturing.0"
+          }
+        },
+        {
+          "StateId": "8CF99DF7-42B6D850-8E3EF2BC-3B75D8BD",
+          "Function": {
+            "ObjectName": "MaterialFunction'UnSharpMaskTexture'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/ImageAdjustment/UnSharpMaskTexture.1"
+          }
+        },
+        {
+          "StateId": "822C1417-4DF0ECB0-C9E307B7-2DE557C9",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlurSampleOffsets'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/BlurSampleOffsets"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D69E8A46-4F77FB65-A1C2ADB4-5A52949C"
+    }
+  }
+}

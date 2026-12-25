@@ -1,0 +1,67 @@
+{
+  "name": "M1078-0000_hullMat",
+  "target": "/Game/Assault/Assets/AS-Riverbed/Meshes/M1078-0000_hullMat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assault/Assets/AS-Riverbed/Meshes/m1078_body_clr.m1078_body_clr",
+    "/Game/Assault/Assets/AS-Riverbed/Meshes/m1078_body_ddn.m1078_body_ddn"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M1078-0000_hullMat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_34",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_35",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 128,
+      "EditorY": 32,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M1078-0000_hullMat:MaterialExpressionTextureSample_34'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Riverbed/Meshes/M1078-0000_hullMat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M1078-0000_hullMat:MaterialExpressionTextureSample_35'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Riverbed/Meshes/M1078-0000_hullMat.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "E3D5991B-40AE48A1-CACDC5A8-F9A43BE4"
+    }
+  }
+}

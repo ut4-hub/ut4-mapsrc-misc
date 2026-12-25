@@ -1,0 +1,153 @@
+{
+  "name": "RedCylMat",
+  "target": "/Game/BRMap/Anubis/Blueprints/CustomGoals/RedCylMat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Space/Textures/T_StarNoise_M.T_StarNoise_M",
+    "/Game/RestrictedAssets/Environments/Space/Textures/T_Stars_D.T_Stars_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "RedCylMat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDivide_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 752,
+      "EditorY": -16,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'RedCylMat:MaterialExpressionTextureSample_19'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Blueprints/CustomGoals/RedCylMat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'RedCylMat:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Blueprints/CustomGoals/RedCylMat.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'RedCylMat:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Blueprints/CustomGoals/RedCylMat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'RedCylMat:MaterialExpressionTextureSample_20'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Blueprints/CustomGoals/RedCylMat.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'RedCylMat:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Blueprints/CustomGoals/RedCylMat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'RedCylMat:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Blueprints/CustomGoals/RedCylMat.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'RedCylMat:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Blueprints/CustomGoals/RedCylMat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'RedCylMat:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Blueprints/CustomGoals/RedCylMat.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "BE5EBEE6-472806BA-0DDFFF9E-6B482DC4"
+    }
+  }
+}

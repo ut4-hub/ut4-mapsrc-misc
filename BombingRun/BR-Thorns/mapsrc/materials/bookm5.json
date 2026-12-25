@@ -1,0 +1,96 @@
+{
+  "name": "bookm5",
+  "target": "/Game/BRMap/Thorns/Texture/Books/bookm5",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BRMap/Thorns/Texture/Books/dqda.dqda",
+    "/Game/BRMap/Thorns/Texture/Books/livre_couv_14.livre_couv_14",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/T_Decal_Stain_Color.T_Decal_Stain_Color",
+    "/Game/RestrictedAssets/Environments/Textures/Rust/IronRust_Tile_2_D.IronRust_Tile_2_D",
+    "/Game/RestrictedAssets/Environments/Textures/Rust/IronRust_Tile_2_N.IronRust_Tile_2_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "bookm5",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_16",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_8",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_17",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bookm5:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Texture/Books/bookm5.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bookm5:MaterialExpressionTextureSample_43'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Texture/Books/bookm5.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bookm5:MaterialExpressionTextureSample_44'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Texture/Books/bookm5.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bookm5:MaterialExpressionTextureSample_45'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Texture/Books/bookm5.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bookm5:MaterialExpressionTextureSample_46'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Texture/Books/bookm5.5"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "074BE351-481587F1-84E364AA-9F084705"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "name": "SG_Lost_Outpost_Archorbrace_sg_Mech_gurdtbox_diff_Mat",
+  "target": "/Game/Assault/Assets/AS-Convoy/Materials/SG_Lost_Outpost_Archorbrace_sg_Mech_gurdtbox_diff_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assault/Assets/AS-Convoy/Textures/SG_Lost_Outpost_Archorbrace_sg_Mech_gurdtbox_diff.SG_Lost_Outpost_Archorbrace_sg_Mech_gurdtbox_diff"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "SG_Lost_Outpost_Archorbrace_sg_Mech_gurdtbox_diff_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'SG_Lost_Outpost_Archorbrace_sg_Mech_gurdtbox_diff_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Convoy/Materials/SG_Lost_Outpost_Archorbrace_sg_Mech_gurdtbox_diff_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'SG_Lost_Outpost_Archorbrace_sg_Mech_gurdtbox_diff_Mat:MaterialExpressionMaterialFunctionCall_19'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Convoy/Materials/SG_Lost_Outpost_Archorbrace_sg_Mech_gurdtbox_diff_Mat.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "800F5B79-41851500-8012F295-9EEE6F40",
+          "Function": {
+            "ObjectName": "MaterialFunction'3DSandMayaUVCoordinates'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Texturing/3DSandMayaUVCoordinates.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D83EAB85-4B1E34D4-82EA10A7-F8ACB7B6"
+    }
+  }
+}

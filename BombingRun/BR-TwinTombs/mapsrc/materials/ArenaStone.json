@@ -1,0 +1,150 @@
+{
+  "name": "ArenaStone",
+  "target": "/Game/BRMap/TwinTombsorigins/Material/ArenaStone",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BuddhistMonastery/Textures/stone_floor/t_stone_floor_BaseColor.t_stone_floor_BaseColor",
+    "/Game/BuddhistMonastery/Textures/stone_floor/t_stone_floor_dirt_BaseColor.t_stone_floor_dirt_BaseColor",
+    "/Game/BuddhistMonastery/Textures/stone_floor/t_stone_floor_dirt_Height.t_stone_floor_dirt_Height",
+    "/Game/BuddhistMonastery/Textures/stone_floor/t_stone_floor_dirt_Normal.t_stone_floor_dirt_Normal",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/T_Moss_Decal01.T_Moss_Decal01",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_Moss_03_D.T_Moss_03_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "ArenaStone",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_9",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_12",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'ArenaStone:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/ArenaStone.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ArenaStone:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/ArenaStone.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ArenaStone:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/ArenaStone.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'ArenaStone:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/ArenaStone.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ArenaStone:MaterialExpressionTextureSample_17'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/ArenaStone.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ArenaStone:MaterialExpressionTextureSample_18'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/ArenaStone.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ArenaStone:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/ArenaStone.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ArenaStone:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/ArenaStone.4"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "C9AFB0A8-43CDBAAB-E09C4597-FE41C105"
+    }
+  }
+}

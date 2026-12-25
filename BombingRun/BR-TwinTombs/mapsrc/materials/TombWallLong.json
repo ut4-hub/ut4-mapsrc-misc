@@ -1,0 +1,122 @@
+{
+  "name": "TombWallLong",
+  "target": "/Game/BRMap/TwinTombsorigins/Material/TombWallLong",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BRMap/TwinTombsorigins/Texture/BarrensArchitecture_Base_base01BO.BarrensArchitecture_Base_base01BO",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Wall/T_Chill_StoneWall02_N.T_Chill_StoneWall02_N",
+    "/Game/StarterContent/Textures/T_Ground_Moss_N.T_Ground_Moss_N",
+    "/Game/StarterContent/Textures/T_Rock_Smooth_Granite_D.T_Rock_Smooth_Granite_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "TombWallLong",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_10",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_10",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'TombWallLong:MaterialExpressionMaterialFunctionCall_10'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/TombWallLong.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'TombWallLong:MaterialExpressionTextureObject_15'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/TombWallLong.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'TombWallLong:MaterialExpressionTextureObject_16'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/TombWallLong.5"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'TombWallLong:MaterialExpressionMaterialFunctionCall_11'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/TombWallLong.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'TombWallLong:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/TombWallLong.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'TombWallLong:MaterialExpressionTextureObject_17'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/TombWallLong.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'TombWallLong:MaterialExpressionMaterialFunctionCall_12'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/TombWallLong.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "4EB8CF0E-4472F327-1772C48B-FA7F6FF7",
+          "Function": {
+            "ObjectName": "MaterialFunction'DetailTexturing'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Texturing/DetailTexturing.0"
+          }
+        },
+        {
+          "StateId": "8CF99DF7-42B6D850-8E3EF2BC-3B75D8BD",
+          "Function": {
+            "ObjectName": "MaterialFunction'UnSharpMaskTexture'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/ImageAdjustment/UnSharpMaskTexture.1"
+          }
+        },
+        {
+          "StateId": "822C1417-4DF0ECB0-C9E307B7-2DE557C9",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlurSampleOffsets'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/BlurSampleOffsets"
+          }
+        },
+        {
+          "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'CustomRotator'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "AB6E702C-4AA2A91A-AA8CADB1-F9F36829"
+    }
+  }
+}

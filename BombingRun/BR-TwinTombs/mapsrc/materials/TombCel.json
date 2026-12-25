@@ -1,0 +1,117 @@
+{
+  "name": "TombCel",
+  "target": "/Game/BRMap/TwinTombsorigins/Material/TombCel",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BRMap/TwinTombsorigins/Texture/BarrensArchitecture_Ceilings_cel01BA.BarrensArchitecture_Ceilings_cel01BA",
+    "/Game/BuddhistMonastery/Textures/stone_floor/t_stone_floor_dirt_Normal.t_stone_floor_dirt_Normal",
+    "/Game/RestrictedAssets/Environments/Outside/MaterialFunctions/Moss/T_LandscapeMoss_D.T_LandscapeMoss_D",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/T_Markings.T_Markings",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_Moss_N.T_Moss_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "TombCel",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_10",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_11",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'TombCel:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/TombCel.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'TombCel:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/TombCel.6"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'TombCel:MaterialExpressionTextureSample_27'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/TombCel.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'TombCel:MaterialExpressionTextureSample_28'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/TombCel.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'TombCel:MaterialExpressionTextureSample_29'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/TombCel.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'TombCel:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/TombCel.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "923DE906-4A3C1332-93B72989-AD6BF8C2"
+    }
+  }
+}

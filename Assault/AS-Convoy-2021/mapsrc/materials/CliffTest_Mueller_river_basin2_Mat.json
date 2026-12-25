@@ -1,0 +1,43 @@
+{
+  "name": "CliffTest_Mueller_river_basin2_Mat",
+  "target": "/Game/Assault/Assets/AS-Convoy/Materials/CliffTest_Mueller_river_basin2_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assault/Assets/AS-Convoy/Textures/CliffTest_Mueller_river_basin2.CliffTest_Mueller_river_basin2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "CliffTest_Mueller_river_basin2_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'CliffTest_Mueller_river_basin2_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Convoy/Materials/CliffTest_Mueller_river_basin2_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "E03F5659-4528CA7C-203277BE-48BB3C23"
+    }
+  }
+}

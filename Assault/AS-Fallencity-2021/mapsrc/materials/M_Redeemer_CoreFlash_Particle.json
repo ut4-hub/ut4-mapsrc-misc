@@ -1,0 +1,48 @@
+{
+  "name": "M_Redeemer_CoreFlash_Particle",
+  "target": "/Game/RestrictedAssets/Weapons/Weapon_Effects/Materials/Redeemer/M_Redeemer_CoreFlash_Particle",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Redeemer_CoreFlash_Particle",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_Redeemer_CoreFlash_Inst'",
+        "ObjectPath": "/Game/RestrictedAssets/Weapons/Weapon_Effects/Materials/Redeemer/M_Redeemer_CoreFlash_Inst"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "AMDTest",
+        "value": true,
+        "overridden": true,
+        "guid": "B8AB067C45AF7EA54FC07787323842FB"
+      },
+      {
+        "name": "bUseParticleColor",
+        "value": true,
+        "overridden": true,
+        "guid": "F924D8D64AA5DE271EB55595FF8169F6"
+      },
+      {
+        "name": "InParticles",
+        "value": true,
+        "overridden": true,
+        "guid": "A6F7B58B487BCB43454904914D5588B7"
+      }
+    ],
+    "componentMasks": []
+  }
+}

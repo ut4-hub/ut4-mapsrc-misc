@@ -1,0 +1,98 @@
+{
+  "name": "M_Rock_Square01_Dark_Inst",
+  "target": "/Game/Assault/Assets/AS-Overlord/Materials/M_Rock_Square01_Dark_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_Moss_02_D.T_Moss_02_D"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Rock_Square01_Dark_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_Rock_Square01_Dark'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/Rocks/M_Rock_Square01_Dark"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "MossTiling",
+          "ParameterValue": 6.0,
+          "ExpressionGUID": "1E5E9F13-44023E5B-00B0899A-08663F2C"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "MossAlbedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Moss_02_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_Moss_02_D"
+          },
+          "ExpressionGUID": "9F5C7DAD-45F65699-8C330283-C782D7B3"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Moss Fresnel Power",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "66F90762-4B818B31-666A0988-E736ABBD"
+        },
+        {
+          "ParameterName": "Moss Tint",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "E1EE6B8C-4E3D3AF1-BB10F6BC-FE244C6E"
+        },
+        {
+          "ParameterName": "MossNormalStrength",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "BA0A2206-4B394FD8-6088D186-6140D7BF"
+        },
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.865,
+            "G": 0.865,
+            "B": 0.865,
+            "A": 1.0,
+            "Hex": "F0F0F0"
+          },
+          "ExpressionGUID": "D8FBDBF4-4ABCFDF5-E5288F8F-7EBBC112"
+        },
+        {
+          "ParameterName": "Tint2",
+          "ParameterValue": {
+            "R": 0.035,
+            "G": 0.031382,
+            "B": 0.025269,
+            "A": 1.0,
+            "Hex": "34312C"
+          },
+          "ExpressionGUID": "1448FB33-4D15B68A-CDC1D28D-5B6AED63"
+        }
+      ]
+    }
+  }
+}

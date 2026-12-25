@@ -1,0 +1,78 @@
+{
+  "name": "M_WP_Enforcer_Smoke_thick",
+  "target": "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_Enforcers/Materials/M_WP_Enforcer_Smoke_thick",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_Enforcers/Textures/T_EFX_Smoke_Soft_Blur.T_EFX_Smoke_Soft_Blur",
+    "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_Enforcers/Textures/T_FX_Smokeball.T_FX_Smokeball"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_WP_Enforcer_Smoke_thick",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionParticleColor_22",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithParticleSprites": true,
+      "bUsedWithBeamTrails": true,
+      "EditorPitch": -2320,
+      "EditorYaw": 1380,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WP_Enforcer_Smoke_thick:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Proto/UT3_Weapons/WP_Enforcers/Materials/M_WP_Enforcer_Smoke_thick.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WP_Enforcer_Smoke_thick:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Proto/UT3_Weapons/WP_Enforcers/Materials/M_WP_Enforcer_Smoke_thick.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WP_Enforcer_Smoke_thick:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Proto/UT3_Weapons/WP_Enforcers/Materials/M_WP_Enforcer_Smoke_thick.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "StateId": "7850C30B-4F6831AC-A99D74A6-77F7E3C5"
+    }
+  }
+}

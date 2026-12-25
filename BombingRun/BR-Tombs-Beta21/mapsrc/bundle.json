@@ -1,0 +1,13 @@
+{
+ "file": "BR-Tombs-Beta21.mapsrc-bundle.tar.gz",
+ "files": 535,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:7bb6a947a28f6176c483a3774e1b993473165710f959656a04f98b353bf337f5",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:br-tombs-beta21-v1"
+ },
+ "sha256": "85421a6b1ad4fb74222122d00d32afc2e2193c2ae22f336711b0b78247c3b2e0",
+ "size": 489211419
+}

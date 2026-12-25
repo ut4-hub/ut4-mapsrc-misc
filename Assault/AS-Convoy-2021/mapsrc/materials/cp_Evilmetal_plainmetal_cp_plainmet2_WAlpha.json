@@ -1,0 +1,58 @@
+{
+  "name": "cp_Evilmetal_plainmetal_cp_plainmet2_WAlpha",
+  "target": "/Game/Assault/Assets/AS-Convoy/Materials/cp_Evilmetal_plainmetal_cp_plainmet2_WAlpha",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assault/Assets/AS-Convoy/Textures/cp_Evilmetal_plainmetal_cp_plainmet2.cp_Evilmetal_plainmetal_cp_plainmet2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "cp_Evilmetal_plainmetal_cp_plainmet2_WAlpha",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'cp_Evilmetal_plainmetal_cp_plainmet2_WAlpha:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Convoy/Materials/cp_Evilmetal_plainmetal_cp_plainmet2_WAlpha.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "A4C14493-4A2B21CD-BC49598B-49377487"
+    }
+  }
+}

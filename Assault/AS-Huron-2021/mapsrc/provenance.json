@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BloodK1nG",
+ "counts": {
+  "actors": 5331,
+  "bundle_files": 713,
+  "exports": 38859,
+  "external_packages": 156,
+  "materials": 43
+ },
+ "exported_utc": "2026-12-25T04:56:12Z",
+ "map": "AS-Huron-2021",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "875c1a2fd0ed3b10bfc72a3fa68e08ec",
+  "name": "AS-Huron-2021-WindowsNoEditor.pak",
+  "sha256": "3085caf959e5a5956d05092b139e3f774338baaab7e3048d81b371554b92c9a2"
+ },
+ "source_url": "https://utcustomcontent.com/version/5541/file",
+ "title": "Huron",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

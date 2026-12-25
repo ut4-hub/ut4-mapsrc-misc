@@ -1,0 +1,69 @@
+{
+  "name": "ShiptechHardwareBrush_Support02CS_Mat",
+  "target": "/Game/ColossusAssets/Materials/ShiptechHardwareBrush_Support02CS_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ColossusAssets/Textures/ShiptechHardwareBrush_Support02CS.ShiptechHardwareBrush_Support02CS",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-FestiveWorlds-UT2004/UCGeneric_DetailTextures_detail68.UCGeneric_DetailTextures_detail68"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "ShiptechHardwareBrush_Support02CS_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_25",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_72",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 32,
+      "EditorY": -432,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ShiptechHardwareBrush_Support02CS_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/ShiptechHardwareBrush_Support02CS_Mat.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ShiptechHardwareBrush_Support02CS_Mat:MaterialExpressionTextureSample_42'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/ShiptechHardwareBrush_Support02CS_Mat.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "7AED1356-46543EE7-025A298A-10554EE4"
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "name": "m1Abrams2_UVChannel_1_color_tga_Mat",
+  "target": "/Game/Assault/Assets/AS-Desertstorm/Abrams1/m1Abrams2_UVChannel_1_color_tga_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assault/Assets/AS-Desertstorm/Abrams1/m1Abrams2_UVChannel_1_color_tga.m1Abrams2_UVChannel_1_color_tga",
+    "/Game/Assault/Assets/AS-Desertstorm/Abrams1/m1Abrams2_UVChannel_1_nmap_tga.m1Abrams2_UVChannel_1_nmap_tga"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "m1Abrams2_UVChannel_1_color_tga_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_7",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'm1Abrams2_UVChannel_1_color_tga_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Desertstorm/Abrams1/m1Abrams2_UVChannel_1_color_tga_Mat.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'm1Abrams2_UVChannel_1_color_tga_Mat:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Desertstorm/Abrams1/m1Abrams2_UVChannel_1_color_tga_Mat.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "957FF80C-40D3CEF7-6033B9BB-A94A6D41"
+    }
+  }
+}

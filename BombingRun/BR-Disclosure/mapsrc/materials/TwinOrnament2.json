@@ -1,0 +1,84 @@
+{
+  "name": "TwinOrnament2",
+  "target": "/Game/BRMap/TwinTombsorigins/CustomStaticMesh/TwinOrnament2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BRMap/TwinTombsorigins/Texture/wm_textures_Walls_wm_bas20CS_Red.wm_textures_Walls_wm_bas20CS_Red",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Floor/Ornate_Floor_M.Ornate_Floor_M",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Floor/Ornate_Floor_N.Ornate_Floor_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "TwinOrnament2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_10",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_9",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_8",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'TwinOrnament2:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/CustomStaticMesh/TwinOrnament2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'TwinOrnament2:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/CustomStaticMesh/TwinOrnament2.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'TwinOrnament2:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/CustomStaticMesh/TwinOrnament2.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "9F2C46CF-4BBD9263-4B5CD99A-C2E4C286"
+    }
+  }
+}

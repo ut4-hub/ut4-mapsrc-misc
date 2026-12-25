@@ -1,0 +1,156 @@
+{
+  "name": "mossy_Stone",
+  "target": "/Game/Materials/Substance/mossy_stonefloor/mossy_Stone",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DarkHell/Materials/Floor_tiles1/stone_tiles_001_bitmap_Metallic.stone_tiles_001_bitmap_Metallic",
+    "/Game/Maps/DarkHell/Materials/Floor_tiles1/stone_tiles_001_bitmap_Specular.stone_tiles_001_bitmap_Specular",
+    "/Game/Maps/DarkHell/Materials/scifi_floor1/floor_emissive.floor_emissive",
+    "/Game/Materials/Substance/mossy_stonefloor/Mossy_Stone_Floor_AO.Mossy_Stone_Floor_AO",
+    "/Game/Materials/Substance/mossy_stonefloor/Mossy_Stone_Floor_Base_Color.Mossy_Stone_Floor_Base_Color",
+    "/Game/Materials/Substance/mossy_stonefloor/Mossy_Stone_Floor_Height.Mossy_Stone_Floor_Height",
+    "/Game/Materials/Substance/mossy_stonefloor/Mossy_Stone_Floor_Normal.Mossy_Stone_Floor_Normal",
+    "/Game/Materials/Substance/mossy_stonefloor/Mossy_Stone_Floor_Roughness.Mossy_Stone_Floor_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "mossy_Stone",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_6",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 1264,
+      "EditorY": 80,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'mossy_Stone:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Substance/mossy_stonefloor/mossy_Stone.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'mossy_Stone:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Substance/mossy_stonefloor/mossy_Stone.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'mossy_Stone:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Substance/mossy_stonefloor/mossy_Stone.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'mossy_Stone:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Substance/mossy_stonefloor/mossy_Stone.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'mossy_Stone:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Substance/mossy_stonefloor/mossy_Stone.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'mossy_Stone:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Substance/mossy_stonefloor/mossy_Stone.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'mossy_Stone:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Substance/mossy_stonefloor/mossy_Stone.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'mossy_Stone:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Substance/mossy_stonefloor/mossy_Stone.8"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "17937AF1-4902EA22-79726EB6-0A61B342"
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "name": "DecalsFPDust",
+  "target": "/Game/UT4BombingRun/Mutator_DoubleJump/DecalsFPDust",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Characters/Global/Eyes/Textures/Example/EYE_NORMALS.EYE_NORMALS",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Anton/Puddle_M.Puddle_M",
+    "/Game/RestrictedAssets/Environments/Textures/T_Ice_Noise.T_Ice_Noise"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "DecalsFPDust",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_7",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_9",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_5",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'DecalsFPDust:MaterialExpressionVectorParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/UT4BombingRun/Mutator_DoubleJump/DecalsFPDust.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DecalsFPDust:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/UT4BombingRun/Mutator_DoubleJump/DecalsFPDust.3"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DecalsFPDust:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/UT4BombingRun/Mutator_DoubleJump/DecalsFPDust.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DecalsFPDust:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/UT4BombingRun/Mutator_DoubleJump/DecalsFPDust.2"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "B7DF0DA9-41056A5E-F3BD75A8-AD1899DE"
+    }
+  }
+}

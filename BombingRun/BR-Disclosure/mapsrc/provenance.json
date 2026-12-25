@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "n0niz",
+ "counts": {
+  "actors": 2990,
+  "bundle_files": 492,
+  "exports": 11229,
+  "external_packages": 74,
+  "materials": 71
+ },
+ "exported_utc": "2026-12-25T04:51:27Z",
+ "map": "BR-Disclosure",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "a4c791f6bd15b367d7c0cd1738d7e4ba",
+  "name": "BR-Disclosure-WindowsNoEditor.pak",
+  "sha256": "d4b56afcfbdcdf7e61c293687f4299a2ea62553986cd637e5e26f9c4c0dcee8f"
+ },
+ "source_url": "https://utcustomcontent.com/version/1778/file",
+ "title": "Disclosure",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

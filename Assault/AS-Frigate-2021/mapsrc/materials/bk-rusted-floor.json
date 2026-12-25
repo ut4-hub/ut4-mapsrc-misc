@@ -1,0 +1,58 @@
+{
+  "name": "bk-rusted-floor",
+  "target": "/Game/Assault/Assets/AS-Frigate/Materials/bk-rusted-floor",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Assault/Assets/AS-Frigate/Materials/bk-rustfloor-diffuse.bk-rustfloor-diffuse",
+    "/Game/Assault/Assets/AS-Frigate/Materials/bk-rustfloor-normal.bk-rustfloor-normal"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "bk-rusted-floor",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Castle_Bridge_Tim_MASTER'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/CastleTrim/M_Castle_Bridge_Tim_MASTER"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'bk-rustfloor-diffuse'",
+            "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Frigate/Materials/bk-rustfloor-diffuse.0"
+          },
+          "ExpressionGUID": "31DFB087-42192724-C329A4BE-63ED7186"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'bk-rustfloor-normal'",
+            "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Frigate/Materials/bk-rustfloor-normal.0"
+          },
+          "ExpressionGUID": "017078F9-4BEF4C56-922BABAE-62CBEEFC"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.65,
+            "G": 0.437975,
+            "B": 0.209676,
+            "A": 1.0,
+            "Hex": "D3B17E"
+          },
+          "ExpressionGUID": "C3C7C987-4369EADC-906D86B2-37AD7765"
+        }
+      ]
+    }
+  }
+}

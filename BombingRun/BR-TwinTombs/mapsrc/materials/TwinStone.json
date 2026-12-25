@@ -1,0 +1,111 @@
+{
+  "name": "TwinStone",
+  "target": "/Game/BRMap/TwinTombsorigins/Material/TwinStone",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_CliffRock_03_N.T_CliffRock_03_N",
+    "/Game/StarterContent/Textures/T_ground_Moss_D.T_ground_Moss_D",
+    "/Game/StarterContent/Textures/T_Rock_Basalt_D.T_Rock_Basalt_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "TwinStone",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'TwinStone:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/TwinStone.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'TwinStone:MaterialExpressionTextureSample_27'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/TwinStone.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'TwinStone:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/TwinStone.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'TwinStone:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/TwinStone.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'TwinStone:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/TwinStone.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'TwinStone:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/TwinStone.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'TwinStone:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/TwinStone.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'TwinStone:MaterialExpressionTextureSample_30'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/TwinStone.7"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "81CFFBD3-405D19BE-249CECBB-7DCD8720"
+    }
+  }
+}

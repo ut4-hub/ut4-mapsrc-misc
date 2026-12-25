@@ -1,0 +1,77 @@
+{
+  "name": "texpanner",
+  "target": "/Game/BRCTF/texpanner",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/XGame/BallLauncherLine.BallLauncherLine"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "texpanner",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ShadingModel": "MSM_Unlit",
+      "EditorX": 256,
+      "EditorY": 288,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'texpanner:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/BRCTF/texpanner.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'texpanner:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/BRCTF/texpanner.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'texpanner:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/BRCTF/texpanner.3"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "1EA6929F-4751BCF7-731E33AE-CFDFAD80"
+    }
+  }
+}

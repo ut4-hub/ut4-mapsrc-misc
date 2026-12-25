@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "n0niz",
+ "counts": {
+  "actors": 1384,
+  "bundle_files": 635,
+  "exports": 17701,
+  "external_packages": 48,
+  "materials": 77
+ },
+ "exported_utc": "2026-12-25T04:46:50Z",
+ "map": "BR-Anubis",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "505aa7fb0c8c58ce9096a43452dafe9c",
+  "name": "BR-Anubis-WindowsNoEditor.pak",
+  "sha256": "3412a557071ca01ff97e7d47762729c3574c53498df3775834bc35ed1438cb51"
+ },
+ "source_url": "https://utcustomcontent.com/version/2328/file",
+ "title": "Anubis",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

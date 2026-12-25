@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BloodK1nG",
+ "counts": {
+  "actors": 4093,
+  "bundle_files": 709,
+  "exports": 19271,
+  "external_packages": 301,
+  "materials": 57
+ },
+ "exported_utc": "2026-12-25T04:54:48Z",
+ "map": "AS-Ballistic-2021",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "c3c8a136532039a2147a2330175ffcd6",
+  "name": "AS-Ballistic-2021-WindowsNoEditor.pak",
+  "sha256": "8a95afc90fa854144efa9ae78817f6f4b26b894268d036ef324c9b49f85afe87"
+ },
+ "source_url": "https://utcustomcontent.com/version/5442/file",
+ "title": "Ballistic",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

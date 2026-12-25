@@ -1,0 +1,84 @@
+{
+  "name": "ArboreaTerrain_ground_flr02ar_Mat",
+  "target": "/Game/ColossusAssets/Materials/ArboreaTerrain_ground_flr02ar_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ColossusAssets/Textures/ArboreaTerrain_ground_flr02ar.ArboreaTerrain_ground_flr02ar",
+    "/Game/detail71__Original_Size_.detail71__Original_Size_"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "ArboreaTerrain_ground_flr02ar_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_35",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_36",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_36",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 64,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ArboreaTerrain_ground_flr02ar_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/ArboreaTerrain_ground_flr02ar_Mat.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ArboreaTerrain_ground_flr02ar_Mat:MaterialExpressionTextureSample_52'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/ArboreaTerrain_ground_flr02ar_Mat.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "162828AE-4AAC7B5F-0432B28C-70D26104"
+    }
+  }
+}

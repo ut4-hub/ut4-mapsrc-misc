@@ -1,0 +1,43 @@
+{
+  "name": "montauk_black_escovado_lrg_Mat",
+  "target": "/Game/Maps/DarkHell/Texures_and_Materials/montauk_black_escovado_lrg_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DarkHell/Texures_and_Materials/montauk_black_escovado_lrg.montauk_black_escovado_lrg"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "montauk_black_escovado_lrg_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'montauk_black_escovado_lrg_Mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/Texures_and_Materials/montauk_black_escovado_lrg_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "9629537F-4B57C71E-D4E0B194-4E9C4D3E"
+    }
+  }
+}

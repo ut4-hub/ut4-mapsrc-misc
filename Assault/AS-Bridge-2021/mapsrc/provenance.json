@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BloodK1nG",
+ "counts": {
+  "actors": 4053,
+  "bundle_files": 609,
+  "exports": 29680,
+  "external_packages": 230,
+  "materials": 47
+ },
+ "exported_utc": "2026-12-25T04:54:56Z",
+ "map": "AS-Bridge-2021",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "ef7ce16b6a22cc87514b30c4ff97542b",
+  "name": "AS-Bridge-2021-WindowsNoEditor.pak",
+  "sha256": "f75d659c17f81c386a0dd982dd44dfa2b5a1f5be2136f5443e23a2264d20baaf"
+ },
+ "source_url": "https://utcustomcontent.com/version/5988/file",
+ "title": "Bridge",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

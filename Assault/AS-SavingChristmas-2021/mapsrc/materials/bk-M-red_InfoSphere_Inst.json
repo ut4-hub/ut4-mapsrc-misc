@@ -1,0 +1,37 @@
+{
+  "name": "bk-M-red_InfoSphere_Inst",
+  "target": "/Game/Assault/Assets/AS-Xmas/bk-M-red_InfoSphere_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "bk-M-red_InfoSphere_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_InfoSphere'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Proto/Overlord/M_InfoSphere.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.91,
+            "G": 0.166134,
+            "B": 0.262014,
+            "A": 1.0,
+            "Hex": "F5718C"
+          },
+          "ExpressionGUID": "20A14D20-4BA6195A-E34FF8B2-BD84A7FE"
+        }
+      ]
+    }
+  }
+}

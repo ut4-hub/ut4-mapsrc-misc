@@ -1,0 +1,13 @@
+{
+ "file": "BR-Hackfield-2v2.mapsrc-bundle.tar.gz",
+ "files": 19,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:ec285d59c09fa3ad987dbc64e809bbcb295dfa09fdbc7b91369aa25e18d93ac5",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:br-hackfield-2v2-v1"
+ },
+ "sha256": "5e0f19d8bdb2bdf02c4a15cb834751ea08a26daf4cb5d8f69910b8e5f0c497ab",
+ "size": 2272839
+}

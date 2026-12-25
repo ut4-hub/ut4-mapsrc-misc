@@ -1,0 +1,67 @@
+{
+  "name": "Ceilingwalk2",
+  "target": "/Game/BRMap/Disclosure/Materials/Ceilingwalk2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BRMap/Disclosure/Materials2/pk02_wall02a_N.pk02_wall02a_N",
+    "/Game/BRMap/Disclosure/Materials2/pk02_wall_big01b_S.pk02_wall_big01b_S"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Ceilingwalk2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_14",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Ceilingwalk2:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Ceilingwalk2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Ceilingwalk2:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/Ceilingwalk2.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "9CB359FB-4559CC60-1B2DC684-E9CAF416"
+    }
+  }
+}

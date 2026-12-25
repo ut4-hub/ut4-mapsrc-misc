@@ -1,0 +1,43 @@
+{
+  "name": "CliffTest_Mueller_red_earth_pal_Mat",
+  "target": "/Game/Assault/Assets/AS-Convoy/Materials/CliffTest_Mueller_red_earth_pal_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assault/Assets/AS-Convoy/Textures/CliffTest_Mueller_red_earth_pal.CliffTest_Mueller_red_earth_pal"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "CliffTest_Mueller_red_earth_pal_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'CliffTest_Mueller_red_earth_pal_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Convoy/Materials/CliffTest_Mueller_red_earth_pal_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "8507DE6F-4FAE84CA-B7CB7FA9-FA675368"
+    }
+  }
+}

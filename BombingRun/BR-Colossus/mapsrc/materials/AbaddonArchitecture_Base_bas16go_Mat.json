@@ -1,0 +1,101 @@
+{
+  "name": "AbaddonArchitecture_Base_bas16go_Mat",
+  "target": "/Game/ColossusAssets/Materials/AbaddonArchitecture_Base_bas16go_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ColossusAssets/Textures/AbaddonArchitecture_Base_bas16go.AbaddonArchitecture_Base_bas16go",
+    "/Game/ColossusAssets/Textures/HumanoidArchitecture_Bases_bas17HA.HumanoidArchitecture_Bases_bas17HA",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-FestiveWorlds-UT2004/UCGeneric_DetailTextures_detail68.UCGeneric_DetailTextures_detail68"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "AbaddonArchitecture_Base_bas16go_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_130",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": -16,
+      "EditorY": -432,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AbaddonArchitecture_Base_bas16go_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/AbaddonArchitecture_Base_bas16go_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AbaddonArchitecture_Base_bas16go_Mat:MaterialExpressionTextureSample_68'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/AbaddonArchitecture_Base_bas16go_Mat.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AbaddonArchitecture_Base_bas16go_Mat:MaterialExpressionTextureSample_69'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/AbaddonArchitecture_Base_bas16go_Mat.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'AbaddonArchitecture_Base_bas16go_Mat:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/AbaddonArchitecture_Base_bas16go_Mat.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "6DC2D116-40E65AD8-761D3F88-6E5958E2"
+    }
+  }
+}

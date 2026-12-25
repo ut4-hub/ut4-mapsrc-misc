@@ -1,0 +1,233 @@
+{
+  "name": "WallBLue3",
+  "target": "/Game/BRMap/Disclosure/Materials/WallBLue3",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BRMap/Disclosure/Materials2/pk02_wall_big02a_C.pk02_wall_big02a_C",
+    "/Game/BRMap/Disclosure/Materials2/pk02_wall_big02a_S.pk02_wall_big02a_S",
+    "/Game/BRMap/Disclosure/Materials2/pk02_wall_big02b_N.pk02_wall_big02b_N",
+    "/Game/BRMap/Disclosure/Materials2/pk02_wall_big02b_S.pk02_wall_big02b_S",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Cream_Paint_D.T_Cream_Paint_D",
+    "/Game/RestrictedAssets/Environments/Textures/Metal/T_Infil1_Metal_Scratches_01_D.T_Infil1_Metal_Scratches_01_D",
+    "/Game/RestrictedAssets/Weapons/Global/Weapon_Skins/Tile_Textures/Wear/T_Scratches.T_Scratches",
+    "/Game/RestrictedAssets/Weapons/Global/Weapon_Skins/Tile_Textures/Wear/T_Scratches_N.T_Scratches_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "WallBLue3",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_21",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_22",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "PixelDepthOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 176,
+      "EditorY": 32,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'WallBLue3:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/WallBLue3.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'WallBLue3:MaterialExpressionScalarParameter_38'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/WallBLue3.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'WallBLue3:MaterialExpressionScalarParameter_39'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/WallBLue3.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'WallBLue3:MaterialExpressionScalarParameter_40'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/WallBLue3.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'WallBLue3:MaterialExpressionScalarParameter_41'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/WallBLue3.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'WallBLue3:MaterialExpressionScalarParameter_42'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/WallBLue3.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'WallBLue3:MaterialExpressionScalarParameter_43'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/WallBLue3.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WallBLue3:MaterialExpressionTextureSample_29'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/WallBLue3.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WallBLue3:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/WallBLue3.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WallBLue3:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/WallBLue3.13"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WallBLue3:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/WallBLue3.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WallBLue3:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/WallBLue3.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WallBLue3:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/WallBLue3.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WallBLue3:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/WallBLue3.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WallBLue3:MaterialExpressionTextureSample_15'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Disclosure/Materials/WallBLue3.10"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "76D6F2EC-4FDFEDDB-3E7B348D-7632AEA4"
+    }
+  }
+}

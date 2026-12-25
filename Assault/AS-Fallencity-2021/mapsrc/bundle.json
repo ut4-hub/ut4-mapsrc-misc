@@ -1,0 +1,13 @@
+{
+ "file": "AS-Fallencity-2021.mapsrc-bundle.tar.gz",
+ "files": 1116,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:3f5c74290361c02c7a3fdf84c4f08c039101b8965c52f06239bf64564bcbba0a",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:as-fallencity-2021-v1"
+ },
+ "sha256": "6badcf49377c130025db20fe622a6fc3f3342a62e1daaaf93aa12c34a635f042",
+ "size": 167299297
+}

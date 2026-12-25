@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BloodK1nG",
+ "counts": {
+  "actors": 3637,
+  "bundle_files": 897,
+  "exports": 12376,
+  "external_packages": 185,
+  "materials": 36
+ },
+ "exported_utc": "2026-12-25T04:57:29Z",
+ "map": "AS-Siege-2021",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "bc87f69bb45dba0a44486899386da16b",
+  "name": "AS-Siege-2021-WindowsNoEditor.pak",
+  "sha256": "0bb6665b4a3e615ab2464509a2a7d7d95aaae1be7b034ba36a962df31da4ec1e"
+ },
+ "source_url": "https://utcustomcontent.com/version/5490/file",
+ "title": "Siege",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

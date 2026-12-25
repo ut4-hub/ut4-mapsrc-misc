@@ -1,0 +1,134 @@
+{
+  "name": "mi_lotus_a",
+  "target": "/Game/BuddhistMonastery/Materials/Instances/mi_lotus_a",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/BuddhistMonastery/Textures/lotus_a/t_lotus_a_BaseColor.t_lotus_a_BaseColor",
+    "/Game/BuddhistMonastery/Textures/lotus_a/t_lotus_a_Normal.t_lotus_a_Normal",
+    "/Game/BuddhistMonastery/Textures/lotus_a/t_lotus_a_PackedARM.t_lotus_a_PackedARM"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "mi_lotus_a",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'm_master_translucent_animated'",
+        "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_translucent_animated.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "LargeWaveScaleX",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "8B9DCF56-48A6A43D-64148899-C95810F7"
+        },
+        {
+          "ParameterName": "LargeWaveScaleY",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "F2A72AD6-40809FB5-7E7083A7-A2DE1EA7"
+        },
+        {
+          "ParameterName": "LargeWaveScaleZ",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "5A8EECBE-4B2ED3A3-8AF5BEB9-CDD563B0"
+        },
+        {
+          "ParameterName": "SpeedX",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "930DCB56-450ACDD2-70E256BF-473CD752"
+        },
+        {
+          "ParameterName": "SpeedY",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "232785E5-403936AD-4535C5A9-64321304"
+        },
+        {
+          "ParameterName": "SpeedZ",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "979526D2-48840976-75C8A3BF-63E6C29B"
+        },
+        {
+          "ParameterName": "WaveAmplitudeX",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "EEBC6167-4C8D3FEB-50C147A4-ED48C852"
+        },
+        {
+          "ParameterName": "WaveAmplitudeY",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "1ED69257-4B35568A-DA72ADA5-3A451E41"
+        },
+        {
+          "ParameterName": "WaveAmplitudeZ",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "98B94E37-4A596F70-C8304480-96D20021"
+        },
+        {
+          "ParameterName": "BaseColorMultiply",
+          "ParameterValue": 0.75,
+          "ExpressionGUID": "30BEAB19-43394149-91F1E89E-F79404E2"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "BaseColorMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D't_lotus_a_BaseColor'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Textures/lotus_a/t_lotus_a_BaseColor.0"
+          },
+          "ExpressionGUID": "55C124FD-430EA493-221D88B8-526D86F6"
+        },
+        {
+          "ParameterName": "NormalMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D't_lotus_a_Normal'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Textures/lotus_a/t_lotus_a_Normal.0"
+          },
+          "ExpressionGUID": "9F7DB73C-4EC44ACC-ECD8D39A-7FC9FA45"
+        },
+        {
+          "ParameterName": "PackedMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D't_lotus_a_PackedARM'",
+            "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Textures/lotus_a/t_lotus_a_PackedARM.0"
+          },
+          "ExpressionGUID": "C86D5CBE-4AD35554-A39152BB-697B0DAB"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UseBaseColorMap?",
+        "value": true,
+        "overridden": true,
+        "guid": "86F3EC5748D4EC5A3C11E4851247A6E7"
+      },
+      {
+        "name": "UsePackedMap?",
+        "value": true,
+        "overridden": true,
+        "guid": "7E9E42CB4139B6FAB945B4A8C817B918"
+      },
+      {
+        "name": "UseRandomBaseColorTint?",
+        "value": true,
+        "overridden": true,
+        "guid": "40923F0F4FD5A1EF27B4F5B1FAB86199"
+      },
+      {
+        "name": "UseRoughnessMap?",
+        "value": true,
+        "overridden": true,
+        "guid": "02675A134B348037645DB6A1673E55D4"
+      }
+    ],
+    "componentMasks": []
+  }
+}

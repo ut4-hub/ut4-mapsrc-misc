@@ -1,0 +1,13 @@
+{
+ "file": "AS-Rook-2021.mapsrc-bundle.tar.gz",
+ "files": 587,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:d0ec85d4f1c73c1a31cfc3bdd02b95853d0f4f1b405cad32c467222cca8d5c97",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:as-rook-2021-v1"
+ },
+ "sha256": "88aefbd903d6c0447b9713363daa736df0897e27a79c8f7a77fbfe02d4523920",
+ "size": 111752934
+}

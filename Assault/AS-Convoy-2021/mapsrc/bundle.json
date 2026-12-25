@@ -1,0 +1,13 @@
+{
+ "file": "AS-Convoy-2021.mapsrc-bundle.tar.gz",
+ "files": 1010,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:d7b1832a3f07b2cb7e8ed0507f97b23e7507a363538b542e462a07b52e9a75a7",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:as-convoy-2021-v1"
+ },
+ "sha256": "543e00053561d58ef8707d41c206ee46a88c2f4a675b4856004bba837f9c740a",
+ "size": 116853283
+}

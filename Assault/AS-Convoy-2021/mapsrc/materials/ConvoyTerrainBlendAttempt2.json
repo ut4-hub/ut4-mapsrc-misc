@@ -1,0 +1,93 @@
+{
+  "name": "ConvoyTerrainBlendAttempt2",
+  "target": "/Game/Assault/Assets/AS-Convoy/Materials/ConvoyTerrainBlendAttempt2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assault/Assets/AS-Convoy/Textures/CliffTest_Mueller_river_basin2.CliffTest_Mueller_river_basin2",
+    "/Game/Assault/Assets/AS-Convoy/Textures/PC_ConvoyTextures_FadeOut_PC_ConSandBase.PC_ConvoyTextures_FadeOut_PC_ConSandBase"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "ConvoyTerrainBlendAttempt2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeLayerBlend_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeVisibilityMask_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'ConvoyTerrainBlendAttempt2:MaterialExpressionLandscapeLayerBlend_0'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Convoy/Materials/ConvoyTerrainBlendAttempt2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeVisibilityMask'ConvoyTerrainBlendAttempt2:MaterialExpressionLandscapeVisibilityMask_0'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Convoy/Materials/ConvoyTerrainBlendAttempt2.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'ConvoyTerrainBlendAttempt2:MaterialExpressionLandscapeLayerCoords_0'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Convoy/Materials/ConvoyTerrainBlendAttempt2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ConvoyTerrainBlendAttempt2:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Convoy/Materials/ConvoyTerrainBlendAttempt2.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ConvoyTerrainBlendAttempt2:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Convoy/Materials/ConvoyTerrainBlendAttempt2.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'ConvoyTerrainBlendAttempt2:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Convoy/Materials/ConvoyTerrainBlendAttempt2.4"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "B2F4A5A7-4EDE33D8-E70A4A83-A28D1503",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScaleUVsByCenter'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ScaleUVsByCenter"
+          }
+        },
+        {
+          "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components"
+          }
+        }
+      ],
+      "StateId": "CA01C4EC-4C8E0F33-079B709D-27674410"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+ "file": "AS-Bridge-2021.mapsrc-bundle.tar.gz",
+ "files": 609,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:a0cdbecd1a1e2715dbf8bca24a31b7f950a291f7f07e683d8900f4e3f9d1f328",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:as-bridge-2021-v1"
+ },
+ "sha256": "80d14a4b0f75e7a6f2093c26faad1464f70060da83f6f05ae3c22c80dd740888",
+ "size": 198614094
+}

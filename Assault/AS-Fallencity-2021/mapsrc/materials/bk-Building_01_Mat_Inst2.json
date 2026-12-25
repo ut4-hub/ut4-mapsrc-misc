@@ -1,0 +1,57 @@
+{
+  "name": "bk-Building_01_Mat_Inst2",
+  "target": "/Game/Assault/Assets/AS-FallenCity/bk-Building_01_Mat_Inst2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "bk-Building_01_Mat_Inst2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Building_01_Mat'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Material/Building_01_Mat.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "AmbientOcc",
+          "ParameterValue": -0.5,
+          "ExpressionGUID": "015A9328-475E685B-370D04B1-E8C2E40D"
+        },
+        {
+          "ParameterName": "GlassReflectionBrightnes",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "DAA66FE0-40E06B9A-87E37AA1-53CA6DF6"
+        },
+        {
+          "ParameterName": "WindowGlowBrightness",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "FE5C8C52-4689F90B-2C71F193-35F3C0AA"
+        },
+        {
+          "ParameterName": "WindowGlowPower",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "FFB45C66-405C2538-65B01D83-3E50EAB7"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "WindowGlow",
+          "ParameterValue": {
+            "R": 0.198069,
+            "G": 0.208637,
+            "B": 0.127438,
+            "A": 1.0,
+            "Hex": "7B7E64"
+          },
+          "ExpressionGUID": "810A2936-40C4BA45-ED60D687-03F06F46"
+        }
+      ]
+    }
+  }
+}

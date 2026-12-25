@@ -1,0 +1,141 @@
+{
+  "name": "WallGrendelstone2",
+  "target": "/Game/BRMap/Grendelkeep/Materials/WallGrendelstone2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BRMap/Grendelkeep/Texture/AbaddonArchitecture_Base_wal52go.AbaddonArchitecture_Base_wal52go",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Brick/T_Brick_Strait01_Broken_N.T_Brick_Strait01_Broken_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/T_Decal_Stain_Color.T_Decal_Stain_Color",
+    "/Game/RestrictedAssets/Environments/Textures/Rust/IronRust_Tile_2_D.IronRust_Tile_2_D",
+    "/Game/RestrictedAssets/Environments/Textures/Rust/IronRust_Tile_2_N.IronRust_Tile_2_N",
+    "/Game/StarterContent/Textures/T_Brick_Clay_Old_N.T_Brick_Clay_Old_N",
+    "/Game/StarterContent/Textures/T_Ground_Moss_N.T_Ground_Moss_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "WallGrendelstone2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_10",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_13",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_16",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_11",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_19",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 1584,
+      "EditorY": -48,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WallGrendelstone2:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Materials/WallGrendelstone2.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WallGrendelstone2:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Materials/WallGrendelstone2.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WallGrendelstone2:MaterialExpressionTextureSample_22'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Materials/WallGrendelstone2.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'WallGrendelstone2:MaterialExpressionTextureObject_16'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Materials/WallGrendelstone2.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WallGrendelstone2:MaterialExpressionTextureSample_18'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Materials/WallGrendelstone2.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WallGrendelstone2:MaterialExpressionTextureSample_19'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Materials/WallGrendelstone2.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WallGrendelstone2:MaterialExpressionTextureSample_20'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Materials/WallGrendelstone2.5"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "28D9FEE6-45C9D668-EB927395-192AEFF7"
+    }
+  }
+}

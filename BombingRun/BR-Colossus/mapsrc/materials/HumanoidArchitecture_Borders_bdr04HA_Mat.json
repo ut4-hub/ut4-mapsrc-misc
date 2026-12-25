@@ -1,0 +1,69 @@
+{
+  "name": "HumanoidArchitecture_Borders_bdr04HA_Mat",
+  "target": "/Game/ColossusAssets/Materials/HumanoidArchitecture_Borders_bdr04HA_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ColossusAssets/Textures/HumanoidArchitecture_Borders_bdr04HA.HumanoidArchitecture_Borders_bdr04HA",
+    "/Game/RestrictedAssets/detail40_tga.detail40_tga"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "HumanoidArchitecture_Borders_bdr04HA_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_44",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_124",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HumanoidArchitecture_Borders_bdr04HA_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/HumanoidArchitecture_Borders_bdr04HA_Mat.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HumanoidArchitecture_Borders_bdr04HA_Mat:MaterialExpressionTextureSample_65'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/HumanoidArchitecture_Borders_bdr04HA_Mat.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "16C99FF7-43ECFDD6-ED6E8C86-EAD60329"
+    }
+  }
+}

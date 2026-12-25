@@ -1,0 +1,17 @@
+{
+  "name": "TwinOrnament_Inst",
+  "target": "/Game/BRMap/TwinTombsorigins/CustomStaticMesh/TwinOrnament_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "TwinOrnament_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'TwinOrnament'",
+        "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/CustomStaticMesh/TwinOrnament.0"
+      }
+    }
+  }
+}

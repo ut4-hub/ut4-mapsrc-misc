@@ -1,0 +1,64 @@
+{
+  "name": "HumanoidArchitecture_Bases_bas02HA_Mat1",
+  "target": "/Game/UT4BombingRun/Ball/Ballspawn/HumanoidArchitecture_Bases_bas02HA_Mat1",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BRMap/Disclosure/Texture/HumanoidArchitecture_Bases_bas02HA.HumanoidArchitecture_Bases_bas02HA",
+    "/Game/RestrictedAssets/Environments/Textures/Metal/T_Steel_Dirty_N.T_Steel_Dirty_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "HumanoidArchitecture_Bases_bas02HA_Mat1",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HumanoidArchitecture_Bases_bas02HA_Mat1:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/UT4BombingRun/Ball/Ballspawn/HumanoidArchitecture_Bases_bas02HA_Mat1.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HumanoidArchitecture_Bases_bas02HA_Mat1:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/UT4BombingRun/Ball/Ballspawn/HumanoidArchitecture_Bases_bas02HA_Mat1.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "004E6FEC-419AEE34-86EE42A1-8786FA5F"
+    }
+  }
+}

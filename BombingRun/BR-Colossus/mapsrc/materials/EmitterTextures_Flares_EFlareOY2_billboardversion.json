@@ -1,0 +1,169 @@
+{
+  "name": "EmitterTextures_Flares_EFlareOY2_billboardversion",
+  "target": "/Game/ColossusAssets/Materials/EmitterTextures_Flares_EFlareOY2_billboardversion",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ColossusAssets/Textures/EmitterTextures_Flares_EFlareOY2.EmitterTextures_Flares_EFlareOY2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "EmitterTextures_Flares_EFlareOY2_billboardversion",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_3",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "bDisableDepthTest": true,
+      "bUsedWithParticleSprites": true,
+      "bFullyRough": true,
+      "EditorX": 1968,
+      "EditorY": 208,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'EmitterTextures_Flares_EFlareOY2_billboardversion:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/EmitterTextures_Flares_EFlareOY2_billboardversion.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'EmitterTextures_Flares_EFlareOY2_billboardversion:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/EmitterTextures_Flares_EFlareOY2_billboardversion.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'EmitterTextures_Flares_EFlareOY2_billboardversion:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/EmitterTextures_Flares_EFlareOY2_billboardversion.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'EmitterTextures_Flares_EFlareOY2_billboardversion:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/EmitterTextures_Flares_EFlareOY2_billboardversion.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'EmitterTextures_Flares_EFlareOY2_billboardversion:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/EmitterTextures_Flares_EFlareOY2_billboardversion.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'EmitterTextures_Flares_EFlareOY2_billboardversion:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/EmitterTextures_Flares_EFlareOY2_billboardversion.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'EmitterTextures_Flares_EFlareOY2_billboardversion:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/ColossusAssets/Materials/EmitterTextures_Flares_EFlareOY2_billboardversion.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "41CDE377-4A9980A1-356939AE-058F9AD8",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScreenResolution'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/ScreenResolution"
+          }
+        },
+        {
+          "StateId": "50EBF8C6-4FF5F3EF-E9520A92-C416A78F",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDirectionVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/CameraDirectionVector"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "4F68B501-45C05319-E6A61FBA-D5276E1F"
+    }
+  }
+}

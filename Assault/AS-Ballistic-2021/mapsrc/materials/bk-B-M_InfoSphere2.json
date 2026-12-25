@@ -1,0 +1,99 @@
+{
+  "name": "bk-B-M_InfoSphere2",
+  "target": "/Game/Assault/Assets/AS-Ballistic/Materials/bk-B-M_InfoSphere2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/TeamDecos/Textures/TeamDeco_Gradient.TeamDeco_Gradient",
+    "/Game/RestrictedAssets/Environments/TeamDecos/Textures/TeamDeco_Gradient_02.TeamDeco_Gradient_02"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "bk-B-M_InfoSphere2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsesDistortion": true,
+      "EditorX": 256,
+      "EditorY": 32,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'bk-B-M_InfoSphere2:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Ballistic/Materials/bk-B-M_InfoSphere2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'bk-B-M_InfoSphere2:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Ballistic/Materials/bk-B-M_InfoSphere2.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'bk-B-M_InfoSphere2:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Ballistic/Materials/bk-B-M_InfoSphere2.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bk-B-M_InfoSphere2:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Ballistic/Materials/bk-B-M_InfoSphere2.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bk-B-M_InfoSphere2:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Ballistic/Materials/bk-B-M_InfoSphere2.4"
+        },
+        null,
+        null
+      ],
+      "StateId": "65452D5E-4A5838C3-59677B9F-49BF3FBD"
+    }
+  }
+}

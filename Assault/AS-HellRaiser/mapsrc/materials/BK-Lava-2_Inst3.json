@@ -1,0 +1,49 @@
+{
+  "name": "BK-Lava-2_Inst3",
+  "target": "/Game/Assault/Assets/AS-Hellraiser/Materials/BK-Lava-2_Inst3",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "BK-Lava-2_Inst3",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'BK-Lava-2'",
+        "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Lavafort/Materials/BK-Lava-2.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Scale X Lava",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "4B161949-459993BF-07DC7583-61624DF6"
+        },
+        {
+          "ParameterName": "Scale Y Lava",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "7A34068A-44C49E52-65F2F58F-8A2BCB36"
+        },
+        {
+          "ParameterName": "Speed X Lava",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "7776EBA5-4A8307A0-607E399B-41A48C54"
+        },
+        {
+          "ParameterName": "Scale X Mask",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "BE38AA26-498BB263-216423B9-D5E47E37"
+        },
+        {
+          "ParameterName": "Scale Y Mask",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "9D716D7B-4AD68E72-E7A4E88C-44F8E551"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

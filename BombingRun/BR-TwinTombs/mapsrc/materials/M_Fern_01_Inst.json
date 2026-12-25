@@ -1,0 +1,24 @@
+{
+  "name": "M_Fern_01_Inst",
+  "target": "/Game/KiteDemo/Environments/Foliage/Ferns/M_Fern_01_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Fern_01_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Fern_03'",
+        "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Foliage/Ferns/M_Fern_03.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

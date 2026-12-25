@@ -1,0 +1,58 @@
+{
+  "name": "bunker-decals",
+  "target": "/Game/Assault/Assets/AS-Frigate/BunkerPark/bunker-decals",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Assault/Assets/AS-Frigate/BunkerPark/Textures/decals_C.decals_C",
+    "/Game/Assault/Assets/AS-Frigate/BunkerPark/Textures/decals_N.decals_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "bunker-decals",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Decal_Rock_3bk'",
+        "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Frigate/BunkerPark/M_Decal_Rock_3bk.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'decals_C'",
+            "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Frigate/BunkerPark/Textures/decals_C.0"
+          },
+          "ExpressionGUID": "F126CC0A-4C66E6A7-52664CA3-650B99E5"
+        },
+        {
+          "ParameterName": "Main Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'decals_N'",
+            "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Frigate/BunkerPark/Textures/decals_N.0"
+          },
+          "ExpressionGUID": "DCB042CC-413B808A-41DA4784-A6FB79EE"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.425,
+            "G": 0.384247,
+            "B": 0.31875,
+            "A": 1.0,
+            "Hex": "AFA799"
+          },
+          "ExpressionGUID": "2F079B4E-44E01CC0-8690ED8B-42B5CFCD"
+        }
+      ]
+    }
+  }
+}

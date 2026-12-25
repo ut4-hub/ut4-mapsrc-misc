@@ -1,0 +1,13 @@
+{
+ "file": "AS-Desertstorm-2021.mapsrc-bundle.tar.gz",
+ "files": 609,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:3215a4febb42a007a02a0fd1ddb04ae1bae8c6b8c5aa547e80800cd140e22144",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:as-desertstorm-2021-v1"
+ },
+ "sha256": "6cb9bec67f242af5b57267db61498a460e0ebb20527091711ec7a5dc4afc8554",
+ "size": 113939652
+}

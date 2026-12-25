@@ -1,0 +1,88 @@
+{
+  "name": "Redeye",
+  "target": "/Game/BRMap/TwinTombsorigins/CustomStaticMesh/Eye/Redeye",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BRMap/Disclosure/Texture/AWGlobal_Liquids_BloodPipe1.AWGlobal_Liquids_BloodPipe1",
+    "/Game/BRMap/TwinTombsorigins/CustomStaticMesh/Eye/Eye_17red_2CF981604FE9BA8D3360D98A725FF1DB_BaseColor.Eye_17red_2CF981604FE9BA8D3360D98A725FF1DB_BaseColor",
+    "/Game/RestrictedAssets/Effects/Gore_Effects/Textures/T_Blood_decal_01.T_Blood_decal_01",
+    "/Game/RestrictedAssets/Effects/Gore_Effects/Textures/T_Blood_decal_01_n.T_Blood_decal_01_n"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Redeye",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Redeye:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/CustomStaticMesh/Eye/Redeye.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Redeye:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/CustomStaticMesh/Eye/Redeye.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Redeye:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/CustomStaticMesh/Eye/Redeye.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Redeye:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/CustomStaticMesh/Eye/Redeye.4"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "14A74F0E-405CAF0C-82C06DBA-B70E58F9"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+ "file": "BR-UnrealDuku-Beta3.mapsrc-bundle.tar.gz",
+ "files": 189,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:cbee16b7a12777181d8e3ebc9c7f0b73bb2f52236886f0197b85476d9ca92375",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:br-unrealduku-beta3-v1"
+ },
+ "sha256": "6711b7e79e305c51aa99de4bd75c5c14bfd4156708ca9261b8d9233c43de9d89",
+ "size": 211559520
+}

@@ -1,0 +1,17 @@
+{
+  "name": "M_PipeSimple_Blue_Inst",
+  "target": "/Game/BRMap/TwinTombsorigins/Material/M_PipeSimple_Blue_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_PipeSimple_Blue_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_PipeSimple_Blue'",
+        "ObjectPath": "UnrealTournament/Content/BRMap/TwinTombsorigins/Material/M_PipeSimple_Blue.0"
+      }
+    }
+  }
+}

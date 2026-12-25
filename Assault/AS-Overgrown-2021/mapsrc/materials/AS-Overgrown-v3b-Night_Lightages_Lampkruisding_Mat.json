@@ -1,0 +1,43 @@
+{
+  "name": "AS-Overgrown-v3b-Night_Lightages_Lampkruisding_Mat",
+  "target": "/Game/Assault/Assets/AS-Overgrown/Texture/AS-Overgrown-v3b-Night_Lightages_Lampkruisding_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assault/Assets/AS-Overgrown/Texture/AS-Overgrown-v3b-Night_Lightages_Lampkruisding.AS-Overgrown-v3b-Night_Lightages_Lampkruisding"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "AS-Overgrown-v3b-Night_Lightages_Lampkruisding_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AS-Overgrown-v3b-Night_Lightages_Lampkruisding_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Overgrown/Texture/AS-Overgrown-v3b-Night_Lightages_Lampkruisding_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "C419062C-459A8217-E21396BC-C98F72C2"
+    }
+  }
+}

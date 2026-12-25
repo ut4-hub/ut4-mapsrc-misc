@@ -1,0 +1,379 @@
+{
+  "name": "m_master_generic",
+  "target": "/Game/BuddhistMonastery/Materials/Masters/m_master_generic",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BuddhistMonastery/Textures/default.default",
+    "/Game/BuddhistMonastery/Textures/default_grayscale.default_grayscale",
+    "/Game/BuddhistMonastery/Textures/default_linear.default_linear",
+    "/Game/BuddhistMonastery/Textures/default_normal.default_normal"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "m_master_generic",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_10",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_24",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_6",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "PixelDepthOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'm_master_generic:MaterialExpressionStaticSwitchParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'm_master_generic:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'm_master_generic:MaterialExpressionStaticSwitchParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'm_master_generic:MaterialExpressionStaticSwitchParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.23"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'm_master_generic:MaterialExpressionStaticSwitchParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'm_master_generic:MaterialExpressionStaticSwitchParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'm_master_generic:MaterialExpressionTextureSampleParameter2D_7'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.39"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'm_master_generic:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.32"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'm_master_generic:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.35"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_master_generic:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_master_generic:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_master_generic:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'm_master_generic:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.41"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'm_master_generic:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.42"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_master_generic:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_master_generic:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'm_master_generic:MaterialExpressionStaticSwitchParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.29"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_master_generic:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'm_master_generic:MaterialExpressionTextureSampleParameter2D_8'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.40"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'm_master_generic:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'm_master_generic:MaterialExpressionTextureSampleParameter2D_12'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.33"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'm_master_generic:MaterialExpressionStaticSwitchParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'm_master_generic:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.36"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'm_master_generic:MaterialExpressionStaticSwitchParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'm_master_generic:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.37"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_master_generic:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_master_generic:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_master_generic:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'm_master_generic:MaterialExpressionStaticSwitchParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'm_master_generic:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.38"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'm_master_generic:MaterialExpressionStaticBoolParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.18"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'm_master_generic:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.43"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'm_master_generic:MaterialExpressionStaticSwitchParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.30"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'm_master_generic:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_master_generic:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_master_generic:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_master_generic:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_master_generic:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'm_master_generic:MaterialExpressionTextureObjectParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.31"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'm_master_generic:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'm_master_generic:MaterialExpressionTextureSampleParameter2D_14'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.34"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_master_generic:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'm_master_generic:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/BuddhistMonastery/Materials/Masters/m_master_generic.9"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "51F97F8C-4F1C3907-BFB8A198-E3AD05A3",
+          "Function": {
+            "ObjectName": "MaterialFunction'DitherTemporalAA'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/DitherTemporalAA"
+          }
+        },
+        {
+          "StateId": "2B56DB80-4F48246A-212DB9A2-2383A57A",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScreenAlignedPixelToPixelUVs'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/ScreenAlignedPixelToPixelUVs"
+          }
+        },
+        {
+          "StateId": "7674DFB3-40363421-12BECDA1-749B2A76",
+          "Function": {
+            "ObjectName": "MaterialFunction'ParallaxOcclusionMapping'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ParallaxOcclusionMapping"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "50EBF8C6-4FF5F3EF-E9520A92-C416A78F",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDirectionVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/CameraDirectionVector"
+          }
+        },
+        {
+          "StateId": "057104BE-419EB8A2-40A62A8C-3874BCD2",
+          "Function": {
+            "ObjectName": "MaterialFunction'InverseTransformMatrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/InverseTransformMatrix"
+          }
+        },
+        {
+          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
+          "Function": {
+            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
+          }
+        },
+        {
+          "StateId": "4A0C0323-41EFBE0F-65260B88-B780A3F3",
+          "Function": {
+            "ObjectName": "MaterialFunction'TransformToZVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/TransformToZVector"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "9C1A49E7-450E0ABD-0F075195-DE341C12"
+    }
+  }
+}

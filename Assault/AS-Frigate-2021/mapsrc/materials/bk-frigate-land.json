@@ -1,0 +1,138 @@
+{
+  "name": "bk-frigate-land",
+  "target": "/Game/Assault/Assets/AS-Frigate/Landscape/bk-frigate-land",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Mud02_A.T_Mud02_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Mud02_N.T_Mud02_N",
+    "/Game/StarterContent/Textures/T_Ground_Gravel_D.T_Ground_Gravel_D",
+    "/Game/StarterContent/Textures/T_Ground_Gravel_N.T_Ground_Gravel_N",
+    "/Game/StarterContent/Textures/T_Rock_Sandstone_D.T_Rock_Sandstone_D",
+    "/Game/StarterContent/Textures/T_Rock_Sandstone_N.T_Rock_Sandstone_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "bk-frigate-land",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeLayerBlend_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeLayerBlend_5",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 64,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'bk-frigate-land:MaterialExpressionLandscapeLayerBlend_4'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Frigate/Landscape/bk-frigate-land.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'bk-frigate-land:MaterialExpressionLandscapeLayerBlend_5'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Frigate/Landscape/bk-frigate-land.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'bk-frigate-land:MaterialExpressionLandscapeLayerCoords_10'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Frigate/Landscape/bk-frigate-land.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bk-frigate-land:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Frigate/Landscape/bk-frigate-land.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bk-frigate-land:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Frigate/Landscape/bk-frigate-land.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'bk-frigate-land:MaterialExpressionLandscapeLayerCoords_4'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Frigate/Landscape/bk-frigate-land.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bk-frigate-land:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Frigate/Landscape/bk-frigate-land.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bk-frigate-land:MaterialExpressionTextureSample_15'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Frigate/Landscape/bk-frigate-land.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'bk-frigate-land:MaterialExpressionLandscapeLayerCoords_5'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Frigate/Landscape/bk-frigate-land.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bk-frigate-land:MaterialExpressionTextureSample_16'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Frigate/Landscape/bk-frigate-land.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bk-frigate-land:MaterialExpressionTextureSample_17'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Frigate/Landscape/bk-frigate-land.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'bk-frigate-land:MaterialExpressionLandscapeLayerCoords_11'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Frigate/Landscape/bk-frigate-land.4"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "EECD7F99-426F4BC3-5E5A00B8-66DC49DF"
+    }
+  }
+}

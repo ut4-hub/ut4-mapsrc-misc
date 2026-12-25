@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BloodK1nG",
+ "counts": {
+  "actors": 2836,
+  "bundle_files": 609,
+  "exports": 8208,
+  "external_packages": 149,
+  "materials": 41
+ },
+ "exported_utc": "2026-12-25T04:55:07Z",
+ "map": "AS-Desertstorm-2021",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "cd381efdb5fdd209751e3a2eba67e300",
+  "name": "AS-Desertstorm-2021-WindowsNoEditor.pak",
+  "sha256": "22d14d5dc9053f63feef2a5af9e0c228d4706d86bb4e09d29a9a1a9c66065f5a"
+ },
+ "source_url": "https://utcustomcontent.com/version/5540/file",
+ "title": "DesertStorm",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

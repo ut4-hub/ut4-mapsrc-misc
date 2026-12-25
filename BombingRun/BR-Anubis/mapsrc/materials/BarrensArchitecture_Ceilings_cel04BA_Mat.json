@@ -1,0 +1,87 @@
+{
+  "name": "BarrensArchitecture_Ceilings_cel04BA_Mat",
+  "target": "/Game/BRMap/Anubis/Texture/BarrensArchitecture_Ceilings_cel04BA_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BRMap/Anubis/Texture/BarrensArchitecture_Ceilings_cel04BA.BarrensArchitecture_Ceilings_cel04BA",
+    "/Game/BuddhistMonastery/Textures/cracks/t_cracks_004_Normal.t_cracks_004_Normal",
+    "/Game/Effects/Textures/T_SandDust.T_SandDust",
+    "/Game/RestrictedAssets/Environments/Textures/Ground/Sand/T_WhiteDesert_Sand_1_A.T_WhiteDesert_Sand_1_A",
+    "/Game/RestrictedAssets/Environments/Textures/Ground/Sand/T_WhiteDesert_Sand_1_N.T_WhiteDesert_Sand_1_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "BarrensArchitecture_Ceilings_cel04BA_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_86",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_46",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 576,
+      "EditorY": 32,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BarrensArchitecture_Ceilings_cel04BA_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Texture/BarrensArchitecture_Ceilings_cel04BA_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BarrensArchitecture_Ceilings_cel04BA_Mat:MaterialExpressionTextureSample_221'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Texture/BarrensArchitecture_Ceilings_cel04BA_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BarrensArchitecture_Ceilings_cel04BA_Mat:MaterialExpressionTextureSample_222'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Texture/BarrensArchitecture_Ceilings_cel04BA_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BarrensArchitecture_Ceilings_cel04BA_Mat:MaterialExpressionTextureSample_223'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Texture/BarrensArchitecture_Ceilings_cel04BA_Mat.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BarrensArchitecture_Ceilings_cel04BA_Mat:MaterialExpressionTextureSample_224'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Anubis/Texture/BarrensArchitecture_Ceilings_cel04BA_Mat.5"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "EF1FFAB4-4B631BF4-2A880CBA-8AD52E09"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Stripes_Mat",
+  "target": "/Game/Maps/DarkHell/Stripes_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DarkHell/Stripes.Stripes"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Stripes_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Stripes_Mat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/Stripes_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "515A061C-417B4DFE-BB4C4DA4-C211FAD6"
+    }
+  }
+}

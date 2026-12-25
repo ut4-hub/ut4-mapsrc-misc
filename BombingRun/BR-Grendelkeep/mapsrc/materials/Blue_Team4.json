@@ -1,0 +1,135 @@
+{
+  "name": "Blue_Team4",
+  "target": "/Game/BRMap/Grendelkeep/Blueprints/Goals/Blue_Team4",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/FogSheet/Materials/TilingNoise03.TilingNoise03",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/T_TeamBlue_Color.T_TeamBlue_Color"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Blue_Team4",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_Emissive",
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Blue_Team4:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Blueprints/Goals/Blue_Team4.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Blue_Team4:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Blueprints/Goals/Blue_Team4.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Blue_Team4:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Blueprints/Goals/Blue_Team4.12"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Blue_Team4:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Blueprints/Goals/Blue_Team4.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Blue_Team4:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Blueprints/Goals/Blue_Team4.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Blue_Team4:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Blueprints/Goals/Blue_Team4.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Blue_Team4:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Blueprints/Goals/Blue_Team4.11"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Blue_Team4:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Blueprints/Goals/Blue_Team4.3"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Blue_Team4:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Blueprints/Goals/Blue_Team4.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Blue_Team4:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Blueprints/Goals/Blue_Team4.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Blue_Team4:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Blueprints/Goals/Blue_Team4.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'Blue_Team4:MaterialExpressionStaticComponentMaskParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Blueprints/Goals/Blue_Team4.9"
+        }
+      ],
+      "StateId": "BE4C26D7-4D5BF3DA-ADD8F4AE-BD2FA12F"
+    }
+  }
+}

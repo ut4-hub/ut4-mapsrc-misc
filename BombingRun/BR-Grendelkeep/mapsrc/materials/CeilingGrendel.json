@@ -1,0 +1,71 @@
+{
+  "name": "CeilingGrendel",
+  "target": "/Game/BRMap/Grendelkeep/Materials/CeilingGrendel",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BRMap/Grendelkeep/Texture/AbaddonArchitecture_Walls_wal23go.AbaddonArchitecture_Walls_wal23go",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleTrim/T_Castle_StoneTrim_01_N.T_Castle_StoneTrim_01_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Stone_Irregular01_N.T_Stone_Irregular01_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "CeilingGrendel",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_25",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_29",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'CeilingGrendel:MaterialExpressionTextureSample_25'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Materials/CeilingGrendel.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'CeilingGrendel:MaterialExpressionTextureSample_29'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Materials/CeilingGrendel.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'CeilingGrendel:MaterialExpressionTextureSample_32'",
+          "ObjectPath": "UnrealTournament/Content/BRMap/Grendelkeep/Materials/CeilingGrendel.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "166FF4DD-40DC11A2-19BB73B8-16FFF398"
+    }
+  }
+}

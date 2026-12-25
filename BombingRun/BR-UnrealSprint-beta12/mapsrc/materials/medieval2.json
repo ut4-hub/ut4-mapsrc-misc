@@ -1,0 +1,169 @@
+{
+  "name": "medieval2",
+  "target": "/Game/Maps/DarkHell/Materials/Medieval_parameters/medieval2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DarkHell/Materials/Floor_tiles1/stone_tiles_001_bitmap_Roughness.stone_tiles_001_bitmap_Roughness",
+    "/Game/Maps/DarkHell/Materials/Medieval_parameters/ground_medieval_pavement_Ambient_Occlusion.ground_medieval_pavement_Ambient_Occlusion",
+    "/Game/Maps/DarkHell/Materials/Medieval_parameters/ground_medieval_pavement_Base_Color.ground_medieval_pavement_Base_Color",
+    "/Game/Maps/DarkHell/Materials/Medieval_parameters/ground_medieval_pavement_Height.ground_medieval_pavement_Height",
+    "/Game/Maps/DarkHell/Materials/Medieval_parameters/ground_medieval_pavement_Metallic.ground_medieval_pavement_Metallic",
+    "/Game/Maps/DarkHell/Materials/Medieval_parameters/ground_medieval_pavement_Normal.ground_medieval_pavement_Normal",
+    "/Game/Maps/DarkHell/Materials/Medieval_parameters/ground_medieval_pavement_Specular.ground_medieval_pavement_Specular",
+    "/Game/Maps/DarkHell/Materials/scifi_floor1/floor_emissive.floor_emissive"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "medieval2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_6",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "PixelDepthOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_5",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 1264,
+      "EditorY": 80,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'medieval2:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/Materials/Medieval_parameters/medieval2.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'medieval2:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/Materials/Medieval_parameters/medieval2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'medieval2:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/Materials/Medieval_parameters/medieval2.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'medieval2:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/Materials/Medieval_parameters/medieval2.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'medieval2:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/Materials/Medieval_parameters/medieval2.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'medieval2:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/Materials/Medieval_parameters/medieval2.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'medieval2:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/Materials/Medieval_parameters/medieval2.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'medieval2:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/Materials/Medieval_parameters/medieval2.8"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "17FEE35D-4FECCC4F-576027AD-23AFF9C6"
+    }
+  }
+}

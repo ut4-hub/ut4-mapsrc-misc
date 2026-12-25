@@ -1,0 +1,130 @@
+{
+  "name": "BombGate_Mat",
+  "target": "/Game/XGame/BombGate_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/detail51.detail51",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-ComArray-UT3/CTF-ComArray_detail51.CTF-ComArray_detail51",
+    "/Game/XGame/BallLauncherLine.BallLauncherLine",
+    "/Game/XGame/BombGate.BombGate"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "BombGate_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_23",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "MaterialDecalResponse": "MDR_None",
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BombGate_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/XGame/BombGate_Mat.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BombGate_Mat:MaterialExpressionTextureSample_20'",
+          "ObjectPath": "UnrealTournament/Content/XGame/BombGate_Mat.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BombGate_Mat:MaterialExpressionTextureSample_21'",
+          "ObjectPath": "UnrealTournament/Content/XGame/BombGate_Mat.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'BombGate_Mat:MaterialExpressionVectorParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/XGame/BombGate_Mat.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BombGate_Mat:MaterialExpressionTextureSample_22'",
+          "ObjectPath": "UnrealTournament/Content/XGame/BombGate_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BombGate_Mat:MaterialExpressionTextureSample_23'",
+          "ObjectPath": "UnrealTournament/Content/XGame/BombGate_Mat.5"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "BC70C9EB-4A876056-9C4FE58B-2FA05F53"
+    }
+  }
+}

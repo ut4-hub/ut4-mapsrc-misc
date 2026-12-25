@@ -1,0 +1,13 @@
+{
+ "file": "AS-Nemphis-2021.mapsrc-bundle.tar.gz",
+ "files": 1427,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:d5d850cec16b8edf8beb0c7fb4d8a970f1eeb4890f64c34d82afd3d3a6fc31b1",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:as-nemphis-2021-v1"
+ },
+ "sha256": "354273ca6fa60d18230cfbc91953ff93185b320db2e1fcce98a323c7a0712375",
+ "size": 119668423
+}

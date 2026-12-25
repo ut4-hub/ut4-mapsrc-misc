@@ -1,0 +1,64 @@
+{
+  "name": "bk-hell-MI_Decal_Drips01G_Inst",
+  "target": "/Game/Assault/Assets/AS-Hellraiser/Hell-Decals/bk-hell-MI_Decal_Drips01G_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/T_Drip_Decal_01.T_Drip_Decal_01"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "bk-hell-MI_Decal_Drips01G_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_Decal_Drips01G'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Decals/MI_Decal_Drips01G.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Drip_Decal_01'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/T_Drip_Decal_01"
+          },
+          "ExpressionGUID": "B1A5D90B-42BA3ADF-6DD34499-CB32DDEF"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.66,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "D50000"
+          },
+          "ExpressionGUID": "B7C46CBA-4B292E91-E9E3F692-192CDDE6"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [],
+    "componentMasks": [
+      {
+        "name": "MaskChoose",
+        "r": true,
+        "g": false,
+        "b": false,
+        "a": false,
+        "overridden": true,
+        "guid": "1B9F44124E442526A2ADC098F0B22ACC"
+      }
+    ]
+  }
+}

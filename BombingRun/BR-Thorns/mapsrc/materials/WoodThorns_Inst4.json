@@ -1,0 +1,88 @@
+{
+  "name": "WoodThorns_Inst4",
+  "target": "/Game/BRMap/Thorns/Materials/WoodThorns_Inst4",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "WoodThorns_Inst4",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Wood'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Wood"
+      },
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'WoodThorns'",
+        "ObjectPath": "UnrealTournament/Content/BRMap/Thorns/Materials/WoodThorns.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "SandBlendBrightness",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "4A9C6339-4227EC52-A4598FBE-10BC3A75"
+        },
+        {
+          "ParameterName": "SandBlendPower",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "B3811168-40DB4EF4-2E278293-3B5A870A"
+        },
+        {
+          "ParameterName": "ScaleWood",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "E6FD2B4B-4E427726-A6019A99-4F238446"
+        },
+        {
+          "ParameterName": "Wood Spec Brightness",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "300CDE9F-47394A76-BD7FE1B8-B7C3B148"
+        },
+        {
+          "ParameterName": "Wood Spec Contrast",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "713E1E02-4A4243A8-8CB3E592-FBC2231A"
+        },
+        {
+          "ParameterName": "WoodDiffusePower",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "5441BB3E-4E2103C0-7757C2A7-1B06DA84"
+        },
+        {
+          "ParameterName": "None",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "8F14B5E1-489C19D0-062FCDA2-45DA06F7"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "ColorSand",
+          "ParameterValue": {
+            "R": 0.1,
+            "G": 0.072222,
+            "B": 0.038889,
+            "A": 1.0,
+            "Hex": "594C37"
+          },
+          "ExpressionGUID": "625C62F1-4AF39E02-6DCEF3A8-2040606D"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "EnableSand",
+        "value": true,
+        "overridden": true,
+        "guid": "D1804D524DFD21BDAE9E41BE602C2C18"
+      }
+    ],
+    "componentMasks": []
+  }
+}
