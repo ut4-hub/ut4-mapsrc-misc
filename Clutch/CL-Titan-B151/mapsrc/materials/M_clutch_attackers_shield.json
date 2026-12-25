@@ -1,0 +1,157 @@
+{
+  "name": "M_clutch_attackers_shield",
+  "target": "/Game/DarkHell_matrix_signs/matrix_material/M_clutch_attackers_shield",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/DarkHell_matrix_signs/Matrix_text_texures/clutch_attackers_shield.clutch_attackers_shield",
+    "/Game/RestrictedAssets/Environments/Industrial/Materials/ProxyMeshes/matrix_square.matrix_square",
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/TwinMoons/Scoria_Gradient.Scoria_Gradient"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_clutch_attackers_shield",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_9",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_10",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "EditorX": 368,
+      "EditorY": 128,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_clutch_attackers_shield:MaterialExpressionStaticSwitchParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/matrix_material/M_clutch_attackers_shield.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_clutch_attackers_shield:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/matrix_material/M_clutch_attackers_shield.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_clutch_attackers_shield:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/matrix_material/M_clutch_attackers_shield.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_clutch_attackers_shield:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/matrix_material/M_clutch_attackers_shield.11"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_clutch_attackers_shield:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/matrix_material/M_clutch_attackers_shield.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_clutch_attackers_shield:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/matrix_material/M_clutch_attackers_shield.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_clutch_attackers_shield:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/matrix_material/M_clutch_attackers_shield.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_clutch_attackers_shield:MaterialExpressionTextureObject_4'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/matrix_material/M_clutch_attackers_shield.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_clutch_attackers_shield:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/matrix_material/M_clutch_attackers_shield.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'M_clutch_attackers_shield:MaterialExpressionStaticComponentMaskParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/matrix_material/M_clutch_attackers_shield.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_clutch_attackers_shield:MaterialExpressionStaticSwitchParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/matrix_material/M_clutch_attackers_shield.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_clutch_attackers_shield:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/matrix_material/M_clutch_attackers_shield.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_clutch_attackers_shield:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/matrix_material/M_clutch_attackers_shield.5"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "91D0A8F8-47B78186-05C432B6-1C9A5001"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "M_SniperRifle_1p",
+  "target": "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_SniperRifle/Materials/M_SniperRifle_1p",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_SniperRifle_1p",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_SniperRifle'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Proto/UT3_Weapons/WP_SniperRifle/Materials/M_SniperRifle.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Panini Projection",
+        "value": true,
+        "overridden": true,
+        "guid": "7C0DC9214868E66FE8678FAA4E408E88"
+      }
+    ],
+    "componentMasks": []
+  }
+}

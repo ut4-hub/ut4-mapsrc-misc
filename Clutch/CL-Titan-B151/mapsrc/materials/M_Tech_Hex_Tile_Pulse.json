@@ -1,0 +1,131 @@
+{
+  "name": "M_Tech_Hex_Tile_Pulse",
+  "target": "/Game/StarterContent/Materials/M_Tech_Hex_Tile_Pulse",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/StarterContent/Textures/T_MacroVariation.T_MacroVariation",
+    "/Game/StarterContent/Textures/T_Tech_Hex_Tile_M.T_Tech_Hex_Tile_M",
+    "/Game/StarterContent/Textures/T_Tech_Hex_Tile_N.T_Tech_Hex_Tile_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Tech_Hex_Tile_Pulse",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_24",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_8",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_37",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_25",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 736,
+      "EditorY": 208,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Tech_Hex_Tile_Pulse:MaterialExpressionTextureSample_37'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Tech_Hex_Tile_Pulse.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Tech_Hex_Tile_Pulse:MaterialExpressionTextureSample_38'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Tech_Hex_Tile_Pulse.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Tech_Hex_Tile_Pulse:MaterialExpressionTextureSample_39'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Tech_Hex_Tile_Pulse.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Tech_Hex_Tile_Pulse:MaterialExpressionTextureSample_40'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Tech_Hex_Tile_Pulse.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Tech_Hex_Tile_Pulse:MaterialExpressionVectorParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Tech_Hex_Tile_Pulse.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Tech_Hex_Tile_Pulse:MaterialExpressionVectorParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Tech_Hex_Tile_Pulse.6"
+        },
+        null,
+        null,
+        null
+      ],
+      "StateId": "2E32D0C8-4C7750FB-386BCF9D-1CD66763"
+    }
+  }
+}

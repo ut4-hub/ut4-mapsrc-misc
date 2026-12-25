@@ -1,0 +1,691 @@
+{
+  "name": "master_spline_material",
+  "target": "/Game/ProceduralNaturePack/Materials/master_spline_material",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ProceduralNaturePack/Textures/clouds.clouds",
+    "/Game/ProceduralNaturePack/Textures/moss_bsm.moss_bsm",
+    "/Game/ProceduralNaturePack/Textures/moss_nrm.moss_nrm",
+    "/Game/ProceduralNaturePack/Textures/moss_rgm.moss_rgm",
+    "/Game/ProceduralNaturePack/Textures/tree_bark_01_ao.tree_bark_01_ao",
+    "/Game/ProceduralNaturePack/Textures/tree_bark_01_bsm-1.tree_bark_01_bsm-1",
+    "/Game/ProceduralNaturePack/Textures/tree_bark_01_nrm.tree_bark_01_nrm",
+    "/Game/ProceduralNaturePack/Textures/tree_bark_01_plx.tree_bark_01_plx",
+    "/Game/ProceduralNaturePack/Textures/tree_bark_01_rgm.tree_bark_01_rgm"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "master_spline_material",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_39",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionComponentMask_14",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionComponentMask_15",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitch_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "WorldDisplacement": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_15",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "TessellationMultiplier": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "D3D11TessellationMode": "MTM_FlatTessellation",
+      "bEnableCrackFreeDisplacement": true,
+      "EditorX": 3952,
+      "EditorY": 176,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_spline_material:MaterialExpressionStaticSwitchParameter_39'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.40"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_spline_material:MaterialExpressionStaticSwitchParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.37"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_spline_material:MaterialExpressionStaticSwitchParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.34"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_spline_material:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.36"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_spline_material:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.33"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'master_spline_material:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.58"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'master_spline_material:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.60"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'master_spline_material:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.57"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_spline_material:MaterialExpressionStaticSwitchParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.35"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'master_spline_material:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.59"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_spline_material:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_spline_material:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_spline_material:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_spline_material:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.28"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_spline_material:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.29"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_spline_material:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.25"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_spline_material:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.26"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'master_spline_material:MaterialExpressionTextureSampleParameter2D_9'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.61"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_spline_material:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_spline_material:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.30"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'master_spline_material:MaterialExpressionStaticBoolParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.31"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'master_spline_material:MaterialExpressionStaticBoolParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.32"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_spline_material:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.17"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_spline_material:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.24"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_spline_material:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.16"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_spline_material:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_spline_material:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.14"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'master_spline_material:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.53"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'master_spline_material:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.54"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'master_spline_material:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.55"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_spline_material:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.23"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_spline_material:MaterialExpressionMaterialFunctionCall_31'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_spline_material:MaterialExpressionMaterialFunctionCall_32'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'master_spline_material:MaterialExpressionTextureObject_9'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.50"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'master_spline_material:MaterialExpressionTextureObject_10'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.48"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'master_spline_material:MaterialExpressionTextureObject_11'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.49"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_spline_material:MaterialExpressionMaterialFunctionCall_33'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_spline_material:MaterialExpressionStaticSwitchParameter_38'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.39"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_spline_material:MaterialExpressionMaterialFunctionCall_34'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.8"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'master_spline_material:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.52"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_spline_material:MaterialExpressionStaticSwitchParameter_40'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.42"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_spline_material:MaterialExpressionMaterialFunctionCall_35'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.9"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_spline_material:MaterialExpressionMaterialFunctionCall_36'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.10"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_spline_material:MaterialExpressionMaterialFunctionCall_37'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_spline_material:MaterialExpressionStaticSwitchParameter_43'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.43"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_spline_material:MaterialExpressionStaticSwitchParameter_44'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.44"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_spline_material:MaterialExpressionStaticSwitchParameter_45'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.45"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_spline_material:MaterialExpressionStaticSwitchParameter_46'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.46"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_spline_material:MaterialExpressionStaticSwitchParameter_47'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.47"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_spline_material:MaterialExpressionMaterialFunctionCall_38'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_spline_material:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.22"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_spline_material:MaterialExpressionMaterialFunctionCall_40'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.13"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'master_spline_material:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.56"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_spline_material:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.19"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_spline_material:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.21"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_spline_material:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_spline_material:MaterialExpressionStaticSwitchParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.41"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_spline_material:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_spline_material:MaterialExpressionMaterialFunctionCall_12'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'master_spline_material:MaterialExpressionTextureObjectParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.51"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_spline_material:MaterialExpressionStaticSwitchParameter_36'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.38"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FC48CB5F-427D9520-86D0AB80-0960A162",
+          "Function": {
+            "ObjectName": "MaterialFunction'UVRemap_0-1_ToRange'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Coordinates/UVRemap_0-1_ToRange.0"
+          }
+        },
+        {
+          "StateId": "9266BF7A-41122BB3-EC5C82B7-A3E751C3",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat4'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat4.0"
+          }
+        },
+        {
+          "StateId": "692DBC81-4C8B9263-47D9BFB5-52864F95",
+          "Function": {
+            "ObjectName": "MaterialFunction'wind_branches'",
+            "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/wind_function/wind_branches.0"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "326C2A99-423A49BE-64CFF884-2A7CB82F",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedNormal"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "C330DE33-4A86FAB2-7255B1AC-3A6AC1B4",
+          "Function": {
+            "ObjectName": "MaterialFunction'Transform3x3Matrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/Transform3x3Matrix"
+          }
+        },
+        {
+          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
+          "Function": {
+            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
+          }
+        },
+        {
+          "StateId": "E6A85460-4E707DD6-EBF457B4-A3E80A43",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat3'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat3"
+          }
+        },
+        {
+          "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components"
+          }
+        },
+        {
+          "StateId": "999693FF-4D598340-42C0AC8E-2757143F",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedNormals_HighQuality'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/WorldAlignedNormals_HighQuality"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        },
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        },
+        {
+          "StateId": "E6A85460-4E707DD6-EBF457B4-A3E80A43",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat3'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat3"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "B4397515-474EA252-8485AEAF-7607B369"
+    }
+  }
+}

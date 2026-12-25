@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "—",
+ "counts": {
+  "actors": 520,
+  "bundle_files": 78,
+  "exports": 4487,
+  "external_packages": 33,
+  "materials": 14
+ },
+ "exported_utc": "2026-12-25T05:17:33Z",
+ "map": "CL-LostTomb",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "de0c9cc22ab5458175c38a2267157590",
+  "name": "CL-LostTomb-WindowsNoEditor.pak",
+  "sha256": "1ce4a344f9c93e8346e92bf71428ee9566112501353940587148d33a7ac0a45a"
+ },
+ "source_url": "https://utcustomcontent.com/version/4177/file",
+ "title": "CL-LostTomb",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

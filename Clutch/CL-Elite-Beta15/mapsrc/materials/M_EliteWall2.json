@@ -1,0 +1,164 @@
+{
+  "name": "M_EliteWall2",
+  "target": "/Game/UT4Maps/Elite/Materials/M_EliteWall2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleWall/T_CastleWall_01b_A.T_CastleWall_01b_A"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_EliteWall2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_CastleWall_MASTER'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/CastleWall/M_CastleWall_MASTER"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "AO_Roughness1",
+          "ParameterValue": -1.0,
+          "ExpressionGUID": "F00CDE09-4F93E2CD-2CBB9597-94E5791A"
+        },
+        {
+          "ParameterName": "AO_Roughness2",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "E3197316-4FADB2EE-7DA0B381-62CD4864"
+        },
+        {
+          "ParameterName": "AO_Value",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "71833E30-428A38C1-59307C96-A9F8389B"
+        },
+        {
+          "ParameterName": "DirtPower",
+          "ParameterValue": 0.458716,
+          "ExpressionGUID": "AB5C1F99-4BDFECBE-BDD6AB8B-C2FBB7FB"
+        },
+        {
+          "ParameterName": "DirtValue",
+          "ParameterValue": 3.261226,
+          "ExpressionGUID": "FD5CF94E-45EDCC85-6BC71385-490A5726"
+        },
+        {
+          "ParameterName": "TexMaskValue",
+          "ParameterValue": 2.5,
+          "ExpressionGUID": "372074BD-4C638FFC-B95648B4-4C077F73"
+        },
+        {
+          "ParameterName": "ContactPower",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "D21735EE-4FBBE71B-C45E10B5-A67B362E"
+        },
+        {
+          "ParameterName": "ScaleLeak",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "1132BF3B-4132193B-EF65B9B2-200CE3A2"
+        },
+        {
+          "ParameterName": "Alpha Mask Max",
+          "ParameterValue": -0.356014,
+          "ExpressionGUID": "490B9E43-4DD83F16-E2870DAA-702FA765"
+        },
+        {
+          "ParameterName": "Alpha Mask Min",
+          "ParameterValue": 0.581509,
+          "ExpressionGUID": "0152B2EF-4529D99B-61CA88BA-173C2A58"
+        },
+        {
+          "ParameterName": "Blend_edge_thickness",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "CEDD917B-47FEE0DF-E20AE780-00398852"
+        },
+        {
+          "ParameterName": "Moss Z Offset",
+          "ParameterValue": 0.297035,
+          "ExpressionGUID": "68CD6898-481A6EC1-F95BAE96-00D8753C"
+        },
+        {
+          "ParameterName": "mossheight",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "687FAE91-4DE9AA8E-9B9D01BB-B45C7BE8"
+        },
+        {
+          "ParameterName": "Precomputed AO Moss Influence",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "2EDCA9F3-48E2B6EE-BBB90DAE-2D158380"
+        },
+        {
+          "ParameterName": "BaseScale",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "E26E789B-4EE114C8-68175699-CEA22C7D"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Base_2_D",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CastleWall_01b_A'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/CastleWall/T_CastleWall_01b_A"
+          },
+          "ExpressionGUID": "5DDE9C0D-48ED97FE-9E0D7E9A-5FA618C7"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "ContactTint",
+          "ParameterValue": {
+            "R": 0.42,
+            "G": 0.208793,
+            "B": 0.044335,
+            "A": 0.0,
+            "Hex": "AE7E3B"
+          },
+          "ExpressionGUID": "CF794F1D-4A37FA88-52B66D8D-E6E27CAB"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Contact Dirt",
+        "value": false,
+        "overridden": true,
+        "guid": "4926195E4F4ABE2DCC64AC946C261C8B"
+      },
+      {
+        "name": "Use Dirt Leak",
+        "value": true,
+        "overridden": true,
+        "guid": "D4ED8E6541295AF26EDEF9AB1AAEF2A7"
+      },
+      {
+        "name": "Use Dirt",
+        "value": true,
+        "overridden": true,
+        "guid": "F4D262044ACDBD80FC1686A9618F899D"
+      },
+      {
+        "name": "Use Moss",
+        "value": true,
+        "overridden": true,
+        "guid": "93FF52584E493E43E8D03E8DD31232D2"
+      },
+      {
+        "name": "Use UV VS XYZ World",
+        "value": true,
+        "overridden": true,
+        "guid": "4EE9D00241DAC985664D569AFF81A4E6"
+      }
+    ],
+    "componentMasks": []
+  }
+}

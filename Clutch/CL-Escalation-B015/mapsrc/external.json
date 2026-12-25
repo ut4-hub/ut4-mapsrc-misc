@@ -1,0 +1,20 @@
+{
+ "packages": [
+  {"class":"StaticMesh","path":"/Engine/BasicShapes/Cube"},
+  {"class":"PhysicalMaterial","path":"/Engine/EngineMaterials/DefaultPhysicalMaterial"},
+  {"class":"Material","path":"/Engine/EngineMaterials/WorldGridMaterial"},
+  {"class":"Material","path":"/Engine/EngineSky/M_Sky_Panning_Clouds2"},
+  {"class":"CurveFloat","path":"/Game/RestrictedAssets/Blueprints/JumpPad/BaseJumpPad"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Blueprints/JumpPad/JumpPadMat"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Blueprints/JumpPad/M_JumpPad_Cone"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Environments/Liandri/Materials/Decals/Decal_Liandri_Danger_MindStep"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Environments/Liandri/Materials/M_Glass2"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Environments/Outside/Meshes/Castle_Misc/Sm_Metal_Plate"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Environments/TeamDecos/Materials/M_TeamDeco_WeaponShield"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Environments/Tuba/Meshes/SM_WaterPlane"},
+  {"class":"ParticleSystem","path":"/Game/RestrictedAssets/Epic/ParticleEffects/Particles/Fire/P_LargeFire"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Sand/Materials/SAND01"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Tutorials/Materials/TextMaterial_Tut_Screen"},
+  {"class":"Class","path":"/Script/Engine"}
+ ]
+}

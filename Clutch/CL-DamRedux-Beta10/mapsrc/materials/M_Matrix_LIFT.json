@@ -1,0 +1,157 @@
+{
+  "name": "M_Matrix_LIFT",
+  "target": "/Game/DarkHell_matrix_signs/waypoints_matrix_signs/M_Matrix_LIFT",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/DarkHell_matrix_signs/Matrix_text_texures/lift_i_arrow.lift_i_arrow",
+    "/Game/RestrictedAssets/Environments/Industrial/Materials/ProxyMeshes/matrix_square.matrix_square",
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/TwinMoons/Scoria_Gradient.Scoria_Gradient"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Matrix_LIFT",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_9",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_10",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "EditorX": 368,
+      "EditorY": 128,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Matrix_LIFT:MaterialExpressionStaticSwitchParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/waypoints_matrix_signs/M_Matrix_LIFT.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Matrix_LIFT:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/waypoints_matrix_signs/M_Matrix_LIFT.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Matrix_LIFT:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/waypoints_matrix_signs/M_Matrix_LIFT.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Matrix_LIFT:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/waypoints_matrix_signs/M_Matrix_LIFT.11"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Matrix_LIFT:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/waypoints_matrix_signs/M_Matrix_LIFT.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Matrix_LIFT:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/waypoints_matrix_signs/M_Matrix_LIFT.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Matrix_LIFT:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/waypoints_matrix_signs/M_Matrix_LIFT.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_Matrix_LIFT:MaterialExpressionTextureObject_4'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/waypoints_matrix_signs/M_Matrix_LIFT.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Matrix_LIFT:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/waypoints_matrix_signs/M_Matrix_LIFT.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'M_Matrix_LIFT:MaterialExpressionStaticComponentMaskParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/waypoints_matrix_signs/M_Matrix_LIFT.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Matrix_LIFT:MaterialExpressionStaticSwitchParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/waypoints_matrix_signs/M_Matrix_LIFT.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Matrix_LIFT:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/waypoints_matrix_signs/M_Matrix_LIFT.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Matrix_LIFT:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/DarkHell_matrix_signs/waypoints_matrix_signs/M_Matrix_LIFT.5"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "010677ED-4C20D756-8F49C6A5-FC05D3D2"
+    }
+  }
+}

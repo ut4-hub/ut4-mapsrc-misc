@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "DarkHell",
+ "counts": {
+  "actors": 1502,
+  "bundle_files": 967,
+  "exports": 9163,
+  "external_packages": 121,
+  "materials": 27
+ },
+ "exported_utc": "2026-12-25T05:17:38Z",
+ "map": "CL-MeltDownVR-beta3",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "bb2be532fb72d4cf9a39fc5eba4e3e48",
+  "name": "CL-MeltDownVR-beta3-WindowsNoEditor.pak",
+  "sha256": "e32fc0738c090f9e02ceea99060e87e3a38e76bb5a724180356ddc6923008b54"
+ },
+ "source_url": "https://utcustomcontent.com/version/4183/file",
+ "title": "Meltdown \"VR\" B3.0.0",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

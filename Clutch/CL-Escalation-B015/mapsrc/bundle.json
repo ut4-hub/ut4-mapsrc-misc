@@ -1,0 +1,13 @@
+{
+ "file": "CL-Escalation-B015.mapsrc-bundle.tar.gz",
+ "files": 355,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:bf6002263ef7bff5d49cc0cbe6c8e6b0208f52e85936ad4b3816ad35037fcae3",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:cl-escalation-b015-v1"
+ },
+ "sha256": "eb2462b57dd00e51b97650a712d14eb542c3aea6a9719052dc7c0be794797dfe",
+ "size": 194077705
+}

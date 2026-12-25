@@ -1,0 +1,88 @@
+{
+  "name": "M_Shell_Water_Artifact_A",
+  "target": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Misc/M_Shell_Water_Artifact_A",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Shell_Water_Artifact_A",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Shell_Water'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Misc/M_Shell_Water"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Deep Water Distance",
+          "ParameterValue": 5000.0,
+          "ExpressionGUID": "E40F76A3-49BB64F8-E7308298-B3D5E6C3"
+        },
+        {
+          "ParameterName": "Depth Opacity",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "74B15F24-414EED02-64CC7CAC-A5F6E8E1"
+        },
+        {
+          "ParameterName": "EdgeDistance",
+          "ParameterValue": 50.0,
+          "ExpressionGUID": "F21CE252-47DCB1BD-9074B58B-559330FC"
+        },
+        {
+          "ParameterName": "EmissiveContribution",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "AA06218F-4F0D74C9-70015184-148C4C23"
+        },
+        {
+          "ParameterName": "PanSpeed",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "F3876788-46218D2A-5A40848E-8E6DC500"
+        },
+        {
+          "ParameterName": "Scale",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "BB1EEC07-46D13E9E-A026699A-6D9A9EB7"
+        },
+        {
+          "ParameterName": "second panner multiply",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "A730BF71-4F6EEF5E-59A7329B-3F5F8E76"
+        },
+        {
+          "ParameterName": "Shallow Opacity",
+          "ParameterValue": 0.4,
+          "ExpressionGUID": "9C786110-4DA23EF1-B96C36A3-B1DE27C7"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "SurfaceColorA",
+          "ParameterValue": {
+            "R": 0.096123,
+            "G": 0.152021,
+            "B": 0.16,
+            "A": 1.0,
+            "Hex": "576D6F"
+          },
+          "ExpressionGUID": "65F8749A-48D913C1-D822B790-0A3CF5DF"
+        },
+        {
+          "ParameterName": "SurfaceColorB",
+          "ParameterValue": {
+            "R": 0.055675,
+            "G": 0.085,
+            "B": 0.064652,
+            "A": 1.0,
+            "Hex": "425248"
+          },
+          "ExpressionGUID": "C966DF58-4AF47716-2E92F6B5-D4DF3136"
+        }
+      ]
+    }
+  }
+}

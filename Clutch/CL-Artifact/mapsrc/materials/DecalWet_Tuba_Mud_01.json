@@ -1,0 +1,104 @@
+{
+  "name": "DecalWet_Tuba_Mud_01",
+  "target": "/Game/RestrictedAssets/Environments/Tuba/Materials/DecalWet_Tuba_Mud_01",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/T_SplashMask.T_SplashMask",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Dirt_Tiling01_A.T_Dirt_Tiling01_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Ground04_H.T_Ground04_H"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "DecalWet_Tuba_Mud_01",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'DecalWet_Tuba'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Tuba/Materials/DecalWet_Tuba"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Con",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "FC0C9246-40BB4BB2-1A659C9B-1A26C39D"
+        },
+        {
+          "ParameterName": "DetailMaskPower",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "26257EB6-4037E916-43404395-D8E0D88C"
+        },
+        {
+          "ParameterName": "DetailScale",
+          "ParameterValue": 1000.0,
+          "ExpressionGUID": "CAB8893B-48806C99-D241E481-DB1CC249"
+        },
+        {
+          "ParameterName": "Opacity",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "A88E21F1-41ACD751-50E17C8E-C5D3DE3F"
+        },
+        {
+          "ParameterName": "Tr",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "9EB4C082-4ACAFEBB-0ADEADA6-E906BAD6"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "DetailMask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Ground04_H'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Ground04_H"
+          },
+          "ExpressionGUID": "39CC1EF3-43C3B70D-155DB18F-975F2D5C"
+        },
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Dirt_Tiling01_A'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Dirt_Tiling01_A"
+          },
+          "ExpressionGUID": "81409EA8-4A34462A-B858DD82-90A048C7"
+        },
+        {
+          "ParameterName": "OpacityMask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_SplashMask'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/T_SplashMask"
+          },
+          "ExpressionGUID": "9086EF35-44D1F81D-6D2CC5B6-FCBDCDB0"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.1,
+            "G": 0.1,
+            "B": 0.1,
+            "A": 1.0,
+            "Hex": "595959"
+          },
+          "ExpressionGUID": "0111E9FA-4DB1D3A4-EFED9591-0EB6B872"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "TintDiffuse",
+        "value": true,
+        "overridden": true,
+        "guid": "E9D0586246DA532F1B4C71A6A2040284"
+      }
+    ],
+    "componentMasks": []
+  }
+}

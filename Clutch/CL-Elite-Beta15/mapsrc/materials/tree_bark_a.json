@@ -1,0 +1,106 @@
+{
+  "name": "tree_bark_a",
+  "target": "/Game/ProceduralNaturePack/Materials/tree_bark/tree_bark_a",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "tree_bark_a",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'master_spline_material'",
+        "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_spline_material.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "-moss_Texture_Tiling",
+          "ParameterValue": 1.2,
+          "ExpressionGUID": "B1E027A2-440D2785-EFA97F9C-1DA849C4"
+        },
+        {
+          "ParameterName": "Blend_Pattern_Tiling",
+          "ParameterValue": 0.4,
+          "ExpressionGUID": "E60EFB51-41360402-AF1E34A6-DA2435C2"
+        },
+        {
+          "ParameterName": "moss_amount",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "F8F60969-494A8601-25EE51A6-2378FC31"
+        },
+        {
+          "ParameterName": "moss_Blend_Contrast",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "E4B510C0-49876A12-1FBE5C9D-41FD83BF"
+        },
+        {
+          "ParameterName": "Tesselation_Fade_Distance",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "2E7DBD90-44A2E35D-CDD4E98B-45BA509D"
+        },
+        {
+          "ParameterName": "Tesselation_Scale",
+          "ParameterValue": 40.0,
+          "ExpressionGUID": "E5C3910C-4320A432-602027AA-2AC177E9"
+        },
+        {
+          "ParameterName": "AO_Intensity",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "E0372E3C-478CF25E-FAC415B4-A69C005C"
+        },
+        {
+          "ParameterName": "tiling_amount",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "4CA848EA-4FAFE8AF-4FFE2AAC-5ACC9F65"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Distance_Based_Tiling",
+        "value": false,
+        "overridden": true,
+        "guid": "6F111C47483C6DCE90B3F2AAE63B98B6"
+      },
+      {
+        "name": "moss_Procedural_On",
+        "value": true,
+        "overridden": true,
+        "guid": "8E08551B4EBE19B2211DAA948682B2C3"
+      },
+      {
+        "name": "Is_Spline_Material",
+        "value": false,
+        "overridden": true,
+        "guid": "1F57FCC9486796119BE332B347496607"
+      },
+      {
+        "name": "Tesselation_On",
+        "value": true,
+        "overridden": true,
+        "guid": "9379284F4064EC06DD9FD4B4A7421629"
+      },
+      {
+        "name": "AO_on",
+        "value": true,
+        "overridden": true,
+        "guid": "4E8EB66A45B2221FF3B469AD04845AAF"
+      },
+      {
+        "name": "Blue_Channel_AO",
+        "value": true,
+        "overridden": true,
+        "guid": "E5FEEEB34F5FD3CA27DA849839A3F189"
+      }
+    ],
+    "componentMasks": []
+  }
+}

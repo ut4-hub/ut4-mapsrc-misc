@@ -1,0 +1,248 @@
+{
+  "name": "master_leaves",
+  "target": "/Game/ProceduralNaturePack/Materials/master_leaves",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ProceduralNaturePack/Textures/leaves_tree_bsm.leaves_tree_bsm",
+    "/Game/ProceduralNaturePack/Textures/leaves_tree_nrm.leaves_tree_nrm",
+    "/Game/ProceduralNaturePack/Textures/leaves_tree_rgm.leaves_tree_rgm"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "master_leaves",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_51",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_8",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_5",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "ShadingModel": "MSM_Subsurface",
+      "OpacityMaskClipValue": 0.5,
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_27",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_7",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "TwoSided": true,
+      "bUseEmissiveForDynamicAreaLighting": true,
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "EditorX": 768,
+      "EditorY": -32,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'master_leaves:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_leaves.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_leaves:MaterialExpressionStaticSwitchParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_leaves.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_leaves:MaterialExpressionStaticSwitchParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_leaves.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_leaves:MaterialExpressionStaticSwitchParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_leaves.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'master_leaves:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_leaves.16"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'master_leaves:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_leaves.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_leaves:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_leaves.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_leaves:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_leaves.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_leaves:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_leaves.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_leaves:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_leaves.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_leaves:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_leaves.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_leaves:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_leaves.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_leaves:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_leaves.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_leaves:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_leaves.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_leaves:MaterialExpressionStaticSwitchParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_leaves.10"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_leaves:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_leaves.8"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "49637CE3-497F6537-F49E7E96-78C0735F",
+          "Function": {
+            "ObjectName": "MaterialFunction'SimpleGrassWind'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/WorldPositionOffset/SimpleGrassWind"
+          }
+        },
+        {
+          "StateId": "692DBC81-4C8B9263-47D9BFB5-52864F95",
+          "Function": {
+            "ObjectName": "MaterialFunction'wind_branches'",
+            "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/wind_function/wind_branches.0"
+          }
+        }
+      ],
+      "StateId": "0596A855-4A732C72-1E26D782-1CF93CBF"
+    }
+  }
+}

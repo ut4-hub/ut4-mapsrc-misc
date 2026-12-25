@@ -1,0 +1,91 @@
+{
+  "name": "M_Fire_SubUV_11X11_Noise",
+  "target": "/Game/RestrictedAssets/Epic/ParticleEffects/Materials/Fire/M_Fire_SubUV_11X11_Noise",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Textures/Fire/T_FireSubUV_11X11_32.T_FireSubUV_11X11_32",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Textures/Noise/T_TilingNoise16.T_TilingNoise16"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Fire_SubUV_11X11_Noise",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithParticleSprites": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameterSubUV'M_Fire_SubUV_11X11_Noise:MaterialExpressionTextureSampleParameterSubUV_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Materials/Fire/M_Fire_SubUV_11X11_Noise.3"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Fire_SubUV_11X11_Noise:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Materials/Fire/M_Fire_SubUV_11X11_Noise.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_Fire_SubUV_11X11_Noise:MaterialExpressionDynamicParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Materials/Fire/M_Fire_SubUV_11X11_Noise.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "StateId": "925DDDC4-469A5470-EFD8D2AB-BB47C058"
+    }
+  }
+}

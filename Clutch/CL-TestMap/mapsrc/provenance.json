@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "UnrealPUGs",
+ "counts": {
+  "actors": 146,
+  "bundle_files": 83,
+  "exports": 890,
+  "external_packages": 50,
+  "materials": 4
+ },
+ "exported_utc": "2026-12-25T04:58:28Z",
+ "map": "CL-TestMap",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "5e23001b19f8107ba71cf2dee12485a8",
+  "name": "CL-TestMap-WindowsNoEditor.pak",
+  "sha256": "2b0333cb57c69a09512d7a6d676ea9a4de0db62e27eb89f857d407b750c455e5"
+ },
+ "source_url": "https://utcustomcontent.com/version/6030/file",
+ "title": "CL-Testmap",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

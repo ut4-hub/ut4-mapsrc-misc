@@ -1,0 +1,65 @@
+{
+  "name": "M_LaserBoostedFloor",
+  "target": "/Game/RestrictedAssets/Environments/ShellResources/Materials/LostTomb/M_LaserBoostedFloor",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/TeamDecos/Textures/TeamDeco_Gradient_03.TeamDeco_Gradient_03"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_LaserBoostedFloor",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_LaserBoostedFloor:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ShellResources/Materials/LostTomb/M_LaserBoostedFloor.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LaserBoostedFloor:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ShellResources/Materials/LostTomb/M_LaserBoostedFloor.1"
+        },
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F1962DE1-4A2711B2-E29F8D9D-96C3376B"
+    }
+  }
+}

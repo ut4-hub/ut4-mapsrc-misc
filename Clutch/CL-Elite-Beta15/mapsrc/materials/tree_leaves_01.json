@@ -1,0 +1,58 @@
+{
+  "name": "tree_leaves_01",
+  "target": "/Game/ProceduralNaturePack/Materials/leaves/tree_leaves_01",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "tree_leaves_01",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'master_leaves'",
+        "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_leaves.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "leaves_color",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "A2625375-487FF538-BF5F3C96-93F3A182"
+        },
+        {
+          "ParameterName": "Wind_Leaves_Intensity",
+          "ParameterValue": 3.5,
+          "ExpressionGUID": "81F6D362-460E40CA-DDB77DBB-2CCACF67"
+        },
+        {
+          "ParameterName": "Wind_Leaves_Speed",
+          "ParameterValue": 0.9,
+          "ExpressionGUID": "D3344D35-41A207F1-B84FAAB1-C969C438"
+        },
+        {
+          "ParameterName": "Leaves_Translucensy",
+          "ParameterValue": 0.4,
+          "ExpressionGUID": "BFC32159-4AEE4843-6E05FEAB-DC1F145B"
+        },
+        {
+          "ParameterName": "Wind_Intensity",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "DF17202B-4EDF4F6A-CDE556AE-D1333686"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_OpacityMaskClipValue": true,
+        "OpacityMaskClipValue": 0.45
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [],
+    "componentMasks": []
+  }
+}

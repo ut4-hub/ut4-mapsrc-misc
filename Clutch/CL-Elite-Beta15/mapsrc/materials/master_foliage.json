@@ -1,0 +1,295 @@
+{
+  "name": "master_foliage",
+  "target": "/Game/ProceduralNaturePack/Materials/master_foliage",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ProceduralNaturePack/Textures/clouds.clouds",
+    "/Game/ProceduralNaturePack/Textures/grass_alpha_bsm.grass_alpha_bsm",
+    "/Game/ProceduralNaturePack/Textures/grass_alpha_nrm.grass_alpha_nrm",
+    "/Game/ProceduralNaturePack/Textures/grass_alpha_rgm.grass_alpha_rgm"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "master_foliage",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_41",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_6",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_10",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_9",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_5",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "ShadingModel": "MSM_TwoSidedFoliage",
+      "OpacityMaskClipValue": 0.5,
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_41",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "TwoSided": true,
+      "bUseEmissiveForDynamicAreaLighting": true,
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "EditorX": 976,
+      "EditorY": 32,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'master_foliage:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_foliage.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_foliage:MaterialExpressionStaticSwitchParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_foliage.16"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'master_foliage:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_foliage.18"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'master_foliage:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_foliage.20"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_foliage:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_foliage.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_foliage:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_foliage.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_foliage:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_foliage.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_foliage:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_foliage.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_foliage:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_foliage.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'master_foliage:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_foliage.17"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_foliage:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_foliage.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_foliage:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_foliage.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_foliage:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_foliage.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_foliage:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_foliage.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'master_foliage:MaterialExpressionStaticBoolParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_foliage.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_foliage:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_foliage.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_foliage:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_foliage.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_foliage:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_foliage.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_foliage:MaterialExpressionScalarParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_foliage.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_foliage:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_foliage.8"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "49637CE3-497F6537-F49E7E96-78C0735F",
+          "Function": {
+            "ObjectName": "MaterialFunction'SimpleGrassWind'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/WorldPositionOffset/SimpleGrassWind"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        }
+      ],
+      "StateId": "3E3AB713-40A294FA-577103A8-499862C7"
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "name": "150calZoomOverlay",
+  "target": "/Game/RestrictedAssets/Weapons/Sniper/Assets/150calZoomOverlay",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Proto/UI/HUD/Crosshair/HUD_150cal_ring.HUD_150cal_ring",
+    "/Game/RestrictedAssets/Proto/UI/HUD/Crosshair/HUD_sniper_mask.HUD_sniper_mask"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "150calZoomOverlay",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_3",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'150calZoomOverlay:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Sniper/Assets/150calZoomOverlay.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'150calZoomOverlay:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Sniper/Assets/150calZoomOverlay.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'150calZoomOverlay:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Sniper/Assets/150calZoomOverlay.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "5E66591C-43768FC6-02E11C97-E4CF63E6"
+    }
+  }
+}

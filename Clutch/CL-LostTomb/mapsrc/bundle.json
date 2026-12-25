@@ -1,0 +1,13 @@
+{
+ "file": "CL-LostTomb.mapsrc-bundle.tar.gz",
+ "files": 78,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:5279210392a12a3ec4efbb75de0ac772931ef607e638adf8ef67eb275ffd74c1",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:cl-losttomb-v1"
+ },
+ "sha256": "9aa8f6f7ecbf0ca4b113729ebb9e93bd64b760bfdd8ab567bb52d808ba0db5ec",
+ "size": 28294909
+}

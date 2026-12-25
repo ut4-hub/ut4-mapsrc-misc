@@ -1,0 +1,13 @@
+{
+ "file": "CL-Artifact.mapsrc-bundle.tar.gz",
+ "files": 494,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:fbc6f5217e1230c85e892ec44c425b737f99428eba2cf6eb65de1a6438fc2a85",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:cl-artifact-v1"
+ },
+ "sha256": "741ee55231bb40a5a61ae4514451ee0670c31f9c18358785f67031d1bcce1d86",
+ "size": 65373707
+}

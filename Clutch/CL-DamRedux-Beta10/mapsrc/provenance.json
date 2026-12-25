@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "DarkHell",
+ "counts": {
+  "actors": 703,
+  "bundle_files": 263,
+  "exports": 6894,
+  "external_packages": 48,
+  "materials": 44
+ },
+ "exported_utc": "2026-12-25T05:17:10Z",
+ "map": "CL-DamRedux-Beta10",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "2e8d9d1ed308e098259255bcd65c0dab",
+  "name": "CL-DamRedux-Beta10-WindowsNoEditor.pak",
+  "sha256": "6501e416d4cd07959a6c474db53ebfc23dad2ab2e841d96e41679568ba38af25"
+ },
+ "source_url": "https://utcustomcontent.com/version/4159/file",
+ "title": "DamRedux - Beta 10",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

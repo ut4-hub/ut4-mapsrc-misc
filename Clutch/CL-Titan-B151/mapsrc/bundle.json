@@ -1,0 +1,13 @@
+{
+ "file": "CL-Titan-B151.mapsrc-bundle.tar.gz",
+ "files": 587,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:62f4d7e6eff74f4b264e0cdd4116aea2ab98092f79f9e790312a4afdb211567f",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:cl-titan-b151-v1"
+ },
+ "sha256": "9eee6337e91c7eb5121ae2ea07b020b37b548cb5a5da8902fa0a4286618dd35f",
+ "size": 165537186
+}

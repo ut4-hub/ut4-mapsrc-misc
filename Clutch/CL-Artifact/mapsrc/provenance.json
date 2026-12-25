@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "—",
+ "counts": {
+  "actors": 827,
+  "bundle_files": 494,
+  "exports": 4075,
+  "external_packages": 81,
+  "materials": 21
+ },
+ "exported_utc": "2026-12-25T05:17:01Z",
+ "map": "CL-Artifact",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "13f1af99073bba0b230e9241bf723ed1",
+  "name": "CL-Artifact-WindowsNoEditor.pak",
+  "sha256": "6b6d0b0292f9c382cae913c71d31ed7e3aff4463ae9ed5588c661d8c659113ae"
+ },
+ "source_url": "https://utcustomcontent.com/version/4145/file",
+ "title": "CL-Artifact",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

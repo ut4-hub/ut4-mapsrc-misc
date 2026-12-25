@@ -1,0 +1,41 @@
+{
+  "name": "UN_DetailTex2_BSP_Materials_T_HU_Metal_ND_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Switchback-UT3/UN_DetailTex2_BSP_Materials_T_HU_Metal_ND_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Switchback-UT3/UN_DetailTex2_BSP_Materials_T_HU_Metal_ND.UN_DetailTex2_BSP_Materials_T_HU_Metal_ND"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "UN_DetailTex2_BSP_Materials_T_HU_Metal_ND_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UN_DetailTex2_BSP_Materials_T_HU_Metal_ND_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Switchback-UT3/UN_DetailTex2_BSP_Materials_T_HU_Metal_ND_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "CF018DE4-4E57CD20-DC4F13A6-94BEA42F"
+    }
+  }
+}

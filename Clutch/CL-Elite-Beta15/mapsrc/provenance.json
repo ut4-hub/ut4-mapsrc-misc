@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "DarkHell",
+ "counts": {
+  "actors": 938,
+  "bundle_files": 243,
+  "exports": 5838,
+  "external_packages": 54,
+  "materials": 44
+ },
+ "exported_utc": "2026-12-25T05:17:22Z",
+ "map": "CL-Elite-Beta15",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "8b393efe98c5a1ac92a92b1aed877bdf",
+  "name": "CL-Elite-Beta15-WindowsNoEditor.pak",
+  "sha256": "829dcba9d89d3aea9c8e071dcdcb9277ac32308f56ddce5387092729e8a01e45"
+ },
+ "source_url": "https://utcustomcontent.com/version/4162/file",
+ "title": "Elite Beta 15",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "file": "CL-TestMap.mapsrc-bundle.tar.gz",
+ "files": 83,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:8a015cbf77723cd2c7dab49582b8898b80cad3f14d36cebd65d4f273bd05e9f6",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:cl-testmap-v1"
+ },
+ "sha256": "d77e3d44eccd367e250b208a4da72b81114b3485ef7072180ed01591b7bbb1a4",
+ "size": 14771398
+}

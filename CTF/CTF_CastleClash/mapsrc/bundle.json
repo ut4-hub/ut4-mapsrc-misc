@@ -1,0 +1,13 @@
+{
+ "file": "CTF_CastleClash.mapsrc-bundle.tar.gz",
+ "files": 27,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:885c5833c72f343420a8b33c4812bf98d55ce9021539fb523b71cf4549e07e2e",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ctf_castleclash-v1"
+ },
+ "sha256": "6b94ffc96f9a45577c103444f3ccef3e83bcd94ba626a47bb2f2ae7da5c6351d",
+ "size": 3521315
+}

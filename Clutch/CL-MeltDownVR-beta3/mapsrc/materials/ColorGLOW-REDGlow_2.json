@@ -1,0 +1,42 @@
+{
+  "name": "ColorGLOW-REDGlow_2",
+  "target": "/Game/DarkHell-GlowMATS/ColorGLOW-REDGlow_2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "ColorGLOW-REDGlow_2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'RedGlow'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Material/RedGlow.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Brightness",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "5459CD49-421B7101-A6FB3EB1-7B7386EC"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "FF0000"
+          },
+          "ExpressionGUID": "A7E0BF24-48690FC3-E531CFBA-CFA49069"
+        }
+      ]
+    }
+  }
+}

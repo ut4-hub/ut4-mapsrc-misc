@@ -1,0 +1,13 @@
+{
+ "file": "CL-Elite-Beta15.mapsrc-bundle.tar.gz",
+ "files": 243,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:c00d730f7227d8ad4769190fe473e00679a991ffcbd7b978014537d6197de861",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:cl-elite-beta15-v1"
+ },
+ "sha256": "de2ebaf1ef81b263410ffc4608a91ca7436f69a0acb956742934ef060e9ed726",
+ "size": 262697049
+}

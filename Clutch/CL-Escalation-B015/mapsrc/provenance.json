@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "DarkHell",
+ "counts": {
+  "actors": 133,
+  "bundle_files": 355,
+  "exports": 873,
+  "external_packages": 16,
+  "materials": 40
+ },
+ "exported_utc": "2026-12-25T05:17:30Z",
+ "map": "CL-Escalation-B015",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "68e4d774d6c93b5563f9a0746fb54bc2",
+  "name": "CL-Escalation-B015-WindowsNoEditor.pak",
+  "sha256": "a81b94cb13f3d77a5d3edbaae769da24458094a67a369a6467231b6630752f6d"
+ },
+ "source_url": "https://utcustomcontent.com/version/4161/file",
+ "title": "Escalation Beta 0.1.5",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

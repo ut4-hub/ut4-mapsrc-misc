@@ -1,0 +1,118 @@
+{
+  "name": "M_FogSheet_Artifact_01",
+  "target": "/Game/RestrictedAssets/Effects/FogSheet/Assets/M_FogSheet_Artifact_01",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_FogSheet_Artifact_01",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_FogSheet_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Effects/FogSheet/Assets/M_FogSheet_Master"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "DepthFadeDistance",
+          "ParameterValue": 1000.0,
+          "ExpressionGUID": "7DECA56E-47F7791E-6CC22AB5-7312519C"
+        },
+        {
+          "ParameterName": "FadeDistance",
+          "ParameterValue": 5000.0,
+          "ExpressionGUID": "BD70630B-44FD5484-7E52E08A-7198FC28"
+        },
+        {
+          "ParameterName": "FadeDistanceMin",
+          "ParameterValue": 5000.0,
+          "ExpressionGUID": "3DC8C07C-40CB8FFC-4CA27EA0-15CC4CB4"
+        },
+        {
+          "ParameterName": "MaxOpacity",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "97831BE1-4EA97B69-9D0B069D-142C80EB"
+        },
+        {
+          "ParameterName": "MaxHeight",
+          "ParameterValue": 219592.52,
+          "ExpressionGUID": "6CC853B0-4B0EE30F-27A66C9A-B8BC0871"
+        },
+        {
+          "ParameterName": "MinHeight",
+          "ParameterValue": -3000.0,
+          "ExpressionGUID": "3CCC1EE8-43BD6AFC-E574538F-CF5891F5"
+        },
+        {
+          "ParameterName": "MinHeightBlur",
+          "ParameterValue": 4000.0,
+          "ExpressionGUID": "1C5CDA57-411D13CB-B45D46A6-EDCC397C"
+        },
+        {
+          "ParameterName": "CloudPanX",
+          "ParameterValue": 0.02,
+          "ExpressionGUID": "8087D70E-42E7194C-35C7CA80-B1E1CDD9"
+        },
+        {
+          "ParameterName": "CloudPanY",
+          "ParameterValue": 0.01,
+          "ExpressionGUID": "CE07132C-4F2438ED-B961D8BB-5DB8974A"
+        },
+        {
+          "ParameterName": "FogAdd",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "8CEFED92-48687C96-8F5FB1BB-81E25697"
+        },
+        {
+          "ParameterName": "FogPower",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "7D5C3142-48649E20-1FA1D38E-112AA3A4"
+        },
+        {
+          "ParameterName": "FogScale",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "B594E23B-4795E8E5-3B1D19AF-624071D0"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.388537,
+            "G": 0.430511,
+            "B": 0.5,
+            "A": 1.0,
+            "Hex": "A8B0BC"
+          },
+          "ExpressionGUID": "480B22E9-4B6964F7-1C4BFDB6-59446F8E"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_TwoSided": true
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UseMaskTexture",
+        "value": true,
+        "overridden": true,
+        "guid": "F5B29C604580D710E972BDBC1BCFFDD3"
+      },
+      {
+        "name": "use World Height Mask",
+        "value": true,
+        "overridden": true,
+        "guid": "923855D8471EB6C6FAABCE9170B0B512"
+      }
+    ],
+    "componentMasks": []
+  }
+}

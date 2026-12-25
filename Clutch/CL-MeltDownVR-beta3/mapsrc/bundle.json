@@ -1,0 +1,13 @@
+{
+ "file": "CL-MeltDownVR-beta3.mapsrc-bundle.tar.gz",
+ "files": 967,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:557d35c9e17c729fe8c618ef295f495adc9bd74cdebbf391c1d77461f501fbac",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:cl-meltdownvr-beta3-v1"
+ },
+ "sha256": "113d75b9af2cb3a73c736c3e8679105f96fd73ac8c0710cd2d28886bd22db5e0",
+ "size": 96004648
+}

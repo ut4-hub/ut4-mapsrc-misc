@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BUAS Y2 D&P",
+ "counts": {
+  "actors": 93,
+  "bundle_files": 27,
+  "exports": 2845,
+  "external_packages": 21,
+  "materials": 0
+ },
+ "exported_utc": "2026-12-24T06:04:22Z",
+ "map": "CTF_CastleClash",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "77019f198318cc6433cfbda639c04127",
+  "name": "CTF_CastleClash-WindowsNoEditor.pak",
+  "sha256": "542a02ebb9c3d8615d7d8934febf2d64c0851a4dcce17748c14fe763a0e4df10"
+ },
+ "source_url": "https://utcustomcontent.com/version/3767/file",
+ "title": null,
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "745ee38",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

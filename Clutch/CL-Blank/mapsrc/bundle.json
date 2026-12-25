@@ -1,0 +1,13 @@
+{
+ "file": "CL-Blank.mapsrc-bundle.tar.gz",
+ "files": 67,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:21344def3d569fb27c7b72f685a38403a9c77e74091bbb753f04a37e50700610",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:cl-blank-v1"
+ },
+ "sha256": "cc138ed12f55cf6cdb29f45cefa1dab6e3e8c7867dc2972d3d26d99a06095ade",
+ "size": 7560689
+}

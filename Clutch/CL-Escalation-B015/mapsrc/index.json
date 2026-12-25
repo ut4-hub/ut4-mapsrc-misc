@@ -1,0 +1,72 @@
+{
+ "blitz": {
+  "delivery_points": [],
+  "door_links": [],
+  "flag_spawners": [],
+  "rally_points": [],
+  "team_doors": []
+ },
+ "cameras": [],
+ "class_counts": {
+  "AtmosphericFog": 1,
+  "BaseJumpPad_C": 1,
+  "BlockingVolume": 4,
+  "CapturePoleMappers_C": 1,
+  "ClutchSpawn_C": 3,
+  "DecalActor": 12,
+  "DirectionalLight": 1,
+  "Emitter": 2,
+  "InstancedFoliageActor": 1,
+  "Landscape": 1,
+  "LandscapeGizmoActiveActor": 1,
+  "PlayerStart": 1,
+  "PointLight": 4,
+  "PostProcessVolume": 1,
+  "SkyLight": 1,
+  "SphereReflectionCapture": 9,
+  "StaticMeshActor": 83,
+  "TextRenderActor": 3,
+  "UTWorldSettings": 1,
+  "WindDirectionalSource": 1,
+  "maykel_darkhell_day_and_night_cycle_C": 1
+ },
+ "fog_sky": [
+  "AtmosphericFog_1"
+ ],
+ "jump_pads_lifts": [
+  "BaseJumpPad_1484"
+ ],
+ "lights": [
+  "DirectionalLight_1",
+  "PointLight2",
+  "PointLight3",
+  "PointLight4_3",
+  "PointLight_1",
+  "SkyLight_1"
+ ],
+ "pickups": [],
+ "player_starts": [
+  "PlayerStart"
+ ],
+ "post_process": [
+  "PostProcessVolume_1"
+ ],
+ "reflection_captures": [
+  "SphereReflectionCapture2",
+  "SphereReflectionCapture3_3",
+  "SphereReflectionCapture4",
+  "SphereReflectionCapture5",
+  "SphereReflectionCapture6",
+  "SphereReflectionCapture7",
+  "SphereReflectionCapture8",
+  "SphereReflectionCapture9",
+  "SphereReflectionCapture_1"
+ ],
+ "static_mesh_actors": 83,
+ "volumes": [
+  "BlockingVolume2_3",
+  "BlockingVolume3",
+  "BlockingVolume4",
+  "BlockingVolume_1"
+ ]
+}
