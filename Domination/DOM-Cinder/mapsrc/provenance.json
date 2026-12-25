@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Mr.Rubinshtein",
+ "counts": {
+  "actors": 1954,
+  "bundle_files": 208,
+  "exports": 5312,
+  "external_packages": 74,
+  "materials": 32
+ },
+ "exported_utc": "2026-12-25T08:29:00Z",
+ "map": "DOM-Cinder",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "127862c981ee88e94dc6f014df74aae5",
+  "name": "DOM-Cinder-WindowsNoEditor.pak",
+  "sha256": "6dd58677845b4edbf0403cf900f3bc7fb5959aa55fa51e29ea2e0f64f7e5e1fd"
+ },
+ "source_url": "https://utcustomcontent.com/version/2437/file",
+ "title": "DOM-Cinder",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

@@ -1,0 +1,49 @@
+{
+  "name": "M_WispingSheet_Inst",
+  "target": "/Game/RestrictedAssets/Effects/Windblown/Materials/M_WispingSheet_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_WispingSheet_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_WispingSheet'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Windblown/Materials/M_WispingSheet.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "BlowingSpeed",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "157B2C83-4D5E0393-D88DB98F-8EF96C6E"
+        },
+        {
+          "ParameterName": "Grain Amplify",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "F14CB605-4A6BA8E5-C98E1385-8325C670"
+        },
+        {
+          "ParameterName": "Grain Speed",
+          "ParameterValue": 3.908798,
+          "ExpressionGUID": "74209736-49588A53-19ABE7B1-47229BEA"
+        },
+        {
+          "ParameterName": "GrainScale",
+          "ParameterValue": 13.081265,
+          "ExpressionGUID": "F192A3E3-48CF7492-6856C28F-8CC0C502"
+        },
+        {
+          "ParameterName": "Warp Scale",
+          "ParameterValue": 558.96643,
+          "ExpressionGUID": "5ED3FEE2-4C51F9D8-9515CFB3-DB508FF8"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

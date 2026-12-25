@@ -1,0 +1,94 @@
+{
+  "name": "MI_ASDF_TilingMetal",
+  "target": "/Game/RestrictedAssets/Environments/ASDF/Materials/Mtl/MI_ASDF_TilingMetal",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_01_N.T_Metal_01_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Bridge/T_Castle_ElevatorBridge_M.T_Castle_ElevatorBridge_M",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/TilingTextures/T_Metal_03_D.T_Metal_03_D",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/TilingTextures/T_Metal_03_N.T_Metal_03_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_ASDF_TilingMetal",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Castle_Metal_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/Metal/M_Castle_Metal_Master"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Albedo2 RoughnessMin",
+          "ParameterValue": 0.4,
+          "ExpressionGUID": "E6CA9F04-47FF5EF7-C403B8A9-16880029"
+        },
+        {
+          "ParameterName": "Albedo2 Tiling",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "C4F631FF-4697EA53-1254C9B0-4EE792CE"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo1",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_03_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/TilingTextures/T_Metal_03_D"
+          },
+          "ExpressionGUID": "4C14F637-41037937-8FD1FF88-730AA2CC"
+        },
+        {
+          "ParameterName": "Albedo2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_03_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/TilingTextures/T_Metal_03_D"
+          },
+          "ExpressionGUID": "80B98624-43021C40-4325A9A7-808F91A2"
+        },
+        {
+          "ParameterName": "DetailNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_03_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/TilingTextures/T_Metal_03_N"
+          },
+          "ExpressionGUID": "7695FF6E-4475D78C-FAFB0C99-7760CC00"
+        },
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Castle_ElevatorBridge_M'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Textures/Bridge/T_Castle_ElevatorBridge_M.0"
+          },
+          "ExpressionGUID": "07D267A6-498080CF-F25E7998-25744B70"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_01_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_01_N"
+          },
+          "ExpressionGUID": "6023D0B0-458D56F1-763B0CA1-39E45157"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint2",
+          "ParameterValue": {
+            "R": 0.62,
+            "G": 0.62,
+            "B": 0.62,
+            "A": 1.0,
+            "Hex": "CFCFCF"
+          },
+          "ExpressionGUID": "D07A41EB-406A2836-7E082696-82A09EF0"
+        }
+      ]
+    }
+  }
+}

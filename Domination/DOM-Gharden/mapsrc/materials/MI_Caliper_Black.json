@@ -1,0 +1,55 @@
+{
+  "name": "MI_Caliper_Black",
+  "target": "/Game/RestrictedAssets/Environments/AutomotiveMaterials/Materials/CaliperPaint/MI_Caliper_Black",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Caliper_Black",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Caliper'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/CaliperPaint/M_Caliper.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Base Color",
+          "ParameterValue": {
+            "R": 0.03,
+            "G": 0.03,
+            "B": 0.03,
+            "A": 1.0,
+            "Hex": "303030"
+          },
+          "ExpressionGUID": "34DB237E-426A52AB-D9301CB1-1F3A3DAE"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Scale-Aware Tiling",
+        "value": false,
+        "overridden": true,
+        "guid": "DB0C9E4A4200B683E13C9499C73224B8"
+      },
+      {
+        "name": "World Aligned",
+        "value": false,
+        "overridden": true,
+        "guid": "ABBCD641437F7CB8634B3BB767F66F78"
+      }
+    ],
+    "componentMasks": []
+  }
+}

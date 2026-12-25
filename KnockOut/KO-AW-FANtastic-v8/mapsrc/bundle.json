@@ -1,0 +1,13 @@
+{
+ "file": "KO-AW-FANtastic-v8.mapsrc-bundle.tar.gz",
+ "files": 70,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:40fe695fe67b031ffeb24028611b30ef5af7d3405ce0f63ded6919d7b6364814",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ko-aw-fantastic-v8-v1"
+ },
+ "sha256": "88ec629f8bbd82416c6947a584b5ba451990115519f3d51c4d1ab9e35291cec7",
+ "size": 19104673
+}

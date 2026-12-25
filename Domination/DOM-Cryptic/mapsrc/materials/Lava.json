@@ -1,0 +1,92 @@
+{
+  "name": "Lava",
+  "target": "/Game/RestrictedAssets/Maps/WIP/DOM-Tutorial-UT99/Lava",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Effects/Textures/Unsorted_MoveMe/T_Fire_Tiled_D.T_Fire_Tiled_D",
+    "/Game/StarterContent/Textures/T_Rock_Basalt_N.T_Rock_Basalt_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Lava",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 368,
+      "EditorY": -32,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Lava:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DOM-Tutorial-UT99/Lava.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Lava:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DOM-Tutorial-UT99/Lava.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Lava:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DOM-Tutorial-UT99/Lava.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Lava:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DOM-Tutorial-UT99/Lava.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Lava:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DOM-Tutorial-UT99/Lava.2"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "2D74DB0A-43A066F8-A4D5A8BF-635DDC89"
+    }
+  }
+}

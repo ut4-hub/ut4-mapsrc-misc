@@ -1,0 +1,148 @@
+{
+  "name": "M_ShockRifle_1P-KOv7a",
+  "target": "/Game/Weapons/KnockOutRiffle/M_ShockRifle_1P-KOv7a",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Character/Malcom_New/Textures/UT4_ShockRifle_AO.UT4_ShockRifle_AO",
+    "/Game/RestrictedAssets/Weapons/ShockRifle/Textures/T_ShockRifle_M.T_ShockRifle_M",
+    "/Game/RestrictedAssets/Weapons/ShockRifle/Textures/T_ShockRifle_N.T_ShockRifle_N",
+    "/Game/RestrictedAssets/Weapons/ShockRifle/Textures/textures_old/T_ShockRifle_M2.T_ShockRifle_M2",
+    "/Game/RestrictedAssets/Weapons/ShockRifle/Textures/textures_old/T_ShockRifle_RGB.T_ShockRifle_RGB"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_ShockRifle_1P-KOv7a",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'MasterWeaponShader-KOv7a'",
+        "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Ambient Occlusion Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'UT4_ShockRifle_AO'",
+            "ObjectPath": "/Game/RestrictedAssets/Character/Malcom_New/Textures/UT4_ShockRifle_AO"
+          },
+          "ExpressionGUID": "0C0356A2-488073FA-4EA85495-E7090661"
+        },
+        {
+          "ParameterName": "Weapon Mask 1",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ShockRifle_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/ShockRifle/Textures/T_ShockRifle_M"
+          },
+          "ExpressionGUID": "A1B07FCB-48C568B5-707EAE8F-9D77D9FE"
+        },
+        {
+          "ParameterName": "Weapon Mask 2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ShockRifle_M2'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/ShockRifle/Textures/textures_old/T_ShockRifle_M2"
+          },
+          "ExpressionGUID": "8E3B20C6-421D789B-D529B6AE-0DBFB5E5"
+        },
+        {
+          "ParameterName": "Weapon Mask 3",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ShockRifle_RGB'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/ShockRifle/Textures/textures_old/T_ShockRifle_RGB"
+          },
+          "ExpressionGUID": "54C345A9-4BEB032E-6E10C0B3-F29F32FD"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ShockRifle_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/ShockRifle/Textures/T_ShockRifle_N"
+          },
+          "ExpressionGUID": "8672A00F-40454BEB-1243A286-9FD586B0"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Carbon Fiber Tint",
+          "ParameterValue": {
+            "R": 0.095,
+            "G": 0.095,
+            "B": 0.095,
+            "A": 0.0,
+            "Hex": "575757"
+          },
+          "ExpressionGUID": "A499FC17-43C60D48-774CF7A8-526160DA"
+        },
+        {
+          "ParameterName": "Dark Metal Tint",
+          "ParameterValue": {
+            "R": 0.264332,
+            "G": 0.266016,
+            "B": 0.335,
+            "A": 0.0,
+            "Hex": "8D8D9D"
+          },
+          "ExpressionGUID": "53AB2B83-40677694-B422679F-BC8861EE"
+        },
+        {
+          "ParameterName": "Light Metal Tint",
+          "ParameterValue": {
+            "R": 0.566141,
+            "G": 0.632617,
+            "B": 0.665,
+            "A": 0.0,
+            "Hex": "C7D1D5"
+          },
+          "ExpressionGUID": "19C27A78-4B1EFFD1-139785A0-BA52D951"
+        },
+        {
+          "ParameterName": "Light Metal 2 Tint",
+          "ParameterValue": {
+            "R": 0.835,
+            "G": 0.835,
+            "B": 0.835,
+            "A": 1.0,
+            "Hex": "ECECEC"
+          },
+          "ExpressionGUID": "E5A4DCE3-4282A13E-8B7A86A4-B0E40DE6"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Debug AO",
+        "value": false,
+        "overridden": true,
+        "guid": "9D945F8B439C359BBF781882B9ADC6F6"
+      },
+      {
+        "name": "Panini Projection",
+        "value": true,
+        "overridden": true,
+        "guid": "7C0DC9214868E66FE8678FAA4E408E88"
+      },
+      {
+        "name": "Plasma on Channel One",
+        "value": false,
+        "overridden": true,
+        "guid": "DA6E3C5944F4CA7C2945BC9419F15DFB"
+      },
+      {
+        "name": "Plasma on Channel Two",
+        "value": false,
+        "overridden": true,
+        "guid": "583ABB004DFB7E17B7945D9756B3C9CF"
+      }
+    ],
+    "componentMasks": []
+  }
+}

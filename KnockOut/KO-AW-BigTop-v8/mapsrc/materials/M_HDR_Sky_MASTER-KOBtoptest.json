@@ -1,0 +1,51 @@
+{
+  "name": "M_HDR_Sky_MASTER-KOBtoptest",
+  "target": "/Game/Laambo/Maps/KnockOut/M_HDR_Sky_MASTER-KOBtoptest",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Skies/DS360_011.DS360_011"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_HDR_Sky_MASTER-KOBtoptest",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameterCube'M_HDR_Sky_MASTER-KOBtoptest:MaterialExpressionTextureSampleParameterCube_0'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_HDR_Sky_MASTER-KOBtoptest.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HDR_Sky_MASTER-KOBtoptest:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_HDR_Sky_MASTER-KOBtoptest.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "3E1B229F-42F5C4E8-8714A697-F0FCACB0"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+ "file": "KO-AW-ElectroFried-v8.mapsrc-bundle.tar.gz",
+ "files": 181,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:04608327726318927d2f1ba4e10bd68b12e1c619c6bb6d9d9b66e58b6fd6f4f8",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ko-aw-electrofried-v8-v1"
+ },
+ "sha256": "fa546bf002323236a8b706384f3306bf8c6c227137c3368d175c54093d9a2393",
+ "size": 39213579
+}

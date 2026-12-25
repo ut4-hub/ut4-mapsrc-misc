@@ -1,0 +1,59 @@
+{
+  "name": "M_Udamage_hologram_01_Inst",
+  "target": "/Game/RestrictedAssets/Pickups/Pickup_Effects/Materials/M_Udamage_hologram_01_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Udamage_hologram_01_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Udamage_hologram_01'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Pickups/Pickup_Effects/Materials/M_Udamage_hologram_01.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "color_1",
+          "ParameterValue": {
+            "R": 0.03,
+            "G": 0.004,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "300C00"
+          },
+          "ExpressionGUID": "169A16F5-42E09596-2C438CA8-694BDE54"
+        },
+        {
+          "ParameterName": "color_2",
+          "ParameterValue": {
+            "R": 0.87,
+            "G": 0.029,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "F02F00"
+          },
+          "ExpressionGUID": "5545182E-4C1D8AE6-C52F06A7-523BFA9E"
+        },
+        {
+          "ParameterName": "wireframe",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.373417,
+            "B": 0.306458,
+            "A": 1.0,
+            "Hex": "FFA596"
+          },
+          "ExpressionGUID": "EF9C82BC-4F15056D-BAE8EC91-3C858C78"
+        }
+      ]
+    }
+  }
+}

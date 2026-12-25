@@ -1,0 +1,89 @@
+{
+  "name": "M_Chill_Decal_Ornate-KOEF",
+  "target": "/Game/Laambo/Maps/KnockOut/M_Chill_Decal_Ornate-KOEF",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Floor/Ornate_Floor_A.Ornate_Floor_A",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Floor/Ornate_Floor_D.Ornate_Floor_D",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Floor/Ornate_Floor_N.Ornate_Floor_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Chill_Decal_Ornate-KOEF",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_10"
+      },
+      "EditorX": 848,
+      "EditorY": 80,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Chill_Decal_Ornate-KOEF:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_Chill_Decal_Ornate-KOEF.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Chill_Decal_Ornate-KOEF:MaterialExpressionTextureSampleParameter2D_9'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_Chill_Decal_Ornate-KOEF.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Chill_Decal_Ornate-KOEF:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_Chill_Decal_Ornate-KOEF.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Decal_Ornate-KOEF:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_Chill_Decal_Ornate-KOEF.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Chill_Decal_Ornate-KOEF:MaterialExpressionVectorParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_Chill_Decal_Ornate-KOEF.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Chill_Decal_Ornate-KOEF:MaterialExpressionMaterialFunctionCall_10'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_Chill_Decal_Ornate-KOEF.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "251F769F-4936D45E-5F61EEB2-9FEEEA71",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_WorldHeight'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Tuba/Materials/MF/MF_WorldHeight"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "48E77526-4CAB11F3-0F0615AD-5C8E6030"
+    }
+  }
+}

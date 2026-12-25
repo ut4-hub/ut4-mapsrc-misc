@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Mr.Rubinshtein",
+ "counts": {
+  "actors": 215,
+  "bundle_files": 143,
+  "exports": 1521,
+  "external_packages": 25,
+  "materials": 38
+ },
+ "exported_utc": "2026-12-25T08:29:04Z",
+ "map": "DOM-Cryptic",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "40c9601e301cde0d63448c838008822d",
+  "name": "DOM-Cryptic-WindowsNoEditor.pak",
+  "sha256": "de1a41819caae6d870e2b20e476d011df3bf06c7e4bfffe3eaa8fc8f5d89aa89"
+ },
+ "source_url": "https://utcustomcontent.com/version/2310/file",
+ "title": "DOM-Cryptic",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

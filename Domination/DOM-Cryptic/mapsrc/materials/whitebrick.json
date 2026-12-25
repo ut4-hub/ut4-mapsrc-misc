@@ -1,0 +1,29 @@
+{
+  "name": "whitebrick",
+  "target": "/Game/RestrictedAssets/Maps/WIP/DOM-Cryptic-UT99/CrazyBumpNorm/whitebrick",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "whitebrick",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Italian_Porcelain_20_Vintage_Rectangle_8x12_Crema_Grip__1--a_Mat'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DOM-Cryptic-UT99/CrazyBumpNorm/Italian_Porcelain_20_Vintage_Rectangle_8x12_Crema_Grip__1--a_Mat.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "None",
+          "ParameterValue": 0.266055,
+          "ExpressionGUID": "5C75C42F-4D5D6E62-26A2A892-9B37BFF3"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

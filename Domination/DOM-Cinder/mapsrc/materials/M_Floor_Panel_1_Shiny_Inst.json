@@ -1,0 +1,52 @@
+{
+  "name": "M_Floor_Panel_1_Shiny_Inst",
+  "target": "/Game/RestrictedAssets/Epic/Infiltrator/Env/Underground/Infrastructure/Materials/M_Floor_Panel_1_Shiny_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Floor_Panel_1_Shiny_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Floor_Panel_1_Shiny'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/Infrastructure/Materials/M_Floor_Panel_1_Shiny.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Blend Contrast",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "B6DD611B-4AB37F30-03ACD39A-3899F6A8"
+        },
+        {
+          "ParameterName": "Modulate Roughness",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "593FCE8B-4D276BF8-6FAF2BBF-E58CAEBA"
+        },
+        {
+          "ParameterName": "Wet Roughness",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "1405F3A7-403833A6-0DE7F88F-204FA3D3"
+        },
+        {
+          "ParameterName": "World Texture Scale",
+          "ParameterValue": 1.6,
+          "ExpressionGUID": "B28406A9-489FA3F8-60F05FBB-DA1B8A50"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Floor Color",
+          "ParameterValue": {
+            "R": 0.31858402,
+            "G": 0.30385572,
+            "B": 0.28680116,
+            "A": 0.77350426,
+            "Hex": "C6999692"
+          },
+          "ExpressionGUID": "D85B0D3A-4D562E3F-C6BA4092-126F7FA7"
+        }
+      ]
+    }
+  }
+}

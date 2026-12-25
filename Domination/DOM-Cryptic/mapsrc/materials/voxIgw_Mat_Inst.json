@@ -1,0 +1,29 @@
+{
+  "name": "voxIgw_Mat_Inst",
+  "target": "/Game/RestrictedAssets/Maps/WIP/DOM-Cryptic-UT99/CrazyBumpNorm/voxIgw_Mat_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "voxIgw_Mat_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'voxIgw_Mat'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DOM-Cryptic-UT99/CrazyBumpNorm/voxIgw_Mat.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "None",
+          "ParameterValue": 0.244048,
+          "ExpressionGUID": "FE410141-4B4C1462-F47F4184-13D76879"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

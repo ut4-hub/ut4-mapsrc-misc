@@ -1,0 +1,29 @@
+{
+ "packages": [
+  {"class":"StaticMesh","path":"/Engine/BasicShapes/Cube"},
+  {"class":"Material","path":"/Engine/EngineMaterials/WorldGridMaterial"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/Domination/UTDOMGameMode"},
+  {"class":"CurveFloat","path":"/Game/RestrictedAssets/Blueprints/Doors/BP_GenericProximityDoor"},
+  {"class":"CurveFloat","path":"/Game/RestrictedAssets/Blueprints/Lift/Generic_Lift"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Blueprints/Lift/M_LiftPreview"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Blueprints/Lift/Meshes/SM_GenericLift"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Environments/Liandri/Materials/Decals/M_Decal_Circle2"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Pickups/Armor/Armor_Chest"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Pickups/Armor/Armor_ShieldBelt"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Pickups/Armor/Armor_ThighPads"},
+  {"class":"CurveFloat","path":"/Game/RestrictedAssets/Proto/Overlord/BP_OverlordDoor"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Proto/Overlord/M_SecurityDoor_Lock"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Proto/Overlord/M_SecurityTurret_Emissive"},
+  {"class":"ParticleSystem","path":"/Game/RestrictedAssets/Proto/UT3_Weapons/WP_ShockRifle/Effects/P_WP_ShockRifle_Ball"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Weapons/Flak/BP_FlakCannon"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Weapons/LightningRifle/BP_LightningRifle"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Weapons/LinkGun/BP_LinkGun"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Weapons/Minigun/BP_Minigun"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Weapons/RocketLauncher/BP_RocketLauncher"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Weapons/ShockRifle/ShockRifle"},
+  {"class":"ParticleSystem","path":"/Game/RestrictedAssets/Weapons/Weapon_Base_Effects/Particles/P_Weapon_timer_01b"},
+  {"class":"ParticleSystem","path":"/Game/StarterContent/Particles/P_Fire"},
+  {"class":"Class","path":"/Script/CoreUObject"},
+  {"class":"Class","path":"/Script/Engine"}
+ ]
+}

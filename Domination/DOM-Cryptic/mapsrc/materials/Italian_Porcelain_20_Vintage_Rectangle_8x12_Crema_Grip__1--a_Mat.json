@@ -1,0 +1,68 @@
+{
+  "name": "Italian_Porcelain_20_Vintage_Rectangle_8x12_Crema_Grip__1--a_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/DOM-Cryptic-UT99/CrazyBumpNorm/Italian_Porcelain_20_Vintage_Rectangle_8x12_Crema_Grip__1--a_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/DOM-Cryptic-UT99/CrazyBumpNorm/Italian_Porcelain_20_Vintage_Rectangle_8x12_Crema_Grip__1--a.Italian_Porcelain_20_Vintage_Rectangle_8x12_Crema_Grip__1--a",
+    "/Game/RestrictedAssets/Maps/WIP/DOM-Cryptic-UT99/CrazyBumpNorm/Italian_Porcelain_20_Vintage_Rectangle_8x12_Crema_Grip__1--a_NRM.Italian_Porcelain_20_Vintage_Rectangle_8x12_Crema_Grip__1--a_NRM"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Italian_Porcelain_20_Vintage_Rectangle_8x12_Crema_Grip__1--a_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_10",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Italian_Porcelain_20_Vintage_Rectangle_8x12_Crema_Grip__1--a_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DOM-Cryptic-UT99/CrazyBumpNorm/Italian_Porcelain_20_Vintage_Rectangle_8x12_Crema_Grip__1--a_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Italian_Porcelain_20_Vintage_Rectangle_8x12_Crema_Grip__1--a_Mat:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DOM-Cryptic-UT99/CrazyBumpNorm/Italian_Porcelain_20_Vintage_Rectangle_8x12_Crema_Grip__1--a_Mat.2"
+        },
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "0859AC90-43455A08-978CDBA5-09D1116F"
+    }
+  }
+}

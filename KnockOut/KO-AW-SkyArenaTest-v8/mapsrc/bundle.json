@@ -1,0 +1,13 @@
+{
+ "file": "KO-AW-SkyArenaTest-v8.mapsrc-bundle.tar.gz",
+ "files": 75,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:290248f824d3e3dcb9b762300677b599e7a8177dfffcdb0689832f0cf76dd24a",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ko-aw-skyarenatest-v8-v1"
+ },
+ "sha256": "360e1bbf6e2e0dce1eda2aec46e2ec675d83ff1d3f35647cf5ecfdea3347d620",
+ "size": 14748462
+}

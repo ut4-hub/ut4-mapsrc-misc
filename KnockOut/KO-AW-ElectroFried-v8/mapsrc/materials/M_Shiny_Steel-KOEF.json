@@ -1,0 +1,320 @@
+{
+  "name": "M_Shiny_Steel-KOEF",
+  "target": "/Game/Laambo/Maps/KnockOut/M_Shiny_Steel-KOEF",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Drill/T_Liandri_Drill_Tube_M.T_Liandri_Drill_Tube_M",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_01_N.T_Metal_01_N",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Patina_Metal_D.T_Patina_Metal_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Shiny_Steel-KOEF",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 5,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 6,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 8,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "WorldDisplacement": {
+        "Expression": null,
+        "OutputIndex": 9,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "TessellationMultiplier": {
+        "Expression": null,
+        "OutputIndex": 10,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": 11,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 13,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0"
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "EditorX": 1568,
+      "EditorY": -336,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shiny_Steel-KOEF:MaterialExpressionScalarParameter_31'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_Shiny_Steel-KOEF.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Shiny_Steel-KOEF:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_Shiny_Steel-KOEF.12"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Shiny_Steel-KOEF:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_Shiny_Steel-KOEF.8"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Shiny_Steel-KOEF:MaterialExpressionTextureSample_50'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_Shiny_Steel-KOEF.9"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Shiny_Steel-KOEF:MaterialExpressionTextureSample_51'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_Shiny_Steel-KOEF.10"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shiny_Steel-KOEF:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_Shiny_Steel-KOEF.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Shiny_Steel-KOEF:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_Shiny_Steel-KOEF.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Shiny_Steel-KOEF:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_Shiny_Steel-KOEF.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Shiny_Steel-KOEF:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_Shiny_Steel-KOEF.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shiny_Steel-KOEF:MaterialExpressionScalarParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_Shiny_Steel-KOEF.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shiny_Steel-KOEF:MaterialExpressionScalarParameter_30'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_Shiny_Steel-KOEF.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shiny_Steel-KOEF:MaterialExpressionScalarParameter_32'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_Shiny_Steel-KOEF.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shiny_Steel-KOEF:MaterialExpressionScalarParameter_33'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_Shiny_Steel-KOEF.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Shiny_Steel-KOEF:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_Shiny_Steel-KOEF.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "2822836D-4C9224FA-370BDC99-A10A3993",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_AODirt_Outpost'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/MF_AODirt_Outpost"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        }
+      ],
+      "MaterialParameterCollectionInfos": [
+        {
+          "StateId": "64D13019-4650CB6E-60F04589-53B851C4",
+          "ParameterCollection": {
+            "ObjectName": "MaterialParameterCollection'UT_MPC_LevelSetup'",
+            "ObjectPath": "/Game/RestrictedAssets/Materials/UT_MPC_LevelSetup"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "307CEEAC-47F447EA-5B7EE78E-F3EFEA0F"
+    }
+  }
+}

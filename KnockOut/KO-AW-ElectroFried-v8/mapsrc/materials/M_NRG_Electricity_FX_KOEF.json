@@ -1,0 +1,77 @@
+{
+  "name": "M_NRG_Electricity_FX_KOEF",
+  "target": "/Game/Laambo/Maps/KnockOut/M_NRG_Electricity_FX_KOEF",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Blueprints/NRG/electricity_FX.electricity_FX"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_NRG_Electricity_FX_KOEF",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionParticleColor_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "TwoSided": true,
+      "bUsedWithParticleSprites": true,
+      "EditorX": -160,
+      "EditorY": -32,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_NRG_Electricity_FX_KOEF:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_NRG_Electricity_FX_KOEF.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_NRG_Electricity_FX_KOEF:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_NRG_Electricity_FX_KOEF.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "A7A2B593-4212E5AB-9A800288-C44AF3D6",
+          "Function": {
+            "ObjectName": "MaterialFunction'SphereGradient-2D'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/SphereGradient-2D"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "2930DA13-4BAF39E0-8AECB584-6E7BE9AB"
+    }
+  }
+}

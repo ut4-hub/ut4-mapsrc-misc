@@ -1,0 +1,10 @@
+{
+ "packages": [
+  {"class":"BlueprintGeneratedClass","path":"/Game/Laambo/Maps/KnockOut/BP_KOv8GameMode"},
+  {"class":"SoundWave","path":"/Game/Laambo/Maps/KnockOut/Disturbed-Indestructible"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Blueprints/EnvironmentalDamage/UTDMG_Lava"},
+  {"class":"ParticleSystem","path":"/Game/RestrictedAssets/Environments/ShellResources/Effects/TwinMoons/P_SteamVolcano_Small"},
+  {"class":"ParticleSystem","path":"/Game/RestrictedAssets/Weapons/Weapon_Base_Effects/Particles/P_Weapon_timer_01b"},
+  {"class":"Material","path":"/Game/StarterContent/Materials/M_Metal_Burnished_Steel"}
+ ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Brick_010_-_Diffuse_Mat_Inst",
+  "target": "/Game/RestrictedAssets/Maps/WIP/DOM-Cryptic-UT99/CrazyBumpNorm/Brick_010_-_Diffuse_Mat_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Brick_010_-_Diffuse_Mat_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Brick_010_-_Diffuse_Mat'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DOM-Cryptic-UT99/CrazyBumpNorm/Brick_010_-_Diffuse_Mat.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "None",
+          "ParameterValue": 0.422923,
+          "ExpressionGUID": "E9AABCDC-4268F82E-E82D96AA-29121614"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

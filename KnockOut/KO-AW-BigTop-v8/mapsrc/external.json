@@ -1,0 +1,19 @@
+{
+ "packages": [
+  {"class":"Material","path":"/Engine/EngineMaterials/WorldGridMaterial"},
+  {"class":"TextureCube","path":"/Engine/MapTemplates/Sky/SunsetAmbientCubemap"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/Laambo/Maps/KnockOut/BP_KOv8GameMode"},
+  {"class":"SoundWave","path":"/Game/Laambo/Maps/KnockOut/Dope-SpinMeAround"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Blueprints/Lift/Meshes/SM_CylinderLift"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Environments/BioTower/Materials/MI_EV_Lightbeam_BT_01"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Environments/BioTower/Materials/M_InvisisbleCollision_BT"},
+  {"class":"ParticleSystem","path":"/Game/RestrictedAssets/Environments/Outside/FX/Birds/Effects/Particles/Birds/BirdFlock_Orbit"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Environments/ShellResources/Materials/Industrial/M_Shell_PaintedMetal_IND_A"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Environments/ShellResources/Materials/Industrial/M_Shell_PaintedMetal_IND_Lift"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Environments/TeamDecos/Materials/M_TeamDeco_LightDetail"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/TestMap_Assets/SM_Skydome"},
+  {"class":"ParticleSystem","path":"/Game/RestrictedAssets/Weapons/Weapon_Base_Effects/Particles/P_Weapon_timer_01b"},
+  {"class":"Material","path":"/Game/StarterContent/Materials/M_Metal_Brushed_Nickel"},
+  {"class":"Class","path":"/Script/Engine"}
+ ]
+}

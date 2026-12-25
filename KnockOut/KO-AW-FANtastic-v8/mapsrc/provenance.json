@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Cube3830",
+ "counts": {
+  "actors": 127,
+  "bundle_files": 70,
+  "exports": 383,
+  "external_packages": 14,
+  "materials": 11
+ },
+ "exported_utc": "2026-12-25T08:31:37Z",
+ "map": "KO-AW-FANtastic-v8",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "7cb5eef05cef81a8bf9488217273a078",
+  "name": "KO-AW-FANtastic-v8-WindowsNoEditor.pak",
+  "sha256": "015f837a06b81e08a8451c08f0f67294e131837c73ebea243193eb6d47403716"
+ },
+ "source_url": "https://utcustomcontent.com/version/1330/file",
+ "title": "KO-AW-FANtastic-v8",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "a991687",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

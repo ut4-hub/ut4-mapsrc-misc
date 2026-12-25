@@ -1,0 +1,14 @@
+{
+ "packages": [
+  {"class":"BlueprintGeneratedClass","path":"/Game/Laambo/Maps/KnockOut/BP_KOv8GameMode"},
+  {"class":"SoundWave","path":"/Game/Laambo/Maps/KnockOut/Offspring-Coming4U"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Blueprints/Lift/Meshes/SM_CylinderLift"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Environments/BioTower/Materials/MI_EV_Lightbeam_BT_01"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Environments/BioTower/Materials/M_InvisisbleCollision_BT"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Environments/Chill/ProtoType/Brighter/M_Chill_Metal_BrightMASTER2"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Environments/TeamDecos/Materials/M_TeamDeco_LightDetail"},
+  {"class":"ParticleSystem","path":"/Game/RestrictedAssets/Weapons/Weapon_Base_Effects/Particles/P_Weapon_timer_01b"},
+  {"class":"Material","path":"/Game/StarterContent/Materials/M_Metal_Steel"},
+  {"class":"Class","path":"/Script/Engine"}
+ ]
+}

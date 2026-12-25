@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Cube3830",
+ "counts": {
+  "actors": 38,
+  "bundle_files": 66,
+  "exports": 121,
+  "external_packages": 6,
+  "materials": 14
+ },
+ "exported_utc": "2026-12-25T08:31:37Z",
+ "map": "KO-AW-Hell-v8",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "770dcd155a53e4ae532745938106c442",
+  "name": "KO-AW-Hell-v8-WindowsNoEditor.pak",
+  "sha256": "e18d1ac1a43666dc4c902e0e1c799a5b77fab9f2964f4d1abf9d7690cc90c8da"
+ },
+ "source_url": "https://utcustomcontent.com/version/1331/file",
+ "title": "KO-AW-Hell-v8",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "a991687",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

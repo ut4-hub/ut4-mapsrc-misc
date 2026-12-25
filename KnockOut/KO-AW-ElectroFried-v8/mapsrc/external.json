@@ -1,0 +1,25 @@
+{
+ "packages": [
+  {"class":"StaticMesh","path":"/Engine/BasicShapes/Cube"},
+  {"class":"Material","path":"/Engine/EngineSky/M_Sky_Panning_Clouds2"},
+  {"class":"StaticMesh","path":"/Engine/MapTemplates/SM_Template_Map_Floor"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/Laambo/Maps/KnockOut/BP_KOv8GameMode"},
+  {"class":"SoundWave","path":"/Game/Laambo/Maps/KnockOut/J_S-SurfingWtheAliens-KOEF"},
+  {"class":"ParticleSystem","path":"/Game/Laambo/Maps/KnockOut/PS_NRG_Electricity-KOEF"},
+  {"class":"ParticleSystem","path":"/Game/Laambo/Maps/KnockOut/P_Elec_Arc_OffBot-KOEF"},
+  {"class":"SoundCue","path":"/Game/Laambo/Maps/TestMaps/KO_EnergyWall_Cue"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/RestrictedAssets/Blueprints/EnvironmentalDamage/UTDMG_Electricity"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Environments/BioTower/Materials/MI_EV_Lightbeam_BT_01"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Environments/BioTower/Materials/M_InvisisbleCollision_BT"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Environments/Liandri/Meshes/Pipes/SM_Liandri_Ceiling_Pipes_1x1000"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Environments/Liandri/Meshes/Pipes/SM_Liandri_PipeCap_02"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Environments/ShellResources/Meshes/Generic/Shape_Sphere"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Environments/ShellResources/Meshes/Generic/Shape_TriPyramid"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Environments/ShellResources/Meshes/Generic/Shape_Wedge_B"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Environments/TeamDecos/Materials/M_TeamDeco_LightDetail"},
+  {"class":"Texture2D","path":"/Game/RestrictedAssets/Environments/TeamDecos/Textures/I_TeamR"},
+  {"class":"ParticleSystem","path":"/Game/RestrictedAssets/Weapons/Weapon_Base_Effects/Particles/P_Weapon_timer_01b"},
+  {"class":"Class","path":"/Script/CoreUObject"},
+  {"class":"Class","path":"/Script/Engine"}
+ ]
+}

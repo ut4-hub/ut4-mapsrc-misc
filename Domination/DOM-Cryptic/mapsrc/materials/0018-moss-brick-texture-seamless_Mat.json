@@ -1,0 +1,68 @@
+{
+  "name": "0018-moss-brick-texture-seamless_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/DOM-Cryptic-UT99/CrazyBumpNorm/0018-moss-brick-texture-seamless_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/DOM-Cryptic-UT99/CrazyBumpNorm/0018-moss-brick-texture-seamless.0018-moss-brick-texture-seamless",
+    "/Game/RestrictedAssets/Maps/WIP/DOM-Cryptic-UT99/CrazyBumpNorm/0018-moss-brick-texture-seamless_NRM.0018-moss-brick-texture-seamless_NRM"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "0018-moss-brick-texture-seamless_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'0018-moss-brick-texture-seamless_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DOM-Cryptic-UT99/CrazyBumpNorm/0018-moss-brick-texture-seamless_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'0018-moss-brick-texture-seamless_Mat:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DOM-Cryptic-UT99/CrazyBumpNorm/0018-moss-brick-texture-seamless_Mat.2"
+        },
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "9F8B63F2-4D20AB1F-3D3CE9BB-40B15661"
+    }
+  }
+}

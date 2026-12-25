@@ -1,0 +1,129 @@
+{
+  "name": "Clouds-KOSkyArena",
+  "target": "/Game/Laambo/Maps/KnockOut/Clouds-KOSkyArena",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/ElectricArc/Textures/TilingNoise06.TilingNoise06",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Anton/Puddle_M.Puddle_M"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Clouds-KOSkyArena",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "BlendMode": "BLEND_Modulate",
+      "MaterialDecalResponse": "MDR_None",
+      "ShadingModel": "MSM_Unlit",
+      "bEnableSeparateTranslucency": false,
+      "TranslucencyLightingMode": "TLM_VolumetricDirectional",
+      "bUsedWithStaticLighting": true,
+      "D3D11TessellationMode": "MTM_PNTriangles",
+      "EditorX": 416,
+      "EditorY": 32,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Clouds-KOSkyArena:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/Clouds-KOSkyArena.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Clouds-KOSkyArena:MaterialExpressionVectorParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/Clouds-KOSkyArena.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Clouds-KOSkyArena:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/Clouds-KOSkyArena.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Clouds-KOSkyArena:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/Clouds-KOSkyArena.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Clouds-KOSkyArena:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/Clouds-KOSkyArena.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Clouds-KOSkyArena:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/Clouds-KOSkyArena.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'Clouds-KOSkyArena:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/Clouds-KOSkyArena.4"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "C55AD2A5-430D280F-DC32C885-6897955F",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldPositionBehindTranslucency'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/UVs/WorldPositionBehindTranslucency"
+          }
+        },
+        {
+          "StateId": "488C2388-4E2B06EC-787D80AD-C4617C45",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldPositionWithScale'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/WorldPositionWithScale"
+          }
+        },
+        {
+          "StateId": "50EBF8C6-4FF5F3EF-E9520A92-C416A78F",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDirectionVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/CameraDirectionVector"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "BC852CBE-4C3ECA38-F9AAB895-E4579C10"
+    }
+  }
+}

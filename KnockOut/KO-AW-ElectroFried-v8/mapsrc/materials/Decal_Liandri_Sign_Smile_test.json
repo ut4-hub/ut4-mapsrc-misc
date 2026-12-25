@@ -1,0 +1,36 @@
+{
+  "name": "Decal_Liandri_Sign_Smile_test",
+  "target": "/Game/Laambo/Maps/TestMaps/Decal_Liandri_Sign_Smile_test",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Liandri_Smiley_Sticker.T_Liandri_Smiley_Sticker"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Decal_Liandri_Sign_Smile_test",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Decal_Liandri_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/Decals/Decal_Liandri_Master"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Texture2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_Smiley_Sticker'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Liandri_Smiley_Sticker"
+          },
+          "ExpressionGUID": "0A2F092B-46359111-468073A7-DE69245E"
+        }
+      ]
+    }
+  }
+}

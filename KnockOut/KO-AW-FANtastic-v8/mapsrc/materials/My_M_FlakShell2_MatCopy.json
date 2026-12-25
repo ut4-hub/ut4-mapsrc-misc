@@ -1,0 +1,71 @@
+{
+  "name": "My_M_FlakShell2_MatCopy",
+  "target": "/Game/Laambo/Materials/My_M_FlakShell2_MatCopy",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Laambo/Textures/My_T_Flak_Shell2_Tex_Copy.My_T_Flak_Shell2_Tex_Copy"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "My_M_FlakShell2_MatCopy",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'My_M_FlakShell2_MatCopy:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Materials/My_M_FlakShell2_MatCopy.1"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "475BDAE5-476AF980-F28FEDA9-E8D3E1C2"
+    }
+  }
+}

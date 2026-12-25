@@ -1,0 +1,18 @@
+{
+ "packages": [
+  {"class":"Material","path":"/Engine/EngineMaterials/WorldGridMaterial"},
+  {"class":"Material","path":"/Engine/EngineSky/M_Sky_Panning_Clouds2"},
+  {"class":"Texture2D","path":"/Engine/MapTemplates/T_ScreenDirt02_w"},
+  {"class":"SoundWave","path":"/Game/Laambo/Maps/KnockOut/5FDP-Bulletproof"},
+  {"class":"BlueprintGeneratedClass","path":"/Game/Laambo/Maps/KnockOut/BP_KOv8GameMode"},
+  {"class":"SoundWave","path":"/Game/RestrictedAssets/Audio/Ambient/Machines/machine_hitek04"},
+  {"class":"SoundClass","path":"/Game/RestrictedAssets/Audio/SoundClassesAndMixes/Music"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Effects/Gore_Effects/Material/M_Blood_decal_01"},
+  {"class":"Material","path":"/Game/RestrictedAssets/Effects/Gore_Effects/Material/M_Blood_decal_02"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Environments/Liandri/Materials/RK/M_Liandri_Disc"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Environments/Liandri/Materials/RK/M_Liandri_Ramp_Planemetal"},
+  {"class":"MaterialInstanceConstant","path":"/Game/RestrictedAssets/Environments/Liandri/Materials/RK/M_Metal_Panels"},
+  {"class":"StaticMesh","path":"/Game/RestrictedAssets/Environments/Liandri/Meshes/Optimizations/SM_Fan_Guard_Optimized"},
+  {"class":"Class","path":"/Script/Engine"}
+ ]
+}

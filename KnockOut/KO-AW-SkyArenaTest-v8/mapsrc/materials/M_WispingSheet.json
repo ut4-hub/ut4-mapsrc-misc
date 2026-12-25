@@ -1,0 +1,281 @@
+{
+  "name": "M_WispingSheet",
+  "target": "/Game/RestrictedAssets/Effects/Windblown/Materials/M_WispingSheet",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/Atmos/Dust/Textures/TankMoteNoise.TankMoteNoise",
+    "/Game/RestrictedAssets/Effects/BioRifle/Textures/T_BioNoise_N.T_BioNoise_N",
+    "/Game/RestrictedAssets/Effects/Windblown/Materials/T_FX_SmoothNoise.T_FX_SmoothNoise",
+    "/Game/RestrictedAssets/Effects/Windblown/Materials/T_SnowWispLine.T_SnowWispLine",
+    "/Game/RestrictedAssets/Environments/Outside/FX/Fire/Effects/Textures/Noise/T_TilingNoise16.T_TilingNoise16",
+    "/Game/RestrictedAssets/Weapons/Weapon_Effects/Textures/T_Smoke_Tiled_D.T_Smoke_Tiled_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_WispingSheet",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_6",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "TranslucencyLightingMode": "TLM_SurfacePerPixelLighting",
+      "bUsedWithMeshParticles": true,
+      "EditorX": 1200,
+      "EditorY": -160,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WispingSheet:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Windblown/Materials/M_WispingSheet.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WispingSheet:MaterialExpressionTextureSample_21'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Windblown/Materials/M_WispingSheet.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_WispingSheet:MaterialExpressionTextureObject_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Windblown/Materials/M_WispingSheet.13"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WispingSheet:MaterialExpressionTextureSample_24'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Windblown/Materials/M_WispingSheet.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_WispingSheet:MaterialExpressionTextureObject_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Windblown/Materials/M_WispingSheet.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WispingSheet:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Windblown/Materials/M_WispingSheet.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WispingSheet:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Windblown/Materials/M_WispingSheet.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_WispingSheet:MaterialExpressionDynamicParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Windblown/Materials/M_WispingSheet.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_WispingSheet:MaterialExpressionDynamicParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Windblown/Materials/M_WispingSheet.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WispingSheet:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Windblown/Materials/M_WispingSheet.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WispingSheet:MaterialExpressionScalarParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Windblown/Materials/M_WispingSheet.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WispingSheet:MaterialExpressionScalarParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Windblown/Materials/M_WispingSheet.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WispingSheet:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Windblown/Materials/M_WispingSheet.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WispingSheet:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Windblown/Materials/M_WispingSheet.15"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WispingSheet:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Windblown/Materials/M_WispingSheet.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WispingSheet:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Windblown/Materials/M_WispingSheet.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WispingSheet:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Windblown/Materials/M_WispingSheet.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WispingSheet:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Windblown/Materials/M_WispingSheet.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WispingSheet:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Windblown/Materials/M_WispingSheet.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WispingSheet:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Windblown/Materials/M_WispingSheet.21"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WispingSheet:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Windblown/Materials/M_WispingSheet.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "5841C8D3-4A81917A-5856D885-26E72DF5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Motion_4WayChaos'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos"
+          }
+        },
+        {
+          "StateId": "5841C8D3-4A81917A-5856D885-26E72DF5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Motion_4WayChaos'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos"
+          }
+        },
+        {
+          "StateId": "5841C8D3-4A81917A-5856D885-26E72DF5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Motion_4WayChaos'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos"
+          }
+        },
+        {
+          "StateId": "5841C8D3-4A81917A-5856D885-26E72DF5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Motion_4WayChaos'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "4369A05A-4F9F6E88-708BEE98-D5DC319B"
+    }
+  }
+}

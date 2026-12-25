@@ -1,0 +1,91 @@
+{
+  "name": "MI_Liandri_DrillA",
+  "target": "/Game/RestrictedAssets/Environments/ASDF/Materials/Mtl/MI_Liandri_DrillA",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Drill/T_Liandri_DrillWhole_A_M.T_Liandri_DrillWhole_A_M",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Drill/T_Liandri_DrillWhole_A_N.T_Liandri_DrillWhole_A_N",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_Light_D.T_Metal_Light_D",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_Light_N.T_Metal_Light_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Liandri_DrillA",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Castle_Metal_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/Metal/M_Castle_Metal_Master"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Albedo1 RoughnessMax",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "616D460D-4D20F523-80B3EFA9-C3E187D5"
+        },
+        {
+          "ParameterName": "Albedo1 RoughnessMin",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "81AAD2CB-485C5896-752FFDBC-5A367F27"
+        },
+        {
+          "ParameterName": "Metallic",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "6C2B18FC-4A98966C-945A2DB1-46890458"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo1",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_Light_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_Light_D"
+          },
+          "ExpressionGUID": "4C14F637-41037937-8FD1FF88-730AA2CC"
+        },
+        {
+          "ParameterName": "DetailNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_Light_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_Light_N"
+          },
+          "ExpressionGUID": "7695FF6E-4475D78C-FAFB0C99-7760CC00"
+        },
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_DrillWhole_A_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Drill/T_Liandri_DrillWhole_A_M"
+          },
+          "ExpressionGUID": "07D267A6-498080CF-F25E7998-25744B70"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_DrillWhole_A_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Drill/T_Liandri_DrillWhole_A_N"
+          },
+          "ExpressionGUID": "6023D0B0-458D56F1-763B0CA1-39E45157"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.645,
+            "G": 0.645,
+            "B": 0.645,
+            "A": 1.5,
+            "Hex": "D2D2D2"
+          },
+          "ExpressionGUID": "1CC8B3B2-440CC59F-631F3297-ADEB62D4"
+        }
+      ]
+    }
+  }
+}

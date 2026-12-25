@@ -1,0 +1,29 @@
+{
+  "name": "TexturesCom_WoodPlanksOld0254_2_seamless_S_Mat_Inst",
+  "target": "/Game/RestrictedAssets/Maps/WIP/DOM-Cryptic-UT99/CrazyBumpNorm/TexturesCom_WoodPlanksOld0254_2_seamless_S_Mat_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "TexturesCom_WoodPlanksOld0254_2_seamless_S_Mat_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'TexturesCom_WoodPlanksOld0254_2_seamless_S_Mat'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DOM-Cryptic-UT99/CrazyBumpNorm/TexturesCom_WoodPlanksOld0254_2_seamless_S_Mat.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "None",
+          "ParameterValue": 0.412844,
+          "ExpressionGUID": "F2B3DA72-48A46173-53385192-E7C3AE9C"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

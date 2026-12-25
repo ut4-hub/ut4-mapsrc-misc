@@ -1,0 +1,274 @@
+{
+  "name": "M_Chill_Ice_MASTER_JM-SAicetest",
+  "target": "/Game/Laambo/Maps/KnockOut/M_Chill_Ice_MASTER_JM-SAicetest",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Laambo/Maps/KnockOut/IcyWallTest01.IcyWallTest01",
+    "/Game/Laambo/Maps/KnockOut/IcyWallTest01_Norm.IcyWallTest01_Norm",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Chill_Ice1_N.T_Chill_Ice1_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Chill_Ice_MASTER_JM-SAicetest",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Snow'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Snow"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_87",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_161",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_148",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_16",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_28",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_149",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "ShadingModel": "MSM_Subsurface",
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_17",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "CustomizedUVs": {
+        "Expression": null,
+        "OutputIndex": 16,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 560,
+      "EditorY": -48,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Ice_MASTER_JM-SAicetest:MaterialExpressionScalarParameter_161'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_Chill_Ice_MASTER_JM-SAicetest.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Ice_MASTER_JM-SAicetest:MaterialExpressionScalarParameter_148'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_Chill_Ice_MASTER_JM-SAicetest.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Chill_Ice_MASTER_JM-SAicetest:MaterialExpressionMaterialFunctionCall_28'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_Chill_Ice_MASTER_JM-SAicetest.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Ice_MASTER_JM-SAicetest:MaterialExpressionScalarParameter_149'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_Chill_Ice_MASTER_JM-SAicetest.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Chill_Ice_MASTER_JM-SAicetest:MaterialExpressionMaterialFunctionCall_27'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_Chill_Ice_MASTER_JM-SAicetest.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Chill_Ice_MASTER_JM-SAicetest:MaterialExpressionVectorParameter_40'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_Chill_Ice_MASTER_JM-SAicetest.20"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Ice_MASTER_JM-SAicetest:MaterialExpressionScalarParameter_150'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_Chill_Ice_MASTER_JM-SAicetest.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Chill_Ice_MASTER_JM-SAicetest:MaterialExpressionTextureSampleParameter2D_27'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_Chill_Ice_MASTER_JM-SAicetest.19"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Ice_MASTER_JM-SAicetest:MaterialExpressionScalarParameter_151'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_Chill_Ice_MASTER_JM-SAicetest.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Ice_MASTER_JM-SAicetest:MaterialExpressionScalarParameter_152'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_Chill_Ice_MASTER_JM-SAicetest.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Chill_Ice_MASTER_JM-SAicetest:MaterialExpressionVectorParameter_41'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_Chill_Ice_MASTER_JM-SAicetest.21"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Ice_MASTER_JM-SAicetest:MaterialExpressionScalarParameter_153'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_Chill_Ice_MASTER_JM-SAicetest.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Ice_MASTER_JM-SAicetest:MaterialExpressionScalarParameter_154'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_Chill_Ice_MASTER_JM-SAicetest.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Chill_Ice_MASTER_JM-SAicetest:MaterialExpressionVectorParameter_42'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_Chill_Ice_MASTER_JM-SAicetest.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Ice_MASTER_JM-SAicetest:MaterialExpressionScalarParameter_155'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_Chill_Ice_MASTER_JM-SAicetest.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Ice_MASTER_JM-SAicetest:MaterialExpressionScalarParameter_156'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_Chill_Ice_MASTER_JM-SAicetest.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Ice_MASTER_JM-SAicetest:MaterialExpressionScalarParameter_157'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_Chill_Ice_MASTER_JM-SAicetest.12"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Ice_MASTER_JM-SAicetest:MaterialExpressionScalarParameter_158'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_Chill_Ice_MASTER_JM-SAicetest.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Chill_Ice_MASTER_JM-SAicetest:MaterialExpressionVectorParameter_43'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_Chill_Ice_MASTER_JM-SAicetest.23"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Ice_MASTER_JM-SAicetest:MaterialExpressionScalarParameter_159'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_Chill_Ice_MASTER_JM-SAicetest.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Ice_MASTER_JM-SAicetest:MaterialExpressionScalarParameter_160'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_Chill_Ice_MASTER_JM-SAicetest.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Chill_Ice_MASTER_JM-SAicetest:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_Chill_Ice_MASTER_JM-SAicetest.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Chill_Ice_MASTER_JM-SAicetest:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/M_Chill_Ice_MASTER_JM-SAicetest.18"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "DD3ECAB1-4171CD36-9B81A2A4-85C252BA",
+          "Function": {
+            "ObjectName": "MaterialFunction'FuzzyShading'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Shading/FuzzyShading"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "A9EE59BC-46C1DDCC-0681AF93-058169B8"
+    }
+  }
+}

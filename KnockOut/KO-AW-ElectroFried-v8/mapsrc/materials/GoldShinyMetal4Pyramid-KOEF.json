@@ -1,0 +1,164 @@
+{
+  "name": "GoldShinyMetal4Pyramid-KOEF",
+  "target": "/Game/Laambo/Maps/KnockOut/GoldShinyMetal4Pyramid-KOEF",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Laambo/Textures/TruckDirtyYellowTest02.TruckDirtyYellowTest02",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/T_ConcreteLeaking_D.T_ConcreteLeaking_D",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/T_MetalBare_N.T_MetalBare_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "GoldShinyMetal4Pyramid-KOEF",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_7",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_32",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_9",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'GoldShinyMetal4Pyramid-KOEF:MaterialExpressionScalarParameter_32'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/GoldShinyMetal4Pyramid-KOEF.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'GoldShinyMetal4Pyramid-KOEF:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/GoldShinyMetal4Pyramid-KOEF.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'GoldShinyMetal4Pyramid-KOEF:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/GoldShinyMetal4Pyramid-KOEF.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'GoldShinyMetal4Pyramid-KOEF:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/GoldShinyMetal4Pyramid-KOEF.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'GoldShinyMetal4Pyramid-KOEF:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/GoldShinyMetal4Pyramid-KOEF.12"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GoldShinyMetal4Pyramid-KOEF:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/GoldShinyMetal4Pyramid-KOEF.8"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'GoldShinyMetal4Pyramid-KOEF:MaterialExpressionScalarParameter_30'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/GoldShinyMetal4Pyramid-KOEF.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'GoldShinyMetal4Pyramid-KOEF:MaterialExpressionScalarParameter_36'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/GoldShinyMetal4Pyramid-KOEF.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'GoldShinyMetal4Pyramid-KOEF:MaterialExpressionScalarParameter_34'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/GoldShinyMetal4Pyramid-KOEF.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GoldShinyMetal4Pyramid-KOEF:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/GoldShinyMetal4Pyramid-KOEF.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'GoldShinyMetal4Pyramid-KOEF:MaterialExpressionScalarParameter_37'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/GoldShinyMetal4Pyramid-KOEF.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GoldShinyMetal4Pyramid-KOEF:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/GoldShinyMetal4Pyramid-KOEF.10"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "83D5CA26-4456EB89-B6C9B59B-F393397E"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "name": "CeilingMetal03",
+  "target": "/Game/RestrictedAssets/Epic/Infiltrator/Env/Underground/Infrastructure/Material/CeilingMetal03",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "CeilingMetal03",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_92"
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": -96,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'CeilingMetal03:MaterialExpressionMaterialFunctionCall_92'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/Infrastructure/Material/CeilingMetal03.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "6FC7182E-47CA9A7E-6508CFBB-E48A4962",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Infil1_Shiny_Grey_1B'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/MaterialLayers/Infil1/Metal/ML_Infil1_Shiny_Grey_1B.2"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "07900316-45060D5D-E0B8B395-E23D055E"
+    }
+  }
+}

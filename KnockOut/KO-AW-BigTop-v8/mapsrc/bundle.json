@@ -1,0 +1,13 @@
+{
+ "file": "KO-AW-BigTop-v8.mapsrc-bundle.tar.gz",
+ "files": 65,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:5b4668a38c0eb119073a8d4b729a4bf0fbc6e8aa816a58de75bb43a5bcc0db3b",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ko-aw-bigtop-v8-v1"
+ },
+ "sha256": "3921b1e7ef3e0de7b3fcd2cacc8b105e2ab7e032db2f18efd82703bad96bf4e2",
+ "size": 8191877
+}

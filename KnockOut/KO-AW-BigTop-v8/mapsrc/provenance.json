@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Cube3830",
+ "counts": {
+  "actors": 36,
+  "bundle_files": 65,
+  "exports": 210,
+  "external_packages": 15,
+  "materials": 9
+ },
+ "exported_utc": "2026-12-25T08:31:34Z",
+ "map": "KO-AW-BigTop-v8",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "3cf7dbdbc60d9a60261e70f38abeb76f",
+  "name": "KO-AW-BigTop-v8-WindowsNoEditor.pak",
+  "sha256": "8be5710afd82099728491c3286c2909061abe77cfe78a375a02fa1ba651e495c"
+ },
+ "source_url": "https://utcustomcontent.com/version/1325/file",
+ "title": "KO-AW-BigTop-v8",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "a991687",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

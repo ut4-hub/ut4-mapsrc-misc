@@ -1,0 +1,145 @@
+{
+  "name": "M_Human_Reaper_M_Body",
+  "target": "/Game/RestrictedAssets/Proto/UT3_Characters/Human/Materials/M_Human_Reaper_M_Body",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Proto/UT3_Characters/Human/Textures/T_CH_TwinSouls_MBody03_D01_V01_SK1.T_CH_TwinSouls_MBody03_D01_V01_SK1",
+    "/Game/RestrictedAssets/Proto/UT3_Characters/Human/Textures/T_CH_TwinSouls_MBody03_F01_V01_SK1.T_CH_TwinSouls_MBody03_F01_V01_SK1",
+    "/Game/RestrictedAssets/Proto/UT3_Characters/Human/Textures/T_CH_TwinSouls_MBody03_M01_V01_SK1.T_CH_TwinSouls_MBody03_M01_V01_SK1",
+    "/Game/RestrictedAssets/Proto/UT3_Characters/Human/Textures/T_CH_TwinSouls_MBody03_N01_V01_SK1.T_CH_TwinSouls_MBody03_N01_V01_SK1",
+    "/Game/RestrictedAssets/Proto/UT3_Characters/Human/Textures/T_CH_TwinSouls_MBody3_E01_V01_SK1.T_CH_TwinSouls_MBody3_E01_V01_SK1"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Human_Reaper_M_Body",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Flesh_Human'",
+        "ObjectPath": "/Game/RestrictedAssets/Proto/TempCharacter/Environment/PhysicalMaterials/PhysMat_Flesh_Human"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_13",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_10",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithSkeletalMesh": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Human_Reaper_M_Body:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Proto/UT3_Characters/Human/Materials/M_Human_Reaper_M_Body.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Human_Reaper_M_Body:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Proto/UT3_Characters/Human/Materials/M_Human_Reaper_M_Body.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Human_Reaper_M_Body:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Proto/UT3_Characters/Human/Materials/M_Human_Reaper_M_Body.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Human_Reaper_M_Body:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Proto/UT3_Characters/Human/Materials/M_Human_Reaper_M_Body.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Human_Reaper_M_Body:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Proto/UT3_Characters/Human/Materials/M_Human_Reaper_M_Body.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Human_Reaper_M_Body:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Proto/UT3_Characters/Human/Materials/M_Human_Reaper_M_Body.4"
+        },
+        null,
+        null,
+        null
+      ],
+      "StateId": "25E4CC3C-4652149F-050125AC-D6AF9A49"
+    }
+  }
+}

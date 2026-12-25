@@ -1,0 +1,111 @@
+{
+ "blitz": {
+  "delivery_points": [],
+  "door_links": [],
+  "flag_spawners": [],
+  "rally_points": [],
+  "team_doors": []
+ },
+ "cameras": [
+  "LineUpZone2_9",
+  "LineUpZone_4",
+  "UTSpectatorCamera_2"
+ ],
+ "class_counts": {
+  "AmbientSound": 2,
+  "AtmosphericFog": 1,
+  "BP_FloorLight_wColorChg_C": 1,
+  "BP_Sky_Sphere_C": 1,
+  "BP_Team-AW-Deco_Crate-KO_C": 2,
+  "BoxReflectionCapture": 5,
+  "DecalActor": 95,
+  "DirectionalLight": 1,
+  "Emitter": 8,
+  "ExponentialHeightFog": 1,
+  "InstancedFoliageActor": 1,
+  "KO-AW-ElectroFried-v8_C": 1,
+  "KillZVolume": 5,
+  "LightmassImportanceVolume": 1,
+  "LineUpZone_C": 2,
+  "NavMeshBoundsVolume": 1,
+  "NavModifierVolume": 7,
+  "PainCausingVolume": 8,
+  "PlayerStart": 20,
+  "SkyLight": 1,
+  "SphereReflectionCapture": 1,
+  "StaticMeshActor": 843,
+  "UTSpectatorCamera": 1,
+  "UTWorldSettings": 1,
+  "WeaponBase_C": 1
+ },
+ "fog_sky": [
+  "AtmosphericFog_1",
+  "SkySphere",
+  "ExponentialHeightFog_1"
+ ],
+ "jump_pads_lifts": [],
+ "lights": [
+  "BP_FloorLight_wColorChg_247",
+  "LightSource",
+  "SkyLight_1"
+ ],
+ "pickups": [
+  "WeaponBase_236"
+ ],
+ "player_starts": [
+  "PlayerStart10",
+  "PlayerStart11",
+  "PlayerStart12",
+  "PlayerStart13",
+  "PlayerStart14",
+  "PlayerStart15",
+  "PlayerStart16",
+  "PlayerStart17",
+  "PlayerStart18",
+  "PlayerStart19",
+  "PlayerStart20",
+  "PlayerStart21",
+  "PlayerStart3",
+  "PlayerStart4",
+  "PlayerStart6",
+  "PlayerStart7",
+  "PlayerStart8",
+  "PlayerStart9",
+  "PlayerStart_2",
+  "PlayerStart_5"
+ ],
+ "post_process": [],
+ "reflection_captures": [
+  "BoxReflectionCapture2",
+  "BoxReflectionCapture3",
+  "BoxReflectionCapture4",
+  "BoxReflectionCapture5",
+  "BoxReflectionCapture_2",
+  "SphereReflectionCapture_2"
+ ],
+ "static_mesh_actors": 843,
+ "volumes": [
+  "KillZVolume2",
+  "KillZVolume3",
+  "KillZVolume4",
+  "KillZVolume5_19",
+  "KillZVolume_5",
+  "LightmassImportanceVolume_1",
+  "NavMeshBoundsVolume_2",
+  "NavModifierVolume2",
+  "NavModifierVolume3",
+  "NavModifierVolume5",
+  "NavModifierVolume6",
+  "NavModifierVolume7",
+  "NavModifierVolume8_11",
+  "NavModifierVolume_2",
+  "BallPainCausingVolume4",
+  "BallPainCausingVolume5",
+  "BallPainCausingVolume6",
+  "BallPainCausingVolume7",
+  "FencePainCausingVolume",
+  "FencePainCausingVolume_10",
+  "FencePainCausingVolume_11",
+  "FencePainCausingVolume_9"
+ ]
+}

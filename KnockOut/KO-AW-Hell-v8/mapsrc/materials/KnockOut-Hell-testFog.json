@@ -1,0 +1,54 @@
+{
+  "name": "KnockOut-Hell-testFog",
+  "target": "/Game/Laambo/Maps/KnockOut/KnockOut-Hell-testFog",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "KnockOut-Hell-testFog",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Shell_SimpleFog'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Misc/M_Shell_SimpleFog"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "FadeDistance",
+          "ParameterValue": 500.0,
+          "ExpressionGUID": "CBAE3509-43BFBD53-8A9728AD-59800748"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.065,
+            "G": 0.020032,
+            "B": 0.008961,
+            "A": 1.0,
+            "Hex": "482617"
+          },
+          "ExpressionGUID": "38C7F93F-43A63EA9-15682984-CD895C18"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UseMask",
+        "value": true,
+        "overridden": true,
+        "guid": "880B813043FFD2DB72DBCEA55249B1EC"
+      }
+    ],
+    "componentMasks": []
+  }
+}

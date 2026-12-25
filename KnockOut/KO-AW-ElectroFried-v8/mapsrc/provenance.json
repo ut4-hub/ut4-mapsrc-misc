@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Cube3830",
+ "counts": {
+  "actors": 1011,
+  "bundle_files": 181,
+  "exports": 2115,
+  "external_packages": 21,
+  "materials": 24
+ },
+ "exported_utc": "2026-12-25T08:31:36Z",
+ "map": "KO-AW-ElectroFried-v8",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "7fec566f1703198860eb007945839730",
+  "name": "KO-AW-ElectroFried-v8-WindowsNoEditor.pak",
+  "sha256": "84291372de77206f63670c439b41d2226fe26be65aa2881fa38c129bdb5ff218"
+ },
+ "source_url": "https://utcustomcontent.com/version/1326/file",
+ "title": "KO-AW-ElectroFried-v8",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "a991687",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

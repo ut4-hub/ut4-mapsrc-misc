@@ -1,0 +1,87 @@
+{
+ "blitz": {
+  "delivery_points": [],
+  "door_links": [],
+  "flag_spawners": [],
+  "rally_points": [],
+  "team_doors": []
+ },
+ "cameras": [
+  "LineUpZone2",
+  "LineUpZone_4",
+  "UTSpectatorCamera_2"
+ ],
+ "class_counts": {
+  "AmbientSound": 9,
+  "AtmosphericFog": 1,
+  "BP_Sky_Sphere_C": 1,
+  "BoxReflectionCapture": 5,
+  "DecalActor": 38,
+  "DirectionalLight": 1,
+  "ExponentialHeightFog": 1,
+  "InstancedFoliageActor": 1,
+  "KillZVolume": 10,
+  "LightmassImportanceVolume": 1,
+  "LineUpZone_C": 2,
+  "NavMeshBoundsVolume": 1,
+  "PlayerStart": 8,
+  "PostProcessVolume": 2,
+  "SkyLight": 1,
+  "SphereReflectionCapture": 5,
+  "StaticMeshActor": 38,
+  "UTSpectatorCamera": 1,
+  "UTWorldSettings": 1
+ },
+ "fog_sky": [
+  "AtmosphericFog_1",
+  "SkySphere",
+  "ExponentialHeightFog_2"
+ ],
+ "jump_pads_lifts": [],
+ "lights": [
+  "LightSource",
+  "SkyLight_1"
+ ],
+ "pickups": [],
+ "player_starts": [
+  "PlayerStart3",
+  "PlayerStart4",
+  "PlayerStart5",
+  "PlayerStart6",
+  "PlayerStart7",
+  "PlayerStart8",
+  "PlayerStart9",
+  "PlayerStart_2"
+ ],
+ "post_process": [
+  "IndoorPost",
+  "PostProcessVolume_1"
+ ],
+ "reflection_captures": [
+  "BoxReflectionCapture2",
+  "BoxReflectionCapture3",
+  "BoxReflectionCapture4",
+  "BoxReflectionCapture5",
+  "BoxReflectionCapture_2",
+  "SphereReflectionCapture2",
+  "SphereReflectionCapture3",
+  "SphereReflectionCapture4",
+  "SphereReflectionCapture5",
+  "SphereReflectionCapture_2"
+ ],
+ "static_mesh_actors": 38,
+ "volumes": [
+  "KillZVolume10",
+  "KillZVolume2",
+  "KillZVolume3",
+  "KillZVolume4",
+  "KillZVolume5_18",
+  "KillZVolume6",
+  "KillZVolume7",
+  "KillZVolume8",
+  "KillZVolume9",
+  "KillZVolume_12",
+  "LightmassImportanceVolume_1",
+  "NavMeshBoundsVolume_2"
+ ]
+}

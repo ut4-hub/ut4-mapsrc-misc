@@ -1,0 +1,13 @@
+{
+ "file": "KO-AW-Blow-v8.mapsrc-bundle.tar.gz",
+ "files": 56,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:ad7ab2bf7c7532734738a2dc852bfc073520d6f98dcc8c69cb98fa7b978c29f5",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ko-aw-blow-v8-v1"
+ },
+ "sha256": "4ea3317c1ce3dadb4ea23fb7197cb419b88b6b8c453b1f028c9df0fb251b1fe3",
+ "size": 27596079
+}

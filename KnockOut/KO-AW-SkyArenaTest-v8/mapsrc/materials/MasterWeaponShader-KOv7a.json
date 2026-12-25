@@ -1,0 +1,958 @@
+{
+  "name": "MasterWeaponShader-KOv7a",
+  "target": "/Game/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Weapons/Global/Textures/T_BaseDiffuse.T_BaseDiffuse",
+    "/Game/RestrictedAssets/Weapons/Global/Textures/T_BaseMask_1.T_BaseMask_1",
+    "/Game/RestrictedAssets/Weapons/Global/Textures/T_BaseMask_2.T_BaseMask_2",
+    "/Game/RestrictedAssets/Weapons/Global/Textures/T_BaseMask_3.T_BaseMask_3",
+    "/Game/RestrictedAssets/Weapons/Global/Textures/T_BaseNormal.T_BaseNormal",
+    "/Game/Weapons/KnockOutRiffle/greensunbursttexture1.greensunbursttexture1"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MasterWeaponShader-KOv7a",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 7,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 8,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 14,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_8"
+      },
+      "bUsedWithSkeletalMesh": true,
+      "EditorX": 3168,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MasterWeaponShader-KOv7a:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MasterWeaponShader-KOv7a:MaterialExpressionStaticSwitchParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.39"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MasterWeaponShader-KOv7a:MaterialExpressionStaticSwitchParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.40"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MasterWeaponShader-KOv7a:MaterialExpressionStaticSwitchParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.35"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MasterWeaponShader-KOv7a:MaterialExpressionMaterialFunctionCall_28'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.12"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MasterWeaponShader-KOv7a:MaterialExpressionMaterialFunctionCall_18'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MasterWeaponShader-KOv7a:MaterialExpressionMaterialFunctionCall_19'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MasterWeaponShader-KOv7a:MaterialExpressionMaterialFunctionCall_21'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MasterWeaponShader-KOv7a:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MasterWeaponShader-KOv7a:MaterialExpressionMaterialFunctionCall_23'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MasterWeaponShader-KOv7a:MaterialExpressionMaterialFunctionCall_24'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MasterWeaponShader-KOv7a:MaterialExpressionMaterialFunctionCall_25'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MasterWeaponShader-KOv7a:MaterialExpressionMaterialFunctionCall_26'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MasterWeaponShader-KOv7a:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MasterWeaponShader-KOv7a:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MasterWeaponShader-KOv7a:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MasterWeaponShader-KOv7a:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.33"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'MasterWeaponShader-KOv7a:MaterialExpressionTextureObjectParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.41"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MasterWeaponShader-KOv7a:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.15"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MasterWeaponShader-KOv7a:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MasterWeaponShader-KOv7a:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.23"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MasterWeaponShader-KOv7a:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.52"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MasterWeaponShader-KOv7a:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.53"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'MasterWeaponShader-KOv7a:MaterialExpressionStaticBoolParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MasterWeaponShader-KOv7a:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.34"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MasterWeaponShader-KOv7a:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MasterWeaponShader-KOv7a:MaterialExpressionMaterialFunctionCall_11'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MasterWeaponShader-KOv7a:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.36"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MasterWeaponShader-KOv7a:MaterialExpressionStaticSwitchParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.38"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MasterWeaponShader-KOv7a:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.55"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MasterWeaponShader-KOv7a:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MasterWeaponShader-KOv7a:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.44"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MasterWeaponShader-KOv7a:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.45"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MasterWeaponShader-KOv7a:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.48"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MasterWeaponShader-KOv7a:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.46"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MasterWeaponShader-KOv7a:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.50"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MasterWeaponShader-KOv7a:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.51"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MasterWeaponShader-KOv7a:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.54"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MasterWeaponShader-KOv7a:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.56"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MasterWeaponShader-KOv7a:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MasterWeaponShader-KOv7a:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MasterWeaponShader-KOv7a:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MasterWeaponShader-KOv7a:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'MasterWeaponShader-KOv7a:MaterialExpressionStaticComponentMaskParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.30"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'MasterWeaponShader-KOv7a:MaterialExpressionStaticComponentMaskParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.31"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MasterWeaponShader-KOv7a:MaterialExpressionStaticSwitchParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.37"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'MasterWeaponShader-KOv7a:MaterialExpressionStaticComponentMaskParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.32"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MasterWeaponShader-KOv7a:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.47"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'MasterWeaponShader-KOv7a:MaterialExpressionTextureObjectParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.42"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MasterWeaponShader-KOv7a:MaterialExpressionTextureSampleParameter2D_7'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.49"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MasterWeaponShader-KOv7a:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.28"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MasterWeaponShader-KOv7a:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MasterWeaponShader-KOv7a:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MasterWeaponShader-KOv7a:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MasterWeaponShader-KOv7a:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.17"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MasterWeaponShader-KOv7a:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/MasterWeaponShader-KOv7a.43"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "6FAD7E45-4AE25A09-8A87E395-D4436BC4",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Pickup_Sheen'",
+            "ObjectPath": "/Game/RestrictedAssets/Pickups/Pickup_Proto/Materials/MF_Pickup_Sheen"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "8EC0E730-45CEFC80-E76E02B8-9FDC70EB",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_AO'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_AO"
+          }
+        },
+        {
+          "StateId": "1CCB5A64-40B50411-1DD67C8D-3DE6EF19",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_TenLayerBlend'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_TenLayerBlend"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "2CE63533-418887CC-C074D9A4-A6071812",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_BakedNormal'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_BakedNormal"
+          }
+        },
+        {
+          "StateId": "7B9EF2AA-4254329A-4C465DBA-274138F5",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_White_Paint_Simple-KOv7a'",
+            "ObjectPath": "UnrealTournament/Content/Weapons/KnockOutRiffle/ML_White_Paint_Simple-KOv7a.5"
+          }
+        },
+        {
+          "StateId": "4E29CA02-46237CEC-99E329BD-C107C1AE",
+          "Function": {
+            "ObjectName": "MaterialFunction'Lerp_ScratchGrime'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Lerp_ScratchGrime"
+          }
+        },
+        {
+          "StateId": "425B6AE2-44F01E1F-124421AF-2A82068F",
+          "Function": {
+            "ObjectName": "MaterialFunction'MLC_ScratchAndGrime'",
+            "ObjectPath": "/Game/RestrictedAssets/MaterialLayerAssets/MaterialFunctions/MaterialLayerConstructors/MLC_ScratchAndGrime"
+          }
+        },
+        {
+          "StateId": "0E779B4B-4BCBA4CF-0E3B97A3-9F748701",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Game/RestrictedAssets/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "890C032A-463B22D6-24551BA2-D33A14B4",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML__Blank'",
+            "ObjectPath": "/Game/RestrictedAssets/MaterialLayerAssets/MaterialLayers/ML__Blank"
+          }
+        },
+        {
+          "StateId": "EC352795-4C79A19A-69495F92-0494B3A9",
+          "Function": {
+            "ObjectName": "MaterialFunction'MLC_SolidValues'",
+            "ObjectPath": "/Game/RestrictedAssets/MaterialLayerAssets/MaterialFunctions/MaterialLayerConstructors/MLC_SolidValues"
+          }
+        },
+        {
+          "StateId": "CE07E3B8-4FAF630A-9A9E229E-4D8E2885",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Example_Simple'",
+            "ObjectPath": "/Game/RestrictedAssets/MaterialLayerAssets/MaterialLayers/ML_Example_Simple"
+          }
+        },
+        {
+          "StateId": "1794891B-44A46377-1E830A94-39816A19",
+          "Function": {
+            "ObjectName": "MaterialFunction'MLCarbinFiber'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/ShockRifle/Material_Layers/MLCarbinFiber"
+          }
+        },
+        {
+          "StateId": "4EB10C63-4FDBEC8C-C9190D86-F2B1A27E",
+          "Function": {
+            "ObjectName": "MaterialFunction'MLC_Standard'",
+            "ObjectPath": "/Game/RestrictedAssets/MaterialLayerAssets/MaterialFunctions/MaterialLayerConstructors/MLC_Standard"
+          }
+        },
+        {
+          "StateId": "4E29CA02-46237CEC-99E329BD-C107C1AE",
+          "Function": {
+            "ObjectName": "MaterialFunction'Lerp_ScratchGrime'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Lerp_ScratchGrime"
+          }
+        },
+        {
+          "StateId": "425B6AE2-44F01E1F-124421AF-2A82068F",
+          "Function": {
+            "ObjectName": "MaterialFunction'MLC_ScratchAndGrime'",
+            "ObjectPath": "/Game/RestrictedAssets/MaterialLayerAssets/MaterialFunctions/MaterialLayerConstructors/MLC_ScratchAndGrime"
+          }
+        },
+        {
+          "StateId": "0E779B4B-4BCBA4CF-0E3B97A3-9F748701",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Game/RestrictedAssets/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "890C032A-463B22D6-24551BA2-D33A14B4",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML__Blank'",
+            "ObjectPath": "/Game/RestrictedAssets/MaterialLayerAssets/MaterialLayers/ML__Blank"
+          }
+        },
+        {
+          "StateId": "EC352795-4C79A19A-69495F92-0494B3A9",
+          "Function": {
+            "ObjectName": "MaterialFunction'MLC_SolidValues'",
+            "ObjectPath": "/Game/RestrictedAssets/MaterialLayerAssets/MaterialFunctions/MaterialLayerConstructors/MLC_SolidValues"
+          }
+        },
+        {
+          "StateId": "CE07E3B8-4FAF630A-9A9E229E-4D8E2885",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Example_Simple'",
+            "ObjectPath": "/Game/RestrictedAssets/MaterialLayerAssets/MaterialLayers/ML_Example_Simple"
+          }
+        },
+        {
+          "StateId": "6A0D5B23-4E32B917-2DB1F19B-CA08CDC9",
+          "Function": {
+            "ObjectName": "MaterialFunction'MLLight_Metal'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/ShockRifle/Material_Layers/MLLight_Metal"
+          }
+        },
+        {
+          "StateId": "4EB10C63-4FDBEC8C-C9190D86-F2B1A27E",
+          "Function": {
+            "ObjectName": "MaterialFunction'MLC_Standard'",
+            "ObjectPath": "/Game/RestrictedAssets/MaterialLayerAssets/MaterialFunctions/MaterialLayerConstructors/MLC_Standard"
+          }
+        },
+        {
+          "StateId": "4E29CA02-46237CEC-99E329BD-C107C1AE",
+          "Function": {
+            "ObjectName": "MaterialFunction'Lerp_ScratchGrime'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Lerp_ScratchGrime"
+          }
+        },
+        {
+          "StateId": "425B6AE2-44F01E1F-124421AF-2A82068F",
+          "Function": {
+            "ObjectName": "MaterialFunction'MLC_ScratchAndGrime'",
+            "ObjectPath": "/Game/RestrictedAssets/MaterialLayerAssets/MaterialFunctions/MaterialLayerConstructors/MLC_ScratchAndGrime"
+          }
+        },
+        {
+          "StateId": "0E779B4B-4BCBA4CF-0E3B97A3-9F748701",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Game/RestrictedAssets/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "890C032A-463B22D6-24551BA2-D33A14B4",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML__Blank'",
+            "ObjectPath": "/Game/RestrictedAssets/MaterialLayerAssets/MaterialLayers/ML__Blank"
+          }
+        },
+        {
+          "StateId": "EF0F9639-4B5C4083-215925BC-D861A084",
+          "Function": {
+            "ObjectName": "MaterialFunction'MLDark_Metal'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/ShockRifle/Material_Layers/MLDark_Metal"
+          }
+        },
+        {
+          "StateId": "4EB10C63-4FDBEC8C-C9190D86-F2B1A27E",
+          "Function": {
+            "ObjectName": "MaterialFunction'MLC_Standard'",
+            "ObjectPath": "/Game/RestrictedAssets/MaterialLayerAssets/MaterialFunctions/MaterialLayerConstructors/MLC_Standard"
+          }
+        },
+        {
+          "StateId": "4E29CA02-46237CEC-99E329BD-C107C1AE",
+          "Function": {
+            "ObjectName": "MaterialFunction'Lerp_ScratchGrime'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Lerp_ScratchGrime"
+          }
+        },
+        {
+          "StateId": "425B6AE2-44F01E1F-124421AF-2A82068F",
+          "Function": {
+            "ObjectName": "MaterialFunction'MLC_ScratchAndGrime'",
+            "ObjectPath": "/Game/RestrictedAssets/MaterialLayerAssets/MaterialFunctions/MaterialLayerConstructors/MLC_ScratchAndGrime"
+          }
+        },
+        {
+          "StateId": "0E779B4B-4BCBA4CF-0E3B97A3-9F748701",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Game/RestrictedAssets/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "890C032A-463B22D6-24551BA2-D33A14B4",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML__Blank'",
+            "ObjectPath": "/Game/RestrictedAssets/MaterialLayerAssets/MaterialLayers/ML__Blank"
+          }
+        },
+        {
+          "StateId": "FC5B3B6B-4FECEDC5-49E18D9B-D33EB678",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Rubber'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/ShockRifle/Material_Layers/ML_Rubber"
+          }
+        },
+        {
+          "StateId": "4E29CA02-46237CEC-99E329BD-C107C1AE",
+          "Function": {
+            "ObjectName": "MaterialFunction'Lerp_ScratchGrime'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Lerp_ScratchGrime"
+          }
+        },
+        {
+          "StateId": "481888EC-47737FE5-7FD8CB91-134E68C7",
+          "Function": {
+            "ObjectName": "MaterialFunction'MLC_ScratchAndGrime'",
+            "ObjectPath": "/Game/RestrictedAssets/Functions/MaterialLayerConductors/MLC_ScratchAndGrime"
+          }
+        },
+        {
+          "StateId": "0E779B4B-4BCBA4CF-0E3B97A3-9F748701",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Game/RestrictedAssets/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "890C032A-463B22D6-24551BA2-D33A14B4",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML__Blank'",
+            "ObjectPath": "/Game/RestrictedAssets/MaterialLayerAssets/MaterialLayers/ML__Blank"
+          }
+        },
+        {
+          "StateId": "70FD9861-4051E40D-00BA0DAD-4981AE2D",
+          "Function": {
+            "ObjectName": "MaterialFunction'MLC_SolidValues'",
+            "ObjectPath": "/Game/RestrictedAssets/Functions/MaterialLayerConductors/MLC_SolidValues"
+          }
+        },
+        {
+          "StateId": "589A7F14-4FD6F2DF-9428289C-7F42E13E",
+          "Function": {
+            "ObjectName": "MaterialFunction'MLChrome'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/ShockRifle/Material_Layers/MLChrome"
+          }
+        },
+        {
+          "StateId": "4E29CA02-46237CEC-99E329BD-C107C1AE",
+          "Function": {
+            "ObjectName": "MaterialFunction'Lerp_ScratchGrime'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Lerp_ScratchGrime"
+          }
+        },
+        {
+          "StateId": "425B6AE2-44F01E1F-124421AF-2A82068F",
+          "Function": {
+            "ObjectName": "MaterialFunction'MLC_ScratchAndGrime'",
+            "ObjectPath": "/Game/RestrictedAssets/MaterialLayerAssets/MaterialFunctions/MaterialLayerConstructors/MLC_ScratchAndGrime"
+          }
+        },
+        {
+          "StateId": "0E779B4B-4BCBA4CF-0E3B97A3-9F748701",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Game/RestrictedAssets/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "890C032A-463B22D6-24551BA2-D33A14B4",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML__Blank'",
+            "ObjectPath": "/Game/RestrictedAssets/MaterialLayerAssets/MaterialLayers/ML__Blank"
+          }
+        },
+        {
+          "StateId": "EC352795-4C79A19A-69495F92-0494B3A9",
+          "Function": {
+            "ObjectName": "MaterialFunction'MLC_SolidValues'",
+            "ObjectPath": "/Game/RestrictedAssets/MaterialLayerAssets/MaterialFunctions/MaterialLayerConstructors/MLC_SolidValues"
+          }
+        },
+        {
+          "StateId": "3F58B146-41F41806-66CBEA92-C9A513BA",
+          "Function": {
+            "ObjectName": "MaterialFunction'MLCopper'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/ShockRifle/Material_Layers/MLCopper"
+          }
+        },
+        {
+          "StateId": "4E29CA02-46237CEC-99E329BD-C107C1AE",
+          "Function": {
+            "ObjectName": "MaterialFunction'Lerp_ScratchGrime'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Lerp_ScratchGrime"
+          }
+        },
+        {
+          "StateId": "425B6AE2-44F01E1F-124421AF-2A82068F",
+          "Function": {
+            "ObjectName": "MaterialFunction'MLC_ScratchAndGrime'",
+            "ObjectPath": "/Game/RestrictedAssets/MaterialLayerAssets/MaterialFunctions/MaterialLayerConstructors/MLC_ScratchAndGrime"
+          }
+        },
+        {
+          "StateId": "0E779B4B-4BCBA4CF-0E3B97A3-9F748701",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Game/RestrictedAssets/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "890C032A-463B22D6-24551BA2-D33A14B4",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML__Blank'",
+            "ObjectPath": "/Game/RestrictedAssets/MaterialLayerAssets/MaterialLayers/ML__Blank"
+          }
+        },
+        {
+          "StateId": "EC352795-4C79A19A-69495F92-0494B3A9",
+          "Function": {
+            "ObjectName": "MaterialFunction'MLC_SolidValues'",
+            "ObjectPath": "/Game/RestrictedAssets/MaterialLayerAssets/MaterialFunctions/MaterialLayerConstructors/MLC_SolidValues"
+          }
+        },
+        {
+          "StateId": "6A0D5B23-4E32B917-2DB1F19B-CA08CDC9",
+          "Function": {
+            "ObjectName": "MaterialFunction'MLLight_Metal'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/ShockRifle/Material_Layers/MLLight_Metal"
+          }
+        },
+        {
+          "StateId": "4EB10C63-4FDBEC8C-C9190D86-F2B1A27E",
+          "Function": {
+            "ObjectName": "MaterialFunction'MLC_Standard'",
+            "ObjectPath": "/Game/RestrictedAssets/MaterialLayerAssets/MaterialFunctions/MaterialLayerConstructors/MLC_Standard"
+          }
+        },
+        {
+          "StateId": "4E29CA02-46237CEC-99E329BD-C107C1AE",
+          "Function": {
+            "ObjectName": "MaterialFunction'Lerp_ScratchGrime'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Lerp_ScratchGrime"
+          }
+        },
+        {
+          "StateId": "425B6AE2-44F01E1F-124421AF-2A82068F",
+          "Function": {
+            "ObjectName": "MaterialFunction'MLC_ScratchAndGrime'",
+            "ObjectPath": "/Game/RestrictedAssets/MaterialLayerAssets/MaterialFunctions/MaterialLayerConstructors/MLC_ScratchAndGrime"
+          }
+        },
+        {
+          "StateId": "0E779B4B-4BCBA4CF-0E3B97A3-9F748701",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Game/RestrictedAssets/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "890C032A-463B22D6-24551BA2-D33A14B4",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML__Blank'",
+            "ObjectPath": "/Game/RestrictedAssets/MaterialLayerAssets/MaterialLayers/ML__Blank"
+          }
+        },
+        {
+          "StateId": "11EF9DB6-43AED616-5297488A-C41FB352",
+          "Function": {
+            "ObjectName": "MaterialFunction'PatternLayer'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/Global/Patterns/Functions/PatternLayer"
+          }
+        },
+        {
+          "StateId": "0C658F15-424C75AB-798FB7A3-71D032D6",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Simple'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Simple"
+          }
+        },
+        {
+          "StateId": "0C658F15-424C75AB-798FB7A3-71D032D6",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Simple'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Simple"
+          }
+        },
+        {
+          "StateId": "A1F4BA0B-46B249FD-C8DEF4AD-49178116",
+          "Function": {
+            "ObjectName": "MaterialFunction'PlasmaLayer'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/Global/Patterns/Functions/PlasmaLayer"
+          }
+        },
+        {
+          "StateId": "C5DFEC04-4AC80E05-EC62E283-DBB1966E",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Yellow_Paint'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/ShockRifle/Material_Layers/ML_Yellow_Paint"
+          }
+        },
+        {
+          "StateId": "4E29CA02-46237CEC-99E329BD-C107C1AE",
+          "Function": {
+            "ObjectName": "MaterialFunction'Lerp_ScratchGrime'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Lerp_ScratchGrime"
+          }
+        },
+        {
+          "StateId": "425B6AE2-44F01E1F-124421AF-2A82068F",
+          "Function": {
+            "ObjectName": "MaterialFunction'MLC_ScratchAndGrime'",
+            "ObjectPath": "/Game/RestrictedAssets/MaterialLayerAssets/MaterialFunctions/MaterialLayerConstructors/MLC_ScratchAndGrime"
+          }
+        },
+        {
+          "StateId": "0E779B4B-4BCBA4CF-0E3B97A3-9F748701",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Game/RestrictedAssets/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "890C032A-463B22D6-24551BA2-D33A14B4",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML__Blank'",
+            "ObjectPath": "/Game/RestrictedAssets/MaterialLayerAssets/MaterialLayers/ML__Blank"
+          }
+        },
+        {
+          "StateId": "EC352795-4C79A19A-69495F92-0494B3A9",
+          "Function": {
+            "ObjectName": "MaterialFunction'MLC_SolidValues'",
+            "ObjectPath": "/Game/RestrictedAssets/MaterialLayerAssets/MaterialFunctions/MaterialLayerConstructors/MLC_SolidValues"
+          }
+        },
+        {
+          "StateId": "CE07E3B8-4FAF630A-9A9E229E-4D8E2885",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Example_Simple'",
+            "ObjectPath": "/Game/RestrictedAssets/MaterialLayerAssets/MaterialLayers/ML_Example_Simple"
+          }
+        },
+        {
+          "StateId": "2A61C77B-4642813A-A52C9997-3CF64D83",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_MatLayerBlend_BakedAO'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/MaterialLayers/MF_MatLayerBlend_BakedAO"
+          }
+        },
+        {
+          "StateId": "7ECE8888-4368F83F-2096EE90-686FBE87",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_1stPersonVertexShader'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/Global/Material/MF/MF_1stPersonVertexShader"
+          }
+        },
+        {
+          "StateId": "74B25DB5-4D51993C-AF2ECAA3-AF230371",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_PaniniProjection'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/Global/Material/MF/MF_PaniniProjection"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "10B5E830-4B29AE3E-6712ECAF-9E927C0B",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_ShrinkWeapon'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/Global/Material/MF/MF_ShrinkWeapon"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "E30B221F-44AE898A-D93587BE-DFCD3417"
+    }
+  }
+}

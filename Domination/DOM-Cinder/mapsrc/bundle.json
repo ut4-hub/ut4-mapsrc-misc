@@ -1,0 +1,13 @@
+{
+ "file": "DOM-Cinder.mapsrc-bundle.tar.gz",
+ "files": 208,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:4f085f6e6d35fb1faf7f3f0c0f05654a6a30625897bf80562ba39e4e6ba891c3",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:dom-cinder-v1"
+ },
+ "sha256": "4831909881e5f34446581074da87a0c4be63cf72f80ddf99fef4e187d2074da3",
+ "size": 101162740
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Free_Texture_Seamless_Brick_09-28-10_04_Mat_Inst",
+  "target": "/Game/RestrictedAssets/Maps/WIP/DOM-Cryptic-UT99/CrazyBumpNorm/Free_Texture_Seamless_Brick_09-28-10_04_Mat_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Free_Texture_Seamless_Brick_09-28-10_04_Mat_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Free_Texture_Seamless_Brick_09-28-10_04_Mat'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DOM-Cryptic-UT99/CrazyBumpNorm/Free_Texture_Seamless_Brick_09-28-10_04_Mat.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "None",
+          "ParameterValue": 0.403669,
+          "ExpressionGUID": "4CA1C10D-469E1E2B-7BCBA481-1071A683"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

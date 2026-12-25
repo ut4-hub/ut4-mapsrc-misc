@@ -1,0 +1,34 @@
+{
+  "name": "M_Masked_Master2_Inst",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/RK/M_Masked_Master2_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Masked_Master2_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Masked_Master2'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/RK/M_Masked_Master2"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "AO_DirtPower Local Mult",
+          "ParameterValue": 1.37801,
+          "ExpressionGUID": "AB5C1F99-4BDFECBE-BDD6AB8B-C2FBB7FB"
+        },
+        {
+          "ParameterName": "LeakValue",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "9D2202C4-4EB717B8-848B36AC-0F5378CF"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

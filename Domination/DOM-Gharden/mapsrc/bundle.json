@@ -1,0 +1,13 @@
+{
+ "file": "DOM-Gharden.mapsrc-bundle.tar.gz",
+ "files": 234,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:9119037f7c514c35e64d56ee3488c3220d9bd500058ddcccb3f1a2e86607f6c2",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:dom-gharden-v1"
+ },
+ "sha256": "b16ef33701beb59cde58967413c73a95d38d58e1764148068f9fdeef853ecd42",
+ "size": 123797417
+}

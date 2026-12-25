@@ -1,0 +1,13 @@
+{
+ "file": "DOM-Cryptic.mapsrc-bundle.tar.gz",
+ "files": 143,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:eeced77765a24df2c8133d95b3da83326f53092a6165b46238fc835393fa714c",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:dom-cryptic-v1"
+ },
+ "sha256": "de4a2c7a0b04db9e22c09e64e23ad8526581acde94556a99015565c15478d9ef",
+ "size": 111872935
+}

@@ -1,0 +1,16 @@
+{
+  "name": "KO-SolidBlack_Unlit",
+  "target": "/Game/Laambo/Maps/KnockOut/KO-SolidBlack_Unlit",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "KO-SolidBlack_Unlit",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "StateId": "E09A783A-465B7E47-C9B9C2BE-E1316670"
+    }
+  }
+}

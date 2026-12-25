@@ -1,0 +1,47 @@
+{
+  "name": "M_Cave_Rock_Tiling_Master_Inst",
+  "target": "/Game/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock_Tiling_Master_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Cave_Rock_Tiling_Master_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Cave_Rock_Tiling_Master'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock_Tiling_Master.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "IceBlendFactor",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "54933E08-4B9C9BFB-246B40A0-2572C97D"
+        },
+        {
+          "ParameterName": "Tiling",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "F3221F35-464E830D-7657E781-07C14B97"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "SnowVertexBlend",
+        "value": true,
+        "overridden": true,
+        "guid": "7ECA908D4C9AFA486ADCF3AAF694DD9D"
+      },
+      {
+        "name": "IceBlend",
+        "value": false,
+        "overridden": true,
+        "guid": "1773D66B4478B7EB5EF140BFA14DB41A"
+      }
+    ],
+    "componentMasks": []
+  }
+}

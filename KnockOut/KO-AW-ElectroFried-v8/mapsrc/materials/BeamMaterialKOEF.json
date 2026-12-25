@@ -1,0 +1,329 @@
+{
+  "name": "BeamMaterialKOEF",
+  "target": "/Game/Laambo/Maps/KnockOut/BeamMaterialKOEF",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/Windblown/Materials/T_FX_SmoothNoise.T_FX_SmoothNoise",
+    "/Game/RestrictedAssets/Weapons/ShockRifle/VFX/Textures/T_PlasmaDetailNoise_A_Normal_01.T_PlasmaDetailNoise_A_Normal_01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "BeamMaterialKOEF",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_22",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "ShadingModel": "MSM_Unlit",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "WorldDisplacement": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "EditorX": 464,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BeamMaterialKOEF:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/BeamMaterialKOEF.19"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BeamMaterialKOEF:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/BeamMaterialKOEF.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BeamMaterialKOEF:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/BeamMaterialKOEF.16"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'BeamMaterialKOEF:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/BeamMaterialKOEF.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'BeamMaterialKOEF:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/BeamMaterialKOEF.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'BeamMaterialKOEF:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/BeamMaterialKOEF.20"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BeamMaterialKOEF:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/BeamMaterialKOEF.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BeamMaterialKOEF:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/BeamMaterialKOEF.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BeamMaterialKOEF:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/BeamMaterialKOEF.12"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BeamMaterialKOEF:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/BeamMaterialKOEF.13"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'BeamMaterialKOEF:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/BeamMaterialKOEF.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BeamMaterialKOEF:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/BeamMaterialKOEF.14"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BeamMaterialKOEF:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/BeamMaterialKOEF.15"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BeamMaterialKOEF:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/BeamMaterialKOEF.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BeamMaterialKOEF:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/BeamMaterialKOEF.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'BeamMaterialKOEF:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/BeamMaterialKOEF.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BeamMaterialKOEF:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/BeamMaterialKOEF.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BeamMaterialKOEF:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/BeamMaterialKOEF.6"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'BeamMaterialKOEF:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/BeamMaterialKOEF.23"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'BeamMaterialKOEF:MaterialExpressionTextureSampleParameter2D_9'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/BeamMaterialKOEF.24"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BeamMaterialKOEF:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/BeamMaterialKOEF.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BeamMaterialKOEF:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/BeamMaterialKOEF.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'BeamMaterialKOEF:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/BeamMaterialKOEF.18"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BeamMaterialKOEF:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/BeamMaterialKOEF.10"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'BeamMaterialKOEF:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Maps/KnockOut/BeamMaterialKOEF.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "7ECE8888-4368F83F-2096EE90-686FBE87",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_1stPersonVertexShader'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/Global/Material/MF/MF_1stPersonVertexShader"
+          }
+        },
+        {
+          "StateId": "74B25DB5-4D51993C-AF2ECAA3-AF230371",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_PaniniProjection'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/Global/Material/MF/MF_PaniniProjection"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "10B5E830-4B29AE3E-6712ECAF-9E927C0B",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_ShrinkWeapon'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/Global/Material/MF/MF_ShrinkWeapon"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "4DD1C7BD-4617798B-BFD95C95-A0DB5A07"
+    }
+  }
+}

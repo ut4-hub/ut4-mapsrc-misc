@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Cube3830",
+ "counts": {
+  "actors": 32,
+  "bundle_files": 56,
+  "exports": 139,
+  "external_packages": 10,
+  "materials": 10
+ },
+ "exported_utc": "2026-12-25T08:31:35Z",
+ "map": "KO-AW-Blow-v8",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "b3ab8b556997c2539aee8f1e2da8fed6",
+  "name": "KO-AW-Blow-v8-WindowsNoEditor.pak",
+  "sha256": "20a9dc322a8c77bd731394c063ddf23443bec981181579891a4adfcb8b6e60f8"
+ },
+ "source_url": "https://utcustomcontent.com/version/1328/file",
+ "title": "KO-AW-Blow-v8",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "a991687",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

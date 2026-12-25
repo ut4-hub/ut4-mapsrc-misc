@@ -1,0 +1,80 @@
+{
+  "name": "MI_Liandri_Jump_Lift_Support_OutsideMetal_BT",
+  "target": "/Game/RestrictedAssets/Maps/WIP/DOM-Ghardhen-UT99/CrazyBump/MI_Liandri_Jump_Lift_Support_OutsideMetal_BT",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Lift/T_Liandri_Lift_Support_M2.T_Liandri_Lift_Support_M2",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Lift/T_Liandri_Lift_Support_N2.T_Liandri_Lift_Support_N2"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Liandri_Jump_Lift_Support_OutsideMetal_BT",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Liandri_MASTER_MATERIAL'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_Liandri_MASTER_MATERIAL"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Main Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_Lift_Support_N2'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Lift/T_Liandri_Lift_Support_N2"
+          },
+          "ExpressionGUID": "ECC481DA-49DF0D61-05BA3D85-E289E893"
+        },
+        {
+          "ParameterName": "Paint/Metal Edge Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_Lift_Support_M2'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Lift/T_Liandri_Lift_Support_M2"
+          },
+          "ExpressionGUID": "F221E29D-4D500853-6F9805B8-FF0F5AF8"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.049219,
+            "G": 0.047656,
+            "B": 0.05,
+            "A": 0.85,
+            "Hex": "D93E3D3F"
+          },
+          "ExpressionGUID": "B5154A5D-47A11888-BC279893-AB922ADE"
+        },
+        {
+          "ParameterName": "Grime01 Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.695,
+            "G": 0.695,
+            "B": 0.695,
+            "A": 1.0,
+            "Hex": "DADADA"
+          },
+          "ExpressionGUID": "23418C20-49AAB121-98181EBC-A79D4B3B"
+        },
+        {
+          "ParameterName": "Metal01 Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.77,
+            "G": 0.77,
+            "B": 0.77,
+            "A": 1.0,
+            "Hex": "E4E4E4"
+          },
+          "ExpressionGUID": "3A47E010-469E9F4D-3F61E280-D7E1776F"
+        }
+      ]
+    }
+  }
+}

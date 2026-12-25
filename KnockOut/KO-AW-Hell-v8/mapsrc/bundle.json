@@ -1,0 +1,13 @@
+{
+ "file": "KO-AW-Hell-v8.mapsrc-bundle.tar.gz",
+ "files": 66,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:8fbf34ee06df8bc23ed59c8cfb7c335baf5556e1f275c26bfdb8d6f280060c93",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:ko-aw-hell-v8-v1"
+ },
+ "sha256": "a0f23cb86b7b042258042ff6564d3c68fa6db7642423bf5712607bf436fcdfdb",
+ "size": 32945311
+}

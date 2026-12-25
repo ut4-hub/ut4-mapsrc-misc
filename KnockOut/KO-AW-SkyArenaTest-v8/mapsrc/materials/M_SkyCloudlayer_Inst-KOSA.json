@@ -1,0 +1,158 @@
+{
+  "name": "M_SkyCloudlayer_Inst-KOSA",
+  "target": "/Game/Laambo/Maps/KnockOut/M_SkyCloudlayer_Inst-KOSA",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Skies/DS360_011_2048.DS360_011_2048"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_SkyCloudlayer_Inst-KOSA",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_SkyCloudlayer'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Skies/M_SkyCloudlayer"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Atmosphere",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "BECD248D-4B52B622-2DC0AA9D-BC15E244"
+        },
+        {
+          "ParameterName": "AtmosphereMax",
+          "ParameterValue": 0.99,
+          "ExpressionGUID": "3EA4BAF8-428D7988-F2297FA8-74E13C56"
+        },
+        {
+          "ParameterName": "DepthFade1",
+          "ParameterValue": -88922.21,
+          "ExpressionGUID": "F734F984-41F569A6-0DFDBD92-C0209677"
+        },
+        {
+          "ParameterName": "DepthFade2",
+          "ParameterValue": 100000.0,
+          "ExpressionGUID": "23DF198C-48D51943-78EC868C-27D86A59"
+        },
+        {
+          "ParameterName": "DepthFadeMax",
+          "ParameterValue": 191072.03,
+          "ExpressionGUID": "F5A37816-41F4F8BD-4A880C8C-AD30AF3B"
+        },
+        {
+          "ParameterName": "DepthFadeMin",
+          "ParameterValue": 268985.88,
+          "ExpressionGUID": "EB645433-41CD8B51-A55F329E-2DA4C2BF"
+        },
+        {
+          "ParameterName": "Desaturation",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "93311211-4FB3DD34-41ED0780-BC0E5AF8"
+        },
+        {
+          "ParameterName": "MaskBrightness",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "99A030A9-42F17836-D9780EA7-48E1D413"
+        },
+        {
+          "ParameterName": "MaskContrast",
+          "ParameterValue": 3.6526222,
+          "ExpressionGUID": "159198A0-4BEF8C62-A0BF2F96-1D428EC1"
+        },
+        {
+          "ParameterName": "MaskContrastCheap",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "CEEE221E-4C9777A7-F7F61FA7-5098F5B4"
+        },
+        {
+          "ParameterName": "Movement",
+          "ParameterValue": 400000.0,
+          "ExpressionGUID": "52A4B58B-44027EE3-AD8016AF-DA100939"
+        },
+        {
+          "ParameterName": "Offset",
+          "ParameterValue": 50878.668,
+          "ExpressionGUID": "29C90761-4E301E95-0F14AD80-AFD08C56"
+        },
+        {
+          "ParameterName": "Offset2",
+          "ParameterValue": -9068307.0,
+          "ExpressionGUID": "93AE6D47-4B00DC6C-9A7A769D-61A825EB"
+        },
+        {
+          "ParameterName": "PlanetBackLightBrightness",
+          "ParameterValue": 0.9,
+          "ExpressionGUID": "7A90D7CB-43AE8F63-DCFD8398-B06AFA1D"
+        },
+        {
+          "ParameterName": "PlanetBackLightContrast",
+          "ParameterValue": 0.023600716,
+          "ExpressionGUID": "B522DF8D-495946A4-2147528D-4806CA2C"
+        },
+        {
+          "ParameterName": "PlanetLightFalloff",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "98DC0DD9-44E78257-22C2AC93-1E015A27"
+        },
+        {
+          "ParameterName": "Speed",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "CC53718D-4CDC06EC-72A064B2-AEF8D7B6"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "SkyCubemapHDR",
+          "ParameterValue": {
+            "ObjectName": "TextureCube'DS360_011_2048'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Skies/DS360_011_2048"
+          },
+          "ExpressionGUID": "BDA9EBE9-4132A6FA-A01E1A8E-1483F2F0"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 4.0,
+            "G": 4.0,
+            "B": 4.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "5E8899BC-4C928EEF-797606B5-B8D23668"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use2DSampleTexture",
+        "value": false,
+        "overridden": true,
+        "guid": "3F521C56480FDFD0A8BED8A59B596044"
+      },
+      {
+        "name": "UseHDR",
+        "value": true,
+        "overridden": true,
+        "guid": "44D299094B4D5F9D05BBA491E0CAEF94"
+      },
+      {
+        "name": "UseHDRMask",
+        "value": true,
+        "overridden": true,
+        "guid": "349E635448E2E5E2031DA0AEFE77F780"
+      }
+    ],
+    "componentMasks": []
+  }
+}

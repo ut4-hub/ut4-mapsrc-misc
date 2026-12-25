@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "Cube3830",
+ "counts": {
+  "actors": 64,
+  "bundle_files": 75,
+  "exports": 314,
+  "external_packages": 10,
+  "materials": 14
+ },
+ "exported_utc": "2026-12-25T08:31:38Z",
+ "map": "KO-AW-SkyArenaTest-v8",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "0c911e43574b47dc03030b697dd82775",
+  "name": "KO-AW-SkyArenaTest-v8-WindowsNoEditor.pak",
+  "sha256": "ae10c238d0c8d6e45a7c97649bbf9dfefe6f19080814f34e3690696b395f35a2"
+ },
+ "source_url": "https://utcustomcontent.com/version/1333/file",
+ "title": "KO-AW-SkyArenaTest-v8",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "a991687",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}
