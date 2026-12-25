@@ -1,0 +1,119 @@
+{
+  "name": "decal_77logo",
+  "target": "/Game/77/Materials/decal_77logo",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/77/Materials/77_logo.77_logo",
+    "/Game/77/Materials/77small.77small",
+    "/Game/RestrictedAssets/Environments/Textures/Concrete/T_Generic_Concrete_Base02_N.T_Generic_Concrete_Base02_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "decal_77logo",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_21",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_33",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_36",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "TessellationMultiplier": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "EditorX": 544,
+      "EditorY": 224,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'decal_77logo:MaterialExpressionTextureSample_33'",
+          "ObjectPath": "UnrealTournament/Content/77/Materials/decal_77logo.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'decal_77logo:MaterialExpressionTextureSample_36'",
+          "ObjectPath": "UnrealTournament/Content/77/Materials/decal_77logo.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'decal_77logo:MaterialExpressionTextureSample_32'",
+          "ObjectPath": "UnrealTournament/Content/77/Materials/decal_77logo.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "CC63EA44-BC4A0B09-BE294AB3-71AB315C"
+    }
+  }
+}

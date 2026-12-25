@@ -1,0 +1,79 @@
+{
+  "name": "M_Tut_BT_Glass",
+  "target": "/Game/77/Materials/M_Tut_BT_Glass",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Tutorials/Textures/tut_hologrid.tut_hologrid"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Tut_BT_Glass",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Energy'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Energy"
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 384,
+      "EditorY": 80,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Tut_BT_Glass:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/77/Materials/M_Tut_BT_Glass.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Tut_BT_Glass:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/77/Materials/M_Tut_BT_Glass.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Tut_BT_Glass:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/77/Materials/M_Tut_BT_Glass.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "33C2728E-DD456038-C738C3AA-93641D34"
+    }
+  }
+}

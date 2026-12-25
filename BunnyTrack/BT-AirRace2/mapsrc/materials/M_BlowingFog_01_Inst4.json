@@ -1,0 +1,51 @@
+{
+  "name": "M_BlowingFog_01_Inst4",
+  "target": "/Game/RestrictedAssets/Effects/Windblown/Materials/M_BlowingFog_01_Inst4",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_BlowingFog_01_Inst4",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_BlowingFog_01'",
+        "ObjectPath": "/Game/RestrictedAssets/Effects/Windblown/Materials/M_BlowingFog_01"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Fade Max",
+          "ParameterValue": 79.91874,
+          "ExpressionGUID": "91ABEA75-4C527A21-6B06E685-71E588AE"
+        },
+        {
+          "ParameterName": "Fade Min",
+          "ParameterValue": 56102.258,
+          "ExpressionGUID": "00E892FB-40AEC03B-FB43D48F-CB8BB574"
+        },
+        {
+          "ParameterName": "Master Opacity",
+          "ParameterValue": 0.678899,
+          "ExpressionGUID": "C7A25DF8-4BFF981B-66C9D6B8-99D7D329"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Procedural Edging",
+        "value": false,
+        "overridden": true,
+        "guid": "CA0301D14B6382D38E42FAAF4249451B"
+      }
+    ],
+    "componentMasks": []
+  }
+}

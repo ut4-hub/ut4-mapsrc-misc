@@ -1,0 +1,13 @@
+{
+ "file": "BT-AirRace2.mapsrc-bundle.tar.gz",
+ "files": 345,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:13cce546d65f406bd3f4829d7556c869f5c76e8616a426c965e915000d71ac67",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:bt-airrace2-v1"
+ },
+ "sha256": "58f99dfa6deae50cb23b7e664f18cb587ca534f3af12afd6974b6a159fa85fad",
+ "size": 46094948
+}

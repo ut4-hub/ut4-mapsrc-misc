@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BT Dev Team",
+ "counts": {
+  "actors": 351,
+  "bundle_files": 345,
+  "exports": 1852,
+  "external_packages": 49,
+  "materials": 42
+ },
+ "exported_utc": "2026-12-25T05:15:39Z",
+ "map": "BT-AirRace2",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "d225aae4993422c98adcfabd4f144853",
+  "name": "BT-AirRace2-WindowsNoEditor.pak",
+  "sha256": "42421899ce764a84e32ffeeb14a4fc523346a2366d7b1819aceb89ae6a410ecd"
+ },
+ "source_url": "https://utcustomcontent.com/version/3955/file",
+ "title": "Air Race 2",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "c0dd767",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

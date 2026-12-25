@@ -1,0 +1,60 @@
+{
+  "name": "textbubble__1__Mat",
+  "target": "/Game/77/Materials/textbubble__1__Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/77/Materials/textbubble__1_.textbubble__1_"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "textbubble__1__Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'textbubble__1__Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/77/Materials/textbubble__1__Mat.1"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "C5802606-3940388D-10ACE991-577470F7"
+    }
+  }
+}

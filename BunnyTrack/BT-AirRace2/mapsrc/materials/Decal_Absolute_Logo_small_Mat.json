@@ -1,0 +1,110 @@
+{
+  "name": "Decal_Absolute_Logo_small_Mat",
+  "target": "/Game/77/Materials/Decal_Absolute_Logo_small_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/77/Materials/T_Absolute_Logo.T_Absolute_Logo",
+    "/Game/RestrictedAssets/Environments/Textures/Concrete/T_Generic_Concrete_Base02_N.T_Generic_Concrete_Base02_N",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Materials/Textures/Wet/T_Environment_Materials_Wet_Wall.T_Environment_Materials_Wet_Wall"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Decal_Absolute_Logo_small_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 192,
+      "EditorY": 112,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Decal_Absolute_Logo_small_Mat:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/77/Materials/Decal_Absolute_Logo_small_Mat.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Decal_Absolute_Logo_small_Mat:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/77/Materials/Decal_Absolute_Logo_small_Mat.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Decal_Absolute_Logo_small_Mat:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/77/Materials/Decal_Absolute_Logo_small_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Decal_Absolute_Logo_small_Mat:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/77/Materials/Decal_Absolute_Logo_small_Mat.4"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "83AD03D2-4428CACE-390F0DAB-6289A186"
+    }
+  }
+}

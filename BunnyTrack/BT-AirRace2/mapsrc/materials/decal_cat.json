@@ -1,0 +1,60 @@
+{
+  "name": "decal_cat",
+  "target": "/Game/77/Materials/decal_cat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/77/Materials/cat.cat"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "decal_cat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_24",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_Color",
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'decal_cat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/77/Materials/decal_cat.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F578F423-25478674-E5D74ABA-69A05C64"
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "name": "Decal_lez",
+  "target": "/Game/77/Materials/Decal_lez",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/77/Materials/leztrippin.leztrippin",
+    "/Game/RestrictedAssets/Environments/Textures/Concrete/T_Generic_Concrete_Base02_N.T_Generic_Concrete_Base02_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Decal_lez",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_18",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_28",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_31",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "EditorX": 272,
+      "EditorY": 128,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Decal_lez:MaterialExpressionTextureSample_28'",
+          "ObjectPath": "UnrealTournament/Content/77/Materials/Decal_lez.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Decal_lez:MaterialExpressionTextureSample_31'",
+          "ObjectPath": "UnrealTournament/Content/77/Materials/Decal_lez.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Decal_lez:MaterialExpressionTextureSample_27'",
+          "ObjectPath": "UnrealTournament/Content/77/Materials/Decal_lez.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "2EFEC55D-6C46CB3C-5FE031B0-A90B0395"
+    }
+  }
+}

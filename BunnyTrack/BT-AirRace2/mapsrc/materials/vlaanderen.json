@@ -1,0 +1,60 @@
+{
+  "name": "vlaanderen",
+  "target": "/Game/77/Materials/vlaanderen",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/77/Materials/vlaandern.vlaandern"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "vlaanderen",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_24",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_Color",
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'vlaanderen:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/77/Materials/vlaanderen.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "8A297894-BE448C69-A34998AB-E4D80C0A"
+    }
+  }
+}

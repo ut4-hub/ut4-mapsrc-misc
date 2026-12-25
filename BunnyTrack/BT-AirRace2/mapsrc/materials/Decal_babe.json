@@ -1,0 +1,84 @@
+{
+  "name": "Decal_babe",
+  "target": "/Game/77/Materials/Decal_babe",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/77/Materials/babe.babe",
+    "/Game/RestrictedAssets/Environments/Textures/Concrete/T_Generic_Concrete_Base02_N.T_Generic_Concrete_Base02_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Decal_babe",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_18",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_28",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "EditorX": 272,
+      "EditorY": 128,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Decal_babe:MaterialExpressionTextureSample_28'",
+          "ObjectPath": "UnrealTournament/Content/77/Materials/Decal_babe.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Decal_babe:MaterialExpressionTextureSample_27'",
+          "ObjectPath": "UnrealTournament/Content/77/Materials/Decal_babe.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "1E5D514E-56461483-E57538A9-B7455699"
+    }
+  }
+}
