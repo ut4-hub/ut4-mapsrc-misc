@@ -1,0 +1,13 @@
+{
+ "file": "DM_Caracara.mapsrc-bundle.tar.gz",
+ "files": 64,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:7e64e1848cb0e215801ec33f2ec35ffe9af8aeb97dc3b3779074d7574cbcd4d0",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:dm_caracara-v1"
+ },
+ "sha256": "62733252b6c9bd3bfc095a974f97e0db4fc963781541fa167a72d7910306d3db",
+ "size": 6962105
+}

@@ -1,0 +1,151 @@
+{
+  "name": "Blank_concrete4",
+  "target": "/Game/RestrictedAssets/Environments/Materials/Blank_concrete4",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Industrial/ConcreteSlabs/T_Concrete_Wall01_N2.T_Concrete_Wall01_N2",
+    "/Game/RestrictedAssets/Environments/Industrial/ConcreteSlabs/T_Concrete_Wall03_n.T_Concrete_Wall03_n",
+    "/Game/RestrictedAssets/Environments/Industrial/ConcreteSlabs/T_Concrete_Wall04_N.T_Concrete_Wall04_N",
+    "/Game/RestrictedAssets/Environments/Industrial/ConcreteSlabs/T_Concrete_Wall08_N.T_Concrete_Wall08_N",
+    "/Game/RestrictedAssets/Environments/Industrial/ConcreteSlabs/T_Tunnel_Base_N.T_Tunnel_Base_N",
+    "/Game/RestrictedAssets/Environments/Textures/Concrete/T_Concrete_Cracked_D.T_Concrete_Cracked_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Blank_concrete4",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "PixelDepthOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Blank_concrete4:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Materials/Blank_concrete4.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Blank_concrete4:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Materials/Blank_concrete4.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Blank_concrete4:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Materials/Blank_concrete4.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Blank_concrete4:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Materials/Blank_concrete4.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Blank_concrete4:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Materials/Blank_concrete4.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Blank_concrete4:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Materials/Blank_concrete4.6"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "7E4CD88B-4F037FB3-F8911EBB-CACF85FD"
+    }
+  }
+}

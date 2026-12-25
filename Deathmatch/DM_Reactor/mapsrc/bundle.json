@@ -1,0 +1,13 @@
+{
+ "file": "DM_Reactor.mapsrc-bundle.tar.gz",
+ "files": 4,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:35458bd20b73a7589485d1496bf9652bf2b27b4a9a9ff0b487997c825bc887d5",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:dm_reactor-v1"
+ },
+ "sha256": "7818cbc1d39ca2e55f9c9bc406fe56adaef1e13ab563acaf4380bfcec9f5ceca",
+ "size": 4179751
+}

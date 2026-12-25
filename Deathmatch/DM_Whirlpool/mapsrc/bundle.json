@@ -1,0 +1,13 @@
+{
+ "file": "DM_Whirlpool.mapsrc-bundle.tar.gz",
+ "files": 83,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:e463b742f052cdc97434401e0d2399f4f7eb617f5717caae08ebaa6d8b70be9d",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:dm_whirlpool-v1"
+ },
+ "sha256": "1e45a0450fc82b56a6763b0dd0572f0a5c60c6e0428bd2caf01fb6d80b3ade8a",
+ "size": 55768329
+}

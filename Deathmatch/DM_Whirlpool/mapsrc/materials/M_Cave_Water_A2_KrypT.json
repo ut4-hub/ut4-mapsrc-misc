@@ -1,0 +1,247 @@
+{
+  "name": "M_Cave_Water_A2_KrypT",
+  "target": "/Game/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_Cave_Water_A2_KrypT",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Anton/Foam_2_D.Foam_2_D",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Environment/Textures/T_Cave_CaveWall_N.T_Cave_CaveWall_N",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Environment/Textures/T_Cave_FlowMap_N.T_Cave_FlowMap_N",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Environment/Textures/T_Cave_Water_Fluid01_N.T_Cave_Water_Fluid01_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Cave_Water_A2_KrypT",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_29",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_16",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bEnableResponsiveAA": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 1136,
+      "EditorY": 32,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cave_Water_A2_KrypT:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_Cave_Water_A2_KrypT.11"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Cave_Water_A2_KrypT:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_Cave_Water_A2_KrypT.17"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cave_Water_A2_KrypT:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_Cave_Water_A2_KrypT.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Cave_Water_A2_KrypT:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_Cave_Water_A2_KrypT.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cave_Water_A2_KrypT:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_Cave_Water_A2_KrypT.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cave_Water_A2_KrypT:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_Cave_Water_A2_KrypT.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cave_Water_A2_KrypT:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_Cave_Water_A2_KrypT.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cave_Water_A2_KrypT:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_Cave_Water_A2_KrypT.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Cave_Water_A2_KrypT:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_Cave_Water_A2_KrypT.19"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cave_Water_A2_KrypT:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_Cave_Water_A2_KrypT.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_Cave_Water_A2_KrypT:MaterialExpressionTextureObject_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_Cave_Water_A2_KrypT.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Cave_Water_A2_KrypT:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_Cave_Water_A2_KrypT.20"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cave_Water_A2_KrypT:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_Cave_Water_A2_KrypT.10"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Cave_Water_A2_KrypT:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_Cave_Water_A2_KrypT.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Cave_Water_A2_KrypT:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_Cave_Water_A2_KrypT.21"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_Cave_Water_A2_KrypT:MaterialExpressionTextureObject_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_Cave_Water_A2_KrypT.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Cave_Water_A2_KrypT:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_Cave_Water_A2_KrypT.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Cave_Water_A2_KrypT:MaterialExpressionTextureSample_18'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_Cave_Water_A2_KrypT.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Cave_Water_A2_KrypT:MaterialExpressionTextureSample_19'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_Cave_Water_A2_KrypT.16"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Cave_Water_A2_KrypT:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_Cave_Water_A2_KrypT.22"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cave_Water_A2_KrypT:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_Cave_Water_A2_KrypT.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cave_Water_A2_KrypT:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_Cave_Water_A2_KrypT.6"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "4904A280-402BE7DF-B065AABB-EAEC2EF2",
+          "Function": {
+            "ObjectName": "MaterialFunction'TangentSpaceFlow'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Texturing/TangentSpaceFlow.1"
+          }
+        },
+        {
+          "StateId": "4904A280-402BE7DF-B065AABB-EAEC2EF2",
+          "Function": {
+            "ObjectName": "MaterialFunction'TangentSpaceFlow'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Texturing/TangentSpaceFlow.1"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "B2933B1D-48E7B47A-10EF798E-6C0A00C4"
+    }
+  }
+}

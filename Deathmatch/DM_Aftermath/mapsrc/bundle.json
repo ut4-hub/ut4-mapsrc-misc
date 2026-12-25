@@ -1,0 +1,13 @@
+{
+ "file": "DM_Aftermath.mapsrc-bundle.tar.gz",
+ "files": 57,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:84da11c7b922bca13c1469b5359f4abf63c0b92638d5d2ea3217adc1b24ff1ef",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:dm_aftermath-v1"
+ },
+ "sha256": "e494576a8d8d660970930bb8482cce91605a1542f8f3cbbfe0bd3067a7337d1d",
+ "size": 7385380
+}

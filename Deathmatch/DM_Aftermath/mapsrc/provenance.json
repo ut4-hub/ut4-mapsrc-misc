@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BUAS Y2 D&P",
+ "counts": {
+  "actors": 125,
+  "bundle_files": 57,
+  "exports": 3403,
+  "external_packages": 37,
+  "materials": 11
+ },
+ "exported_utc": "2026-12-24T06:39:23Z",
+ "map": "DM_Aftermath",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "7caaabfd034faf847f888421d9f3e517",
+  "name": "DM_Aftermath-WindowsNoEditor.pak",
+  "sha256": "e519ef7ee2da7eb121e4bf038fb101f8c62a4f29f458e2509cf186bc99f95f9e"
+ },
+ "source_url": "https://utcustomcontent.com/version/5889/file",
+ "title": "DM_Aftermath",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "745ee38",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

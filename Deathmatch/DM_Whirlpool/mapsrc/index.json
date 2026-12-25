@@ -1,0 +1,99 @@
+{
+ "blitz": {
+  "delivery_points": [],
+  "door_links": [],
+  "flag_spawners": [],
+  "rally_points": [],
+  "team_doors": []
+ },
+ "cameras": [],
+ "class_counts": {
+  "AtmosphericFog": 1,
+  "BP_GenericProximityDoor_C": 4,
+  "BP_Sky_Sphere_C": 1,
+  "BaseJumpPad_C": 4,
+  "BlockingVolume": 12,
+  "DirectionalLight": 3,
+  "G_Fan_Large_BP_C": 1,
+  "InstancedFoliageActor": 1,
+  "LightmassImportanceVolume": 1,
+  "PlayerStart": 2,
+  "PointLight": 17,
+  "PostProcessVolume": 1,
+  "SkyLight": 1,
+  "SphereReflectionCapture": 4,
+  "SpotLight": 3,
+  "StaticMeshActor": 71,
+  "UTCustomPhysicsVolume": 1,
+  "UTJumpPad": 1,
+  "UTWorldSettings": 1
+ },
+ "fog_sky": [
+  "AtmosphericFog_0",
+  "SkySphere2"
+ ],
+ "jump_pads_lifts": [
+  "BaseJumpPad2",
+  "BaseJumpPad3",
+  "BaseJumpPad4",
+  "BaseJumpPad_818",
+  "UTJumpPad4"
+ ],
+ "lights": [
+  "DirectionalLight2",
+  "DirectionalLight_7",
+  "LightSource_0",
+  "PointLight10_4",
+  "PointLight11",
+  "PointLight12",
+  "PointLight13",
+  "PointLight14",
+  "PointLight15",
+  "PointLight16",
+  "PointLight17",
+  "PointLight2",
+  "PointLight3",
+  "PointLight4",
+  "PointLight5",
+  "PointLight6",
+  "PointLight7",
+  "PointLight8",
+  "PointLight9",
+  "PointLight_2",
+  "SkyLight_2",
+  "SpotLight_3",
+  "SpotLight_4",
+  "SpotLight_5"
+ ],
+ "pickups": [],
+ "player_starts": [
+  "PlayerStart",
+  "PlayerStart2"
+ ],
+ "post_process": [
+  "PostProcessVolume_2"
+ ],
+ "reflection_captures": [
+  "SphereReflectionCapture2",
+  "SphereReflectionCapture3",
+  "SphereReflectionCapture4",
+  "SphereReflectionCapture_2"
+ ],
+ "static_mesh_actors": 71,
+ "volumes": [
+  "BlockingVolume2_4",
+  "BlockingVolume3",
+  "BlockingVolume4",
+  "BlockingVolume_5",
+  "BoxBrush22_8",
+  "BoxBrush23",
+  "BoxBrush44",
+  "BoxBrush45",
+  "BoxBrush48_16",
+  "BoxBrush51",
+  "BoxBrush54",
+  "BoxBrush57",
+  "LightmassImportanceVolume_1",
+  "UTCustomPhysicsVolume_2"
+ ]
+}

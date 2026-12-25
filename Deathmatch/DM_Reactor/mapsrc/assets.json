@@ -1,0 +1,9 @@
+{
+ "mapsrc_version": 1,
+ "assets": [
+  {"file":"level/bsp.json.gz","in":"bundle","kind":"level","sha256":"72a7948dfcde3283d51b06adf22903341b2dbad5dfb495559626d6b5075da596","size":3918477},
+  {"file":"level/nav.json.gz","in":"bundle","kind":"level","sha256":"afcd1e8a8acf166e626ce54602889a6c076d6351765dd224adbf88eb717d8d1e","size":276750},
+  {"file":"level/order.json.gz","in":"bundle","kind":"level","sha256":"5d12b7ba2d2fd4da939987d1f44ceeaa415ab3b7d8a30dd5a7a2656e799e4359","size":16814},
+  {"file":"other/Game_RestrictedAssets_Epic_Infiltrator_Env_Underground_Blueprint_OffBlinkCurve.json","in":"bundle","kind":"other","sha256":"549409f43e9b6b032b0c4814f1ae4c9c529b673696c2645d94850d7fe66f5905","size":1993}
+ ]
+}

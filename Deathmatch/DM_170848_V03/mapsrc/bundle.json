@@ -1,0 +1,13 @@
+{
+ "file": "DM_170848_V03.mapsrc-bundle.tar.gz",
+ "files": 25,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:f9f6e923e2a93cfa0f86055e87aa647d7facedd5a62a7d51c284bdcdbbda30eb",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:dm_170848_v03-v1"
+ },
+ "sha256": "1417290370db7bebdfcfdc406bdfae0f78394ca6775301cf810e3272cfbab7aa",
+ "size": 2674843
+}

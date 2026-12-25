@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "jesperom",
+ "counts": {
+  "actors": 375,
+  "bundle_files": 4,
+  "exports": 5025,
+  "external_packages": 66,
+  "materials": 0
+ },
+ "exported_utc": "2026-12-24T02:51:52Z",
+ "map": "DM_Reactor",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "69f2276024fcffe94368a1ea26ca5fb9",
+  "name": "DM_Reactor-WindowsNoEditor.pak",
+  "sha256": "006aa625963d76fb6f4ee629bd1fa1a877b12975ced4b0a277ba2685bc95f02b"
+ },
+ "source_url": "https://utcustomcontent.com/version/1558/file",
+ "title": "DM_REACTOR",
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "aad7043",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

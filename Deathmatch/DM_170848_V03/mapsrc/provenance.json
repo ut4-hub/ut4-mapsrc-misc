@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "BUAS Y2 D&P",
+ "counts": {
+  "actors": 76,
+  "bundle_files": 25,
+  "exports": 1733,
+  "external_packages": 17,
+  "materials": 0
+ },
+ "exported_utc": "2026-12-24T06:39:20Z",
+ "map": "DM_170848_V03",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "cc531805aeb8a8f16587dcad7848968e",
+  "name": "DM_170848_V03-WindowsNoEditor.pak",
+  "sha256": "41713b0254ecbb1eb5bdc49795551b1f5690a705f385ce78f24cbee9c226d681"
+ },
+ "source_url": "https://utcustomcontent.com/version/1939/file",
+ "title": null,
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "745ee38",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

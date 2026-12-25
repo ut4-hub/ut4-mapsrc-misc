@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "K.r.y.p.T",
+ "counts": {
+  "actors": 130,
+  "bundle_files": 83,
+  "exports": 506,
+  "external_packages": 25,
+  "materials": 8
+ },
+ "exported_utc": "2026-12-24T06:39:29Z",
+ "map": "DM_Whirlpool",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "eb97b51ca6c22e17efe8f24da19ed89b",
+  "name": "DM_Whirlpool-WindowsNoEditor.pak",
+  "sha256": "5582045cb67df33c15a1d21ba92b3e156ababf837fd114b219285e1bd7619e9b"
+ },
+ "source_url": "https://utcustomcontent.com/version/4580/file",
+ "title": null,
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "745ee38",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}
