@@ -1,0 +1,76 @@
+{
+  "name": "M_eye_of_RA2_Decal",
+  "target": "/Game/EigeneDateien/Materials/Egyptian/M_eye_of_RA2_Decal",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/EigeneDateien/Materials/Egyptian/T_eye_of_RA2_Decal.T_eye_of_RA2_Decal"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_eye_of_RA2_Decal",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_eye_of_RA2_Decal:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/EigeneDateien/Materials/Egyptian/M_eye_of_RA2_Decal.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "ACF4A88A-4D5A7005-A8BF6C96-B78D9968"
+    }
+  }
+}

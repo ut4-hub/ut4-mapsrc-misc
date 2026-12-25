@@ -1,0 +1,24 @@
+{
+  "name": "Vases_Inst",
+  "target": "/Game/Egypt_Tomb/Materials/Vases_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Vases_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'MR_Props'",
+        "ObjectPath": "UnrealTournament/Content/Egypt_Tomb/Materials/MR_Props.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

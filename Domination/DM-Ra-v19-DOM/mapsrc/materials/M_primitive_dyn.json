@@ -1,0 +1,163 @@
+{
+  "name": "M_primitive_dyn",
+  "target": "/Game/Effects/KYmagicChantFX/Materials/M_primitive_dyn",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_primitive_dyn",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_19",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithParticleSprites": true,
+      "bUsedWithBeamTrails": true,
+      "bUsedWithMeshParticles": true,
+      "EditorX": 704,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_primitive_dyn:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_primitive_dyn.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_primitive_dyn:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_primitive_dyn.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_primitive_dyn:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_primitive_dyn.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_primitive_dyn:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_primitive_dyn.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_primitive_dyn:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_primitive_dyn.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_primitive_dyn:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_primitive_dyn.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'M_primitive_dyn:MaterialExpressionStaticBoolParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_primitive_dyn.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_primitive_dyn:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_primitive_dyn.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_primitive_dyn:MaterialExpressionDynamicParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_primitive_dyn.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_primitive_dyn:MaterialExpressionMaterialFunctionCall_10'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_primitive_dyn.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_primitive_dyn:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_primitive_dyn.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_primitive_dyn:MaterialExpressionScalarParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_primitive_dyn.9"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "235C8133-44D704CA-0297108A-59B9F710",
+          "Function": {
+            "ObjectName": "MaterialFunction'RadialGradientExponential'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/RadialGradientExponential"
+          }
+        },
+        {
+          "StateId": "42FB52C9-4B6E464D-2D6CB2B5-E6A65899",
+          "Function": {
+            "ObjectName": "MaterialFunction'ExponentialDensity'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Density/ExponentialDensity"
+          }
+        },
+        {
+          "StateId": "72C547B3-457AA083-E55C2994-C3F1418D",
+          "Function": {
+            "ObjectName": "MaterialFunction'Fresnel_Function'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Fresnel_Function"
+          }
+        },
+        {
+          "StateId": "C7A294D1-432F90F6-2DD7208D-1C034151",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_DistanceFade'",
+            "ObjectPath": "/Game/RestrictedAssets/Effects/Libraries/MaterialFunctions/MF_DistanceFade"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "73677BC5-496A1C4C-35C92B9E-50A1F0B4"
+    }
+  }
+}

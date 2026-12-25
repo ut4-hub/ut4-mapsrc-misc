@@ -1,0 +1,244 @@
+{
+  "name": "M_MasterMatSciFiProps",
+  "target": "/Game/SciFi_Props/Materials/M_MasterMatSciFiProps",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/SciFi_Props/Textures/T_CeilingS02_normal.T_CeilingS02_normal",
+    "/Game/SciFi_Props/Textures/T_MetalScratches_1024_NRM.T_MetalScratches_1024_NRM"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_MasterMatSciFiProps",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_8",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_31",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 368,
+      "EditorY": 368,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MasterMatSciFiProps:MaterialExpressionTextureSampleParameter2D_12'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Props/Materials/M_MasterMatSciFiProps.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MasterMatSciFiProps:MaterialExpressionTextureSampleParameter2D_8'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Props/Materials/M_MasterMatSciFiProps.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterMatSciFiProps:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Props/Materials/M_MasterMatSciFiProps.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterMatSciFiProps:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Props/Materials/M_MasterMatSciFiProps.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterMatSciFiProps:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Props/Materials/M_MasterMatSciFiProps.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MasterMatSciFiProps:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Props/Materials/M_MasterMatSciFiProps.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterMatSciFiProps:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Props/Materials/M_MasterMatSciFiProps.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_MasterMatSciFiProps:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Props/Materials/M_MasterMatSciFiProps.24"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterMatSciFiProps:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Props/Materials/M_MasterMatSciFiProps.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MasterMatSciFiProps:MaterialExpressionTextureSampleParameter2D_18'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Props/Materials/M_MasterMatSciFiProps.20"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_MasterMatSciFiProps:MaterialExpressionVectorParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Props/Materials/M_MasterMatSciFiProps.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterMatSciFiProps:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Props/Materials/M_MasterMatSciFiProps.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterMatSciFiProps:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Props/Materials/M_MasterMatSciFiProps.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_MasterMatSciFiProps:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Props/Materials/M_MasterMatSciFiProps.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MasterMatSciFiProps:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Props/Materials/M_MasterMatSciFiProps.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MasterMatSciFiProps:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Props/Materials/M_MasterMatSciFiProps.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterMatSciFiProps:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Props/Materials/M_MasterMatSciFiProps.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterMatSciFiProps:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Props/Materials/M_MasterMatSciFiProps.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterMatSciFiProps:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Props/Materials/M_MasterMatSciFiProps.11"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_MasterMatSciFiProps:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Props/Materials/M_MasterMatSciFiProps.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterMatSciFiProps:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Props/Materials/M_MasterMatSciFiProps.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_MasterMatSciFiProps:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Props/Materials/M_MasterMatSciFiProps.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterMatSciFiProps:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Props/Materials/M_MasterMatSciFiProps.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MasterMatSciFiProps:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Props/Materials/M_MasterMatSciFiProps.15"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MasterMatSciFiProps:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Props/Materials/M_MasterMatSciFiProps.16"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterMatSciFiProps:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Props/Materials/M_MasterMatSciFiProps.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterMatSciFiProps:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Props/Materials/M_MasterMatSciFiProps.5"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "8E9D7A39-491F17EF-DE516EB2-11A0DB4E"
+    }
+  }
+}

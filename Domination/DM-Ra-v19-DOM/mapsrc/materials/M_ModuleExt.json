@@ -1,0 +1,78 @@
+{
+  "name": "M_ModuleExt",
+  "target": "/Game/SciFi_Props/Materials/M_ModuleExt",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/SciFi_Props/Textures/T_ModuleExt.T_ModuleExt",
+    "/Game/SciFi_Props/Textures/T_ModuleExt_rghness.T_ModuleExt_rghness"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_ModuleExt",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_MasterMatSciFiProps'",
+        "ObjectPath": "UnrealTournament/Content/SciFi_Props/Materials/M_MasterMatSciFiProps.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Normal Map Detail Int",
+          "ParameterValue": 8.0,
+          "ExpressionGUID": "2A8C108D-4337585E-0FDE5E83-54004A07"
+        },
+        {
+          "ParameterName": "Normal Map Detail Scale",
+          "ParameterValue": 6.359733,
+          "ExpressionGUID": "57F7568D-4E6083B1-4D274FB7-F40380A5"
+        },
+        {
+          "ParameterName": "RoughnessMAX",
+          "ParameterValue": 0.20177,
+          "ExpressionGUID": "2F222B13-41B102BC-C132B58A-A9B0CEC9"
+        },
+        {
+          "ParameterName": "RoughnessMIN",
+          "ParameterValue": 0.084956,
+          "ExpressionGUID": "D8CAD312-40F94226-3CA76DA5-71AAFCCB"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "AlbedoTexture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ModuleExt'",
+            "ObjectPath": "UnrealTournament/Content/SciFi_Props/Textures/T_ModuleExt.0"
+          },
+          "ExpressionGUID": "F7D5E070-46CD0BC0-18D6268A-31CAF14C"
+        },
+        {
+          "ParameterName": "RoughnessTexture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ModuleExt_rghness'",
+            "ObjectPath": "UnrealTournament/Content/SciFi_Props/Textures/T_ModuleExt_rghness.0"
+          },
+          "ExpressionGUID": "AFB0E6B0-4AD68920-F10366B2-2087BED4"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Normal Map Master Int",
+          "ParameterValue": {
+            "R": 0.032126,
+            "G": 0.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "3200FF"
+          },
+          "ExpressionGUID": "F50D40AB-40590732-346977BD-2A66E2C7"
+        }
+      ]
+    }
+  }
+}

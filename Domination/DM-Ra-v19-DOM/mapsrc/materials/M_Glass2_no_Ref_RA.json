@@ -1,0 +1,210 @@
+{
+  "name": "M_Glass2_no_Ref_RA",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_Glass2_no_Ref_RA",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Drill/T_Liandri_Drill_Tube_M.T_Liandri_Drill_Tube_M",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_Gray_D.T_Metal_Gray_D",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_Gray_N.T_Metal_Gray_N",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Sand_D.T_Sand_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Glass2_no_Ref_RA",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Glass'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Glass"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDivide_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "TranslucencyLightingMode": "TLM_Surface",
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "bUsesDistortion": true,
+      "EditorX": 48,
+      "EditorY": -304,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Glass2_no_Ref_RA:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/M_Glass2_no_Ref_RA.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass2_no_Ref_RA:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/M_Glass2_no_Ref_RA.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Glass2_no_Ref_RA:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/M_Glass2_no_Ref_RA.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass2_no_Ref_RA:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/M_Glass2_no_Ref_RA.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass2_no_Ref_RA:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/M_Glass2_no_Ref_RA.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Glass2_no_Ref_RA:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/M_Glass2_no_Ref_RA.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass2_no_Ref_RA:MaterialExpressionScalarParameter_36'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/M_Glass2_no_Ref_RA.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass2_no_Ref_RA:MaterialExpressionScalarParameter_34'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/M_Glass2_no_Ref_RA.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass2_no_Ref_RA:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/M_Glass2_no_Ref_RA.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Glass2_no_Ref_RA:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/M_Glass2_no_Ref_RA.10"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Glass2_no_Ref_RA:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/M_Glass2_no_Ref_RA.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Glass2_no_Ref_RA:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/M_Glass2_no_Ref_RA.14"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass2_no_Ref_RA:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/M_Glass2_no_Ref_RA.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Glass2_no_Ref_RA:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/M_Glass2_no_Ref_RA.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Glass2_no_Ref_RA:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/M_Glass2_no_Ref_RA.12"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "72C547B3-457AA083-E55C2994-C3F1418D",
+          "Function": {
+            "ObjectName": "MaterialFunction'Fresnel_Function'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Fresnel_Function"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F95195A8-4B4C566B-12B5BB99-F1560D66"
+    }
+  }
+}

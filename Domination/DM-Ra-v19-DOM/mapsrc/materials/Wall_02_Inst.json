@@ -1,0 +1,54 @@
+{
+  "name": "Wall_02_Inst",
+  "target": "/Game/Egypt_Tomb/Materials/Wall_02_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Egypt_Tomb/Textures/wall_01_basecolor.wall_01_basecolor",
+    "/Game/Egypt_Tomb/Textures/wall_01_normal.wall_01_normal",
+    "/Game/Egypt_Tomb/Textures/wall_01_roughness.wall_01_roughness"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Wall_02_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'MR_Walls_Ceilings_Paintable'",
+        "ObjectPath": "UnrealTournament/Content/Egypt_Tomb/Materials/MR_Walls_Ceilings_Paintable.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Base color",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'wall_01_basecolor'",
+            "ObjectPath": "UnrealTournament/Content/Egypt_Tomb/Textures/wall_01_basecolor.0"
+          },
+          "ExpressionGUID": "02467671-4BD1CB56-722E3587-9C6385C7"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'wall_01_normal'",
+            "ObjectPath": "UnrealTournament/Content/Egypt_Tomb/Textures/wall_01_normal.0"
+          },
+          "ExpressionGUID": "F73FC25D-40BEA9D7-60B96EBE-2C865A68"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'wall_01_roughness'",
+            "ObjectPath": "UnrealTournament/Content/Egypt_Tomb/Textures/wall_01_roughness.0"
+          },
+          "ExpressionGUID": "9DD9B675-4DB2B383-0AA679AA-7CABB1B9"
+        }
+      ]
+    }
+  }
+}

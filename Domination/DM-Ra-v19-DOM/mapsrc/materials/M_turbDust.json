@@ -1,0 +1,356 @@
+{
+  "name": "M_turbDust",
+  "target": "/Game/Effects/KYmagicChantFX/Materials/M_turbDust",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Effects/KYmagicChantFX/Textures/noise5.noise5",
+    "/Game/Effects/KYmagicChantFX/Textures/sourceCircle01.sourceCircle01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_turbDust",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithParticleSprites": true,
+      "bUsedWithMeshParticles": true,
+      "EditorX": 1088,
+      "EditorY": -48,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_turbDust:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.33"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_turbDust:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_turbDust:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.49"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_turbDust:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.30"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_turbDust:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.31"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_turbDust:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_turbDust:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.29"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_turbDust:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_turbDust:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.10"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_turbDust:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_turbDust:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.20"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_turbDust:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_turbDust:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.22"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_turbDust:MaterialExpressionScalarParameter_34'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_turbDust:MaterialExpressionScalarParameter_35'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.25"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_turbDust:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.48"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_turbDust:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_turbDust:MaterialExpressionStaticSwitchParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.42"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_turbDust:MaterialExpressionStaticSwitchParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.43"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_turbDust:MaterialExpressionStaticSwitchParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.47"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_turbDust:MaterialExpressionStaticSwitchParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.38"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_turbDust:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_turbDust:MaterialExpressionStaticSwitchParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.46"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_turbDust:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.41"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_turbDust:MaterialExpressionStaticSwitchParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.37"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_turbDust:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.34"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_turbDust:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.23"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_turbDust:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_turbDust:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.12"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_turbDust:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_turbDust:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_turbDust:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_turbDust:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.13"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_turbDust:MaterialExpressionDynamicParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_turbDust:MaterialExpressionStaticSwitchParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.35"
+        },
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_turbDust:MaterialExpressionDynamicParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_turbDust:MaterialExpressionStaticSwitchParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.36"
+        },
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_turbDust:MaterialExpressionDynamicParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_turbDust:MaterialExpressionStaticSwitchParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.39"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_turbDust:MaterialExpressionStaticSwitchParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.40"
+        },
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_turbDust:MaterialExpressionDynamicParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_turbDust:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_turbDust:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.15"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_turbDust:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_turbDust:MaterialExpressionStaticSwitchParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.44"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_turbDust:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_turbDust:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'M_turbDust:MaterialExpressionStaticBoolParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.32"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_turbDust:MaterialExpressionStaticSwitchParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.45"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "235C8133-44D704CA-0297108A-59B9F710",
+          "Function": {
+            "ObjectName": "MaterialFunction'RadialGradientExponential'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/RadialGradientExponential"
+          }
+        },
+        {
+          "StateId": "42FB52C9-4B6E464D-2D6CB2B5-E6A65899",
+          "Function": {
+            "ObjectName": "MaterialFunction'ExponentialDensity'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Density/ExponentialDensity"
+          }
+        },
+        {
+          "StateId": "72C547B3-457AA083-E55C2994-C3F1418D",
+          "Function": {
+            "ObjectName": "MaterialFunction'Fresnel_Function'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Fresnel_Function"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F3B68E0D-CB4A123A-9060BE82-FC57D7D9"
+    }
+  }
+}

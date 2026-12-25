@@ -1,0 +1,79 @@
+{
+  "name": "M_EgyptianWall",
+  "target": "/Game/EigeneDateien/Materials/Egyptian/M_EgyptianWall",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/EigeneDateien/Materials/Egyptian/T_EgyptianWall_Color.T_EgyptianWall_Color",
+    "/Game/EigeneDateien/Materials/Egyptian/T_EgyptianWall_normal.T_EgyptianWall_normal"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_EgyptianWall",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_EgyptianWall:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/EigeneDateien/Materials/Egyptian/M_EgyptianWall.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_EgyptianWall:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/EigeneDateien/Materials/Egyptian/M_EgyptianWall.2"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "B1B98A8C-41AFDBAF-DE74F6BA-4F3E7573"
+    }
+  }
+}

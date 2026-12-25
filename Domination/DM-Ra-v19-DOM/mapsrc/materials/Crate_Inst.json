@@ -1,0 +1,54 @@
+{
+  "name": "Crate_Inst",
+  "target": "/Game/Egypt_Tomb/Materials/Crate_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Egypt_Tomb/Textures/crate_BaseColor.crate_BaseColor",
+    "/Game/Egypt_Tomb/Textures/crate_Normal.crate_Normal",
+    "/Game/Egypt_Tomb/Textures/crate_OcclusionRoughnessMetallic.crate_OcclusionRoughnessMetallic"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Crate_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'MR_Props'",
+        "ObjectPath": "UnrealTournament/Content/Egypt_Tomb/Materials/MR_Props.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "MaterialExpressionTextureSampleParameter2D_0",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'crate_BaseColor'",
+            "ObjectPath": "UnrealTournament/Content/Egypt_Tomb/Textures/crate_BaseColor.0"
+          },
+          "ExpressionGUID": "A559A35D-4F5C1F9B-51E1BD91-404E7083"
+        },
+        {
+          "ParameterName": "MaterialExpressionTextureSampleParameter2D_1",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'crate_Normal'",
+            "ObjectPath": "UnrealTournament/Content/Egypt_Tomb/Textures/crate_Normal.0"
+          },
+          "ExpressionGUID": "8C62E9BE-4A3A55F9-C13F5388-04504002"
+        },
+        {
+          "ParameterName": "MaterialExpressionTextureSampleParameter2D_2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'crate_OcclusionRoughnessMetallic'",
+            "ObjectPath": "UnrealTournament/Content/Egypt_Tomb/Textures/crate_OcclusionRoughnessMetallic.0"
+          },
+          "ExpressionGUID": "64DC7FC6-427811F2-54C5F282-1E957501"
+        }
+      ]
+    }
+  }
+}

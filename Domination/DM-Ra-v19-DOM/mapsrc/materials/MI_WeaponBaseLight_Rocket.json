@@ -1,0 +1,80 @@
+{
+  "name": "MI_WeaponBaseLight_Rocket",
+  "target": "/Game/SciFi_Props/Materials/MI_WeaponBaseLight_Rocket",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/SciFi_Props/Textures/T_FloorX4_2_e.T_FloorX4_2_e"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_WeaponBaseLight_Rocket",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_Inst_FloorX4_2'",
+        "ObjectPath": "UnrealTournament/Content/SciFi_Props/Materials/M_Inst_FloorX4_2.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Emissive Int Global",
+          "ParameterValue": 8.772348,
+          "ExpressionGUID": "42F643F9-4E6CFF0D-15A13590-4FAA2A56"
+        },
+        {
+          "ParameterName": "Emissive Sine Int",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "30778EA8-44D72575-F104C6AE-DB7A5056"
+        },
+        {
+          "ParameterName": "Emissive Sine Period",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "FE0DCD85-4C66B014-3E792CA8-602D1267"
+        },
+        {
+          "ParameterName": "RoughnessMAX",
+          "ParameterValue": 0.343363,
+          "ExpressionGUID": "2F222B13-41B102BC-C132B58A-A9B0CEC9"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "EmissiveTexture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_FloorX4_2_e'",
+            "ObjectPath": "UnrealTournament/Content/SciFi_Props/Textures/T_FloorX4_2_e.0"
+          },
+          "ExpressionGUID": "D3F8CFD7-4D7E14FE-9CF743B8-EFCD4204"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Emissive Sine Tint",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.261111,
+            "B": 0.24,
+            "A": 1.0,
+            "Hex": "FF8C86"
+          },
+          "ExpressionGUID": "3FC91C20-4341BE21-EAF70C82-A0B0B643"
+        },
+        {
+          "ParameterName": "EmissiveTint n°1 base",
+          "ParameterValue": {
+            "R": 0.046189,
+            "G": 0.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "3C00FF"
+          },
+          "ExpressionGUID": "4930617B-4DC74345-CDFCE6A8-D3ADD593"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "name": "00M_Fresnel",
+  "target": "/Game/Effects/KYmagicChantFX/Materials/00M_Fresnel",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Effects/KYmagicChantFX/Textures/auraWallWhite_4x4.auraWallWhite_4x4",
+    "/Game/Effects/KYmagicChantFX/Textures/noise.noise"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "00M_Fresnel",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_9",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "TwoSided": true,
+      "bUsedWithParticleSprites": true,
+      "bUsedWithMeshParticles": true,
+      "EditorX": 816,
+      "EditorY": 32,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'00M_Fresnel:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/00M_Fresnel.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameterSubUV'00M_Fresnel:MaterialExpressionTextureSampleParameterSubUV_0'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/00M_Fresnel.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'00M_Fresnel:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/00M_Fresnel.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'00M_Fresnel:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/00M_Fresnel.2"
+        },
+        null
+      ],
+      "StateId": "6B4EA10F-BC451E8B-7AAEB997-E40206AD"
+    }
+  }
+}

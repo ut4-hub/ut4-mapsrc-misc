@@ -1,0 +1,190 @@
+{
+  "name": "MR_Walls_Ceilings_Paintable",
+  "target": "/Game/Egypt_Tomb/Materials/MR_Walls_Ceilings_Paintable",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Egypt_Tomb/Textures/ceiling_01_basecolor.ceiling_01_basecolor",
+    "/Game/Egypt_Tomb/Textures/ceiling_02_basecolor.ceiling_02_basecolor",
+    "/Game/Egypt_Tomb/Textures/ceiling_02_normal.ceiling_02_normal",
+    "/Game/Egypt_Tomb/Textures/ceiling_02_roughness.ceiling_02_roughness",
+    "/Game/Egypt_Tomb/Textures/mask_noise_01.mask_noise_01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MR_Walls_Ceilings_Paintable",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant3Vector_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 1232,
+      "EditorY": 144,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MR_Walls_Ceilings_Paintable:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/Egypt_Tomb/Materials/MR_Walls_Ceilings_Paintable.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MR_Walls_Ceilings_Paintable:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Egypt_Tomb/Materials/MR_Walls_Ceilings_Paintable.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MR_Walls_Ceilings_Paintable:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/Egypt_Tomb/Materials/MR_Walls_Ceilings_Paintable.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MR_Walls_Ceilings_Paintable:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Egypt_Tomb/Materials/MR_Walls_Ceilings_Paintable.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MR_Walls_Ceilings_Paintable:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Egypt_Tomb/Materials/MR_Walls_Ceilings_Paintable.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MR_Walls_Ceilings_Paintable:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Egypt_Tomb/Materials/MR_Walls_Ceilings_Paintable.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MR_Walls_Ceilings_Paintable:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Egypt_Tomb/Materials/MR_Walls_Ceilings_Paintable.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MR_Walls_Ceilings_Paintable:MaterialExpressionMaterialFunctionCall_19'",
+          "ObjectPath": "UnrealTournament/Content/Egypt_Tomb/Materials/MR_Walls_Ceilings_Paintable.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MR_Walls_Ceilings_Paintable:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Egypt_Tomb/Materials/MR_Walls_Ceilings_Paintable.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MR_Walls_Ceilings_Paintable:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Egypt_Tomb/Materials/MR_Walls_Ceilings_Paintable.10"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MR_Walls_Ceilings_Paintable:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Egypt_Tomb/Materials/MR_Walls_Ceilings_Paintable.4"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "EA349EF8-4204E4B2-A29CD1B9-25CE2E19",
+          "Function": {
+            "ObjectName": "MaterialFunction'HeightLerp'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerp"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "EA349EF8-4204E4B2-A29CD1B9-25CE2E19",
+          "Function": {
+            "ObjectName": "MaterialFunction'HeightLerp'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerp"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "7058934F-46DB6582-B35FDDAE-4F588F95",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Darken'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Darken"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "CDBAAB67-4BF8EDFB-D65B2BA2-AB52E93B"
+    }
+  }
+}

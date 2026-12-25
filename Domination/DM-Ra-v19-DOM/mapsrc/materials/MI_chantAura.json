@@ -1,0 +1,171 @@
+{
+  "name": "MI_chantAura",
+  "target": "/Game/Effects/KYmagicChantFX/Materials/MI_chantAura",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Effects/KYmagicChantFX/Textures/aura.aura",
+    "/Game/Effects/KYmagicChantFX/Textures/noise6.noise6"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_chantAura",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_turbDust'",
+        "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_turbDust.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "alphaValue",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "90762172-0843F2DD-FA19EA94-3A4E68EA"
+        },
+        {
+          "ParameterName": "baseTileU",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "414D54FE-964DD21F-581DFFB4-2E729DA1"
+        },
+        {
+          "ParameterName": "baseTileV",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "E77B01BC-504AC2A7-B4E9B687-6868B607"
+        },
+        {
+          "ParameterName": "bothAlphaDensity",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "E3CBE71F-DE452FD5-8E6494BD-7C4E8DDC"
+        },
+        {
+          "ParameterName": "bothDownAlpha",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "176E2632-8B452212-24113D88-603F8B8A"
+        },
+        {
+          "ParameterName": "bothTopAlpha",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "A053A728-3746542B-3E898AAC-927DF4A9"
+        },
+        {
+          "ParameterName": "depthFade",
+          "ParameterValue": 20.0,
+          "ExpressionGUID": "5332DA5F-31459C9B-74E6E59D-C772362A"
+        },
+        {
+          "ParameterName": "doomTorD_alphaValue",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "8F56026C-1444732D-BD7086B3-CFEC64BD"
+        },
+        {
+          "ParameterName": "glayPower",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "F9F20EFA-E6496825-40A44DAE-D33745A9"
+        },
+        {
+          "ParameterName": "maskRadius",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "C381D2F2-E4476D17-E5F49986-401B2C92"
+        },
+        {
+          "ParameterName": "maskRadiusDensity",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "FDA03F98-DB4A462E-7613538F-5BAA07D6"
+        },
+        {
+          "ParameterName": "noiseDensity",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "F8C2A1AA-6E480DE8-5B53DF83-0488C44B"
+        },
+        {
+          "ParameterName": "noisePower",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "EFD5C860-334541EA-E8FA9B9E-6211B31E"
+        },
+        {
+          "ParameterName": "noiseSpdY",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "76B7818D-2F46776E-F9028887-A3D4CEE9"
+        },
+        {
+          "ParameterName": "noiseTileU",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "8E8CAB02-4343DF6E-E3A237BD-F1EB0B40"
+        },
+        {
+          "ParameterName": "noiseTileV",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "B29C320C-3547FEEE-63325DA1-91D3B880"
+        },
+        {
+          "ParameterName": "offsetY",
+          "ParameterValue": 0.35,
+          "ExpressionGUID": "DB426192-154C9E85-4B3B889E-5EBD9ABB"
+        },
+        {
+          "ParameterName": "rot",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "A2F4FB38-8145D87D-0805659C-13AB55D9"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "base",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'aura'",
+            "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Textures/aura.0"
+          },
+          "ExpressionGUID": "6D9ACD1F-8B471399-0115BAA8-16F273DD"
+        },
+        {
+          "ParameterName": "baseNoise",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'noise6'",
+            "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Textures/noise6.0"
+          },
+          "ExpressionGUID": "819E7F83-BF481CDB-530FB9A6-396EAFA1"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_BlendMode": true,
+        "bOverride_TwoSided": true,
+        "BlendMode": "BLEND_Translucent",
+        "TwoSided": true
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "doomAlpha_tTop_fDown",
+        "value": false,
+        "overridden": true,
+        "guid": "153E8163EF4E125195225094BFA30575"
+      },
+      {
+        "name": "fresnelInvert",
+        "value": false,
+        "overridden": true,
+        "guid": "3F682925C9436BCC797BC9A918911BDA"
+      },
+      {
+        "name": "useBothAlpha",
+        "value": true,
+        "overridden": true,
+        "guid": "867C15A885490BFEE26ED88BCF6CD0F8"
+      },
+      {
+        "name": "useDoomTorD_alpha",
+        "value": true,
+        "overridden": true,
+        "guid": "D619228FC24CE7667C11B8B97E38C5CE"
+      }
+    ],
+    "componentMasks": []
+  }
+}

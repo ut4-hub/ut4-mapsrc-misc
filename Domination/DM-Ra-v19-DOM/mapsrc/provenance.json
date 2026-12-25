@@ -1,0 +1,31 @@
+{
+ "audit": {
+  "oracle_score": null,
+  "roundtrip_lossless": true,
+  "self_audit": null
+ },
+ "author": "barsam2",
+ "counts": {
+  "actors": 760,
+  "bundle_files": 496,
+  "exports": 4613,
+  "external_packages": 85,
+  "materials": 69
+ },
+ "exported_utc": "2026-12-25T07:38:39Z",
+ "map": "DM-Ra-v19-DOM",
+ "mapsrc_version": 1,
+ "origin": "cooked-pak",
+ "source_pak": {
+  "md5": "6a606a80edfe350c68e5c2684965ac2b",
+  "name": "DM-Ra-v19-DOM-WindowsNoEditor.pak",
+  "sha256": "cfd94001850bbe04a33e21e6c2aff5f0d18598a16d2aefc2a86bf30abb3907f9"
+ },
+ "source_url": "https://utcustomcontent.com/version/5515/file",
+ "title": null,
+ "tools": {
+  "converter": "ut4-hub/ut4-map-converter",
+  "converter_commit": "6825c32",
+  "dumper": "CUE4Parse@57e6351 (GAME_UE4_15) + dumper/Program.cs"
+ }
+}

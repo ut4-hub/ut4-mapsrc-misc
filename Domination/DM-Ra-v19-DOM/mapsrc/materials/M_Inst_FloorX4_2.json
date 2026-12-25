@@ -1,0 +1,97 @@
+{
+  "name": "M_Inst_FloorX4_2",
+  "target": "/Game/SciFi_Props/Materials/M_Inst_FloorX4_2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/SciFi_Props/Textures/T_FloorX4_2_albedo.T_FloorX4_2_albedo",
+    "/Game/SciFi_Props/Textures/T_FloorX4_2_metalness.T_FloorX4_2_metalness",
+    "/Game/SciFi_Props/Textures/T_FloorX4_2_normal.T_FloorX4_2_normal",
+    "/Game/SciFi_Props/Textures/T_FloorX4_2_roughness.T_FloorX4_2_roughness"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Inst_FloorX4_2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_MasterMatSciFiProps'",
+        "ObjectPath": "UnrealTournament/Content/SciFi_Props/Materials/M_MasterMatSciFiProps.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Paint Metal Color Sat",
+          "ParameterValue": 1.492928,
+          "ExpressionGUID": "2D5CA671-40D83BAB-D5E1FFB0-B275B59E"
+        },
+        {
+          "ParameterName": "MetallicMAX",
+          "ParameterValue": 0.873894,
+          "ExpressionGUID": "D9C88BC5-49D3BDAF-49C76982-EC7C6E52"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "AlbedoTexture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_FloorX4_2_albedo'",
+            "ObjectPath": "UnrealTournament/Content/SciFi_Props/Textures/T_FloorX4_2_albedo.0"
+          },
+          "ExpressionGUID": "F7D5E070-46CD0BC0-18D6268A-31CAF14C"
+        },
+        {
+          "ParameterName": "MetallicTexture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_FloorX4_2_metalness'",
+            "ObjectPath": "UnrealTournament/Content/SciFi_Props/Textures/T_FloorX4_2_metalness.0"
+          },
+          "ExpressionGUID": "5D54FE5E-40A25A01-DFB18AB1-DA100AC6"
+        },
+        {
+          "ParameterName": "Normal Map Master",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_FloorX4_2_normal'",
+            "ObjectPath": "UnrealTournament/Content/SciFi_Props/Textures/T_FloorX4_2_normal.0"
+          },
+          "ExpressionGUID": "6A43B1D5-488C7268-F14394BD-1AB9A43F"
+        },
+        {
+          "ParameterName": "RoughnessTexture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_FloorX4_2_roughness'",
+            "ObjectPath": "UnrealTournament/Content/SciFi_Props/Textures/T_FloorX4_2_roughness.0"
+          },
+          "ExpressionGUID": "AFB0E6B0-4AD68920-F10366B2-2087BED4"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Paint Metal Tint",
+          "ParameterValue": {
+            "R": 0.188825,
+            "G": 0.314861,
+            "B": 0.415,
+            "A": 1.0,
+            "Hex": "7898AD"
+          },
+          "ExpressionGUID": "3E969357-4F7A69C0-5225AD85-B883DD37"
+        },
+        {
+          "ParameterName": "Normal Map Master Int",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 0.54,
+            "A": 1.0,
+            "Hex": "FFFFC2"
+          },
+          "ExpressionGUID": "F50D40AB-40590732-346977BD-2A66E2C7"
+        }
+      ]
+    }
+  }
+}

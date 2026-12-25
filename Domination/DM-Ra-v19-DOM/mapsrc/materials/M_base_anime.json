@@ -1,0 +1,101 @@
+{
+  "name": "M_base_anime",
+  "target": "/Game/Effects/KYmagicChantFX/Materials/M_base_anime",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Effects/KYmagicChantFX/Textures/auraWallWhite_4x4.auraWallWhite_4x4"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_base_anime",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithParticleSprites": true,
+      "bUsedWithMeshParticles": true,
+      "EditorX": 160,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_base_anime:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_base_anime.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_base_anime:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_base_anime.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameterSubUV'M_base_anime:MaterialExpressionTextureSampleParameterSubUV_0'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_base_anime.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_base_anime:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_base_anime.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_base_anime:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_base_anime.3"
+        }
+      ],
+      "StateId": "B426B9D9-5D44625A-C4F4FF93-75DE4842"
+    }
+  }
+}

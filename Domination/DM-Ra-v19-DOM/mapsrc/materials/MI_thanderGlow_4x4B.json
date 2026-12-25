@@ -1,0 +1,55 @@
+{
+  "name": "MI_thanderGlow_4x4B",
+  "target": "/Game/Effects/KYmagicChantFX/Materials/MI_thanderGlow_4x4B",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Effects/KYmagicChantFX/Textures/thanderGlow_4x4B.thanderGlow_4x4B"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_thanderGlow_4x4B",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_base_anime'",
+        "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_base_anime.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "alphaValue",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "90762172-0843F2DD-FA19EA94-3A4E68EA"
+        },
+        {
+          "ParameterName": "depthFade",
+          "ParameterValue": 80.0,
+          "ExpressionGUID": "AFB26ED7-D5403521-3F5F1FA1-4730CF49"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "base",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'thanderGlow_4x4B'",
+            "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Textures/thanderGlow_4x4B.0"
+          },
+          "ExpressionGUID": "07AB6B05-874B1F27-C7DC7986-18E891B2"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_BlendMode": true,
+        "BlendMode": "BLEND_Additive"
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [],
+    "componentMasks": []
+  }
+}

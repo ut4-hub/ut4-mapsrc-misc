@@ -1,0 +1,98 @@
+{
+  "name": "MR_Walls_Ceilings_Wood_Simple",
+  "target": "/Game/Egypt_Tomb/Materials/MR_Walls_Ceilings_Wood_Simple",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Egypt_Tomb/Textures/wall_02_basecolor.wall_02_basecolor",
+    "/Game/Egypt_Tomb/Textures/wall_02_normal.wall_02_normal",
+    "/Game/Egypt_Tomb/Textures/wall_02_roughness.wall_02_roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MR_Walls_Ceilings_Wood_Simple",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant3Vector_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MR_Walls_Ceilings_Wood_Simple:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Egypt_Tomb/Materials/MR_Walls_Ceilings_Wood_Simple.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MR_Walls_Ceilings_Wood_Simple:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Egypt_Tomb/Materials/MR_Walls_Ceilings_Wood_Simple.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MR_Walls_Ceilings_Wood_Simple:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Egypt_Tomb/Materials/MR_Walls_Ceilings_Wood_Simple.2"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "AB4DB6D7-43958CF0-0E8D1496-B0EDB43D"
+    }
+  }
+}

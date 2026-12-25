@@ -1,0 +1,83 @@
+{
+  "name": "M_SK_Light6",
+  "target": "/Game/SciFi_Props/Materials/M_SK_Light6",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/SciFi_Props/Textures/T_Light5.T_Light5",
+    "/Game/SciFi_Props/Textures/T_Light5_roughness.T_Light5_roughness"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_SK_Light6",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_ModuleExt'",
+        "ObjectPath": "UnrealTournament/Content/SciFi_Props/Materials/M_ModuleExt.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Chrome Color brightness",
+          "ParameterValue": 2.5,
+          "ExpressionGUID": "82E97A08-472BDF18-DB8916BB-915576C0"
+        },
+        {
+          "ParameterName": "Chrome Color Sat",
+          "ParameterValue": 0.4,
+          "ExpressionGUID": "E5DA5244-45722D9B-6E65BEB6-10C2B09F"
+        },
+        {
+          "ParameterName": "Paint Metal Color brightness",
+          "ParameterValue": 1.240621,
+          "ExpressionGUID": "99E30E2A-4ED05CD5-97726FAF-CA5A2B01"
+        },
+        {
+          "ParameterName": "RoughnessMAX",
+          "ParameterValue": 0.20177,
+          "ExpressionGUID": "2F222B13-41B102BC-C132B58A-A9B0CEC9"
+        },
+        {
+          "ParameterName": "RoughnessMIN",
+          "ParameterValue": 0.084956,
+          "ExpressionGUID": "D8CAD312-40F94226-3CA76DA5-71AAFCCB"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "AlbedoTexture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Light5'",
+            "ObjectPath": "UnrealTournament/Content/SciFi_Props/Textures/T_Light5.0"
+          },
+          "ExpressionGUID": "F7D5E070-46CD0BC0-18D6268A-31CAF14C"
+        },
+        {
+          "ParameterName": "RoughnessTexture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Light5_roughness'",
+            "ObjectPath": "UnrealTournament/Content/SciFi_Props/Textures/T_Light5_roughness.0"
+          },
+          "ExpressionGUID": "AFB0E6B0-4AD68920-F10366B2-2087BED4"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Chrome Tint",
+          "ParameterValue": {
+            "R": 0.0366,
+            "G": 0.063049,
+            "B": 0.12,
+            "A": 1.0,
+            "Hex": "354761"
+          },
+          "ExpressionGUID": "FC92DCB8-41777D0C-AB033C8B-7D0AA349"
+        }
+      ]
+    }
+  }
+}

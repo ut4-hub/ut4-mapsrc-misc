@@ -1,0 +1,62 @@
+{
+  "name": "MI_primitive_dyn",
+  "target": "/Game/Effects/KYmagicChantFX/Materials/MI_primitive_dyn",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_primitive_dyn",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_primitive_dyn'",
+        "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_primitive_dyn.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "alphaValue",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "90762172-0843F2DD-FA19EA94-3A4E68EA"
+        },
+        {
+          "ParameterName": "density",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "60ADA73C-3F4A2BC5-8B3171A3-DA8831E8"
+        },
+        {
+          "ParameterName": "depthFade",
+          "ParameterValue": 100.0,
+          "ExpressionGUID": "3452C1BE-A2417364-739633BC-7C79109C"
+        },
+        {
+          "ParameterName": "Distance_Fade",
+          "ParameterValue": 800.0,
+          "ExpressionGUID": "5ADE1AC4-462D2866-5E6B50A2-A110C6EC"
+        },
+        {
+          "ParameterName": "Distance_Falloff",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "CA328C7E-47AD6575-FEF5CB83-7F1ACFC0"
+        },
+        {
+          "ParameterName": "fresnelPower",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "1343AE25-CE41FA32-63BCEFAF-F728E3F0"
+        },
+        {
+          "ParameterName": "radius",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "E310EE72-844C7EBA-79076CAE-F2E7128B"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "TwoSided": true
+      }
+    }
+  }
+}

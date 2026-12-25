@@ -1,0 +1,13 @@
+{
+ "file": "DM-Ra-v19-DOM.mapsrc-bundle.tar.gz",
+ "files": 496,
+ "mapsrc_version": 1,
+ "media_type": "application/vnd.ut4.mapsrc.bundle.v1.tar+gzip",
+ "oci": {
+  "digest": "sha256:2eff643cfb3dd299997c92045ffb539b9ba43bcd6849fc54a2aa7ad66eac9191",
+  "published": true,
+  "ref": "ghcr.io/ut4-hub/mapsrc:dm-ra-v19-dom-v1"
+ },
+ "sha256": "e4929f053451a92201fe610adc7db0dceb89fd600b89dec23861d3888bd73d57",
+ "size": 164867834
+}

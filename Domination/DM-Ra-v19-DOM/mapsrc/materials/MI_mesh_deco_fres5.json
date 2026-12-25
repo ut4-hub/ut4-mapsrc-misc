@@ -1,0 +1,134 @@
+{
+  "name": "MI_mesh_deco_fres5",
+  "target": "/Game/Effects/KYmagicChantFX/Materials/MI_mesh_deco_fres5",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Effects/KYmagicChantFX/Textures/deco_doom.deco_doom",
+    "/Game/Effects/KYmagicChantFX/Textures/noise6.noise6"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_mesh_deco_fres5",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_mesh_deco'",
+        "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "alphaValue",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "90762172-0843F2DD-FA19EA94-3A4E68EA"
+        },
+        {
+          "ParameterName": "baseSpdY",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "5477CDA0-3E4FBF98-776F7591-8CADEB61"
+        },
+        {
+          "ParameterName": "baseTileU",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "414D54FE-964DD21F-581DFFB4-2E729DA1"
+        },
+        {
+          "ParameterName": "baseTileV",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "E77B01BC-504AC2A7-B4E9B687-6868B607"
+        },
+        {
+          "ParameterName": "depthFade",
+          "ParameterValue": 200.0,
+          "ExpressionGUID": "5332DA5F-31459C9B-74E6E59D-C772362A"
+        },
+        {
+          "ParameterName": "Distance_Fade",
+          "ParameterValue": 800.0,
+          "ExpressionGUID": "C8172DDA-4910D2AC-FA912DB4-30A940ED"
+        },
+        {
+          "ParameterName": "Distance_Falloff",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "BB72B608-48CF2D6D-D7DD0C8B-043E6DAD"
+        },
+        {
+          "ParameterName": "fresnelPower",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "519396F3-614471AA-EE7BBBA3-06C46644"
+        },
+        {
+          "ParameterName": "noiseDensity",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "F8C2A1AA-6E480DE8-5B53DF83-0488C44B"
+        },
+        {
+          "ParameterName": "noisePower",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "EFD5C860-334541EA-E8FA9B9E-6211B31E"
+        },
+        {
+          "ParameterName": "noiseTileU",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "8E8CAB02-4343DF6E-E3A237BD-F1EB0B40"
+        },
+        {
+          "ParameterName": "noiseTileV",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "B29C320C-3547FEEE-63325DA1-91D3B880"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "base",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'deco_doom'",
+            "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Textures/deco_doom.0"
+          },
+          "ExpressionGUID": "6D9ACD1F-8B471399-0115BAA8-16F273DD"
+        },
+        {
+          "ParameterName": "baseNoise",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'noise6'",
+            "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Textures/noise6.0"
+          },
+          "ExpressionGUID": "819E7F83-BF481CDB-530FB9A6-396EAFA1"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_BlendMode": true,
+        "BlendMode": "BLEND_Translucent",
+        "TwoSided": true
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "fresnelInvert",
+        "value": false,
+        "overridden": true,
+        "guid": "5D05CDB90E423AD2B1FC728DDABB7036"
+      },
+      {
+        "name": "trueR_falseG",
+        "value": true,
+        "overridden": true,
+        "guid": "AB15B2BE4247DED8250718B2D0093846"
+      },
+      {
+        "name": "useFresnel",
+        "value": true,
+        "overridden": true,
+        "guid": "4C317748054A8B9F4D4254ABF64F6E36"
+      }
+    ],
+    "componentMasks": []
+  }
+}

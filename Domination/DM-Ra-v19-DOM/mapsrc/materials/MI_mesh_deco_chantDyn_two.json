@@ -1,0 +1,97 @@
+{
+  "name": "MI_mesh_deco_chantDyn_two",
+  "target": "/Game/Effects/KYmagicChantFX/Materials/MI_mesh_deco_chantDyn_two",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Effects/KYmagicChantFX/Textures/decoLine5.decoLine5"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_mesh_deco_chantDyn_two",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_mesh_deco3_circle'",
+        "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco3_circle.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "alphaValue",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "90762172-0843F2DD-FA19EA94-3A4E68EA"
+        },
+        {
+          "ParameterName": "baseTileU",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "414D54FE-964DD21F-581DFFB4-2E729DA1"
+        },
+        {
+          "ParameterName": "baseTileV",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "E77B01BC-504AC2A7-B4E9B687-6868B607"
+        },
+        {
+          "ParameterName": "glayPower",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "F9F20EFA-E6496825-40A44DAE-D33745A9"
+        },
+        {
+          "ParameterName": "noiseDensity",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "F8C2A1AA-6E480DE8-5B53DF83-0488C44B"
+        },
+        {
+          "ParameterName": "noisePower",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "EFD5C860-334541EA-E8FA9B9E-6211B31E"
+        },
+        {
+          "ParameterName": "noiseSpdX",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "2952ACFC-07423129-75754AB0-61237641"
+        },
+        {
+          "ParameterName": "noiseSpdY",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "76B7818D-2F46776E-F9028887-A3D4CEE9"
+        },
+        {
+          "ParameterName": "noiseTileU",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "8E8CAB02-4343DF6E-E3A237BD-F1EB0B40"
+        },
+        {
+          "ParameterName": "noiseTileV",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "B29C320C-3547FEEE-63325DA1-91D3B880"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "base",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'decoLine5'",
+            "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Textures/decoLine5.0"
+          },
+          "ExpressionGUID": "6D9ACD1F-8B471399-0115BAA8-16F273DD"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_BlendMode": true,
+        "bOverride_TwoSided": true,
+        "BlendMode": "BLEND_Translucent",
+        "TwoSided": true
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [],
+    "componentMasks": []
+  }
+}

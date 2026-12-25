@@ -1,0 +1,81 @@
+{
+  "name": "BarrensArchitecture_Borders_bdr05ba_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/DM-Emperor-UT2004/BarrensArchitecture_Borders_bdr05ba_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/DM-Emperor-UT2004/BarrensArchitecture_Borders_bdr05ba.BarrensArchitecture_Borders_bdr05ba",
+    "/Game/RestrictedAssets/Maps/WIP/DM-Emperor-UT2004/BarrensArchitecture_Borders_bdr05ba_N.BarrensArchitecture_Borders_bdr05ba_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "BarrensArchitecture_Borders_bdr05ba_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 176,
+      "EditorY": 96,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BarrensArchitecture_Borders_bdr05ba_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-Emperor-UT2004/BarrensArchitecture_Borders_bdr05ba_Mat.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BarrensArchitecture_Borders_bdr05ba_Mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-Emperor-UT2004/BarrensArchitecture_Borders_bdr05ba_Mat.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "0E754586-46D1F7AE-7E2E71AC-6BB83E70"
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "name": "MI_dynDust",
+  "target": "/Game/Effects/KYmagicChantFX/Materials/MI_dynDust",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Effects/KYmagicChantFX/Textures/noise6.noise6",
+    "/Game/Effects/KYmagicChantFX/Textures/smoke2.smoke2"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_dynDust",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_dynDust'",
+        "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_dynDust.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "alphaPower",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "EAE93CD4-7344BDCE-E3EF8DBA-71529649"
+        },
+        {
+          "ParameterName": "baseSpdY",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "0C189008-31434293-BA5E1DA2-FE2606E1"
+        },
+        {
+          "ParameterName": "baseTileU",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "00F2E3E7-014B4A87-2A440584-68040CD6"
+        },
+        {
+          "ParameterName": "baseTileV",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "64495024-1448D4BB-6E5C6B90-D4AC3CB1"
+        },
+        {
+          "ParameterName": "noiseDensity",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "F6CBFDEA-D74E0B14-EFFAD190-138DED01"
+        },
+        {
+          "ParameterName": "noisePower",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "0453A4D4-A146A988-358DAE9A-9D416242"
+        },
+        {
+          "ParameterName": "noiseSpdX",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "A920BCE6-5645A49B-6DD5EDAB-AD241DEC"
+        },
+        {
+          "ParameterName": "noiseSpdY",
+          "ParameterValue": 0.35,
+          "ExpressionGUID": "CC4218C2-7345FEBE-93AFBA8E-0B0BD191"
+        },
+        {
+          "ParameterName": "noiseTileU",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "9E1818F2-DF4A7B23-E9040283-19B2733F"
+        },
+        {
+          "ParameterName": "noiseTileV",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "A80B700A-3946CE11-6D980A80-58AF908A"
+        },
+        {
+          "ParameterName": "radius",
+          "ParameterValue": 0.4,
+          "ExpressionGUID": "4B9998B3-E447D6F8-19EE079F-A2F7EA65"
+        },
+        {
+          "ParameterName": "radiusDensity",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "1DA31186-274C9F1E-8F56FD97-A04D95F6"
+        },
+        {
+          "ParameterName": "subTileV",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "869BFB04-014B3D9B-6D93D8AC-D2D3DEEE"
+        },
+        {
+          "ParameterName": "texDensity",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "6253C31C-4B415503-7DD0429E-8B9606D0"
+        },
+        {
+          "ParameterName": "texPower",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "3CEFBE61-41210744-E4061E96-CB783435"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "base",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'smoke2'",
+            "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Textures/smoke2.0"
+          },
+          "ExpressionGUID": "D6489810-497F8F9D-B3D029B3-A7519520"
+        },
+        {
+          "ParameterName": "noise",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'noise6'",
+            "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Textures/noise6.0"
+          },
+          "ExpressionGUID": "D6706B57-F940A9B9-89EBADB1-CA31E3D3"
+        },
+        {
+          "ParameterName": "sub",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'smoke2'",
+            "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Textures/smoke2.0"
+          },
+          "ExpressionGUID": "3D607159-48AAA63B-61D0CE8E-C61565A3"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "BlendMode": "BLEND_Additive"
+      }
+    }
+  }
+}

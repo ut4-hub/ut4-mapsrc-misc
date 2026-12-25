@@ -1,0 +1,326 @@
+{
+  "name": "M_mesh_deco",
+  "target": "/Game/Effects/KYmagicChantFX/Materials/M_mesh_deco",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Effects/KYmagicChantFX/Textures/noise5.noise5",
+    "/Game/Effects/KYmagicChantFX/Textures/sourceCircle01.sourceCircle01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_mesh_deco",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_20",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithParticleSprites": true,
+      "bUsedWithMeshParticles": true,
+      "EditorX": 1296,
+      "EditorY": -32,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_mesh_deco:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.32"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_mesh_deco:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.33"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_mesh_deco:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_mesh_deco:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.44"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_mesh_deco:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_mesh_deco:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_mesh_deco:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_mesh_deco:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.29"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_mesh_deco:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_mesh_deco:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_mesh_deco:MaterialExpressionScalarParameter_39'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_mesh_deco:MaterialExpressionScalarParameter_40'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.21"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_mesh_deco:MaterialExpressionScalarParameter_41'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_mesh_deco:MaterialExpressionScalarParameter_42'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.23"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_mesh_deco:MaterialExpressionScalarParameter_34'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_mesh_deco:MaterialExpressionScalarParameter_35'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.18"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_mesh_deco:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.43"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_mesh_deco:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_mesh_deco:MaterialExpressionStaticSwitchParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.37"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_mesh_deco:MaterialExpressionStaticSwitchParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.38"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_mesh_deco:MaterialExpressionDynamicParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_mesh_deco:MaterialExpressionStaticSwitchParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.39"
+        },
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_mesh_deco:MaterialExpressionDynamicParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_mesh_deco:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.36"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_mesh_deco:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_mesh_deco:MaterialExpressionStaticSwitchParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.41"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_mesh_deco:MaterialExpressionDynamicParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_mesh_deco:MaterialExpressionStaticSwitchParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.35"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_mesh_deco:MaterialExpressionStaticSwitchParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.40"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_mesh_deco:MaterialExpressionScalarParameter_43'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.24"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_mesh_deco:MaterialExpressionScalarParameter_44'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_mesh_deco:MaterialExpressionScalarParameter_45'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.26"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_mesh_deco:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.20"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_mesh_deco:MaterialExpressionStaticSwitchParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.42"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_mesh_deco:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_mesh_deco:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_mesh_deco:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.13"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_mesh_deco:MaterialExpressionStaticSwitchParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.34"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_mesh_deco:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_mesh_deco:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.30"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'M_mesh_deco:MaterialExpressionStaticBoolParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.31"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_mesh_deco:MaterialExpressionScalarParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_mesh_deco:MaterialExpressionMaterialFunctionCall_11'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_mesh_deco:MaterialExpressionScalarParameter_30'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_mesh_deco.16"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "72C547B3-457AA083-E55C2994-C3F1418D",
+          "Function": {
+            "ObjectName": "MaterialFunction'Fresnel_Function'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Fresnel_Function"
+          }
+        },
+        {
+          "StateId": "C7A294D1-432F90F6-2DD7208D-1C034151",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_DistanceFade'",
+            "ObjectPath": "/Game/RestrictedAssets/Effects/Libraries/MaterialFunctions/MF_DistanceFade"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "5612DB0C-4BDC396B-1291BBA3-65772DC9"
+    }
+  }
+}
